@@ -58,5 +58,21 @@ jobs:
       - name: Install Dependencies
         run: npm ci
 
+      # The workflow-syntax test lints every workflow with actionlint and
+      # fails (not skips) on CI when it is missing. Pinned by exact version and
+      # verified against the published sha256 (no curl-pipe-to-shell).
+      - name: Install actionlint
+        env:
+          ACTIONLINT_VERSION: '1.7.12'
+          ACTIONLINT_SHA256: '8aca8db96f1b94770f1b0d72b6dddcb1ebb8123cb3712530b08cc387b349a3d8'
+        run: |
+          archive="actionlint_${ACTIONLINT_VERSION}_linux_amd64.tar.gz"
+          dir="$RUNNER_TEMP/actionlint"
+          mkdir -p "$dir"
+          curl -fsSL -o "$dir/$archive" "https://github.com/rhysd/actionlint/releases/download/v${ACTIONLINT_VERSION}/${archive}"
+          echo "${ACTIONLINT_SHA256}  $dir/$archive" | sha256sum --check --strict -
+          tar -xzf "$dir/$archive" -C "$dir" actionlint
+          echo "$dir" >> "$GITHUB_PATH"
+
       - name: Run Unit Tests
         run: npm run test:unit

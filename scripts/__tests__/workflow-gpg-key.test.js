@@ -51,6 +51,23 @@ describe('gPG key handling in workflows', () => {
     expect(offenders).toStrictEqual([]);
   });
 
+  it('no run script pipes into grep -q / grep -m (pipefail SIGPIPE race)', () => {
+    const offenders = [];
+    for (const file of workflowFiles) {
+      for (const [jobId, job] of Object.entries(
+        loadWorkflow(file).jobs ?? {},
+      )) {
+        for (const step of job.steps ?? []) {
+          if (/(?<!\|)\|\s*grep\s+-\w*[qm]/u.test(step.run ?? '')) {
+            offenders.push(`${file}:${jobId}:${step.name}`);
+          }
+        }
+      }
+    }
+
+    expect(offenders).toStrictEqual([]);
+  });
+
   it('every GPG import reads the key from step env', () => {
     const offenders = [];
     let imports = 0;

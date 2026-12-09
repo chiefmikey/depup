@@ -423,6 +423,11 @@ describe('workflow syntax', () => {
   it('actionlint passes when installed', () => {
     const probe = spawnSync('actionlint', ['-version'], { encoding: 'utf8' });
     if (probe.error) {
+      // CI installs a pinned actionlint (test.yml); a missing binary there
+      // must fail loudly instead of silently skipping the guard.
+      if (process.env.CI === 'true') {
+        throw new Error('actionlint is not installed but CI=true');
+      }
       console.warn('actionlint not installed; skipping');
       return;
     }
