@@ -17,15 +17,16 @@ on:
 #              re-validates the staged tarball as data (regular files only, size
 #              caps, name/version agreement, no .npmrc, no lifecycle scripts) and
 #              runs `npm publish --ignore-scripts` on it.
-#   commit  -- holds the push credential and GPG key; comments and closes issues
-#              with the workflow token. It never executes
-#              package code: only version control, add-package.mjs and
+#   commit  -- holds the push credential (the deploy key) and the GPG key;
+#              comments and closes issues with the workflow token. It never
+#              executes package code: only version control, add-package.mjs and
 #              staged-publish.mjs from the trusted checkout and github-script.
 #              Data handed over by the process and publish jobs is untrusted
 #              input and is validated before use.
 # The BOT_PAT secret is expired/unused; comments now post as github-actions[bot];
 # the secret can be deleted.
-# The workflow default is read-only; commit is the only job that can write.
+# The workflow default is read-only. commit pushes with the repo write deploy
+# key (DEPUP_DEPLOY_KEY), not the workflow token, so no job needs contents: write.
 permissions:
   contents: read
 
@@ -654,17 +655,22 @@ jobs:
       needs.gate.outputs.allowed == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 15
-    # The only job that can push. It never runs package code and has no NPM_TOKEN.
+    # The only job that can push, with the repo write deploy key (DEPUP_DEPLOY_KEY,
+    # in the push steps only), so the workflow token needs no contents write; it
+    # keeps issues: write for the comments. It never runs package code and has no
+    # NPM_TOKEN.
     permissions:
-      contents: write
+      contents: read
       issues: write
 
     steps:
+      # persist-credentials: false -- the push credential (the deploy key) is
+      # configured inside the push steps only.
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
-          token: ${{ secrets.GITHUB_TOKEN }}
+          persist-credentials: false
 
       # add-package.mjs uses only Node built-ins: no dependency install here.
       - name: Setup Node.js
@@ -770,12 +776,25 @@ jobs:
         env:
           PACKAGE_NAME: ${{ needs.process.outputs.package_name }}
           ISSUE_NUMBER: ${{ github.event.issue.number }}
+          DEPUP_DEPLOY_KEY: ${{ secrets.DEPUP_DEPLOY_KEY }}
         run: |
           git config user.name "De Pup"
           git config user.email "devdepup@gmail.com"
           git config commit.gpgsign true
           git config gpg.program gpg
           git config user.signingkey 5A5141965C39129D
+
+          # Push with the repo write deploy key (a ruleset bypass actor; the
+          # Actions token is not). The key exists in this step only: a 0600 file
+          # removed on exit, with GitHub's published ed25519 host key pinned.
+          deploy_key="$RUNNER_TEMP/deploy_key"
+          known_hosts="$RUNNER_TEMP/known_hosts"
+          trap 'rm -f "$deploy_key" "$known_hosts"' EXIT
+          install -m 600 /dev/null "$deploy_key"
+          printf '%s\n' "$DEPUP_DEPLOY_KEY" > "$deploy_key"
+          printf '%s\n' 'github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl' > "$known_hosts"
+          export GIT_SSH_COMMAND="ssh -i $deploy_key -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=$known_hosts -o GlobalKnownHostsFile=/dev/null"
+          git remote set-url origin "git@github.com:${GITHUB_REPOSITORY}.git"
 
           incoming="$RUNNER_TEMP/incoming"
           destination="packages/$PACKAGE_NAME"
@@ -838,12 +857,25 @@ jobs:
         env:
           PACKAGE_NAME: ${{ needs.process.outputs.package_name }}
           ISSUE_NUMBER: ${{ github.event.issue.number }}
+          DEPUP_DEPLOY_KEY: ${{ secrets.DEPUP_DEPLOY_KEY }}
         run: |
           git config user.name "De Pup"
           git config user.email "devdepup@gmail.com"
           git config commit.gpgsign true
           git config gpg.program gpg
           git config user.signingkey 5A5141965C39129D
+
+          # Push with the repo write deploy key (a ruleset bypass actor; the
+          # Actions token is not). The key exists in this step only: a 0600 file
+          # removed on exit, with GitHub's published ed25519 host key pinned.
+          deploy_key="$RUNNER_TEMP/deploy_key"
+          known_hosts="$RUNNER_TEMP/known_hosts"
+          trap 'rm -f "$deploy_key" "$known_hosts"' EXIT
+          install -m 600 /dev/null "$deploy_key"
+          printf '%s\n' "$DEPUP_DEPLOY_KEY" > "$deploy_key"
+          printf '%s\n' 'github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl' > "$known_hosts"
+          export GIT_SSH_COMMAND="ssh -i $deploy_key -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=$known_hosts -o GlobalKnownHostsFile=/dev/null"
+          git remote set-url origin "git@github.com:${GITHUB_REPOSITORY}.git"
 
           # Persist the package into user-packages.json so the next cron
           # cycle picks it up and retries the publish.

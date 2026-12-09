@@ -28,12 +28,14 @@ on:
 #                      gpg --show-keys); no checkout, no package data.
 #   <chain>-publish    NPM_TOKEN only. Validates the staged tarballs as data
 #                      and runs `npm publish --ignore-scripts` on them.
-#   <chain>-commit     GPG key + push credential. Validates the package data
-#                      artifact, records confirmed publishes, signs and pushes.
+#   <chain>-commit     GPG key + push credential (the deploy key). Validates the
+#                      package data artifact, records confirmed publishes, signs
+#                      and pushes.
 # Chains: discover -> discover-publish -> discover-commit, then
 #         sync -> sync-publish -> sync-commit, then heal.
-# Default read-only; commit and heal jobs grant themselves contents: write, the
-# alert job overrides with issues: write, actions: read.
+# Default read-only. The commit and heal jobs push with the repo write deploy
+# key (DEPUP_DEPLOY_KEY, in the push step only), so none needs contents: write;
+# the alert job overrides with issues: write, actions: read.
 permissions:
   contents: read
 
@@ -263,7 +265,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     permissions:
-      contents: write
+      contents: read
     strategy:
       fail-fast: false
       matrix:
@@ -338,7 +340,7 @@ jobs:
       - name: Commit and Push Changes
         id: discover_commit
         env:
-          PUSH_TOKEN: ${{ github.token }}
+          DEPUP_DEPLOY_KEY: ${{ secrets.DEPUP_DEPLOY_KEY }}
         run: |
           git add -A packages/
           if git diff --cached --quiet; then
@@ -353,11 +355,17 @@ jobs:
             exit 1
           }
 
-          # The checkout keeps no credential (persist-credentials: false); grant
-          # push access only now.
-          basic_auth="$(printf 'x-access-token:%s' "$PUSH_TOKEN" | base64 | tr -d '\n')"
-          echo "::add-mask::$basic_auth"
-          git config --local http.https://github.com/.extraheader "AUTHORIZATION: basic $basic_auth"
+          # Push with the repo write deploy key (a ruleset bypass actor; the
+          # Actions token is not). The key exists in this step only: a 0600 file
+          # removed on exit, with GitHub's published ed25519 host key pinned.
+          deploy_key="$RUNNER_TEMP/deploy_key"
+          known_hosts="$RUNNER_TEMP/known_hosts"
+          trap 'rm -f "$deploy_key" "$known_hosts"' EXIT
+          install -m 600 /dev/null "$deploy_key"
+          printf '%s\n' "$DEPUP_DEPLOY_KEY" > "$deploy_key"
+          printf '%s\n' 'github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl' > "$known_hosts"
+          export GIT_SSH_COMMAND="ssh -i $deploy_key -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=$known_hosts -o GlobalKnownHostsFile=/dev/null"
+          git remote set-url origin "git@github.com:${GITHUB_REPOSITORY}.git"
 
           for attempt in 1 2 3 4 5 6 7 8 9 10; do
             if ! git fetch origin main; then
@@ -618,7 +626,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     permissions:
-      contents: write
+      contents: read
     strategy:
       fail-fast: false
       matrix:
@@ -694,7 +702,7 @@ jobs:
       - name: Commit and Push Changes
         id: sync_commit
         env:
-          PUSH_TOKEN: ${{ github.token }}
+          DEPUP_DEPLOY_KEY: ${{ secrets.DEPUP_DEPLOY_KEY }}
         run: |
           git add -A packages/
           if git diff --cached --quiet; then
@@ -709,11 +717,17 @@ jobs:
             exit 1
           }
 
-          # The checkout keeps no credential (persist-credentials: false); grant
-          # push access only now.
-          basic_auth="$(printf 'x-access-token:%s' "$PUSH_TOKEN" | base64 | tr -d '\n')"
-          echo "::add-mask::$basic_auth"
-          git config --local http.https://github.com/.extraheader "AUTHORIZATION: basic $basic_auth"
+          # Push with the repo write deploy key (a ruleset bypass actor; the
+          # Actions token is not). The key exists in this step only: a 0600 file
+          # removed on exit, with GitHub's published ed25519 host key pinned.
+          deploy_key="$RUNNER_TEMP/deploy_key"
+          known_hosts="$RUNNER_TEMP/known_hosts"
+          trap 'rm -f "$deploy_key" "$known_hosts"' EXIT
+          install -m 600 /dev/null "$deploy_key"
+          printf '%s\n' "$DEPUP_DEPLOY_KEY" > "$deploy_key"
+          printf '%s\n' 'github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl' > "$known_hosts"
+          export GIT_SSH_COMMAND="ssh -i $deploy_key -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=$known_hosts -o GlobalKnownHostsFile=/dev/null"
+          git remote set-url origin "git@github.com:${GITHUB_REPOSITORY}.git"
 
           for attempt in 1 2 3 4 5 6 7 8 9 10; do
             if ! git fetch origin main; then
@@ -790,9 +804,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     if: ${{ !cancelled() && !inputs.discover_only }}
-    # contents: push heal repairs; issues: close the cron-failure issue on recovery.
+    # Heal repairs are pushed with the deploy key, so contents stays read-only;
+    # issues: close the cron-failure issue on recovery.
     permissions:
-      contents: write
+      contents: read
       issues: write
 
     steps:
@@ -801,6 +816,8 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
+          # No persisted token: the push step authenticates with the deploy key.
+          persist-credentials: false
 
       - name: Setup Node.js
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
@@ -833,6 +850,8 @@ jobs:
 
       - name: Commit and Push
         id: heal_commit
+        env:
+          DEPUP_DEPLOY_KEY: ${{ secrets.DEPUP_DEPLOY_KEY }}
         run: |
           git add -A packages/
           if git diff --cached --quiet; then
@@ -846,6 +865,18 @@ jobs:
             git format-patch origin/main --stdout > "$RUNNER_TEMP/unpushed.patch" || echo "::warning::Could not write the recovery patch"
             exit 1
           }
+
+          # Push with the repo write deploy key (a ruleset bypass actor; the
+          # Actions token is not). The key exists in this step only: a 0600 file
+          # removed on exit, with GitHub's published ed25519 host key pinned.
+          deploy_key="$RUNNER_TEMP/deploy_key"
+          known_hosts="$RUNNER_TEMP/known_hosts"
+          trap 'rm -f "$deploy_key" "$known_hosts"' EXIT
+          install -m 600 /dev/null "$deploy_key"
+          printf '%s\n' "$DEPUP_DEPLOY_KEY" > "$deploy_key"
+          printf '%s\n' 'github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl' > "$known_hosts"
+          export GIT_SSH_COMMAND="ssh -i $deploy_key -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=$known_hosts -o GlobalKnownHostsFile=/dev/null"
+          git remote set-url origin "git@github.com:${GITHUB_REPOSITORY}.git"
 
           for attempt in 1 2 3 4 5 6 7 8 9 10; do
             if ! git fetch origin main; then

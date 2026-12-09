@@ -13,14 +13,17 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    # The push uses the repo write deploy key, so the workflow token is read-only.
     permissions:
-      contents: write
+      contents: read
 
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
+          # No persisted token: the push step authenticates with the deploy key.
+          persist-credentials: false
 
       - name: Setup Node.js
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
@@ -48,6 +51,8 @@ jobs:
         run: node scripts/refresh-curated-list.mjs
 
       - name: Commit and Push
+        env:
+          DEPUP_DEPLOY_KEY: ${{ secrets.DEPUP_DEPLOY_KEY }}
         run: |
           git add config/curated-packages.json
           if git diff --cached --quiet; then
@@ -55,6 +60,17 @@ jobs:
             exit 0
           fi
           git commit -m "chore: refresh curated package list from npm popularity data"
+          # Push with the repo write deploy key (a ruleset bypass actor; the
+          # Actions token is not). The key exists in this step only: a 0600 file
+          # removed on exit, with GitHub's published ed25519 host key pinned.
+          deploy_key="$RUNNER_TEMP/deploy_key"
+          known_hosts="$RUNNER_TEMP/known_hosts"
+          trap 'rm -f "$deploy_key" "$known_hosts"' EXIT
+          install -m 600 /dev/null "$deploy_key"
+          printf '%s\n' "$DEPUP_DEPLOY_KEY" > "$deploy_key"
+          printf '%s\n' 'github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl' > "$known_hosts"
+          export GIT_SSH_COMMAND="ssh -i $deploy_key -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=$known_hosts -o GlobalKnownHostsFile=/dev/null"
+          git remote set-url origin "git@github.com:${GITHUB_REPOSITORY}.git"
           for attempt in 1 2 3; do
             git fetch origin main
             # Clean any unstaged changes before rebase (case-different files from packages)

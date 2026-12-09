@@ -329,7 +329,8 @@ describe('cron.yml alert and recovery', () => {
   it('heal needs sync and discover, keeps the !cancelled() semantic, and can close issues', () => {
     expect(heal.needs).toEqual(expect.arrayContaining(['discover', 'sync']));
     expect(heal.if).toContain('!cancelled()');
-    expect(heal.permissions).toEqual({ contents: 'write', issues: 'write' });
+    // Heal pushes with the deploy key, so the token needs no contents write.
+    expect(heal.permissions).toEqual({ contents: 'read', issues: 'write' });
 
     const close = stepNamed(heal, 'Close Resolved');
 

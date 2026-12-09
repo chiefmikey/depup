@@ -37,7 +37,8 @@ on:
 #                      data, then `npm publish --ignore-scripts`).
 #   commit          -- holds the signing key and the push credential; runs no
 #                      package code.
-# Default read-only; only the commit job can write.
+# Default read-only. The commit job pushes with the repo write deploy key
+# (DEPUP_DEPLOY_KEY), not the workflow token, so it needs no write scope.
 permissions:
   contents: read
 
@@ -220,7 +221,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
-      contents: write
+      contents: read
     steps:
       # persist-credentials: false -- the push credential is configured inside
       # the push step only.
@@ -278,7 +279,7 @@ jobs:
       - name: Commit changes
         env:
           PACKAGE_NAME: ${{ inputs.package }}
-          PUSH_TOKEN: ${{ github.token }}
+          DEPUP_DEPLOY_KEY: ${{ secrets.DEPUP_DEPLOY_KEY }}
         run: |
           git config --local user.name "De Pup"
           git config --local user.email "devdepup@gmail.com"
@@ -293,11 +294,17 @@ jobs:
           else
             git commit -m "feat: process $PACKAGE_NAME with DepUp"
 
-            # The checkout keeps no credential (persist-credentials: false);
-            # grant push access only now.
-            basic_auth="$(printf 'x-access-token:%s' "$PUSH_TOKEN" | base64 | tr -d '\n')"
-            echo "::add-mask::$basic_auth"
-            git config --local http.https://github.com/.extraheader "AUTHORIZATION: basic $basic_auth"
+            # Push with the repo write deploy key (a ruleset bypass actor; the
+            # Actions token is not). The key exists in this step only: a 0600 file
+            # removed on exit, with GitHub's published ed25519 host key pinned.
+            deploy_key="$RUNNER_TEMP/deploy_key"
+            known_hosts="$RUNNER_TEMP/known_hosts"
+            trap 'rm -f "$deploy_key" "$known_hosts"' EXIT
+            install -m 600 /dev/null "$deploy_key"
+            printf '%s\n' "$DEPUP_DEPLOY_KEY" > "$deploy_key"
+            printf '%s\n' 'github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl' > "$known_hosts"
+            export GIT_SSH_COMMAND="ssh -i $deploy_key -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=$known_hosts -o GlobalKnownHostsFile=/dev/null"
+            git remote set-url origin "git@github.com:${GITHUB_REPOSITORY}.git"
 
             for attempt in 1 2 3; do
               git fetch origin main
