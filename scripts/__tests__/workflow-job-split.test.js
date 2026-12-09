@@ -48,7 +48,12 @@ const PACKAGE_CODE =
 // npm commands that read, install, run or publish package content.
 const PACKAGE_CONTENT_NPM =
   /\bnpm (?:install|i|add|test|run|exec|start|publish|pack)\b|\bnpx\b|\byarn\b|\bpnpm\b/u;
-const SECRET_NAMES = ['BOT_PAT', 'GPG_PRIVATE_KEY', 'NPM_TOKEN'];
+const SECRET_NAMES = [
+  'BOT_PAT',
+  'DEPUP_DEPLOY_KEY',
+  'GPG_PRIVATE_KEY',
+  'NPM_TOKEN',
+];
 
 const stepsOf = (job) => job.steps ?? [];
 const runsOf = (job) => stepsOf(job).map((step) => step.run ?? '');
@@ -133,22 +138,22 @@ describe('which jobs exist', () => {
         )
         .toSorted(),
     ).toEqual([
-      'bump.yml:commit GPG_PRIVATE_KEY',
+      'bump.yml:commit DEPUP_DEPLOY_KEY,GPG_PRIVATE_KEY',
       'bump.yml:preflight GPG_PRIVATE_KEY,NPM_TOKEN',
       'bump.yml:publish NPM_TOKEN',
-      'cron.yml:discover-commit GPG_PRIVATE_KEY',
+      'cron.yml:discover-commit DEPUP_DEPLOY_KEY,GPG_PRIVATE_KEY',
       'cron.yml:discover-publish NPM_TOKEN',
-      'cron.yml:heal GPG_PRIVATE_KEY',
+      'cron.yml:heal DEPUP_DEPLOY_KEY,GPG_PRIVATE_KEY',
       'cron.yml:preflight GPG_PRIVATE_KEY,NPM_TOKEN',
-      'cron.yml:sync-commit GPG_PRIVATE_KEY',
+      'cron.yml:sync-commit DEPUP_DEPLOY_KEY,GPG_PRIVATE_KEY',
       'cron.yml:sync-publish NPM_TOKEN',
-      'depup-secure.yml:secure-commit GPG_PRIVATE_KEY',
+      'depup-secure.yml:secure-commit DEPUP_DEPLOY_KEY,GPG_PRIVATE_KEY',
       'depup-secure.yml:secure-publish NPM_TOKEN',
-      'depup.yml:commit GPG_PRIVATE_KEY',
+      'depup.yml:commit DEPUP_DEPLOY_KEY,GPG_PRIVATE_KEY',
       'depup.yml:publish NPM_TOKEN',
-      'process-package-request.yml:commit GITHUB_TOKEN,GPG_PRIVATE_KEY',
+      'process-package-request.yml:commit DEPUP_DEPLOY_KEY,GPG_PRIVATE_KEY',
       'process-package-request.yml:publish NPM_TOKEN',
-      'refresh-list.yml:refresh GPG_PRIVATE_KEY',
+      'refresh-list.yml:refresh DEPUP_DEPLOY_KEY,GPG_PRIVATE_KEY',
     ]);
   });
 });
@@ -337,10 +342,12 @@ describe.each(CHAINS)(
     });
 
     describe('commit job', () => {
-      it('holds the signing key (and the workflow token), never the npm token', () => {
+      it('holds the signing key and the push deploy key, never the npm token', () => {
         expect(secretsOf(commit)).toContain('GPG_PRIVATE_KEY');
+        expect(secretsOf(commit)).toContain('DEPUP_DEPLOY_KEY');
         expect(text(commit)).not.toMatch(/NPM_TOKEN|NODE_AUTH_TOKEN/u);
-        expect(commit.permissions.contents).toBe('write');
+        // The push authenticates with the deploy key, not the workflow token.
+        expect(commit.permissions.contents).toBe('read');
       });
 
       it('validates the package data and records the publish results', () => {

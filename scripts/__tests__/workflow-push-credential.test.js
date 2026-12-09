@@ -45,14 +45,21 @@ const BUILD_JOBS = [
   ['process-package-request.yml', 'process'],
 ];
 
-// The jobs that sign and push package data. Each checks out without
-// persisting the credential and configures it inside the push step.
+// Every job that signs and pushes to main. Each checks out without persisting
+// the credential and authenticates with the write deploy key inside its push
+// step(s) only (see workflow-deploy-key-push.test.js for the repo-wide rules).
 const PUSH_JOBS = [
   ['bump.yml', 'commit'],
   ['cron.yml', 'discover-commit'],
   ['cron.yml', 'sync-commit'],
+  ['cron.yml', 'heal'],
   ['depup.yml', 'commit'],
+  ['depup-secure.yml', 'secure-commit'],
+  ['process-package-request.yml', 'commit'],
+  ['refresh-list.yml', 'refresh'],
 ];
+const DEPLOY_KEY_ENV = '${{ secrets.DEPUP_DEPLOY_KEY }}';
+const isPushStep = (step) => (step.run ?? '').includes('git push');
 
 describe('build jobs never hold the repository write credential', () => {
   for (const [file, jobId] of BUILD_JOBS) {
@@ -87,40 +94,53 @@ describe('persisted checkout credential', () => {
   for (const [file, jobId] of PUSH_JOBS) {
     describe(`${file} ${jobId}`, () => {
       const job = loadWorkflow(file).jobs[jobId];
-      const pushIndex = job.steps.findIndex((step) =>
-        (step.run ?? '').includes('git push'),
-      );
+      const pushSteps = job.steps.filter(isPushStep);
+      const firstPushIndex = job.steps.findIndex(isPushStep);
 
       it('runs no package code', () => {
-        expect(pushIndex).toBeGreaterThanOrEqual(0);
+        expect(pushSteps.length).toBeGreaterThan(0);
         expect(job.steps.some(runsPackageCode)).toBe(false);
       });
 
-      it('checks out without persisting the credential', () => {
+      it('checks out without persisting a credential or passing a token', () => {
         const checkout = job.steps.find(isCheckout);
 
         expect(checkout.with['persist-credentials']).toBe(false);
+        expect(checkout.with.token).toBeUndefined();
       });
 
-      it('configures the push credential only inside the push step', () => {
-        const pushStep = job.steps[pushIndex];
-
-        // Never configured before the push step.
-        for (const step of job.steps.slice(0, pushIndex)) {
-          expect(step.run ?? '').not.toContain(EXTRAHEADER);
+      it('configures the deploy key only inside the push step(s)', () => {
+        // Never present before the first push step, nor in a non-push step.
+        for (const step of job.steps.filter((entry) => !isPushStep(entry))) {
+          expect(JSON.stringify(step)).not.toContain('DEPUP_DEPLOY_KEY');
         }
 
-        expect(pushStep.run).toContain(EXTRAHEADER);
-        expect(pushStep.run.indexOf(EXTRAHEADER)).toBeLessThan(
-          pushStep.run.indexOf('git push'),
-        );
-        // The token arrives through env, not an inline expression.
-        expect(pushStep.env.PUSH_TOKEN).toMatch(
-          /^\$\{\{\s*(?:github\.token|secrets\.GITHUB_TOKEN)\s*\}\}$/u,
-        );
-        expect(pushStep.run).not.toMatch(/\$\{\{\s*(?:github\.token|secrets)/u);
-        // The encoded header is masked in logs.
-        expect(pushStep.run).toContain('::add-mask::');
+        expect(JSON.stringify(job.env ?? {})).not.toContain('DEPUP_DEPLOY_KEY');
+        expect(firstPushIndex).toBeGreaterThanOrEqual(0);
+
+        for (const pushStep of pushSteps) {
+          // The key arrives through env, not an inline expression.
+          expect(pushStep.env.DEPUP_DEPLOY_KEY).toBe(DEPLOY_KEY_ENV);
+          expect(pushStep.run).not.toMatch(
+            /\$\{\{\s*(?:github\.token|secrets)/u,
+          );
+          // Written to a file before the push, pinned host key, only that key.
+          expect(pushStep.run.indexOf('"$DEPUP_DEPLOY_KEY" >')).toBeGreaterThan(
+            -1,
+          );
+          expect(pushStep.run.indexOf('GIT_SSH_COMMAND=')).toBeLessThan(
+            pushStep.run.indexOf('git push'),
+          );
+          expect(pushStep.run).toContain('IdentitiesOnly=yes');
+          expect(pushStep.run).toContain('StrictHostKeyChecking=yes');
+          expect(pushStep.run).toContain('UserKnownHostsFile=$known_hosts');
+          expect(pushStep.run).toMatch(/github\.com ssh-ed25519 AAAA/u);
+          expect(pushStep.run).toContain('git remote set-url origin');
+          // The key file is removed when the step ends.
+          expect(pushStep.run).toMatch(
+            /trap 'rm -f [^\n]*deploy_key[^\n]*' EXIT/u,
+          );
+        }
       });
     });
   }

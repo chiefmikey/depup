@@ -332,7 +332,7 @@ describe('process-package-request.yml', () => {
       expect(trigger).toStrictEqual({ issues: { types: ['labeled'] } });
     });
 
-    it('only the commit job can write; everything else is read-only', () => {
+    it('no job writes contents (the commit job pushes with the deploy key); only gate and commit write issues', () => {
       expect(requestDocument.permissions).toStrictEqual({ contents: 'read' });
       expect(jobOf('gate').permissions).toStrictEqual({
         contents: 'read',
@@ -340,7 +340,7 @@ describe('process-package-request.yml', () => {
       });
       expect(jobOf('process').permissions).toStrictEqual({ contents: 'read' });
       expect(jobOf('commit').permissions).toStrictEqual({
-        contents: 'write',
+        contents: 'read',
         issues: 'write',
       });
     });
@@ -357,11 +357,11 @@ describe('process-package-request.yml', () => {
       }
     });
 
-    it('commit checkout keeps its credential (push steps need it)', () => {
+    it('commit checkout persists no credential (the push steps use the deploy key)', () => {
       const checkout = stepNamed(jobOf('commit'), 'Checkout');
 
-      expect(checkout.with['persist-credentials']).toBeUndefined();
-      expect(checkout.with.token).toBe(expr('secrets.GITHUB_TOKEN'));
+      expect(checkout.with['persist-credentials']).toBe(false);
+      expect(checkout.with.token).toBeUndefined();
     });
   });
 
@@ -797,7 +797,7 @@ describe('process-package-request.yml', () => {
 
     it('commit job holds no NPM_TOKEN and never executes package code', () => {
       expect(secretsOf(commitJob)).toStrictEqual([
-        'GITHUB_TOKEN',
+        'DEPUP_DEPLOY_KEY',
         'GPG_PRIVATE_KEY',
       ]);
 
