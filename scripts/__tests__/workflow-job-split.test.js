@@ -452,6 +452,9 @@ describe('cron: ordering guarantees survive the split', () => {
   });
 });
 
+const LOCAL_REUSABLE_WORKFLOW =
+  /^\s*(?:-\s+)?uses:\s*\.\/\.github\/workflows\/[\w.-]+\.yml\s*$/u;
+
 describe('every workflow', () => {
   it.each(workflowFiles)('%s pins every action by commit SHA', (file) => {
     const uses = readFileSync(path.join(workflowsDirectory, file), 'utf8')
@@ -462,6 +465,14 @@ describe('every workflow', () => {
       );
 
     for (const line of uses) {
+      // A reusable workflow in this repository (`uses: ./.github/workflows/x.yml`)
+      // has no commit to pin: it is reviewed in the same commit as its caller.
+      // Every other reference, including cross-repository workflows, must be a
+      // full SHA.
+      if (LOCAL_REUSABLE_WORKFLOW.test(line)) {
+        continue;
+      }
+
       expect(line).toMatch(/@[\da-f]{40}\b/u);
     }
   });

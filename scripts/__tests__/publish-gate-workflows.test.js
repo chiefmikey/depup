@@ -23,7 +23,8 @@ const loadWorkflow = (name) =>
   yaml.load(readFileSync(path.join(workflowsDirectory, name), 'utf8'));
 // An argv array whose first element is 'publish', i.e. an `npm publish` call.
 const NPM_PUBLISH_ARGUMENTS = /\[\s*'publish'/u;
-const stepRuns = (job) => job.steps.map((step) => step.run ?? '');
+// A job that only calls a reusable workflow has no steps of its own.
+const stepRuns = (job) => (job.steps ?? []).map((step) => step.run ?? '');
 
 describe('process-package-request.yml publish path', () => {
   const document = loadWorkflow('process-package-request.yml');
