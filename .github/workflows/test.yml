@@ -1,8 +1,13 @@
 name: "Unit Tests"
 
-# Runs the unit suite (no integration tests — those hit the live npm registry).
-# Scoped to source paths so the every-8h De Pup package-data commits do not
-# trigger redundant test runs.
+# Runs the unit suite (no integration tests: those hit the live npm registry).
+#
+# - pull_request: unfiltered, so the check always reports and can be a required
+#   status check (a path-filtered required check would stay "expected" forever
+#   on PRs that touch none of the paths).
+# - push to main: scoped to source paths so the every-8h De Pup package-data
+#   commits do not trigger redundant test runs.
+# - workflow_call: bump.yml runs this suite as a gate before it publishes.
 on:
   push:
     branches:
@@ -13,21 +18,20 @@ on:
       - 'package-lock.json'
       - 'jest.config.cjs'
       - '.github/workflows/test.yml'
-  pull_request:
-    paths:
-      - 'scripts/**'
-      - 'package.json'
-      - 'package-lock.json'
-      - 'jest.config.cjs'
-      - '.github/workflows/test.yml'
+  pull_request: {}
+  workflow_call: {}
 
 # Read-only: runs tests, never pushes
 permissions:
   contents: read
 
+# When called from bump.yml, github.workflow is the CALLER's name, so a called
+# run and a push-triggered "Unit Tests" run land in different groups and can
+# never cancel each other. Only superseded PR runs are cancelled; a run that a
+# publish is waiting on is never cancelled by this group.
 concurrency:
-  group: depup-test-${{ github.ref }}
-  cancel-in-progress: true
+  group: ${{ github.workflow }}-test-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   test:
