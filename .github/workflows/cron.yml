@@ -69,7 +69,11 @@ jobs:
         env:
           GPG_PRIVATE_KEY: ${{ secrets.GPG_PRIVATE_KEY }}
         run: |
-          if ! printf '%s\n' "$GPG_PRIVATE_KEY" | gpg --batch --quiet --show-keys --with-colons | grep -q '^sec'; then
+          # Capture first, then grep a here-string: `grep -q` exits at the first
+          # match and under pipefail the upstream gpg can die of SIGPIPE (141),
+          # failing the pipeline for a perfectly good key.
+          keys=$(printf '%s\n' "$GPG_PRIVATE_KEY" | gpg --batch --quiet --show-keys --with-colons 2>/dev/null || true)
+          if ! grep -q '^sec' <<<"$keys"; then
             echo "::error::GPG_PRIVATE_KEY is empty or not a usable secret key. Aborting before anything is published, because the commit that records it could not be signed."
             exit 1
           fi
