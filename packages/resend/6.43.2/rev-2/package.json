@@ -1,0 +1,113 @@
+{
+  "name": "@depup/resend",
+  "version": "6.43.2-depup.2",
+  "description": "Node.js library for the Resend API (with updated dependencies)",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.mts",
+  "files": [
+    "dist/**",
+    "changes.json",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": ">=22.12.0"
+    }
+  },
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.mts",
+        "default": "./dist/index.mjs"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
+  "scripts": {
+    "build": "tsdown src/index.ts --format esm,cjs --dts",
+    "integration:nextjs": "cd ./e2e/nextjs && next build --turbopack",
+    "lint": "biome check .",
+    "lint:fix": "biome check . --write",
+    "test": "vitest run --exclude e2e",
+    "test:dev": "cross-env TEST_MODE=dev vitest run --exclude e2e",
+    "test:e2e": "vitest run e2e",
+    "test:record": "rimraf --glob \"**/__recordings__\" && cross-env TEST_MODE=record vitest run --exclude e2e",
+    "test:watch": "vitest --exclude e2e",
+    "typecheck": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/resend/resend-node.git"
+  },
+  "author": "",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/resend/resend-node/issues"
+  },
+  "homepage": "https://github.com/resend/resend-node#readme",
+  "dependencies": {
+    "postal-mime": "^4.2.1",
+    "standardwebhooks": "^1.4.2"
+  },
+  "peerDependencies": {
+    "@react-email/render": "*"
+  },
+  "peerDependenciesMeta": {
+    "@react-email/render": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.5.3",
+    "@pollyjs/adapter-fetch": "6.0.7",
+    "@pollyjs/core": "6.0.6",
+    "@pollyjs/persister-fs": "6.0.6",
+    "@types/mailparser": "3.4.6",
+    "@types/node": "24.13.4",
+    "@types/react": "19.3.0",
+    "cross-env": "10.1.0",
+    "dotenv": "17.4.2",
+    "pkg-pr-new": "0.0.88",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "rimraf": "6.1.4",
+    "tsdown": "0.23.0",
+    "typescript": "6.0.3",
+    "vitest": "4.1.12",
+    "vitest-fetch-mock": "0.4.5"
+  },
+  "packageManager": "pnpm@12.26.0",
+  "keywords": [
+    "resend",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {
+      "postal-mime": {
+        "from": "2.7.6",
+        "to": "^4.2.1"
+      },
+      "standardwebhooks": {
+        "from": "1.1.1",
+        "to": "^1.4.2"
+      }
+    },
+    "depsUpdated": 2,
+    "originalPackage": "resend",
+    "originalVersion": "6.43.2",
+    "processedAt": "2026-12-11T16:15:31.914Z",
+    "smokeTest": "passed"
+  }
+}

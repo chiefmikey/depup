@@ -869,6 +869,19 @@
       "status": "failed",
       "timestamp": "2026-12-11T08:15:28.318Z",
       "version": "12.41.0-depup.1"
+    },
+    "2": {
+      "changes": {
+        "rrule-temporal": {
+          "from": "^2.3.0",
+          "to": "^2.3.1"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T16:13:00.928Z",
+      "version": "12.41.0-depup.2"
     }
   }
 }

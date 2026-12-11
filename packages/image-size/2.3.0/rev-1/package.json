@@ -1,0 +1,115 @@
+{
+  "name": "@depup/image-size",
+  "version": "2.3.0-depup.1",
+  "description": "get dimensions of any image file (with updated dependencies)",
+  "type": "commonjs",
+  "sideEffects": false,
+  "main": "./dist/cjs/index.js",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/esm/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/esm/index.d.ts",
+        "default": "./dist/esm/index.js"
+      },
+      "require": {
+        "types": "./dist/cjs/index.d.ts",
+        "default": "./dist/cjs/index.js"
+      }
+    },
+    "./fromFile": {
+      "import": {
+        "types": "./dist/esm/fromFile.d.ts",
+        "default": "./dist/esm/fromFile.js"
+      },
+      "require": {
+        "types": "./dist/cjs/fromFile.d.ts",
+        "default": "./dist/cjs/fromFile.js"
+      }
+    },
+    "./types/*": {
+      "import": {
+        "types": "./dist/esm/types/*.d.ts",
+        "default": "./dist/esm/types/*.js"
+      },
+      "require": {
+        "types": "./dist/cjs/types/*.d.ts",
+        "default": "./dist/cjs/types/*.js"
+      }
+    }
+  },
+  "files": [
+    "dist",
+    "bin/image-size.js",
+    "changes.json",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "packageManager": "pnpm@12.17.0",
+  "bin": "bin/image-size.js",
+  "scripts": {
+    "lint": "biome check lib specs",
+    "format": "biome format --write lib specs",
+    "test": "c8 --include=lib --reporter=text --reporter=lcov node --import=tsx --test --test-reporter=dot specs/*.spec.ts",
+    "test:watch": "node --import=tsx --test --watch specs/*.spec.ts",
+    "clean": "rm -rf dist docs coverage",
+    "build": "tsc -p tsconfig.json && tsc-alias -p tsconfig.json --resolve-full-paths && tsc -p tsconfig.cjs.json && node scripts/write-type-markers.js"
+  },
+  "keywords": [
+    "image-size",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "image",
+    "size",
+    "dimensions",
+    "resolution",
+    "width",
+    "height",
+    "avif",
+    "bmp",
+    "cur",
+    "gif",
+    "heic",
+    "heif",
+    "icns",
+    "ico",
+    "jpeg",
+    "jxl",
+    "jxr",
+    "png",
+    "psd",
+    "svg",
+    "tga",
+    "tiff",
+    "webp"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://codeberg.org/image-size/image-size.git"
+  },
+  "author": "netroy <aditya@netroy.in> (http://netroy.in/)",
+  "license": "MIT",
+  "devDependencies": {
+    "@biomejs/biome": "2.6.4",
+    "@types/node": "26.6.6",
+    "c8": "12.0.0",
+    "glob": "13.0.6",
+    "tsc-alias": "1.9.9",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2"
+  },
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "image-size",
+    "originalVersion": "2.3.0",
+    "processedAt": "2026-12-11T16:11:47.896Z",
+    "smokeTest": "passed"
+  }
+}

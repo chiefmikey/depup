@@ -1,0 +1,69 @@
+{
+  "name": "@depup/nestjs__platform-express",
+  "version": "12.6.3-depup.1",
+  "description": "Run NestJS on Express: the HTTP adapter with Express middleware, file uploads through Multer, static assets and view engines. (with updated dependencies)",
+  "keywords": [
+    "@nestjs/platform-express",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "nestjs",
+    "nest",
+    "express",
+    "http-adapter",
+    "multer",
+    "file-upload"
+  ],
+  "author": "Kamil Mysliwiec",
+  "license": "MIT",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./*.js": "./*.js",
+    "./*": "./*.js"
+  },
+  "homepage": "https://nestjs.com",
+  "funding": {
+    "type": "opencollective",
+    "url": "https://opencollective.com/nest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nestjs/nest.git",
+    "directory": "packages/platform-express"
+  },
+  "dependencies": {
+    "cors": "2.8.6",
+    "express": "5.3.0",
+    "multer": "2.5.0",
+    "path-to-regexp": "^9.0.1",
+    "tslib": "2.9.1"
+  },
+  "devDependencies": {
+    "@nestjs/common": "12.6.3",
+    "@nestjs/core": "12.6.3"
+  },
+  "peerDependencies": {
+    "@nestjs/common": "^12.0.0",
+    "@nestjs/core": "^12.0.0",
+    "rxjs": "^7.1.0"
+  },
+  "gitHead": "b05385b100593e55a5a40c26803675eb701e0b7c",
+  "depup": {
+    "changes": {
+      "path-to-regexp": {
+        "from": "8.4.2",
+        "to": "^9.0.1"
+      }
+    },
+    "depsUpdated": 1,
+    "originalPackage": "@nestjs/platform-express",
+    "originalVersion": "12.6.3",
+    "processedAt": "2026-12-11T16:08:14.448Z",
+    "smokeTest": "failed"
+  }
+}

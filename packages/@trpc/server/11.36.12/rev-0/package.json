@@ -1,0 +1,271 @@
+{
+  "name": "@depup/trpc__server",
+  "type": "module",
+  "sideEffects": false,
+  "version": "11.36.12-depup.0",
+  "description": "The tRPC server library (with updated dependencies)",
+  "author": "KATT",
+  "license": "MIT",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.cts",
+  "homepage": "https://trpc.io",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/trpc/trpc.git",
+    "directory": "packages/server"
+  },
+  "exports": {
+    "./package.json": "./package.json",
+    ".": {
+      "import": {
+        "types": "./dist/index.d.mts",
+        "default": "./dist/index.mjs"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./adapters/aws-lambda": {
+      "import": {
+        "types": "./dist/adapters/aws-lambda/index.d.mts",
+        "default": "./dist/adapters/aws-lambda/index.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/aws-lambda/index.d.cts",
+        "default": "./dist/adapters/aws-lambda/index.cjs"
+      }
+    },
+    "./adapters/express": {
+      "import": {
+        "types": "./dist/adapters/express.d.mts",
+        "default": "./dist/adapters/express.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/express.d.cts",
+        "default": "./dist/adapters/express.cjs"
+      }
+    },
+    "./adapters/fastify": {
+      "import": {
+        "types": "./dist/adapters/fastify/index.d.mts",
+        "default": "./dist/adapters/fastify/index.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/fastify/index.d.cts",
+        "default": "./dist/adapters/fastify/index.cjs"
+      }
+    },
+    "./adapters/fetch": {
+      "import": {
+        "types": "./dist/adapters/fetch/index.d.mts",
+        "default": "./dist/adapters/fetch/index.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/fetch/index.d.cts",
+        "default": "./dist/adapters/fetch/index.cjs"
+      }
+    },
+    "./adapters/next-app-dir": {
+      "import": {
+        "types": "./dist/adapters/next-app-dir.d.mts",
+        "default": "./dist/adapters/next-app-dir.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/next-app-dir.d.cts",
+        "default": "./dist/adapters/next-app-dir.cjs"
+      }
+    },
+    "./adapters/next": {
+      "import": {
+        "types": "./dist/adapters/next.d.mts",
+        "default": "./dist/adapters/next.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/next.d.cts",
+        "default": "./dist/adapters/next.cjs"
+      }
+    },
+    "./adapters/node-http": {
+      "import": {
+        "types": "./dist/adapters/node-http/index.d.mts",
+        "default": "./dist/adapters/node-http/index.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/node-http/index.d.cts",
+        "default": "./dist/adapters/node-http/index.cjs"
+      }
+    },
+    "./adapters/standalone": {
+      "import": {
+        "types": "./dist/adapters/standalone.d.mts",
+        "default": "./dist/adapters/standalone.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/standalone.d.cts",
+        "default": "./dist/adapters/standalone.cjs"
+      }
+    },
+    "./adapters/ws": {
+      "import": {
+        "types": "./dist/adapters/ws.d.mts",
+        "default": "./dist/adapters/ws.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/ws.d.cts",
+        "default": "./dist/adapters/ws.cjs"
+      }
+    },
+    "./http": {
+      "import": {
+        "types": "./dist/http.d.mts",
+        "default": "./dist/http.mjs"
+      },
+      "require": {
+        "types": "./dist/http.d.cts",
+        "default": "./dist/http.cjs"
+      }
+    },
+    "./observable": {
+      "import": {
+        "types": "./dist/observable/index.d.mts",
+        "default": "./dist/observable/index.mjs"
+      },
+      "require": {
+        "types": "./dist/observable/index.d.cts",
+        "default": "./dist/observable/index.cjs"
+      }
+    },
+    "./rpc": {
+      "import": {
+        "types": "./dist/rpc.d.mts",
+        "default": "./dist/rpc.mjs"
+      },
+      "require": {
+        "types": "./dist/rpc.d.cts",
+        "default": "./dist/rpc.cjs"
+      }
+    },
+    "./shared": {
+      "import": {
+        "types": "./dist/shared.d.mts",
+        "default": "./dist/shared.mjs"
+      },
+      "require": {
+        "types": "./dist/shared.d.cts",
+        "default": "./dist/shared.cjs"
+      }
+    },
+    "./unstable-core-do-not-import": {
+      "import": {
+        "types": "./dist/unstable-core-do-not-import.d.mts",
+        "default": "./dist/unstable-core-do-not-import.mjs"
+      },
+      "require": {
+        "types": "./dist/unstable-core-do-not-import.d.cts",
+        "default": "./dist/unstable-core-do-not-import.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "package.json",
+    "adapters",
+    "http",
+    "observable",
+    "rpc",
+    "shared",
+    "unstable-core-do-not-import",
+    "!**/*.test.*",
+    "!**/__tests__",
+    "skills",
+    "changes.json"
+  ],
+  "devDependencies": {
+    "@fastify/websocket": "^11.3.7",
+    "@oxc-project/runtime": "0.157.0",
+    "@tanstack/intent": "0.5.6",
+    "@tanstack/react-query": "^5.107.1",
+    "@types/aws-lambda": "^8.10.164",
+    "@types/express": "^5.0.6",
+    "@types/hash-sum": "^1.0.2",
+    "@types/node": "^24.19.2",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@types/ws": "^8.18.2",
+    "devalue": "^6.0.3",
+    "express": "^5.3.0",
+    "fastify": "^5.12.6",
+    "fastify-plugin": "^6.0.1",
+    "hash-sum": "^2.0.0",
+    "myzod": "^1.12.1",
+    "next": "^16.4.5",
+    "oxlint": "^1.92.0",
+    "oxlint-tsgolint": "^7.0.2006",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "superjson": "^2.2.6",
+    "superstruct": "^2.0.2",
+    "tsdown": "0.23.7",
+    "typescript": "7.1.0-beta",
+    "valibot": "^1.5.0",
+    "ws": "^8.22.1",
+    "yup": "^1.7.1",
+    "zod": "^4.2.1"
+  },
+  "funding": [
+    "https://trpc.io/sponsor"
+  ],
+  "peerDependencies": {
+    "@types/aws-lambda": "*",
+    "@types/express": "*",
+    "@types/ws": "*",
+    "fastify": "*",
+    "next": "*",
+    "typescript": ">=5.7.2"
+  },
+  "peerDependenciesMeta": {
+    "@types/aws-lambda": {
+      "optional": true
+    },
+    "@types/express": {
+      "optional": true
+    },
+    "@types/ws": {
+      "optional": true
+    },
+    "fastify": {
+      "optional": true
+    },
+    "next": {
+      "optional": true
+    }
+  },
+  "keywords": [
+    "@trpc/server",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "tanstack-intent"
+  ],
+  "scripts": {
+    "build": "tsdown",
+    "dev": "tsdown --watch",
+    "benchmark": "tsc --project tsconfig.benchmark.json",
+    "lint": "oxlint src",
+    "typecheck": "tsc --noEmit --preserveWatchOutput --pretty"
+  },
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "@trpc/server",
+    "originalVersion": "11.36.12",
+    "processedAt": "2026-12-11T16:10:08.356Z",
+    "smokeTest": "passed"
+  }
+}

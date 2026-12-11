@@ -800,6 +800,23 @@
       "status": "failed",
       "timestamp": "2026-12-11T08:16:46.003Z",
       "version": "6.43.2-depup.1"
+    },
+    "2": {
+      "changes": {
+        "postal-mime": {
+          "from": "2.7.6",
+          "to": "^4.2.1"
+        },
+        "standardwebhooks": {
+          "from": "1.1.1",
+          "to": "^1.4.2"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "failed",
+      "timestamp": "2026-12-11T16:15:32.911Z",
+      "version": "6.43.2-depup.2"
     }
   }
 }

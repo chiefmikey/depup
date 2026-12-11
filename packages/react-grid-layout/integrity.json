@@ -276,6 +276,27 @@
       "status": "failed",
       "timestamp": "2026-12-11T08:16:12.907Z",
       "version": "2.4.0-depup.1"
+    },
+    "2": {
+      "changes": {
+        "fast-equals": {
+          "from": "^4.0.3",
+          "to": "^6.4.4"
+        },
+        "react-draggable": {
+          "from": "^4.4.6",
+          "to": "^4.7.2"
+        },
+        "react-resizable": {
+          "from": "^3.2.0",
+          "to": "^4.0.2"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T16:14:50.884Z",
+      "version": "2.4.0-depup.2"
     }
   }
 }

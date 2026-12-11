@@ -1,0 +1,74 @@
+{
+  "name": "@depup/redocly__config",
+  "version": "0.88.0-depup.0",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./lib/index.js",
+  "module": "./lib-esm/index.js",
+  "types": "./lib/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./lib-esm/index.d.ts",
+        "default": "./lib-esm/index.js"
+      },
+      "require": {
+        "types": "./lib/index.d.ts",
+        "default": "./lib/index.js"
+      }
+    }
+  },
+  "dependencies": {
+    "picomatch": "^4.0.7"
+  },
+  "devDependencies": {
+    "@redocly/markdoc": "0.7.3",
+    "esbuild": "0.28.1",
+    "json-schema-to-ts": "3.1.1",
+    "@redocly/ajv": "8.18.0",
+    "@redocly/openapi-core": "2.88.0",
+    "@types/node": "26.6.6",
+    "@types/picomatch": "^4.0.3",
+    "@vitest/coverage-v8": "5.1.2",
+    "ajv-formats": "^3.0.1",
+    "react-router": "^8.5.3",
+    "rimraf": "5.0.7",
+    "tsdown": "^0.23.7",
+    "typescript": "7.1.1-rc",
+    "vitest": "5.1.2"
+  },
+  "nx": {
+    "targets": {
+      "vitest:test": {
+        "dependsOn": [
+          "build"
+        ]
+      }
+    }
+  },
+  "scripts": {
+    "clean": "rimraf lib lib-esm",
+    "ts:check": "tsc --noEmit",
+    "compile": "pnpm run ts:check && node build.mjs && tsdown",
+    "build": "pnpm run clean && pnpm run compile",
+    "test": "nx run vitest:test"
+  },
+  "description": "@redocly/config with all dependencies updated to latest",
+  "keywords": [
+    "@redocly/config",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "@redocly/config",
+    "originalVersion": "0.88.0",
+    "processedAt": "2026-12-11T16:09:11.265Z",
+    "smokeTest": "passed"
+  }
+}

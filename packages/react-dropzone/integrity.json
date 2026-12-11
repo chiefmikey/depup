@@ -328,6 +328,19 @@
       "status": "failed",
       "timestamp": "2026-12-11T08:16:19.386Z",
       "version": "20.2.1-depup.1"
+    },
+    "2": {
+      "changes": {
+        "file-selector": {
+          "from": "^5.0.2",
+          "to": "^5.0.3"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T16:14:58.455Z",
+      "version": "20.2.1-depup.2"
     }
   }
 }

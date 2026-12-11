@@ -1,0 +1,68 @@
+{
+  "name": "@depup/prosemirror-schema-list",
+  "version": "1.6.1-depup.2",
+  "description": "List-related schema elements and commands for ProseMirror (with updated dependencies)",
+  "type": "module",
+  "main": "dist/index.cjs",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    "import": "./dist/index.js",
+    "require": "./dist/index.cjs"
+  },
+  "sideEffects": false,
+  "license": "MIT",
+  "maintainers": [
+    {
+      "name": "Marijn Haverbeke",
+      "email": "marijn@haverbeke.berlin",
+      "web": "http://marijnhaverbeke.nl"
+    }
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://code.haverbeke.berlin/prosemirror/prosemirror-schema-list.git"
+  },
+  "dependencies": {
+    "prosemirror-model": "^1.25.13",
+    "prosemirror-transform": "^1.12.8",
+    "prosemirror-state": "^1.4.4"
+  },
+  "devDependencies": {
+    "prosemirror-state": "^1.0.0",
+    "@prosemirror/buildhelper": "^0.1.5",
+    "prosemirror-test-builder": "^1.0.0"
+  },
+  "scripts": {
+    "test": "pm-runtests"
+  },
+  "keywords": [
+    "prosemirror-schema-list",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {
+      "prosemirror-model": {
+        "from": "^1.0.0",
+        "to": "^1.25.13"
+      },
+      "prosemirror-transform": {
+        "from": "^1.7.3",
+        "to": "^1.12.8"
+      },
+      "prosemirror-state": {
+        "from": "^1.0.0",
+        "to": "^1.4.4"
+      }
+    },
+    "depsUpdated": 3,
+    "originalPackage": "prosemirror-schema-list",
+    "originalVersion": "1.6.1",
+    "processedAt": "2026-12-11T16:14:02.107Z",
+    "smokeTest": "failed"
+  }
+}
