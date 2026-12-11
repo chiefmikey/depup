@@ -108,6 +108,23 @@
       "status": "failed",
       "timestamp": "2026-12-11T08:14:26.334Z",
       "version": "18.0.3-depup.0"
+    },
+    "1": {
+      "changes": {
+        "@types/object-path": {
+          "from": "^0.11.1",
+          "to": "^0.11.4"
+        },
+        "http-errors": {
+          "from": "^2.0.0",
+          "to": "^2.0.1"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T16:12:08.123Z",
+      "version": "18.0.3-depup.1"
     }
   }
 }

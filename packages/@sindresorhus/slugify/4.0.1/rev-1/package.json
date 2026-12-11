@@ -1,0 +1,78 @@
+{
+  "name": "@depup/sindresorhus__slugify",
+  "version": "4.0.1-depup.1",
+  "description": "Slugify a string (with updated dependencies)",
+  "license": "MIT",
+  "repository": "sindresorhus/slugify",
+  "funding": "https://github.com/sponsors/sindresorhus",
+  "author": "Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)",
+  "type": "module",
+  "exports": {
+    "types": "./index.d.ts",
+    "default": "./index.js"
+  },
+  "sideEffects": false,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "xo && node --test"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "overridable-replacements.js",
+    "changes.json",
+    "README.md"
+  ],
+  "keywords": [
+    "@sindresorhus/slugify",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "string",
+    "slugify",
+    "slug",
+    "url",
+    "url-safe",
+    "urlify",
+    "transliterate",
+    "transliteration",
+    "deburr",
+    "unicode",
+    "ascii",
+    "text",
+    "decamelize",
+    "pretty",
+    "clean",
+    "filename",
+    "id"
+  ],
+  "dependencies": {
+    "@sindresorhus/transliterate": "^3.1.0",
+    "escape-string-regexp": "^5.0.0"
+  },
+  "devDependencies": {
+    "xo": "^5.0.1"
+  },
+  "xo": {
+    "rules": {
+      "@typescript-eslint/member-ordering": "off"
+    }
+  },
+  "depup": {
+    "changes": {
+      "@sindresorhus/transliterate": {
+        "from": "^3.0.0",
+        "to": "^3.1.0"
+      }
+    },
+    "depsUpdated": 1,
+    "originalPackage": "@sindresorhus/slugify",
+    "originalVersion": "4.0.1",
+    "processedAt": "2026-12-11T16:10:02.724Z",
+    "smokeTest": "passed"
+  }
+}

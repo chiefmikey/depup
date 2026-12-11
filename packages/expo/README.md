@@ -12,13 +12,13 @@ npm install @depup/expo
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 58.1.2 | **DepUp version**: 58.1.2-depup.0 | **Updated**: 12/11/2026 | **Import test**: failed
+**Original version**: 58.1.2 | **DepUp version**: 58.1.2-depup.1 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @babel/runtime | `^7.20.0` | `^8.1.5` |
+| @babel/runtime | `^7.20.0` | `^8.1.7` |
 | @ungap/structured-clone | `^1.3.0` | `^1.4.0` |
 | pretty-format | `^29.7.0` | `^30.5.1` |
 | react-refresh | `^0.14.2` | `^0.19.0` |

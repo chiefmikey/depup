@@ -343,6 +343,63 @@
       "status": "failed",
       "timestamp": "2026-12-11T08:14:31.826Z",
       "version": "2.3.7-depup.0"
+    },
+    "1": {
+      "changes": {
+        "@types/estree": {
+          "from": "^1.0.0",
+          "to": "^1.0.11"
+        },
+        "@types/hast": {
+          "from": "^3.0.0",
+          "to": "^3.0.5"
+        },
+        "@types/unist": {
+          "from": "^3.0.0",
+          "to": "^3.0.3"
+        },
+        "comma-separated-tokens": {
+          "from": "^2.0.0",
+          "to": "^2.0.3"
+        },
+        "devlop": {
+          "from": "^1.0.0",
+          "to": "^1.1.0"
+        },
+        "mdast-util-mdx-expression": {
+          "from": "^2.0.0",
+          "to": "^2.0.1"
+        },
+        "mdast-util-mdx-jsx": {
+          "from": "^3.0.0",
+          "to": "^3.2.2"
+        },
+        "mdast-util-mdxjs-esm": {
+          "from": "^2.0.0",
+          "to": "^2.0.1"
+        },
+        "property-information": {
+          "from": "^7.0.0",
+          "to": "^7.2.0"
+        },
+        "space-separated-tokens": {
+          "from": "^2.0.0",
+          "to": "^2.0.2"
+        },
+        "style-to-object": {
+          "from": "^2.0.0",
+          "to": "^2.0.2"
+        },
+        "vfile-message": {
+          "from": "^4.0.0",
+          "to": "^4.0.4"
+        }
+      },
+      "depsUpdated": 12,
+      "smokeTest": "passed",
+      "status": "failed",
+      "timestamp": "2026-12-11T16:12:48.786Z",
+      "version": "2.3.7-depup.1"
     }
   }
 }

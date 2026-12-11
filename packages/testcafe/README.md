@@ -12,14 +12,14 @@ npm install @depup/testcafe
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.7.9 | **DepUp version**: 3.7.9-depup.1 | **Updated**: 12/11/2026 | **Import test**: failed
+**Original version**: 3.7.9 | **DepUp version**: 3.7.9-depup.2 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @babel/core | `^7.23.2` | `^8.1.5` |
-| @babel/plugin-proposal-decorators | `^7.23.2` | `^8.1.5` |
+| @babel/core | `^7.23.2` | `^8.1.7` |
+| @babel/plugin-proposal-decorators | `^7.23.2` | `^8.1.7` |
 | @babel/plugin-transform-async-generator-functions | `^7.25.4` | `^8.1.5` |
 | @babel/plugin-transform-async-to-generator | `^7.22.5` | `^8.1.5` |
 | @babel/plugin-transform-class-properties | `^7.25.4` | `^8.1.5` |
@@ -30,9 +30,9 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @babel/plugin-transform-private-methods | `^7.25.4` | `^8.1.5` |
 | @babel/plugin-transform-runtime | `7.23.3` | `^8.1.6` |
 | @babel/preset-env | `^7.29.5` | `^8.1.5` |
-| @babel/preset-flow | `^7.22.15` | `^8.1.5` |
+| @babel/preset-flow | `^7.22.15` | `^8.1.7` |
 | @babel/preset-react | `^7.22.15` | `^8.1.5` |
-| @babel/runtime | `^7.23.2` | `^8.1.5` |
+| @babel/runtime | `^7.23.2` | `^8.1.7` |
 | @types/node | `20.14.5` | `^26.6.12` |
 | address | `^2.0.2` | `^2.0.3` |
 | async-exit-hook | `^1.1.2` | `^2.0.1` |

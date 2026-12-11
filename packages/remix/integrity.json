@@ -75,6 +75,14 @@
       "status": "failed",
       "timestamp": "2026-12-11T08:16:13.491Z",
       "version": "3.4.0-depup.1"
+    },
+    "2": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T16:14:45.382Z",
+      "version": "3.4.0-depup.2"
     }
   }
 }

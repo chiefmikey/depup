@@ -4855,6 +4855,71 @@
       "status": "failed",
       "timestamp": "2026-12-11T08:15:41.340Z",
       "version": "6.11.20-depup.1"
+    },
+    "2": {
+      "changes": {
+        "@babel/parser": {
+          "from": "7.29.2",
+          "to": "^8.1.7"
+        },
+        "@babel/traverse": {
+          "from": "7.29.0",
+          "to": "^8.1.7"
+        },
+        "chokidar": {
+          "from": "^5.0.0",
+          "to": "^6.0.1"
+        },
+        "commander": {
+          "from": "^13.0.0",
+          "to": "^15.1.0"
+        },
+        "conf": {
+          "from": "^15.0.2",
+          "to": "^16.0.0"
+        },
+        "esbuild": {
+          "from": "^0.28.0",
+          "to": "^0.28.2"
+        },
+        "jiti": {
+          "from": "2.6.1",
+          "to": "^2.7.0"
+        },
+        "log-symbols": {
+          "from": "^7.0.0",
+          "to": "^7.0.1"
+        },
+        "marked": {
+          "from": "^15.0.12",
+          "to": "^18.4.1"
+        },
+        "mime-types": {
+          "from": "^3.0.0",
+          "to": "^3.0.2"
+        },
+        "nypm": {
+          "from": "0.6.6",
+          "to": "^0.6.12"
+        },
+        "picospinner": {
+          "from": "^3.0.0",
+          "to": "^3.1.2"
+        },
+        "socket.io": {
+          "from": "^4.8.1",
+          "to": "^4.8.4"
+        },
+        "tailwindcss": {
+          "from": "^4.1.18",
+          "to": "^4.3.5"
+        }
+      },
+      "depsUpdated": 14,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T16:13:51.307Z",
+      "version": "6.11.20-depup.2"
     }
   }
 }

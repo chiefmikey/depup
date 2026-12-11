@@ -12,14 +12,14 @@ npm install @depup/react-email
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 6.11.20 | **DepUp version**: 6.11.20-depup.1 | **Updated**: 12/11/2026 | **Import test**: failed
+**Original version**: 6.11.20 | **DepUp version**: 6.11.20-depup.2 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @babel/parser | `7.29.2` | `^8.1.6` |
-| @babel/traverse | `7.29.0` | `^8.1.6` |
+| @babel/parser | `7.29.2` | `^8.1.7` |
+| @babel/traverse | `7.29.0` | `^8.1.7` |
 | chokidar | `^5.0.0` | `^6.0.1` |
 | commander | `^13.0.0` | `^15.1.0` |
 | conf | `^15.0.2` | `^16.0.0` |
