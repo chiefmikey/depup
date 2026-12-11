@@ -1,0 +1,38 @@
+{
+  "bumped": {
+    "@grpc/grpc-js": {
+      "from": "^1.12.6",
+      "to": "^1.14.7"
+    },
+    "@grpc/proto-loader": {
+      "from": "^0.8.0",
+      "to": "^0.8.1"
+    },
+    "@opentelemetry/api": {
+      "from": "^1.9.0",
+      "to": "^1.10.0"
+    },
+    "google-auth-library": {
+      "from": "^11.3.1",
+      "to": "^11.4.0"
+    },
+    "google-logging-utils": {
+      "from": "^2.3.0",
+      "to": "^2.4.0"
+    },
+    "proto3-json-serializer": {
+      "from": "^4.1.0",
+      "to": "^4.2.0"
+    },
+    "protobufjs": {
+      "from": "^7.5.4",
+      "to": "^8.8.1"
+    },
+    "retry-request": {
+      "from": "^9.1.0",
+      "to": "^9.2.0"
+    }
+  },
+  "timestamp": "2026-12-11T08:13:42.772Z",
+  "totalUpdated": 8
+}

@@ -1,0 +1,83 @@
+{
+  "name": "@depup/type-fest",
+  "version": "6.0.3-depup.1",
+  "description": "A collection of essential TypeScript types (with updated dependencies)",
+  "license": "(MIT OR CC0-1.0)",
+  "repository": "sindresorhus/type-fest",
+  "funding": "https://github.com/sponsors/sindresorhus",
+  "author": "Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts"
+    },
+    "./globals": {
+      "types": "./source/globals/index.d.ts"
+    }
+  },
+  "types": "./index.d.ts",
+  "sideEffects": false,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test:tsc": "node ./node_modules/@typescript/native/bin/tsc -p tsconfig.declarations.json",
+    "test:minimum-lib": "node ./node_modules/@typescript/native/bin/tsc -p tsconfig.minimum-lib.json",
+    "test:nz": "nz",
+    "test:xo": "node --max-old-space-size=12288 ./node_modules/.bin/xo --ignores=lint-processors/fixtures/**/*.d.ts '**/*.{js,ts,md}'",
+    "test:linter": "node --test",
+    "test": "run-p test:*"
+  },
+  "files": [
+    "index.d.ts",
+    "license-cc0",
+    "license-mit",
+    "source",
+    "changes.json",
+    "README.md"
+  ],
+  "keywords": [
+    "type-fest",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "typescript",
+    "ts",
+    "types",
+    "utility",
+    "util",
+    "utilities",
+    "omit",
+    "merge",
+    "json",
+    "generics"
+  ],
+  "dependencies": {
+    "tagged-tag": "^1.0.0"
+  },
+  "devDependencies": {
+    "@eslint/markdown": "^8.0.1",
+    "@sindresorhus/tsconfig": "^9.0.0",
+    "@types/node": "^26.6.6",
+    "@typescript-eslint/parser": "^8.72.1",
+    "@typescript/native": "npm:typescript@^7.0.2",
+    "@typescript/vfs": "^1.6.6",
+    "dedent": "^1.7.0",
+    "eslint": "^10.14.0",
+    "npm-run-all2": "^9.0.4",
+    "nz": "^0.1.0",
+    "typescript": "^6.0.0",
+    "typescript-eslint": "^8.72.1",
+    "xo": "^5.0.1"
+  },
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "type-fest",
+    "originalVersion": "6.0.3",
+    "processedAt": "2026-12-11T08:16:34.934Z",
+    "smokeTest": "failed"
+  }
+}

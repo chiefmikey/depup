@@ -1,0 +1,26 @@
+{
+  "bumped": {
+    "@babel/core": {
+      "from": "^7.24.4",
+      "to": "^8.1.5"
+    },
+    "@babel/parser": {
+      "from": "^7.24.4",
+      "to": "^8.1.6"
+    },
+    "hermes-parser": {
+      "from": "^0.25.1",
+      "to": "^0.37.0"
+    },
+    "zod": {
+      "from": "^3.25.0 || ^4.0.0",
+      "to": "^4.6.7"
+    },
+    "zod-validation-error": {
+      "from": "^3.5.0 || ^4.0.0",
+      "to": "^5.0.0"
+    }
+  },
+  "timestamp": "2026-12-11T08:11:28.681Z",
+  "totalUpdated": 5
+}

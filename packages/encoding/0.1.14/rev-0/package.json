@@ -1,0 +1,54 @@
+{
+  "name": "@depup/encoding",
+  "version": "0.1.14-depup.0",
+  "description": "Convert encodings, uses iconv-lite (with updated dependencies)",
+  "main": "lib/encoding.js",
+  "files": [
+    "lib/",
+    "changes.json",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/test.js",
+    "test:coverage": "c8 npm test",
+    "test:cjs": "NODE_OPTIONS=--no-experimental-require-module npm test",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "update": "rm -rf node_modules package-lock.json && ncu -u && npm install"
+  },
+  "repository": "https://github.com/andris9/encoding.git",
+  "author": "Andris Reinman",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "iconv-lite": "0.7.3"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "c8": "12.0.0",
+    "eslint": "10.13.0",
+    "eslint-config-prettier": "10.1.8",
+    "globals": "17.13.0",
+    "prettier": "3.9.10"
+  },
+  "keywords": [
+    "encoding",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "encoding",
+    "originalVersion": "0.1.14",
+    "processedAt": "2026-12-11T08:11:01.512Z",
+    "smokeTest": "passed"
+  }
+}

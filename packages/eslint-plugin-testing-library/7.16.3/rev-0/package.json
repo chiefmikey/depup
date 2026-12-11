@@ -1,0 +1,124 @@
+{
+  "name": "@depup/eslint-plugin-testing-library",
+  "version": "7.16.3-depup.0",
+  "description": "ESLint plugin to follow best practices and anticipate common mistakes when writing tests with Testing Library (with updated dependencies)",
+  "keywords": [
+    "eslint-plugin-testing-library",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "eslint",
+    "eslintplugin",
+    "eslint-plugin",
+    "lint",
+    "testing-library",
+    "testing"
+  ],
+  "homepage": "https://github.com/testing-library/eslint-plugin-testing-library",
+  "bugs": {
+    "url": "https://github.com/testing-library/eslint-plugin-testing-library/issues"
+  },
+  "repository": "testing-library/eslint-plugin-testing-library",
+  "license": "MIT",
+  "author": "Mario Beltrán (https://belco.dev)",
+  "files": [
+    "dist",
+    "changes.json",
+    "README.md"
+  ],
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.cts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build": "tsdown --format esm --format cjs",
+    "bundle-check": "pnpm run build && publint",
+    "generate-all": "pnpm run \"/^generate:.*/\"",
+    "generate:configs": "jiti tools/generate-configs",
+    "generate:docs": "pnpm run build && pnpm run eslint-doc-generator",
+    "validate-gen-all": "pnpm run \"/^validate-gen:.*/\"",
+    "validate-gen:configs": "pnpm run generate:configs && git diff --exit-code src/configs",
+    "validate-gen:docs": "pnpm run build && pnpm run eslint-doc-generator --check",
+    "format": "pnpm run prettier-base --write",
+    "format:check": "pnpm run prettier-base --check",
+    "lint": "eslint --max-warnings 0 .",
+    "lint:fix": "pnpm run lint --fix",
+    "prettier-base": "prettier . --ignore-unknown --cache --log-level warn",
+    "eslint-doc-generator": "eslint-doc-generator",
+    "eslint-remote-tester": "eslint-remote-tester --config eslint-remote-tester.config.ts",
+    "semantic-release": "semantic-release",
+    "test": "vitest run",
+    "test:ci": "vitest run --coverage",
+    "test:ui": "vitest --ui",
+    "test:watch": "vitest",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@typescript-eslint/scope-manager": "^8.75.0",
+    "@typescript-eslint/utils": "^8.75.0"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "21.2.2",
+    "@commitlint/config-conventional": "21.2.2",
+    "@eslint/eslintrc": "3.3.7",
+    "@eslint/js": "10.0.1",
+    "@types/node": "22.20.4",
+    "@typescript-eslint/rule-tester": "^8.56.0",
+    "@vitest/coverage-v8": "3.2.7",
+    "@vitest/eslint-plugin": "1.6.27",
+    "@vitest/ui": "3.2.7",
+    "eslint": "10.12.0",
+    "eslint-config-prettier": "10.1.8",
+    "eslint-doc-generator": "3.7.1",
+    "eslint-import-resolver-typescript": "4.4.5",
+    "eslint-plugin-import-x": "4.17.1",
+    "eslint-plugin-n": "18.4.0",
+    "eslint-plugin-promise": "7.3.0",
+    "eslint-remote-tester": "4.0.4",
+    "eslint-remote-tester-repositories": "2.0.2",
+    "globals": "17.13.0",
+    "husky": "9.1.7",
+    "jiti": "2.7.0",
+    "lint-staged": "17.5.0",
+    "prettier": "3.8.4",
+    "publint": "0.3.21",
+    "semantic-release": "25.0.9",
+    "tsdown": "0.22.3",
+    "typescript": "5.9.3",
+    "typescript-eslint": "^8.56.0",
+    "vitest": "3.2.7"
+  },
+  "peerDependencies": {
+    "eslint": "^8.57.0 || ^9.0.0 || ^10.0.0"
+  },
+  "engines": {
+    "node": "^18.18.0 || ^20.9.0 || >=21.1.0"
+  },
+  "packageManager": "pnpm@10.34.5",
+  "depup": {
+    "changes": {
+      "@typescript-eslint/scope-manager": {
+        "from": "^8.56.0",
+        "to": "^8.75.0"
+      },
+      "@typescript-eslint/utils": {
+        "from": "^8.56.0",
+        "to": "^8.75.0"
+      }
+    },
+    "depsUpdated": 2,
+    "originalPackage": "eslint-plugin-testing-library",
+    "originalVersion": "7.16.3",
+    "processedAt": "2026-12-11T08:11:41.288Z",
+    "smokeTest": "passed"
+  }
+}

@@ -12,14 +12,15 @@ npm install @depup/env-cmd
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 11.0.0 | **DepUp version**: 11.0.0-depup.25 | **Updated**: 7/21/2026 | **Import test**: passed
+**Original version**: 11.0.0 | **DepUp version**: 11.0.0-depup.26 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @commander-js/extra-typings | `^13.1.0` | `^15.0.0` |
-| commander | `^13.1.0` | `^15.0.0` |
+| @commander-js/extra-typings | `^13.1.0` | `^15.1.0` |
+| commander | `^13.1.0` | `^15.1.0` |
+| cross-spawn | `^7.0.6` | `^8.0.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/env-cmd&labels=bug).

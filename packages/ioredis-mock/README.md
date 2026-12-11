@@ -12,16 +12,16 @@ npm install @depup/ioredis-mock
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 8.13.1 | **DepUp version**: 8.13.1-depup.62 | **Updated**: 10/2/2026 | **Import test**: passed
+**Original version**: 9.0.0 | **DepUp version**: 9.0.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @ioredis/commands | `^1.4.0` | `^2.1.1` |
+| @ioredis/commands | `^2.0.0` | `^2.4.0` |
 | fengari | `^0.1.4` | `^0.1.5` |
 | fengari-interop | `^0.1.3` | `^0.1.4` |
-| semver | `^7.7.2` | `^7.8.5` |
+| semver | `^7.7.2` | `^7.8.6` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/ioredis-mock&labels=bug).

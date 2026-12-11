@@ -1,0 +1,119 @@
+{
+  "name": "@depup/react-helmet-async",
+  "version": "3.2.0-depup.1",
+  "description": "Thread-safe Helmet for React 16–18, with native support for React 19+ (with updated dependencies)",
+  "sideEffects": false,
+  "main": "./lib/index.js",
+  "module": "./lib/index.esm.js",
+  "types": "./lib/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./lib/index.d.ts",
+        "default": "./lib/index.esm.js"
+      },
+      "require": {
+        "types": "./lib/index.d.ts",
+        "default": "./lib/index.js"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/staylor/react-helmet-async.git"
+  },
+  "homepage": "https://github.com/staylor/react-helmet-async#readme",
+  "bugs": "https://github.com/staylor/react-helmet-async/issues",
+  "keywords": [
+    "react-helmet-async",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "react",
+    "helmet",
+    "head",
+    "meta",
+    "title",
+    "seo",
+    "ssr",
+    "react-19"
+  ],
+  "author": "Scott Taylor <scott.c.taylor@mac.com>",
+  "license": "Apache-2.0",
+  "files": [
+    "lib/",
+    "changes.json",
+    "README.md"
+  ],
+  "dependencies": {
+    "react-fast-compare": "^3.2.4"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "21.2.4",
+    "@commitlint/config-conventional": "21.2.4",
+    "@playwright/test": "1.65.1",
+    "@testing-library/dom": "10.4.2",
+    "@testing-library/jest-dom": "7.0.1",
+    "@types/node": "24.19.2",
+    "@types/react": "18.3.31",
+    "@types/react-dom": "18.3.7",
+    "@vitejs/plugin-react": "6.3.0",
+    "@wonderboymusic/oxc-config": "2.0.0",
+    "acorn": "8.19.0",
+    "esbuild": "0.28.2",
+    "husky": "9.1.7",
+    "jsdom": "31.0.1",
+    "oxfmt": "0.78.0",
+    "oxlint": "1.93.0",
+    "react": "18.3.1",
+    "react-19": "npm:react@19.3.0",
+    "react-dom": "18.3.1",
+    "react-dom-19": "npm:react-dom@19.3.0",
+    "rimraf": "6.1.4",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2",
+    "vite": "8.3.8",
+    "vitest": "5.1.0"
+  },
+  "peerDependencies": {
+    "react": "^16.6.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
+  },
+  "scripts": {
+    "clean": "rimraf lib",
+    "lint": "oxlint --deny-warnings && oxfmt --check",
+    "lint-fix": "oxlint --fix && oxfmt",
+    "test": "vitest run",
+    "test:e2e:server": "vitest run --config e2e/vitest.config.mts",
+    "test:e2e:browser": "playwright test --config e2e/playwright.config.ts",
+    "test:e2e": "pnpm run test:e2e:server && pnpm run test:e2e:browser",
+    "test:all": "pnpm test && pnpm run test:e2e",
+    "test-watch": "vitest watch",
+    "test-update": "vitest run -u",
+    "compile": "pnpm run clean && tsx build.ts && pnpm run types",
+    "types": "tsc --project tsconfig.build.json",
+    "release": "tsx scripts/release.ts",
+    "release-notes": "tsx scripts/release-notes.ts"
+  },
+  "packageManager": "pnpm@10.34.5",
+  "pnpm": {
+    "ignoredBuiltDependencies": [
+      "esbuild"
+    ]
+  },
+  "depup": {
+    "changes": {
+      "react-fast-compare": {
+        "from": "^3.2.2",
+        "to": "^3.2.4"
+      }
+    },
+    "depsUpdated": 1,
+    "originalPackage": "react-helmet-async",
+    "originalVersion": "3.2.0",
+    "processedAt": "2026-12-11T08:15:55.235Z",
+    "smokeTest": "failed"
+  }
+}

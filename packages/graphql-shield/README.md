@@ -12,14 +12,14 @@ npm install @depup/graphql-shield
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 7.6.5 | **DepUp version**: 7.6.5-depup.0 | **Updated**: 3/19/2026 | **Import test**: failed
+**Original version**: 7.6.5 | **DepUp version**: 7.6.5-depup.1 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | @types/yup | `0.29.13` | `^0.32.0` |
-| tslib | `^2.4.0` | `^2.8.1` |
+| tslib | `^2.4.0` | `^2.9.1` |
 | yup | `^0.32.0` | `^1.7.1` |
 
 

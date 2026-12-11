@@ -12,14 +12,14 @@ npm install @depup/braintree
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.40.0 | **DepUp version**: 3.40.0-depup.0 | **Updated**: 9/24/2026 | **Import test**: passed
+**Original version**: 3.41.1 | **DepUp version**: 3.41.1-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | @braintree/wrap-promise | `2.1.0` | `^3.0.4` |
-| dateformat | `4.5.1` | `^5.0.3` |
+| dateformat | `4.5.1` | `^5.0.5` |
 | xml2js | `0.5.0` | `^0.6.2` |
 
 

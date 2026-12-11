@@ -1,22 +1,5 @@
 {
   "4.0.3": {
-    "1": {
-      "changes": {
-        "js-yaml": {
-          "from": "^3.13.1",
-          "to": "^4.2.0"
-        },
-        "kind-of": {
-          "from": "^6.0.2",
-          "to": "^6.0.3"
-        }
-      },
-      "depsUpdated": 2,
-      "smokeTest": "passed",
-      "status": "failed",
-      "timestamp": "2026-06-01T02:17:16.721Z",
-      "version": "4.0.3-depup.1"
-    },
     "2": {
       "changes": {
         "js-yaml": {
@@ -84,6 +67,23 @@
       "status": "failed",
       "timestamp": "2026-10-16T08:11:37.801Z",
       "version": "4.0.3-depup.5"
+    },
+    "6": {
+      "changes": {
+        "js-yaml": {
+          "from": "^3.13.1",
+          "to": "^5.6.0"
+        },
+        "kind-of": {
+          "from": "^6.0.2",
+          "to": "^6.0.3"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T08:14:27.100Z",
+      "version": "4.0.3-depup.6"
     }
   }
 }

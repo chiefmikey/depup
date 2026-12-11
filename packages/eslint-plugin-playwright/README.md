@@ -12,13 +12,13 @@ npm install @depup/eslint-plugin-playwright
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 2.12.1 | **DepUp version**: 2.12.1-depup.0 | **Updated**: 10/5/2026 | **Import test**: passed
+**Original version**: 2.12.2 | **DepUp version**: 2.12.2-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| globals | `^17.3.0` | `^17.13.0` |
+| globals | `^17.3.0` | `^17.15.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/eslint-plugin-playwright&labels=bug).

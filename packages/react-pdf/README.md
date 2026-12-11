@@ -12,14 +12,14 @@ npm install @depup/react-pdf
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 11.1.0 | **DepUp version**: 11.1.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: failed
+**Original version**: 11.1.0 | **DepUp version**: 11.1.0-depup.1 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | clsx | `^2.0.0` | `^2.1.1` |
-| es-toolkit | `^1.52.0` | `^1.53.2` |
+| es-toolkit | `^1.52.0` | `^1.54.0` |
 | merge-refs | `^2.0.0` | `^2.0.1` |
 | tiny-invariant | `^1.0.0` | `^1.3.3` |
 | warning | `^4.0.0` | `^4.0.3` |

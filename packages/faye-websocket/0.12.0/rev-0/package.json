@@ -1,0 +1,56 @@
+{
+  "name": "@depup/faye-websocket",
+  "description": "Standards-compliant WebSocket server and client (with updated dependencies)",
+  "homepage": "https://github.com/faye/faye-websocket-node",
+  "author": "James Coglan <jcoglan@gmail.com> (http://jcoglan.com/)",
+  "keywords": [
+    "faye-websocket",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "websocket",
+    "eventsource"
+  ],
+  "license": "Apache-2.0",
+  "version": "0.12.0-depup.0",
+  "engines": {
+    "node": ">=0.10.0"
+  },
+  "files": [
+    "lib",
+    "changes.json",
+    "README.md"
+  ],
+  "main": "./lib/faye/websocket",
+  "dependencies": {
+    "websocket-driver": "^0.8.3"
+  },
+  "devDependencies": {
+    "jstest": "*",
+    "pace": "*",
+    "permessage-deflate": "*"
+  },
+  "scripts": {
+    "test": "jstest spec/runner.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git://github.com/faye/faye-websocket-node.git"
+  },
+  "bugs": "https://github.com/faye/faye-websocket-node/issues",
+  "depup": {
+    "changes": {
+      "websocket-driver": {
+        "from": ">=0.8.0",
+        "to": "^0.8.3"
+      }
+    },
+    "depsUpdated": 1,
+    "originalPackage": "faye-websocket",
+    "originalVersion": "0.12.0",
+    "processedAt": "2026-12-11T08:12:23.280Z",
+    "smokeTest": "passed"
+  }
+}

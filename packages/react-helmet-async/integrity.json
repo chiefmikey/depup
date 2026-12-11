@@ -20,6 +20,19 @@
       "status": "failed",
       "timestamp": "2026-12-11T01:59:43.997Z",
       "version": "3.2.0-depup.0"
+    },
+    "1": {
+      "changes": {
+        "react-fast-compare": {
+          "from": "^3.2.2",
+          "to": "^3.2.4"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T08:15:55.239Z",
+      "version": "3.2.0-depup.1"
     }
   }
 }

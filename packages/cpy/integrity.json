@@ -148,6 +148,23 @@
       "status": "published",
       "timestamp": "2026-10-09T23:42:45.145Z",
       "version": "13.2.3-depup.1"
+    },
+    "2": {
+      "changes": {
+        "globby": {
+          "from": "^16.1.0",
+          "to": "^17.0.0"
+        },
+        "p-map": {
+          "from": "^7.0.4",
+          "to": "^7.1.2"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "failed",
+      "timestamp": "2026-12-11T08:10:10.672Z",
+      "version": "13.2.3-depup.2"
     }
   }
 }

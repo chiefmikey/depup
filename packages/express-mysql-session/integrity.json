@@ -1,22 +1,5 @@
 {
   "3.0.3": {
-    "0": {
-      "changes": {
-        "debug": {
-          "from": "4.3.4",
-          "to": "^4.4.3"
-        },
-        "mysql2": {
-          "from": "3.10.2",
-          "to": "^3.20.0"
-        }
-      },
-      "depsUpdated": 2,
-      "smokeTest": "passed",
-      "status": "published",
-      "timestamp": "2026-03-19T03:03:17.768Z",
-      "version": "3.0.3-depup.0"
-    },
     "1": {
       "changes": {
         "debug": {
@@ -84,6 +67,23 @@
       "status": "published",
       "timestamp": "2026-08-24T00:16:13.793Z",
       "version": "3.0.3-depup.4"
+    },
+    "5": {
+      "changes": {
+        "debug": {
+          "from": "4.3.4",
+          "to": "^4.4.3"
+        },
+        "mysql2": {
+          "from": "3.10.2",
+          "to": "^3.26.6"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "failed",
+      "timestamp": "2026-12-11T08:11:32.744Z",
+      "version": "3.0.3-depup.5"
     }
   }
 }

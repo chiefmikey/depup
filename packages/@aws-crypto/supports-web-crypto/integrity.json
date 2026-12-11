@@ -25,6 +25,19 @@
       "status": "failed",
       "timestamp": "2026-12-11T02:04:28.656Z",
       "version": "6.0.0-depup.0"
+    },
+    "1": {
+      "changes": {
+        "tslib": {
+          "from": "~2.6.2",
+          "to": "^2.9.1"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T08:17:07.956Z",
+      "version": "6.0.0-depup.1"
     }
   }
 }

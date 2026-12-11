@@ -12,7 +12,7 @@ npm install @depup/blessed-contrib
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 4.11.0 | **DepUp version**: 4.11.0-depup.4 | **Updated**: 10/5/2026 | **Import test**: failed
+**Original version**: 4.11.1 | **DepUp version**: 4.11.1-depup.0 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
@@ -20,8 +20,8 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 |------------|----------|--------|
 | chalk | `^1.1.0` | `^6.0.1` |
 | lodash | `~>=4.17.21` | `^4.18.1` |
-| marked | `^4.0.12` | `^18.1.0` |
-| marked-terminal | `^5.1.1` | `^7.3.0` |
+| marked | `^4.0.12` | `^18.4.1` |
+| marked-terminal | `^5.1.1` | `^8.0.2` |
 | memory-streams | `^0.1.0` | `^0.1.3` |
 | picture-tuber | `^1.0.1` | `^2.0.0` |
 | sparkline | `^0.1.1` | `^0.2.0` |

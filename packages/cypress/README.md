@@ -12,7 +12,7 @@ npm install @depup/cypress
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 16.2.0 | **DepUp version**: 16.2.0-depup.4 | **Updated**: 10/18/2026 | **Import test**: failed
+**Original version**: 16.5.1 | **DepUp version**: 16.5.1-depup.0 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
@@ -25,23 +25,22 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | buffer | `^5.7.1` | `^6.0.3` |
 | chalk | `^4.1.0` | `^6.0.1` |
 | chrome-remote-interface | `0.33.3` | `^0.34.0` |
-| ci-info | `^4.1.0` | `^4.4.0` |
+| ci-info | `^4.1.0` | `^4.5.0` |
 | cli-table3 | `0.6.1` | `^0.6.5` |
-| commander | `^6.2.1` | `^15.0.0` |
+| commander | `^6.2.1` | `^15.1.0` |
 | common-tags | `^1.8.0` | `^1.8.2` |
 | debug | `^4.3.4` | `^4.4.3` |
 | eventemitter2 | `6.4.7` | `^6.4.9` |
-| execa | `4.1.0` | `^10.2.0` |
+| execa | `4.1.0` | `^10.2.1` |
 | fs-extra | `^9.1.0` | `^11.4.1` |
-| hasha | `5.2.2` | `^7.0.0` |
 | is-installed-globally | `~0.4.0` | `^1.0.1` |
-| listr2 | `^9.0.5` | `^11.4.0` |
+| listr2 | `^9.0.5` | `^11.4.1` |
 | lodash | `^4.17.23` | `^4.18.1` |
 | log-symbols | `^4.0.0` | `^7.0.1` |
 | pretty-bytes | `^5.6.0` | `^7.2.0` |
 | proxy-from-env | `1.0.0` | `^2.1.0` |
 | supports-color | `^8.1.1` | `^11.0.0` |
-| systeminformation | `^5.31.1` | `^5.33.15` |
+| systeminformation | `^5.33.16` | `^5.33.34` |
 | tmp | `~0.2.4` | `^0.2.7` |
 | untildify | `^4.0.0` | `^6.0.0` |
 | yauzl | `^3.3.1` | `^3.4.0` |

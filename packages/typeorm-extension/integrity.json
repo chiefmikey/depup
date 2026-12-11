@@ -186,6 +186,27 @@
       "status": "failed",
       "timestamp": "2026-12-11T02:02:36.082Z",
       "version": "4.8.0-depup.0"
+    },
+    "1": {
+      "changes": {
+        "get-tsconfig": {
+          "from": "^4.14.3",
+          "to": "^4.14.7"
+        },
+        "pascal-case": {
+          "from": "^3.1.2",
+          "to": "^4.0.0"
+        },
+        "smob": {
+          "from": "^1.5.0",
+          "to": "^1.6.2"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T08:16:57.604Z",
+      "version": "4.8.0-depup.1"
     }
   }
 }

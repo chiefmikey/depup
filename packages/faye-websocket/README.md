@@ -12,13 +12,13 @@ npm install @depup/faye-websocket
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 0.11.4 | **DepUp version**: 0.11.4-depup.0 | **Updated**: 3/17/2026 | **Import test**: unknown
+**Original version**: 0.12.0 | **DepUp version**: 0.12.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| websocket-driver | `>=0.5.1` | `^0.7.4` |
+| websocket-driver | `>=0.8.0` | `^0.8.3` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/faye-websocket&labels=bug).

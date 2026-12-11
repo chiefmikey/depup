@@ -103,6 +103,31 @@
       "status": "published",
       "timestamp": "2026-09-11T16:10:50.450Z",
       "version": "1.8.2-depup.0"
+    },
+    "1": {
+      "changes": {
+        "compressible": {
+          "from": "~2.0.18",
+          "to": "^3.0.0"
+        },
+        "debug": {
+          "from": "2.6.9",
+          "to": "^4.4.3"
+        },
+        "negotiator": {
+          "from": "~0.6.4",
+          "to": "^1.1.0"
+        },
+        "vary": {
+          "from": "~1.1.2",
+          "to": "^2.0.0"
+        }
+      },
+      "depsUpdated": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T08:09:58.952Z",
+      "version": "1.8.2-depup.1"
     }
   }
 }

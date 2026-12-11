@@ -103,6 +103,27 @@
       "status": "published",
       "timestamp": "2026-10-14T00:33:37.262Z",
       "version": "8.0.4-depup.0"
+    },
+    "1": {
+      "changes": {
+        "fastq": {
+          "from": "^1.13.0",
+          "to": "^1.20.3"
+        },
+        "glob-parent": {
+          "from": "^6.0.2",
+          "to": "^7.0.0"
+        },
+        "streamx": {
+          "from": "^2.12.5",
+          "to": "^2.28.1"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T08:12:51.534Z",
+      "version": "8.0.4-depup.1"
     }
   }
 }

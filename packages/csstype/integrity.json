@@ -6,5 +6,15 @@
       "timestamp": "2026-03-17T16:35:18.231Z",
       "version": "3.2.3-depup.0"
     }
+  },
+  "3.2.4": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T08:10:22.521Z",
+      "version": "3.2.4-depup.0"
+    }
   }
 }

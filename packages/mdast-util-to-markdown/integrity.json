@@ -357,6 +357,55 @@
       "status": "failed",
       "timestamp": "2026-12-11T01:55:32.804Z",
       "version": "2.2.6-depup.0"
+    },
+    "1": {
+      "changes": {
+        "@types/mdast": {
+          "from": "^4.0.0",
+          "to": "^4.0.4"
+        },
+        "@types/unist": {
+          "from": "^3.0.0",
+          "to": "^3.0.3"
+        },
+        "longest-streak": {
+          "from": "^3.0.0",
+          "to": "^3.1.0"
+        },
+        "mdast-util-phrasing": {
+          "from": "^4.0.0",
+          "to": "^4.1.0"
+        },
+        "micromark-util-character": {
+          "from": "^2.0.0",
+          "to": "^2.1.1"
+        },
+        "micromark-util-classify-character": {
+          "from": "^2.0.0",
+          "to": "^2.0.1"
+        },
+        "micromark-util-decode-string": {
+          "from": "^2.0.0",
+          "to": "^2.0.1"
+        },
+        "micromark-util-html-tag-name": {
+          "from": "^2.0.0",
+          "to": "^2.0.1"
+        },
+        "unist-util-visit": {
+          "from": "^5.0.0",
+          "to": "^5.2.0"
+        },
+        "zwitch": {
+          "from": "^2.0.0",
+          "to": "^2.0.4"
+        }
+      },
+      "depsUpdated": 10,
+      "smokeTest": "passed",
+      "status": "failed",
+      "timestamp": "2026-12-11T08:15:11.652Z",
+      "version": "2.2.6-depup.1"
     }
   }
 }

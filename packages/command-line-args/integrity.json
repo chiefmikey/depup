@@ -22,6 +22,19 @@
       "status": "published",
       "timestamp": "2026-03-23T16:25:30.305Z",
       "version": "6.0.2-depup.0"
+    },
+    "1": {
+      "changes": {
+        "typical": {
+          "from": "^7.3.0",
+          "to": "^8.0.0"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T08:09:39.124Z",
+      "version": "6.0.2-depup.1"
     }
   }
 }

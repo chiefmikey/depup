@@ -12,14 +12,14 @@ npm install @depup/cors
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 2.8.6 | **DepUp version**: 2.8.6-depup.2 | **Updated**: 3/14/2026 | **Import test**: unknown
+**Original version**: 2.8.6 | **DepUp version**: 2.8.6-depup.3 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | object-assign | `^4` | `^4.1.1` |
-| vary | `^1` | `^1.1.2` |
+| vary | `^1` | `^2.0.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/cors&labels=bug).

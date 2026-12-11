@@ -12,15 +12,16 @@ npm install @depup/chai-http
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 5.1.2 | **DepUp version**: 5.1.2-depup.2 | **Updated**: 9/23/2026 | **Import test**: passed
+**Original version**: 5.2.1 | **DepUp version**: 5.2.1-depup.0 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | @types/superagent | `^8.1.7` | `^8.1.11` |
-| qs | `^6.12.1` | `^6.16.0` |
-| superagent | `^10.0.0` | `^10.4.0` |
+| methods | `^1.1.2` | `^2.0.0` |
+| picoquery | `^2.0.0` | `^3.0.2` |
+| superagent | `^10.0.0` | `^10.4.2` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/chai-http&labels=bug).

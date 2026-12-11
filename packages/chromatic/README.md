@@ -12,13 +12,13 @@ npm install @depup/chromatic
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 18.13.0 | **DepUp version**: 18.13.0-depup.0 | **Updated**: 10/17/2026 | **Import test**: passed
+**Original version**: 18.19.1 | **DepUp version**: 18.19.1-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| semver | `^7.3.5` | `^7.8.5` |
+| semver | `^7.3.5` | `^7.8.6` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/chromatic&labels=bug).

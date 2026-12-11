@@ -12,13 +12,13 @@ npm install @depup/cache-manager
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 7.2.9 | **DepUp version**: 7.2.9-depup.22 | **Updated**: 10/7/2026 | **Import test**: passed
+**Original version**: 7.2.9 | **DepUp version**: 7.2.9-depup.23 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| keyv | `^5.6.0` | `^6.1.0` |
+| keyv | `^5.6.0` | `^6.2.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/cache-manager&labels=bug).

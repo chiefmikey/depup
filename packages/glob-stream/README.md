@@ -12,13 +12,14 @@ npm install @depup/glob-stream
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 8.0.4 | **DepUp version**: 8.0.4-depup.0 | **Updated**: 10/14/2026 | **Import test**: passed
+**Original version**: 8.0.4 | **DepUp version**: 8.0.4-depup.1 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | fastq | `^1.13.0` | `^1.20.3` |
+| glob-parent | `^6.0.2` | `^7.0.0` |
 | streamx | `^2.12.5` | `^2.28.1` |
 
 

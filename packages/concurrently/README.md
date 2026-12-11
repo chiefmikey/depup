@@ -12,15 +12,13 @@ npm install @depup/concurrently
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 10.0.6 | **DepUp version**: 10.0.6-depup.0 | **Updated**: 10/8/2026 | **Import test**: passed
+**Original version**: 10.1.0 | **DepUp version**: 10.1.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| chalk | `5.6.2` | `^6.0.1` |
-| supports-color | `10.2.2` | `^11.0.0` |
-| yargs | `18.0.0` | `^18.2.0` |
+| yargs | `18.2.0` | `^18.2.1` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/concurrently&labels=bug).

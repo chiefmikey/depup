@@ -12,24 +12,24 @@ npm install @depup/hast-util-to-jsx-runtime
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 2.3.6 | **DepUp version**: 2.3.6-depup.54 | **Updated**: 7/21/2026 | **Import test**: passed
+**Original version**: 2.3.7 | **DepUp version**: 2.3.7-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @types/estree | `^1.0.0` | `^1.0.9` |
+| @types/estree | `^1.0.0` | `^1.0.11` |
 | @types/hast | `^3.0.0` | `^3.0.5` |
 | @types/unist | `^3.0.0` | `^3.0.3` |
 | comma-separated-tokens | `^2.0.0` | `^2.0.3` |
 | devlop | `^1.0.0` | `^1.1.0` |
 | mdast-util-mdx-expression | `^2.0.0` | `^2.0.1` |
-| mdast-util-mdx-jsx | `^3.0.0` | `^3.2.0` |
+| mdast-util-mdx-jsx | `^3.0.0` | `^3.2.2` |
 | mdast-util-mdxjs-esm | `^2.0.0` | `^2.0.1` |
 | property-information | `^7.0.0` | `^7.2.0` |
 | space-separated-tokens | `^2.0.0` | `^2.0.2` |
-| style-to-js | `^1.0.0` | `^2.0.2` |
-| vfile-message | `^4.0.0` | `^4.0.3` |
+| style-to-object | `^2.0.0` | `^2.0.2` |
+| vfile-message | `^4.0.0` | `^4.0.4` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/hast-util-to-jsx-runtime&labels=bug).

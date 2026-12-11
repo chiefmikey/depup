@@ -1,0 +1,65 @@
+{
+  "name": "@depup/eslint-import-context",
+  "version": "0.2.2-depup.0",
+  "type": "commonjs",
+  "description": "Provide context info for eslint-plugin-import-x, so no extra arguments need to be added. (with updated dependencies)",
+  "repository": "git+https://github.com/eslint-community/eslint-import-context.git",
+  "author": "JounQin <admin@1stg.me> (https://www.1stG.me)",
+  "funding": "https://opencollective.com/eslint-import-context",
+  "license": "MIT",
+  "engines": {
+    "node": "^12.20.0 || ^14.18.0 || >=16.0.0"
+  },
+  "main": "./lib/index.js",
+  "types": "./lib/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "!**/*.tsbuildinfo",
+    "changes.json",
+    "README.md"
+  ],
+  "peerDependencies": {
+    "@typescript-eslint/utils": ">=8.0.0",
+    "unrs-resolver": "^1.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@typescript-eslint/utils": {
+      "optional": true
+    },
+    "unrs-resolver": {
+      "optional": true
+    }
+  },
+  "dependencies": {
+    "get-tsconfig": "^4.14.7",
+    "stable-hash-x": "^0.2.0"
+  },
+  "keywords": [
+    "eslint-import-context",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {
+      "get-tsconfig": {
+        "from": "^4.14.3",
+        "to": "^4.14.7"
+      }
+    },
+    "depsUpdated": 1,
+    "originalPackage": "eslint-import-context",
+    "originalVersion": "0.2.2",
+    "processedAt": "2026-12-11T08:11:15.961Z",
+    "smokeTest": "passed"
+  }
+}
