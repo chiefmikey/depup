@@ -284,5 +284,24 @@
       "timestamp": "2026-09-25T16:10:47.997Z",
       "version": "1.3.5-depup.0"
     }
+  },
+  "1.3.7": {
+    "0": {
+      "changes": {
+        "esbuild": {
+          "from": "^0.28.1",
+          "to": "^0.28.2"
+        },
+        "tailwindcss": {
+          "from": "^3.4.17",
+          "to": "^4.3.5"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T01:55:12.111Z",
+      "version": "1.3.7-depup.0"
+    }
   }
 }

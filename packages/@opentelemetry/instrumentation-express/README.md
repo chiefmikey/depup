@@ -12,14 +12,14 @@ npm install @depup/opentelemetry__instrumentation-express
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 0.71.1 | **DepUp version**: 0.71.1-depup.0 | **Updated**: 10/16/2026 | **Import test**: passed
+**Original version**: 0.74.1 | **DepUp version**: 0.74.1-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @opentelemetry/core | `^2.9.0` | `^2.12.0` |
-| @opentelemetry/semantic-conventions | `^1.27.0` | `^1.43.0` |
+| @opentelemetry/core | `^3.0.0` | `^3.1.2` |
+| @opentelemetry/semantic-conventions | `^1.27.0` | `^1.45.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/opentelemetry__instrumentation-express&labels=bug).

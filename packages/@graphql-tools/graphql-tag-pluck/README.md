@@ -12,17 +12,17 @@ npm install @depup/graphql-tools__graphql-tag-pluck
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 8.3.41 | **DepUp version**: 8.3.41-depup.0 | **Updated**: 10/16/2026 | **Import test**: passed
+**Original version**: 9.0.11 | **DepUp version**: 9.0.11-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @babel/core | `^7.29.7` | `^8.0.7` |
-| @babel/parser | `^7.29.3` | `^8.0.7` |
-| @babel/traverse | `^7.26.10` | `^8.0.7` |
-| @babel/types | `^7.26.10` | `^8.0.6` |
-| tslib | `^2.4.0` | `^2.8.1` |
+| @babel/core | `^8.0.7` | `^8.1.5` |
+| @babel/parser | `^8.0.7` | `^8.1.6` |
+| @babel/traverse | `^8.0.7` | `^8.1.6` |
+| @babel/types | `^8.0.6` | `^8.1.6` |
+| tslib | `^2.4.0` | `^2.9.1` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/graphql-tools__graphql-tag-pluck&labels=bug).

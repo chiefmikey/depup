@@ -150,5 +150,36 @@
       "timestamp": "2026-07-26T01:00:33.435Z",
       "version": "0.14.13-depup.22"
     }
+  },
+  "0.15.0": {
+    "0": {
+      "changes": {
+        "brace-expansion": {
+          "from": "^5.0.6",
+          "to": "^5.1.4"
+        },
+        "chokidar": {
+          "from": "^4.0.3",
+          "to": "^6.0.1"
+        },
+        "fast-glob": {
+          "from": "^3.2.11",
+          "to": "^3.3.3"
+        },
+        "glob-parent": {
+          "from": "^6.0.2",
+          "to": "^7.0.0"
+        },
+        "jsonc-parser": {
+          "from": "^3.0.0",
+          "to": "^3.3.1"
+        }
+      },
+      "depsUpdated": 5,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T02:03:45.677Z",
+      "version": "0.15.0-depup.0"
+    }
   }
 }

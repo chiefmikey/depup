@@ -1,0 +1,64 @@
+{
+  "name": "@depup/peculiar__asn1-x509-attr",
+  "version": "3.1.0-depup.0",
+  "description": "ASN.1 schema for X.509 attribute certificates defined in RFC 5755. (with updated dependencies)",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./build/index.js",
+  "module": "./build/index.js",
+  "types": "./build/index.d.ts",
+  "exports": {
+    ".": "./build/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "build/",
+    "README.md",
+    "LICENSE",
+    "changes.json"
+  ],
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "keywords": [
+    "@peculiar/asn1-x509-attr",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "asn",
+    "asn1",
+    "x509",
+    "attribute-certificate",
+    "rfc5755"
+  ],
+  "author": "PeculiarVentures, LLC",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PeculiarVentures/asn1-schema",
+    "directory": "packages/x509-attr"
+  },
+  "bugs": {
+    "url": "https://github.com/PeculiarVentures/asn1-schema/issues"
+  },
+  "homepage": "https://github.com/PeculiarVentures/asn1-schema/tree/master/packages/x509-attr#readme",
+  "dependencies": {
+    "@peculiar/asn1-x509": "^3.1.0"
+  },
+  "peerDependencies": {
+    "@peculiar/asn1-schema": "^3.1.0"
+  },
+  "devDependencies": {
+    "@peculiar/asn1-schema": "^3.1.0"
+  },
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "@peculiar/asn1-x509-attr",
+    "originalVersion": "3.1.0",
+    "processedAt": "2026-12-11T02:07:50.704Z",
+    "smokeTest": "passed"
+  }
+}

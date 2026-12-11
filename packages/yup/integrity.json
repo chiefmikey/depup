@@ -1,10 +1,5 @@
 {
   "1.7.1": {
-    "0": {
-      "status": "created",
-      "timestamp": "2026-03-09T08:18:51.946Z",
-      "version": "1.7.1-depup.0"
-    },
     "1": {
       "changes": {
         "property-expr": {
@@ -72,6 +67,23 @@
       "status": "published",
       "timestamp": "2026-10-09T15:15:32.365Z",
       "version": "1.7.1-depup.4"
+    },
+    "5": {
+      "changes": {
+        "property-expr": {
+          "from": "^2.0.5",
+          "to": "^2.0.6"
+        },
+        "type-fest": {
+          "from": "^2.19.0",
+          "to": "^6.0.3"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:04:01.500Z",
+      "version": "1.7.1-depup.5"
     }
   }
 }

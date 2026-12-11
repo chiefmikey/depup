@@ -351,6 +351,23 @@
       "status": "published",
       "timestamp": "2026-08-15T00:16:05.896Z",
       "version": "3.972.11-depup.0"
+    },
+    "1": {
+      "changes": {
+        "mnemonist": {
+          "from": "0.38.3",
+          "to": "^0.40.8"
+        },
+        "tslib": {
+          "from": "^2.6.2",
+          "to": "^2.9.1"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:04:49.311Z",
+      "version": "3.972.11-depup.1"
     }
   }
 }

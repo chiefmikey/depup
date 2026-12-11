@@ -12,15 +12,15 @@ npm install @depup/jest-watcher
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 30.5.2 | **DepUp version**: 30.5.2-depup.1 | **Updated**: 9/26/2026 | **Import test**: passed
+**Original version**: 30.5.2 | **DepUp version**: 30.5.2-depup.2 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | ansi-escapes | `^4.3.2` | `^7.3.0` |
-| chalk | `^4.1.2` | `^6.0.0` |
-| emittery | `^0.13.1` | `^2.1.0` |
+| chalk | `^4.1.2` | `^6.0.1` |
+| emittery | `^0.13.1` | `^2.2.0` |
 | string-length | `^4.0.2` | `^7.0.1` |
 
 

@@ -1,0 +1,70 @@
+{
+  "name": "@depup/react-hotkeys-hook",
+  "version": "5.4.0-depup.0",
+  "description": "React hook for handling keyboard shortcuts (with updated dependencies)",
+  "keywords": [
+    "react-hotkeys-hook",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "component",
+    "hook",
+    "hooks",
+    "hotkey",
+    "hotkeys",
+    "keyboard",
+    "keypress",
+    "react",
+    "shortcut",
+    "shortcuts"
+  ],
+  "homepage": "https://react-hotkeys-hook.vercel.app/",
+  "license": "MIT",
+  "author": "Johannes Klauss",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JohannesKlauss/react-keymap-hook.git"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "files": [
+    "packages/react-hotkeys-hook/dist",
+    "changes.json",
+    "README.md"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "main": "packages/react-hotkeys-hook/dist/index.js",
+  "types": "packages/react-hotkeys-hook/dist/index.d.ts",
+  "scripts": {
+    "build": "npm run -w packages/react-hotkeys-hook build",
+    "build:documentation": "npm run -w packages/documentation build",
+    "test": "npm run -w packages/react-hotkeys-hook test",
+    "format": "vp fmt --write",
+    "lint": "vp lint packages"
+  },
+  "devDependencies": {
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "vite-plus": "1.4.0"
+  },
+  "peerDependencies": {
+    "react": ">=16.8.0",
+    "react-dom": ">=16.8.0"
+  },
+  "overrides": {
+    "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
+    "vitest": "5.0.5"
+  },
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "react-hotkeys-hook",
+    "originalVersion": "5.4.0",
+    "processedAt": "2026-12-11T01:59:49.760Z",
+    "smokeTest": "failed"
+  }
+}

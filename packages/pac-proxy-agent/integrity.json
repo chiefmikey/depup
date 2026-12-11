@@ -185,5 +185,24 @@
       "timestamp": "2026-08-26T00:18:23.448Z",
       "version": "9.1.0-depup.56"
     }
+  },
+  "9.1.1": {
+    "0": {
+      "changes": {
+        "debug": {
+          "from": "^4.3.4",
+          "to": "^4.4.3"
+        },
+        "quickjs-wasi": {
+          "from": "^3.0.0",
+          "to": "^3.7.1"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T01:57:29.460Z",
+      "version": "9.1.1-depup.0"
+    }
   }
 }

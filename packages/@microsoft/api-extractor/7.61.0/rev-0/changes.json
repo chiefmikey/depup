@@ -1,0 +1,38 @@
+{
+  "bumped": {
+    "@microsoft/tsdoc-config": {
+      "from": "~0.18.2",
+      "to": "^0.18.3"
+    },
+    "@microsoft/tsdoc": {
+      "from": "~0.17.0",
+      "to": "^0.17.1"
+    },
+    "diff": {
+      "from": "~8.0.2",
+      "to": "^9.0.0"
+    },
+    "minimatch": {
+      "from": "~11.0.9",
+      "to": "^11.0.12"
+    },
+    "resolve": {
+      "from": "~1.22.1",
+      "to": "^1.22.14"
+    },
+    "semver": {
+      "from": "~7.7.4",
+      "to": "^7.8.6"
+    },
+    "source-map": {
+      "from": "~0.6.1",
+      "to": "^0.8.0"
+    },
+    "typescript": {
+      "from": "6.0.3",
+      "to": "^7.0.2"
+    }
+  },
+  "timestamp": "2026-12-11T02:06:52.374Z",
+  "totalUpdated": 8
+}

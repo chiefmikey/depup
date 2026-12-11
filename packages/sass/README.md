@@ -12,14 +12,15 @@ npm install @depup/sass
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 1.105.2 | **DepUp version**: 1.105.2-depup.0 | **Updated**: 10/16/2026 | **Import test**: passed
+**Original version**: 1.109.0 | **DepUp version**: 1.109.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| immutable | `^5.1.5` | `^5.1.9` |
-| source-map-js | `>=0.6.2 <2.0.0` | `^1.2.2` |
+| chokidar | `^5.0.0` | `^6.0.1` |
+| immutable | `^5.1.5` | `^5.2.1` |
+| source-map-js | `>=0.6.2 <2.0.0` | `^1.3.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/sass&labels=bug).

@@ -12,40 +12,42 @@ npm install @depup/graphql-codegen__cli
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 7.4.6 | **DepUp version**: 7.4.6-depup.4 | **Updated**: 10/18/2026 | **Import test**: passed
+**Original version**: 8.0.0 | **DepUp version**: 8.0.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @babel/generator | `^7.18.13` | `^8.0.6` |
-| @babel/template | `^7.18.10` | `^8.0.0` |
-| @babel/types | `^7.18.13` | `^8.0.6` |
-| @graphql-tools/apollo-engine-loader | `^8.0.38` | `^8.0.40` |
-| @graphql-tools/code-file-loader | `^8.1.41` | `^8.1.43` |
-| @graphql-tools/git-loader | `^8.0.44` | `^8.0.46` |
-| @graphql-tools/github-loader | `^9.1.11` | `^9.1.13` |
-| @graphql-tools/graphql-file-loader | `^8.1.22` | `^8.1.24` |
-| @graphql-tools/json-file-loader | `^8.0.36` | `^8.0.38` |
-| @graphql-tools/load | `^8.1.19` | `^8.1.21` |
-| @graphql-tools/merge | `^9.2.6` | `^9.2.8` |
-| @graphql-tools/url-loader | `^9.1.12` | `^9.1.14` |
-| @graphql-tools/utils | `^12.0.3` | `^12.1.0` |
-| @inquirer/prompts | `^8.3.2` | `^8.7.3` |
+| @babel/generator | `^7.18.13` | `^8.1.5` |
+| @babel/template | `^7.18.10` | `^8.1.5` |
+| @babel/types | `^7.18.13` | `^8.1.6` |
+| @graphql-codegen/client-preset | `^7.0.0` | `^7.0.1` |
+| @graphql-tools/apollo-engine-loader | `^9.0.2` | `^9.0.10` |
+| @graphql-tools/code-file-loader | `^9.0.3` | `^9.1.3` |
+| @graphql-tools/git-loader | `^9.0.3` | `^9.0.11` |
+| @graphql-tools/github-loader | `^10.0.3` | `^10.0.11` |
+| @graphql-tools/graphql-file-loader | `^9.0.2` | `^9.1.3` |
+| @graphql-tools/json-file-loader | `^9.0.2` | `^9.0.10` |
+| @graphql-tools/load | `^9.0.2` | `^9.1.4` |
+| @graphql-tools/merge | `^10.0.2` | `^10.0.10` |
+| @graphql-tools/url-loader | `^10.0.2` | `^10.0.10` |
+| @graphql-tools/utils | `^13.0.2` | `^13.2.3` |
+| @inquirer/prompts | `^8.3.2` | `^9.0.0` |
 | @whatwg-node/fetch | `^0.10.0` | `^0.12.1` |
 | chalk | `^5.6.0` | `^6.0.1` |
 | cosmiconfig | `^9.0.0` | `^10.0.1` |
+| debounce | `^3.0.0` | `^4.0.0` |
 | detect-indent | `^7.0.0` | `^7.0.2` |
 | is-glob | `^4.0.1` | `^4.0.3` |
 | jiti | `^2.3.0` | `^2.7.0` |
-| listr2 | `^10.2.1` | `^11.4.0` |
+| listr2 | `^10.2.1` | `^11.4.1` |
 | log-symbols | `^7.0.0` | `^7.0.1` |
 | micromatch | `^4.0.5` | `^4.0.8` |
 | shell-quote | `^1.7.3` | `^1.12.0` |
 | ts-log | `^3.0.0` | `^3.0.3` |
-| tslib | `^2.4.0` | `^2.8.1` |
+| tslib | `^2.4.0` | `^2.9.1` |
 | yaml | `^2.3.1` | `^2.9.1` |
-| yargs | `^18.0.0` | `^18.2.0` |
+| yargs | `^18.0.0` | `^18.2.1` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/graphql-codegen__cli&labels=bug).

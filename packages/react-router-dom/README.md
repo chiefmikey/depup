@@ -12,13 +12,13 @@ npm install @depup/react-router-dom
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 7.18.4 | **DepUp version**: 7.18.4-depup.0 | **Updated**: 9/20/2026 | **Import test**: passed
+**Original version**: 7.18.7 | **DepUp version**: 7.18.7-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| react-router | `7.18.4` | `^8.4.0` |
+| react-router | `7.18.7` | `^8.5.4` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/react-router-dom&labels=bug).

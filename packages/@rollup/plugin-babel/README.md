@@ -12,14 +12,14 @@ npm install @depup/rollup__plugin-babel
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 7.1.0 | **DepUp version**: 7.1.0-depup.57 | **Updated**: 7/21/2026 | **Import test**: passed
+**Original version**: 7.2.1 | **DepUp version**: 7.2.1-depup.0 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @babel/helper-module-imports | `^7.18.6` | `^8.0.0` |
-| @rollup/pluginutils | `^5.0.1` | `^5.4.0` |
+| @babel/helper-module-imports | `^7.18.6` | `^8.1.5` |
+| @rollup/pluginutils | `^5.6.0` | `^5.6.1` |
 | workerpool | `^9.0.0` | `^10.0.3` |
 
 

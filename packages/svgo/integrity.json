@@ -231,6 +231,31 @@
       "status": "published",
       "timestamp": "2026-08-30T01:00:54.118Z",
       "version": "4.1.0-depup.0"
+    },
+    "1": {
+      "changes": {
+        "commander": {
+          "from": "^11.1.0",
+          "to": "^15.1.0"
+        },
+        "css-select": {
+          "from": "^6.0.0",
+          "to": "^7.0.0"
+        },
+        "css-tree": {
+          "from": "^3.0.1",
+          "to": "^3.2.1"
+        },
+        "css-what": {
+          "from": "^7.0.0",
+          "to": "^8.1.0"
+        }
+      },
+      "depsUpdated": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:01:24.700Z",
+      "version": "4.1.0-depup.1"
     }
   }
 }

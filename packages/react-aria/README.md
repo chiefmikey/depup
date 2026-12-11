@@ -12,13 +12,13 @@ npm install @depup/react-aria
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.53.1 | **DepUp version**: 3.53.1-depup.2 | **Updated**: 10/10/2026 | **Import test**: failed
+**Original version**: 3.54.0 | **DepUp version**: 3.54.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @swc/helpers | `^0.5.0` | `^0.5.23` |
+| @swc/helpers | `^0.5.0` | `^0.5.24` |
 | aria-hidden | `^1.2.3` | `^1.2.6` |
 | clsx | `^2.0.0` | `^2.1.1` |
 | use-sync-external-store | `^1.6.0` | `^1.7.0` |

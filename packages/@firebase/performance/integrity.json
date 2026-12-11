@@ -210,5 +210,24 @@
       "timestamp": "2026-08-24T16:12:22.958Z",
       "version": "0.7.14-depup.1"
     }
+  },
+  "0.7.15": {
+    "0": {
+      "changes": {
+        "tslib": {
+          "from": "^2.1.0",
+          "to": "^2.9.1"
+        },
+        "web-vitals": {
+          "from": "^4.2.4",
+          "to": "^6.2.3"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:06:00.964Z",
+      "version": "0.7.15-depup.0"
+    }
   }
 }

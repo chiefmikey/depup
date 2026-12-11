@@ -85,6 +85,27 @@
       "status": "failed",
       "timestamp": "2026-10-10T08:13:23.303Z",
       "version": "16.1.2-depup.2"
+    },
+    "3": {
+      "changes": {
+        "@babel/runtime": {
+          "from": "^7.28.4",
+          "to": "^8.1.5"
+        },
+        "highlight.js": {
+          "from": "^10.4.1",
+          "to": "^11.12.0"
+        },
+        "lowlight": {
+          "from": "^1.17.0",
+          "to": "^3.3.0"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T02:00:14.334Z",
+      "version": "16.1.2-depup.3"
     }
   }
 }

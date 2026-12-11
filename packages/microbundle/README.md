@@ -12,45 +12,45 @@ npm install @depup/microbundle
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 0.15.1 | **DepUp version**: 0.15.1-depup.73 | **Updated**: 10/12/2026 | **Import test**: failed
+**Original version**: 0.15.1 | **DepUp version**: 0.15.1-depup.74 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @babel/core | `^7.12.10` | `^8.0.7` |
+| @babel/core | `^7.12.10` | `^8.1.5` |
 | @babel/plugin-proposal-class-properties | `7.12.1` | `^7.18.6` |
-| @babel/plugin-syntax-jsx | `^7.12.1` | `^8.0.1` |
-| @babel/plugin-transform-flow-strip-types | `^7.12.10` | `^8.0.1` |
-| @babel/plugin-transform-react-jsx | `^7.12.11` | `^8.0.1` |
-| @babel/plugin-transform-regenerator | `^7.12.1` | `^8.0.6` |
-| @babel/preset-env | `^7.12.11` | `^8.0.7` |
-| @babel/preset-flow | `^7.12.1` | `^8.0.1` |
-| @babel/preset-react | `^7.12.10` | `^8.0.1` |
-| @rollup/plugin-alias | `^3.1.1` | `^6.0.0` |
-| @rollup/plugin-babel | `^5.2.2` | `^7.1.0` |
-| @rollup/plugin-commonjs | `^17.0.0` | `^29.0.3` |
-| @rollup/plugin-json | `^4.1.0` | `^6.1.0` |
-| @rollup/plugin-node-resolve | `^11.0.1` | `^16.0.3` |
+| @babel/plugin-syntax-jsx | `^7.12.1` | `^8.1.5` |
+| @babel/plugin-transform-flow-strip-types | `^7.12.10` | `^8.1.5` |
+| @babel/plugin-transform-react-jsx | `^7.12.11` | `^8.1.5` |
+| @babel/plugin-transform-regenerator | `^7.12.1` | `^8.1.6` |
+| @babel/preset-env | `^7.12.11` | `^8.1.5` |
+| @babel/preset-flow | `^7.12.1` | `^8.1.5` |
+| @babel/preset-react | `^7.12.10` | `^8.1.5` |
+| @rollup/plugin-alias | `^3.1.1` | `^6.1.0` |
+| @rollup/plugin-babel | `^5.2.2` | `^7.2.1` |
+| @rollup/plugin-commonjs | `^17.0.0` | `^29.1.1` |
+| @rollup/plugin-json | `^4.1.0` | `^6.2.0` |
+| @rollup/plugin-node-resolve | `^11.0.1` | `^16.1.0` |
 | @surma/rollup-plugin-off-main-thread | `^2.2.2` | `^2.2.3` |
-| autoprefixer | `^10.1.0` | `^10.6.1` |
+| autoprefixer | `^10.1.0` | `^10.7.1` |
 | babel-plugin-macros | `^3.0.1` | `^3.1.0` |
-| builtin-modules | `^3.1.0` | `^5.4.0` |
+| builtin-modules | `^3.1.0` | `^5.5.0` |
 | camelcase | `^6.2.0` | `^10.0.0` |
 | escape-string-regexp | `^4.0.0` | `^5.0.0` |
-| filesize | `^6.1.0` | `^11.0.26` |
+| filesize | `^6.1.0` | `^11.0.36` |
 | gzip-size | `^6.0.0` | `^7.0.0` |
 | kleur | `^4.1.3` | `^4.1.5` |
-| postcss | `^8.2.1` | `^8.5.29` |
+| postcss | `^8.2.1` | `^8.5.34` |
 | pretty-bytes | `^5.4.1` | `^7.2.0` |
-| rollup | `^2.35.1` | `^4.64.5` |
+| rollup | `^2.35.1` | `^4.70.2` |
 | rollup-plugin-postcss | `^4.0.0` | `^4.0.2` |
 | rollup-plugin-typescript2 | `^0.32.0` | `^0.37.0` |
-| rollup-plugin-visualizer | `^5.6.0` | `^7.1.1` |
+| rollup-plugin-visualizer | `^5.6.0` | `^7.3.0` |
 | sade | `^1.7.4` | `^1.8.1` |
-| terser | `^5.7.0` | `^5.51.2` |
+| terser | `^5.7.0` | `^5.51.4` |
 | tiny-glob | `^0.2.8` | `^0.2.9` |
-| tslib | `^2.0.3` | `^2.8.1` |
+| tslib | `^2.0.3` | `^2.9.1` |
 | typescript | `^4.1.3` | `^7.0.2` |
 
 

@@ -1,0 +1,57 @@
+{
+  "name": "@depup/babel__preset-react",
+  "version": "8.1.5-depup.0",
+  "description": "Babel preset for all React plugins. (with updated dependencies)",
+  "author": "The Babel Team (https://babel.dev/team)",
+  "homepage": "https://babel.dev/docs/en/next/babel-preset-react",
+  "bugs": "https://github.com/babel/babel/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3A%22area%3A%20react%22+is%3Aopen",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/babel/babel.git",
+    "directory": "packages/babel-preset-react"
+  },
+  "main": "./lib/index.js",
+  "dependencies": {
+    "@babel/helper-plugin-utils": "^8.1.5",
+    "@babel/helper-validator-option": "^8.1.5",
+    "@babel/plugin-transform-react-display-name": "^8.1.5",
+    "@babel/plugin-transform-react-jsx": "^8.1.5",
+    "@babel/plugin-transform-react-jsx-development": "^8.1.5",
+    "@babel/plugin-transform-react-pure-annotations": "^8.1.5"
+  },
+  "peerDependencies": {
+    "@babel/core": "^8.0.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^8.1.5",
+    "@babel/helper-plugin-test-runner": "^8.1.5"
+  },
+  "engines": {
+    "node": "^22.18.0 || >=24.11.0"
+  },
+  "exports": {
+    ".": {
+      "types": "./lib/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "type": "module",
+  "keywords": [
+    "@babel/preset-react",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "@babel/preset-react",
+    "originalVersion": "8.1.5",
+    "processedAt": "2026-12-11T02:05:13.000Z",
+    "smokeTest": "passed"
+  }
+}

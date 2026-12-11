@@ -12,11 +12,14 @@ npm install @depup/vitejs__plugin-vue
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 6.0.10 | **DepUp version**: 6.0.10-depup.2 | **Updated**: 10/11/2026 | **Import test**: failed
+**Original version**: 6.1.1 | **DepUp version**: 6.1.1-depup.0 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
-No dependencies were updated (all already at latest).
+| Dependency | Original | Updated |
+|------------|----------|--------|
+| @rolldown/pluginutils | `^1.1.1` | `^1.1.2` |
+
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/vitejs__plugin-vue&labels=bug).
 

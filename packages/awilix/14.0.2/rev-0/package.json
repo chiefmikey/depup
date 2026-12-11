@@ -1,0 +1,127 @@
+{
+  "name": "@depup/awilix",
+  "version": "14.0.2-depup.0",
+  "description": "Extremely powerful dependency injection container. (with updated dependencies)",
+  "main": "lib/awilix.js",
+  "module": "lib/awilix.module.mjs",
+  "jsnext:main": "lib/awilix.module.mjs",
+  "browser": "lib/awilix.browser.mjs",
+  "umd:main": "lib/awilix.umd.js",
+  "react-native": "lib/awilix.browser.mjs",
+  "typings": "lib/awilix.d.ts",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "exports": {
+    ".": {
+      "browser": {
+        "import": "./lib/awilix.browser.mjs",
+        "default": "./lib/awilix.umd.js"
+      },
+      "react-native": "./lib/awilix.browser.mjs",
+      "import": "./lib/awilix.module.mjs",
+      "types": "./lib/awilix.d.ts",
+      "workerd": "./lib/awilix.browser.mjs",
+      "default": "./lib/awilix.js"
+    },
+    "./browser": {
+      "import": "./lib/awilix.browser.mjs",
+      "types": "./lib/awilix.d.ts",
+      "workerd": "./lib/awilix.browser.mjs",
+      "browser": "./lib/awilix.browser.mjs",
+      "default": "./lib/awilix.umd.js"
+    },
+    "./lib/*.js": {
+      "types": "./lib/*.d.ts",
+      "default": "./lib/*.js"
+    },
+    "./lib/*": {
+      "default": "./lib/*.js"
+    }
+  },
+  "scripts": {
+    "build": "rimraf lib && tsc -p tsconfig.build.json && rollup -c",
+    "check": "tsc -p tsconfig.json --noEmit --pretty",
+    "test": "npm run check && npm run test:source && npm run test:artifacts",
+    "lint": "npm run check && eslint --fix \"{src,examples}/**/*.ts\" && prettier --write \"{src,examples}/**/*.{ts,js}\"",
+    "bench": "npx tsx benchmarks/run-all.ts",
+    "cover": "npm run check && npm run cover:source && npm run test:artifacts",
+    "publish:pre": "npm run lint && npm run build && npm run cover",
+    "publish:post": "npm publish && git push --follow-tags",
+    "release:prerelease": "npm run publish:pre && npm version prerelease --preid alpha && npm publish --tag alpha && git push --follow-tags",
+    "release:patch": "npm run publish:pre && npm version patch && npm run publish:post",
+    "release:minor": "npm run publish:pre && npm version minor && npm run publish:post",
+    "release:major": "npm run publish:pre && npm version major && npm run publish:post",
+    "test:artifacts": "node --test test/artifacts.test.js",
+    "test:source": "node --test \"src/__tests__/**/*.test.{ts,js}\"",
+    "test:watch": "node --test --watch \"src/__tests__/**/*.test.{ts,js}\"",
+    "cover:source": "node tools/cover-source.cjs"
+  },
+  "files": [
+    "lib",
+    "LICENSE.md",
+    "README.md",
+    "changes.json"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jeffijoe/awilix.git"
+  },
+  "keywords": [
+    "awilix",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "dependency-injection",
+    "di",
+    "container",
+    "soc",
+    "service-locator"
+  ],
+  "author": "Jeff Hansen <jeff@jeffijoe.com>",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/jeffijoe/awilix/issues"
+  },
+  "homepage": "https://github.com/jeffijoe/awilix#readme",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@rollup/plugin-replace": "^6.0.3",
+    "@types/node": "^26.6.6",
+    "eslint": "^10.15.0",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.6.2",
+    "prettier": "^3.10.1",
+    "rimraf": "^6.1.4",
+    "rollup": "^4.68.8",
+    "rollup-plugin-typescript2": "^0.37.0",
+    "smid": "^0.1.1",
+    "tinybench": "^6.2.4",
+    "tslib": "^2.9.1",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.72.2"
+  },
+  "dependencies": {
+    "fast-glob": "^3.3.3"
+  },
+  "lint-staged": {
+    "*.ts": [
+      "eslint --fix",
+      "prettier --write"
+    ]
+  },
+  "prettier": {
+    "semi": false,
+    "singleQuote": true
+  },
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "awilix",
+    "originalVersion": "14.0.2",
+    "processedAt": "2026-12-11T02:11:32.215Z",
+    "smokeTest": "passed"
+  }
+}

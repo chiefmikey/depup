@@ -12,14 +12,14 @@ npm install @depup/rollup__plugin-typescript
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 12.3.0 | **DepUp version**: 12.3.0-depup.31 | **Updated**: 7/21/2026 | **Import test**: passed
+**Original version**: 12.4.0 | **DepUp version**: 12.4.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @rollup/pluginutils | `^5.1.0` | `^5.4.0` |
-| resolve | `^1.22.1` | `^1.22.12` |
+| @rollup/pluginutils | `^5.6.0` | `^5.6.1` |
+| resolve | `^1.22.1` | `^1.22.14` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/rollup__plugin-typescript&labels=bug).

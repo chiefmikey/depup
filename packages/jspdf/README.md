@@ -12,14 +12,14 @@ npm install @depup/jspdf
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 4.2.1 | **DepUp version**: 4.2.1-depup.1 | **Updated**: 7/21/2026 | **Import test**: passed
+**Original version**: 4.2.1 | **DepUp version**: 4.2.1-depup.2 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @babel/runtime | `^7.28.6` | `^8.0.0` |
-| fflate | `^0.8.1` | `^0.8.3` |
+| @babel/runtime | `^7.28.6` | `^8.1.5` |
+| fflate | `^0.8.1` | `^0.8.4` |
 | fast-png | `^6.2.0` | `^8.0.0` |
 
 

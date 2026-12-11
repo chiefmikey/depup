@@ -12,26 +12,26 @@ npm install @depup/react-email
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 6.11.3 | **DepUp version**: 6.11.3-depup.2 | **Updated**: 10/17/2026 | **Import test**: failed
+**Original version**: 6.11.20 | **DepUp version**: 6.11.20-depup.0 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @babel/parser | `7.29.2` | `^8.0.7` |
-| @babel/traverse | `7.29.0` | `^8.0.7` |
-| commander | `^13.0.0` | `^15.0.0` |
+| @babel/parser | `7.29.2` | `^8.1.6` |
+| @babel/traverse | `7.29.0` | `^8.1.6` |
+| chokidar | `^5.0.0` | `^6.0.1` |
+| commander | `^13.0.0` | `^15.1.0` |
 | conf | `^15.0.2` | `^16.0.0` |
-| debounce | `^2.0.0` | `^3.0.0` |
 | esbuild | `^0.28.0` | `^0.28.2` |
 | jiti | `2.6.1` | `^2.7.0` |
 | log-symbols | `^7.0.0` | `^7.0.1` |
-| marked | `^15.0.12` | `^18.1.1` |
+| marked | `^15.0.12` | `^18.4.1` |
 | mime-types | `^3.0.0` | `^3.0.2` |
-| nypm | `0.6.6` | `^0.6.10` |
+| nypm | `0.6.6` | `^0.6.12` |
 | picospinner | `^3.0.0` | `^3.1.2` |
 | socket.io | `^4.8.1` | `^4.8.4` |
-| tailwindcss | `^4.1.18` | `^4.3.3` |
+| tailwindcss | `^4.1.18` | `^4.3.5` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/react-email&labels=bug).

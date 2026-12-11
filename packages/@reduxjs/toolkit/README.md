@@ -12,14 +12,13 @@ npm install @depup/reduxjs__toolkit
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 2.13.0 | **DepUp version**: 2.13.0-depup.0 | **Updated**: 9/29/2026 | **Import test**: passed
+**Original version**: 2.16.0 | **DepUp version**: 2.16.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | @standard-schema/spec | `^1.0.0` | `^1.1.0` |
-| immer | `^11.0.0` | `^11.1.18` |
 | reselect | `^5.1.0` | `^5.3.0` |
 
 

@@ -181,6 +181,23 @@
       "status": "published",
       "timestamp": "2026-09-18T16:10:16.991Z",
       "version": "30.5.2-depup.0"
+    },
+    "1": {
+      "changes": {
+        "@types/jsdom": {
+          "from": "^21.1.7",
+          "to": "^30.0.0"
+        },
+        "jsdom": {
+          "from": "^26.1.0",
+          "to": "^31.2.0"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T01:53:51.407Z",
+      "version": "30.5.2-depup.1"
     }
   }
 }

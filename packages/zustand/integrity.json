@@ -60,5 +60,15 @@
       "timestamp": "2026-10-10T00:36:25.713Z",
       "version": "5.0.15-depup.2"
     }
+  },
+  "5.1.0": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T02:04:00.322Z",
+      "version": "5.1.0-depup.0"
+    }
   }
 }

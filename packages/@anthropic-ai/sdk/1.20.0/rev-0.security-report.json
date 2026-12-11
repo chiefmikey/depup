@@ -1,0 +1,18 @@
+{
+  "duration_ms": 686,
+  "findings": [
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: src/lib/.keep",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    }
+  ],
+  "passed": true,
+  "scanned_at": "2026-12-11T02:04:18.887Z",
+  "scans": {
+    "malware_scan": "skipped (clamav unavailable)",
+    "pattern_scan": "passed",
+    "vulnerability_scan": "passed"
+  }
+}

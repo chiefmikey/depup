@@ -12,14 +12,14 @@ npm install @depup/jest-environment-jsdom
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 30.5.2 | **DepUp version**: 30.5.2-depup.0 | **Updated**: 9/18/2026 | **Import test**: failed
+**Original version**: 30.5.2 | **DepUp version**: 30.5.2-depup.1 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | @types/jsdom | `^21.1.7` | `^30.0.0` |
-| jsdom | `^26.1.0` | `^30.1.0` |
+| jsdom | `^26.1.0` | `^31.2.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/jest-environment-jsdom&labels=bug).

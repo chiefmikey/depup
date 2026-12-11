@@ -12,26 +12,26 @@ npm install @depup/lost-pixel
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.22.0 | **DepUp version**: 3.22.0-depup.95 | **Updated**: 10/18/2026 | **Import test**: failed
+**Original version**: 3.22.0 | **DepUp version**: 3.22.0-depup.96 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| axios | `1.7.7` | `^1.20.0` |
+| axios | `1.7.7` | `^1.22.0` |
 | bundle-require | `4.0.2` | `^5.1.0` |
 | esbuild | `0.24.0` | `^0.28.2` |
-| execa | `5.1.1` | `^10.2.0` |
-| form-data | `4.0.0` | `^4.0.6` |
+| execa | `5.1.1` | `^10.2.1` |
+| form-data | `4.0.0` | `^4.0.7` |
 | fs-extra | `11.2.0` | `^11.4.1` |
 | get-port-please | `3.1.2` | `^3.2.0` |
-| odiff-bin | `2.6.1` | `^4.5.0` |
+| odiff-bin | `2.6.1` | `^4.5.1` |
 | pixelmatch | `5.3.0` | `^8.0.0` |
-| playwright-core | `1.47.2` | `^1.64.1` |
-| posthog-node | `3.5.0` | `^5.56.2` |
-| serve-handler | `6.1.6` | `^6.1.7` |
+| playwright-core | `1.47.2` | `^1.66.0` |
+| posthog-node | `3.5.0` | `^6.9.0` |
+| serve-handler | `6.1.6` | `^6.1.8` |
 | shelljs | `0.8.5` | `^0.10.0` |
-| yargs | `17.7.2` | `^18.2.0` |
+| yargs | `17.7.2` | `^18.2.1` |
 | zod | `3.23.8` | `^4.6.7` |
 
 

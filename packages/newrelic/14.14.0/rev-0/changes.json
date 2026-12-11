@@ -1,0 +1,62 @@
+{
+  "bumped": {
+    "@grpc/grpc-js": {
+      "from": "^1.13.2",
+      "to": "^1.14.7"
+    },
+    "@opentelemetry/exporter-metrics-otlp-http": {
+      "from": "^0.301.0",
+      "to": "^0.302.0"
+    },
+    "@opentelemetry/otlp-exporter-base": {
+      "from": "^0.301.0",
+      "to": "^0.302.0"
+    },
+    "@opentelemetry/otlp-transformer": {
+      "from": "^0.301.0",
+      "to": "^0.302.0"
+    },
+    "@opentelemetry/resources": {
+      "from": "^3.0.0",
+      "to": "^3.1.2"
+    },
+    "@opentelemetry/sdk-metrics": {
+      "from": "^3.0.0",
+      "to": "^3.1.2"
+    },
+    "@tyriar/fibonacci-heap": {
+      "from": "^2.0.7",
+      "to": "^2.0.9"
+    },
+    "ajv": {
+      "from": "^8.17.1",
+      "to": "^8.20.0"
+    },
+    "https-proxy-agent": {
+      "from": "^9.0.0",
+      "to": "^9.1.0"
+    },
+    "import-in-the-middle": {
+      "from": "^3.0.1",
+      "to": "^3.7.1"
+    },
+    "json-stringify-safe": {
+      "from": "^5.0.0",
+      "to": "^5.0.1"
+    },
+    "module-details-from-path": {
+      "from": "^1.0.3",
+      "to": "^1.0.4"
+    },
+    "semver": {
+      "from": "^7.5.2",
+      "to": "^7.8.6"
+    },
+    "winston-transport": {
+      "from": "^4.5.0",
+      "to": "^4.9.0"
+    }
+  },
+  "timestamp": "2026-12-11T01:56:09.647Z",
+  "totalUpdated": 14
+}

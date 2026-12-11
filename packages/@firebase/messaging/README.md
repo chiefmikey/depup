@@ -12,14 +12,14 @@ npm install @depup/firebase__messaging
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 0.13.3 | **DepUp version**: 0.13.3-depup.0 | **Updated**: 9/10/2026 | **Import test**: passed
+**Original version**: 0.13.4 | **DepUp version**: 0.13.4-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| idb | `7.1.1` | `^8.0.3` |
-| tslib | `^2.1.0` | `^2.8.1` |
+| idb | `7.1.1` | `^8.0.4` |
+| tslib | `^2.1.0` | `^2.9.1` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/firebase__messaging&labels=bug).

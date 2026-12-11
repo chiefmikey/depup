@@ -12,14 +12,14 @@ npm install @depup/pdf-parse
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 2.4.5 | **DepUp version**: 2.4.5-depup.8 | **Updated**: 10/3/2026 | **Import test**: passed
+**Original version**: 2.4.5 | **DepUp version**: 2.4.5-depup.9 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @napi-rs/canvas | `0.1.80` | `^1.0.10` |
-| pdfjs-dist | `5.4.296` | `^6.4.299` |
+| @napi-rs/canvas | `0.1.80` | `^1.2.1` |
+| pdfjs-dist | `5.4.296` | `^6.5.438` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/pdf-parse&labels=bug).

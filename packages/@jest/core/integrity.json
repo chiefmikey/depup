@@ -257,6 +257,35 @@
       "status": "published",
       "timestamp": "2026-09-18T16:08:26.849Z",
       "version": "30.5.2-depup.0"
+    },
+    "1": {
+      "changes": {
+        "ansi-escapes": {
+          "from": "^4.3.2",
+          "to": "^7.3.0"
+        },
+        "chalk": {
+          "from": "^4.1.2",
+          "to": "^6.0.1"
+        },
+        "ci-info": {
+          "from": "^4.2.0",
+          "to": "^4.5.0"
+        },
+        "graceful-fs": {
+          "from": "^4.2.11",
+          "to": "^4.2.12"
+        },
+        "slash": {
+          "from": "^3.0.0",
+          "to": "^5.1.0"
+        }
+      },
+      "depsUpdated": 5,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:06:47.343Z",
+      "version": "30.5.2-depup.1"
     }
   }
 }

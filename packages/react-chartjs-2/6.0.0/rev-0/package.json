@@ -1,0 +1,56 @@
+{
+  "name": "@depup/react-chartjs-2",
+  "type": "module",
+  "version": "6.0.0-depup.0",
+  "description": "React components for Chart.js. (with updated dependencies)",
+  "author": "Jeremy Ayerst",
+  "license": "MIT",
+  "homepage": "https://react-chartjs-2.js.org",
+  "funding": "https://ko-fi.com/dangreen",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/reactchartjs/react-chartjs-2.git"
+  },
+  "bugs": {
+    "url": "https://github.com/reactchartjs/react-chartjs-2/issues"
+  },
+  "keywords": [
+    "react-chartjs-2",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "chart",
+    "chart-js",
+    "chart.js",
+    "react chart.js",
+    "react-chart.js"
+  ],
+  "sideEffects": false,
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "changes.json",
+    "README.md"
+  ],
+  "peerDependencies": {
+    "chart.js": "^4.1.1",
+    "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
+  },
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "react-chartjs-2",
+    "originalVersion": "6.0.0",
+    "processedAt": "2026-12-11T01:59:37.420Z",
+    "smokeTest": "passed"
+  }
+}

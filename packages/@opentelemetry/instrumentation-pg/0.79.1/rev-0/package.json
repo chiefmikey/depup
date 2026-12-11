@@ -1,0 +1,111 @@
+{
+  "name": "@depup/opentelemetry__instrumentation-pg",
+  "version": "0.79.1-depup.0",
+  "description": "OpenTelemetry instrumentation for `pg` and `pg-pool` database client for PostgreSQL (with updated dependencies)",
+  "main": "./dist/index.cjs",
+  "types": "./dist/index.d.cts",
+  "exports": {
+    ".": {
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      },
+      "default": {
+        "types": "./dist/index.d.mts",
+        "default": "./dist/index.mjs"
+      }
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/open-telemetry/opentelemetry-js-contrib.git",
+    "directory": "packages/instrumentation-pg"
+  },
+  "scripts": {
+    "clean": "rimraf dist build",
+    "compile:with-dependencies": "nx run-many -t compile -p @opentelemetry/instrumentation-pg",
+    "compile": "tsdown",
+    "lint:readme": "node ../../scripts/lint-readme.js",
+    "tdd": "npm test -- --watch --watch-files \"**/*.ts\"",
+    "test": "nyc --no-clean mocha 'test/**/*.test.ts'",
+    "test:debug": "mocha --inspect-brk --no-timeouts 'test/**/*.test.ts'",
+    "test:with-services-env": "cross-env NODE_OPTIONS='-r dotenv/config' DOTENV_CONFIG_PATH=../../test/test-services.env npm test",
+    "test-all-versions": "tav",
+    "test-all-versions:with-services-env": "cross-env NODE_OPTIONS='-r dotenv/config' DOTENV_CONFIG_PATH=../../test/test-services.env npm run test-all-versions",
+    "test-services:ls": "echo postgres",
+    "test-services:start": "cd ../.. && npm run test-services:start postgres",
+    "test-services:stop": "cd ../.. && npm run test-services:stop postgres",
+    "version:update": "node ../../scripts/version-update.js",
+    "watch": "tsdown --watch --no-clean"
+  },
+  "keywords": [
+    "@opentelemetry/instrumentation-pg",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "instrumentation",
+    "nodejs",
+    "opentelemetry",
+    "pg",
+    "plugin",
+    "postgres",
+    "postgresql",
+    "profiling",
+    "tracing"
+  ],
+  "author": "OpenTelemetry Authors",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=22.15.0"
+  },
+  "files": [
+    "README.md",
+    "LICENSE",
+    "dist",
+    "changes.json"
+  ],
+  "peerDependencies": {
+    "@opentelemetry/api": "^1.10.0"
+  },
+  "devDependencies": {
+    "@opentelemetry/api": "^1.10.0",
+    "@opentelemetry/context-async-hooks": "^3.0.0",
+    "@opentelemetry/contrib-test-utils": "^0.73.1",
+    "@opentelemetry/sdk-trace": "^3.0.0",
+    "pg": "8.7.1",
+    "pg-pool": "3.4.1"
+  },
+  "dependencies": {
+    "@opentelemetry/core": "^3.1.2",
+    "@opentelemetry/instrumentation": "^0.302.0",
+    "@opentelemetry/semantic-conventions": "^1.45.0",
+    "@opentelemetry/sql-common": "^0.43.1",
+    "@types/pg": "^8.23.1",
+    "@types/pg-pool": "2.0.7"
+  },
+  "homepage": "https://github.com/open-telemetry/opentelemetry-js-contrib/tree/main/packages/instrumentation-pg#readme",
+  "gitHead": "1c132aa96a5f4a45f639af540d08de7003600941",
+  "depup": {
+    "changes": {
+      "@opentelemetry/core": {
+        "from": "^3.0.0",
+        "to": "^3.1.2"
+      },
+      "@opentelemetry/semantic-conventions": {
+        "from": "^1.34.0",
+        "to": "^1.45.0"
+      },
+      "@types/pg": {
+        "from": "8.15.6",
+        "to": "^8.23.1"
+      }
+    },
+    "depsUpdated": 3,
+    "originalPackage": "@opentelemetry/instrumentation-pg",
+    "originalVersion": "0.79.1",
+    "processedAt": "2026-12-11T02:07:41.329Z",
+    "smokeTest": "passed"
+  }
+}

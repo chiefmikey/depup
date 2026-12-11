@@ -1977,5 +1977,56 @@
       "timestamp": "2026-10-19T08:16:31.379Z",
       "version": "5.112.0-depup.2"
     }
+  },
+  "5.113.0": {
+    "0": {
+      "changes": {
+        "@types/estree": {
+          "from": "^1.0.8",
+          "to": "^1.0.11"
+        },
+        "browserslist": {
+          "from": "^4.28.1",
+          "to": "^4.29.6"
+        },
+        "chrome-trace-event": {
+          "from": "^1.0.2",
+          "to": "^1.0.4"
+        },
+        "enhanced-resolve": {
+          "from": "^5.27.0",
+          "to": "^5.27.2"
+        },
+        "events": {
+          "from": "^3.2.0",
+          "to": "^3.3.0"
+        },
+        "graceful-fs": {
+          "from": "^4.2.11",
+          "to": "^4.2.12"
+        },
+        "minimizer-webpack-plugin": {
+          "from": "^5.14.0",
+          "to": "^5.16.0"
+        },
+        "schema-utils": {
+          "from": "^4.8.2",
+          "to": "^4.8.7"
+        },
+        "tapable": {
+          "from": "^2.3.4",
+          "to": "^2.3.6"
+        },
+        "webpack-sources": {
+          "from": "^3.7.1",
+          "to": "^3.8.0"
+        }
+      },
+      "depsUpdated": 10,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:03:58.438Z",
+      "version": "5.113.0-depup.0"
+    }
   }
 }

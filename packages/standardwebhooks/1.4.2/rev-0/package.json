@@ -1,0 +1,68 @@
+{
+  "name": "@depup/standardwebhooks",
+  "version": "1.4.2-depup.0",
+  "description": "Standard Webhooks for TypeScript (with updated dependencies)",
+  "author": "Standard Webhooks",
+  "repository": "https://github.com/standard-webhooks/standard-webhooks",
+  "homepage": "https://github.com/standard-webhooks/standard-webhooks/tree/main/libraries/javascript",
+  "type": "commonjs",
+  "keywords": [
+    "standardwebhooks",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "webhooks",
+    "typescript"
+  ],
+  "license": "MIT",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.mts",
+        "default": "./dist/index.mjs"
+      },
+      "require": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "sideEffects": false,
+  "files": [
+    "dist/**/*",
+    "changes.json",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsdown && node scripts/third-party-licenses.mjs",
+    "test": "npm run build && tsc && node --test build/*.test.js test/*.test.mjs",
+    "test:ecosystem": "node ecosystem-tests/cli.mjs",
+    "check": "biome check",
+    "check:fix": "biome check --write",
+    "fmt": "biome format --write"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.5.11",
+    "@noble/ed25519": "^3.2.0",
+    "@noble/hashes": "^2.4.0",
+    "@scure/base": "^2.4.0",
+    "@types/node": "^26.1.0",
+    "esbuild": "^0.28.2",
+    "tsdown": "^0.23.8",
+    "typescript": "^7.0.2"
+  },
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "standardwebhooks",
+    "originalVersion": "1.4.2",
+    "processedAt": "2026-12-11T02:01:18.970Z",
+    "smokeTest": "passed"
+  }
+}

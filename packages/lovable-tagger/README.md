@@ -12,14 +12,14 @@ npm install @depup/lovable-tagger
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 1.3.5 | **DepUp version**: 1.3.5-depup.0 | **Updated**: 9/25/2026 | **Import test**: failed
+**Original version**: 1.3.7 | **DepUp version**: 1.3.7-depup.0 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| esbuild | `^0.25.0` | `^0.28.2` |
-| tailwindcss | `^3.4.17` | `^4.3.3` |
+| esbuild | `^0.28.1` | `^0.28.2` |
+| tailwindcss | `^3.4.17` | `^4.3.5` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/lovable-tagger&labels=bug).

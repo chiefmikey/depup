@@ -2680,5 +2680,112 @@
       "timestamp": "2026-10-15T16:09:29.403Z",
       "version": "0.88.0-depup.0"
     }
+  },
+  "0.89.0": {
+    "0": {
+      "changes": {
+        "@babel/core": {
+          "from": "^7.25.2",
+          "to": "^8.1.5"
+        },
+        "@babel/plugin-proposal-export-default-from": {
+          "from": "^7.24.7",
+          "to": "^8.1.5"
+        },
+        "@babel/plugin-syntax-export-default-from": {
+          "from": "^7.24.7",
+          "to": "^8.1.5"
+        },
+        "@babel/plugin-transform-async-generator-functions": {
+          "from": "^7.25.4",
+          "to": "^8.1.5"
+        },
+        "@babel/plugin-transform-async-to-generator": {
+          "from": "^7.24.7",
+          "to": "^8.1.5"
+        },
+        "@babel/plugin-transform-block-scoping": {
+          "from": "^7.25.0",
+          "to": "^8.1.5"
+        },
+        "@babel/plugin-transform-class-properties": {
+          "from": "^7.25.4",
+          "to": "^8.1.5"
+        },
+        "@babel/plugin-transform-classes": {
+          "from": "^7.25.4",
+          "to": "^8.1.5"
+        },
+        "@babel/plugin-transform-destructuring": {
+          "from": "^7.24.8",
+          "to": "^8.1.5"
+        },
+        "@babel/plugin-transform-flow-strip-types": {
+          "from": "^7.25.2",
+          "to": "^8.1.5"
+        },
+        "@babel/plugin-transform-modules-commonjs": {
+          "from": "^7.24.8",
+          "to": "^8.1.5"
+        },
+        "@babel/plugin-transform-named-capturing-groups-regex": {
+          "from": "^7.24.7",
+          "to": "^8.1.5"
+        },
+        "@babel/plugin-transform-private-methods": {
+          "from": "^7.24.7",
+          "to": "^8.1.5"
+        },
+        "@babel/plugin-transform-private-property-in-object": {
+          "from": "^7.24.7",
+          "to": "^8.1.5"
+        },
+        "@babel/plugin-transform-react-display-name": {
+          "from": "^7.24.7",
+          "to": "^8.1.5"
+        },
+        "@babel/plugin-transform-react-jsx": {
+          "from": "^7.25.2",
+          "to": "^8.1.5"
+        },
+        "@babel/plugin-transform-react-jsx-self": {
+          "from": "^7.24.7",
+          "to": "^7.29.7"
+        },
+        "@babel/plugin-transform-react-jsx-source": {
+          "from": "^7.24.7",
+          "to": "^7.29.7"
+        },
+        "@babel/plugin-transform-runtime": {
+          "from": "^7.24.7",
+          "to": "^8.1.6"
+        },
+        "@babel/plugin-transform-typescript": {
+          "from": "^7.25.2",
+          "to": "^8.1.6"
+        },
+        "@babel/plugin-transform-unicode-property-regex": {
+          "from": "^7.25.9",
+          "to": "^8.1.5"
+        },
+        "@babel/plugin-transform-unicode-regex": {
+          "from": "^7.24.7",
+          "to": "^8.1.5"
+        },
+        "flow-parser": {
+          "from": "0.336.0",
+          "to": "^0.346.0"
+        },
+        "react-refresh": {
+          "from": "^0.14.0",
+          "to": "^0.19.0"
+        }
+      },
+      "depsUpdated": 24,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:08:11.973Z",
+      "version": "0.89.0-depup.0"
+    }
   }
 }

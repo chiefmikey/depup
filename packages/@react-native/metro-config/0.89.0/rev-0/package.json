@@ -1,0 +1,55 @@
+{
+  "name": "@depup/react-native__metro-config",
+  "version": "0.89.0-depup.0",
+  "description": "Metro configuration for React Native. (with updated dependencies)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/react/react-native.git",
+    "directory": "packages/metro-config"
+  },
+  "homepage": "https://github.com/react/react-native/tree/HEAD/packages/metro-config#readme",
+  "keywords": [
+    "@react-native/metro-config",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "metro",
+    "config",
+    "react-native"
+  ],
+  "bugs": "https://github.com/react/react-native/issues",
+  "engines": {
+    "node": "^22.13.0 || ^24.3.0 || >= 26.0.0"
+  },
+  "exports": {
+    ".": "./dist/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "changes.json",
+    "README.md"
+  ],
+  "scripts": {},
+  "dependencies": {
+    "@react-native/js-polyfills": "0.89.0",
+    "@react-native/metro-babel-transformer": "0.89.0",
+    "metro-config": "^0.88.2"
+  },
+  "depup": {
+    "changes": {
+      "metro-config": {
+        "from": "^0.88.0",
+        "to": "^0.88.2"
+      }
+    },
+    "depsUpdated": 1,
+    "originalPackage": "@react-native/metro-config",
+    "originalVersion": "0.89.0",
+    "processedAt": "2026-12-11T02:08:19.413Z",
+    "smokeTest": "passed"
+  }
+}

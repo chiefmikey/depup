@@ -36,23 +36,6 @@
     }
   },
   "1.6.8": {
-    "51": {
-      "changes": {
-        "debug": {
-          "from": "^4.3.0",
-          "to": "^4.4.3"
-        },
-        "lru-cache": {
-          "from": "^4.0.3",
-          "to": "^11.5.2"
-        }
-      },
-      "depsUpdated": 2,
-      "smokeTest": "passed",
-      "status": "failed",
-      "timestamp": "2026-07-11T00:35:11.893Z",
-      "version": "1.6.8-depup.51"
-    },
     "52": {
       "changes": {
         "debug": {
@@ -120,6 +103,23 @@
       "status": "published",
       "timestamp": "2026-07-21T16:17:14.811Z",
       "version": "1.6.8-depup.55"
+    },
+    "56": {
+      "changes": {
+        "debug": {
+          "from": "^4.3.0",
+          "to": "^4.4.3"
+        },
+        "lru-cache": {
+          "from": "^4.0.3",
+          "to": "^11.6.0"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T01:55:40.950Z",
+      "version": "1.6.8-depup.56"
     }
   }
 }

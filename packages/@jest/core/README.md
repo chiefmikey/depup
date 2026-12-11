@@ -12,15 +12,16 @@ npm install @depup/jest__core
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 30.5.2 | **DepUp version**: 30.5.2-depup.0 | **Updated**: 9/18/2026 | **Import test**: passed
+**Original version**: 30.5.2 | **DepUp version**: 30.5.2-depup.1 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | ansi-escapes | `^4.3.2` | `^7.3.0` |
-| chalk | `^4.1.2` | `^6.0.0` |
-| ci-info | `^4.2.0` | `^4.4.0` |
+| chalk | `^4.1.2` | `^6.0.1` |
+| ci-info | `^4.2.0` | `^4.5.0` |
+| graceful-fs | `^4.2.11` | `^4.2.12` |
 | slash | `^3.0.0` | `^5.1.0` |
 
 

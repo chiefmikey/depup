@@ -28,23 +28,6 @@
     }
   },
   "3.12.1": {
-    "57": {
-      "changes": {
-        "@swc/helpers": {
-          "from": "^0.5.0",
-          "to": "^0.5.23"
-        },
-        "react-stately": {
-          "from": "^3.46.0",
-          "to": "^3.48.0"
-        }
-      },
-      "depsUpdated": 2,
-      "smokeTest": "passed",
-      "status": "failed",
-      "timestamp": "2026-07-14T00:26:22.395Z",
-      "version": "3.12.1-depup.57"
-    },
     "58": {
       "changes": {
         "@swc/helpers": {
@@ -112,6 +95,23 @@
       "status": "published",
       "timestamp": "2026-10-08T08:14:31.581Z",
       "version": "3.12.1-depup.61"
+    },
+    "62": {
+      "changes": {
+        "@swc/helpers": {
+          "from": "^0.5.0",
+          "to": "^0.5.24"
+        },
+        "react-stately": {
+          "from": "^3.46.0",
+          "to": "^3.52.0"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:08:29.969Z",
+      "version": "3.12.1-depup.62"
     }
   }
 }

@@ -12,14 +12,15 @@ npm install @depup/morgan
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 1.12.1 | **DepUp version**: 1.12.1-depup.0 | **Updated**: 9/11/2026 | **Import test**: passed
+**Original version**: 1.12.1 | **DepUp version**: 1.12.1-depup.1 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| basic-auth | `~2.0.1` | `^3.0.0` |
+| basic-auth | `~2.0.1` | `^3.1.0` |
 | debug | `2.6.9` | `^4.4.3` |
+| on-finished | `~2.4.1` | `^2.4.2` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/morgan&labels=bug).

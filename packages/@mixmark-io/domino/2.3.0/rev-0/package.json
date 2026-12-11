@@ -1,0 +1,43 @@
+{
+  "name": "@depup/mixmark-io__domino",
+  "version": "2.3.0-depup.0",
+  "license": "(BSD-2-Clause AND MIT)",
+  "author": "Felix Gnass <fgnass@gmail.com>",
+  "description": "Server-side DOM implementation based on Mozilla's dom.js (with updated dependencies)",
+  "main": "./lib/index.js",
+  "files": [
+    "lib",
+    "changes.json",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mixmark-io/domino.git"
+  },
+  "types": "lib/index.d.ts",
+  "devDependencies": {
+    "jquery": "^3.5.1",
+    "mocha": "^6.2.3",
+    "puppeteer": "^24.39.0",
+    "should": "^13.2.3"
+  },
+  "scripts": {
+    "test": "mocha"
+  },
+  "keywords": [
+    "@mixmark-io/domino",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "@mixmark-io/domino",
+    "originalVersion": "2.3.0",
+    "processedAt": "2026-12-11T02:06:55.226Z",
+    "smokeTest": "passed"
+  }
+}

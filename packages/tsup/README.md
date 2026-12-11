@@ -12,13 +12,17 @@ npm install @depup/tsup
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 9.0.0 | **DepUp version**: 9.0.0-depup.11 | **Updated**: 10/19/2026 | **Import test**: passed
+**Original version**: 9.0.0 | **DepUp version**: 9.0.0-depup.12 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| rollup | `^4.64.6` | `^4.64.10` |
+| cac | `^7.1.0` | `^7.1.1` |
+| chokidar | `^5.0.0` | `^6.0.1` |
+| rollup | `^4.64.6` | `^4.70.2` |
+| source-map-js | `^1.2.2` | `^1.3.0` |
+| tinyexec | `^1.3.1` | `^1.5.1` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/tsup&labels=bug).

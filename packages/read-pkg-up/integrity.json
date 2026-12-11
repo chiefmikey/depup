@@ -21,25 +21,6 @@
     }
   },
   "11.0.0": {
-    "0": {
-      "changes": {
-        "find-up-simple": {
-          "from": "^1.0.0",
-          "to": "^1.0.1"
-        },
-        "read-pkg": {
-          "from": "^9.0.0",
-          "to": "^10.1.0"
-        },
-        "type-fest": {
-          "from": "^4.6.0",
-          "to": "^5.4.4"
-        }
-      },
-      "status": "published",
-      "timestamp": "2026-03-17T20:16:30.331Z",
-      "version": "11.0.0-depup.0"
-    },
     "1": {
       "changes": {
         "find-up-simple": {
@@ -123,6 +104,27 @@
       "status": "published",
       "timestamp": "2026-10-09T16:11:08.880Z",
       "version": "11.0.0-depup.4"
+    },
+    "5": {
+      "changes": {
+        "find-up-simple": {
+          "from": "^1.0.0",
+          "to": "^1.0.1"
+        },
+        "read-pkg": {
+          "from": "^9.0.0",
+          "to": "^10.1.0"
+        },
+        "type-fest": {
+          "from": "^4.6.0",
+          "to": "^6.0.3"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "passed",
+      "status": "failed",
+      "timestamp": "2026-12-11T02:00:30.799Z",
+      "version": "11.0.0-depup.5"
     }
   }
 }

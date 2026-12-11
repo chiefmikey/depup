@@ -12,14 +12,14 @@ npm install @depup/fastify__send
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 4.1.2 | **DepUp version**: 4.1.2-depup.0 | **Updated**: 10/10/2026 | **Import test**: passed
+**Original version**: 4.2.1 | **DepUp version**: 4.2.1-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | http-errors | `^2.0.0` | `^2.0.1` |
-| mime | `^3` | `^4.1.0` |
+| mime | `^3` | `^4.1.2` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/fastify__send&labels=bug).

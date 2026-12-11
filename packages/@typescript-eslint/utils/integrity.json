@@ -494,5 +494,20 @@
       "timestamp": "2026-10-13T00:39:40.224Z",
       "version": "8.71.2-depup.0"
     }
+  },
+  "8.75.0": {
+    "0": {
+      "changes": {
+        "@eslint-community/eslint-utils": {
+          "from": "^4.9.1",
+          "to": "^4.10.1"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:10:06.081Z",
+      "version": "8.75.0-depup.0"
+    }
   }
 }

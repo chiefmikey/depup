@@ -1,0 +1,66 @@
+{
+  "name": "@depup/aws-crypto__sha1-browser",
+  "version": "6.0.0-depup.0",
+  "scripts": {
+    "build": "tsc -p tsconfig.json && tsc -p tsconfig.module.json",
+    "pretest": "tsc -p tsconfig.test.json",
+    "test": "mocha --require ts-node/register test/**/*test.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git@github.com:aws/aws-sdk-js-crypto-helpers.git"
+  },
+  "author": {
+    "name": "AWS Crypto Tools Team",
+    "email": "aws-cryptools@amazon.com",
+    "url": "https://docs.aws.amazon.com/aws-crypto-tools/index.html?id=docs_gateway#lang/en_us"
+  },
+  "homepage": "https://github.com/aws/aws-sdk-js-crypto-helpers/tree/master/packages/sha1-browser",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@aws-crypto/supports-web-crypto": "^6.0.0",
+    "@aws-crypto/util": "^6.0.0",
+    "@aws-sdk/types": "^3.975.2",
+    "@aws-sdk/util-locate-window": "^3.965.10",
+    "@smithy/util-utf8": "^4.5.2",
+    "tslib": "^2.9.1"
+  },
+  "main": "./build/main/index.js",
+  "module": "./build/module/index.js",
+  "exports": {
+    "import": "./build/module/index.js",
+    "require": "./build/main/index.js"
+  },
+  "types": "./build/main/index.d.ts",
+  "gitHead": "927b65a3bcf86dfe295301afc0fcdcff86f8dbab",
+  "description": "@aws-crypto/sha1-browser with all dependencies updated to latest",
+  "keywords": [
+    "@aws-crypto/sha1-browser",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {
+      "@aws-sdk/types": {
+        "from": "~3.413.0",
+        "to": "^3.975.2"
+      },
+      "@aws-sdk/util-locate-window": {
+        "from": "^3.0.0",
+        "to": "^3.965.10"
+      },
+      "tslib": {
+        "from": "~2.6.2",
+        "to": "^2.9.1"
+      }
+    },
+    "depsUpdated": 3,
+    "originalPackage": "@aws-crypto/sha1-browser",
+    "originalVersion": "6.0.0",
+    "processedAt": "2026-12-11T02:04:29.721Z",
+    "smokeTest": "failed"
+  }
+}

@@ -12,14 +12,14 @@ npm install @depup/vue__test-utils
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 2.5.1 | **DepUp version**: 2.5.1-depup.0 | **Updated**: 9/16/2026 | **Import test**: failed
+**Original version**: 2.6.0 | **DepUp version**: 2.6.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | js-beautify | `^2.0.0` | `^2.0.3` |
-| vue-component-type-helpers | `^3.0.0` | `^3.3.11` |
+| vue-component-type-helpers | `^3.0.0` | `^3.4.1` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/vue__test-utils&labels=bug).

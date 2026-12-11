@@ -6,5 +6,20 @@
       "timestamp": "2026-03-17T16:38:05.717Z",
       "version": "3.0.0-depup.0"
     }
+  },
+  "3.2.0": {
+    "0": {
+      "changes": {
+        "react-fast-compare": {
+          "from": "^3.2.2",
+          "to": "^3.2.4"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T01:59:43.997Z",
+      "version": "3.2.0-depup.0"
+    }
   }
 }

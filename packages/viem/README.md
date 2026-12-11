@@ -12,19 +12,20 @@ npm install @depup/viem
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 2.57.7 | **DepUp version**: 2.57.7-depup.2 | **Updated**: 10/16/2026 | **Import test**: failed
+**Original version**: 2.58.11 | **DepUp version**: 2.58.11-depup.0 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @noble/curves | `1.9.1` | `^2.4.0` |
-| @noble/hashes | `1.8.0` | `^2.4.0` |
-| @scure/bip32 | `1.7.0` | `^2.4.0` |
-| @scure/bip39 | `1.6.0` | `^2.4.0` |
+| @noble/curves | `1.9.1` | `^2.5.0` |
+| @noble/hashes | `1.8.0` | `^2.5.0` |
+| @scure/bip32 | `1.7.0` | `^2.5.0` |
+| @scure/bip39 | `1.6.0` | `^2.5.0` |
 | abitype | `1.2.3` | `^1.3.0` |
-| ox | `0.14.56` | `^1.8.8` |
-| ws | `8.21.0` | `^8.22.0` |
+| isows | `1.0.7` | `^1.0.8` |
+| ox | `0.14.67` | `^1.10.4` |
+| ws | `8.23.1` | `^8.23.2` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/viem&labels=bug).

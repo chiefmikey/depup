@@ -1,0 +1,97 @@
+{
+  "name": "@depup/opentelemetry__instrumentation-tedious",
+  "version": "0.45.1-depup.0",
+  "description": "OpenTelemetry instrumentation for `tedious` database client for Microsoft SQL Server (with updated dependencies)",
+  "main": "./dist/index.cjs",
+  "types": "./dist/index.d.cts",
+  "exports": {
+    ".": {
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      },
+      "default": {
+        "types": "./dist/index.d.mts",
+        "default": "./dist/index.mjs"
+      }
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/open-telemetry/opentelemetry-js-contrib.git",
+    "directory": "packages/instrumentation-tedious"
+  },
+  "scripts": {
+    "clean": "rimraf dist build",
+    "compile": "tsdown",
+    "compile:with-dependencies": "nx run-many -t compile -p @opentelemetry/instrumentation-tedious",
+    "tdd": "npm test -- --watch --watch-files \"**/*.ts\"",
+    "test": "nyc --no-clean mocha 'test/**/*.test.ts'",
+    "test:with-services-env": "cross-env NODE_OPTIONS='-r dotenv/config' DOTENV_CONFIG_PATH=../../test/test-services.env npm test",
+    "test-all-versions": "tav",
+    "test-all-versions:with-services-env": "cross-env NODE_OPTIONS='-r dotenv/config' DOTENV_CONFIG_PATH=../../test/test-services.env npm run test-all-versions",
+    "test-services:ls": "echo mssql",
+    "test-services:start": "cd ../.. && npm run test-services:start mssql",
+    "test-services:stop": "cd ../.. && npm run test-services:stop mssql",
+    "version:update": "node ../../scripts/version-update.js"
+  },
+  "keywords": [
+    "@opentelemetry/instrumentation-tedious",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "instrumentation",
+    "microsoft",
+    "mssql",
+    "nodejs",
+    "opentelemetry",
+    "profiling",
+    "sql server",
+    "tds",
+    "tedious",
+    "tracing"
+  ],
+  "author": "OpenTelemetry Authors",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=22.15.0"
+  },
+  "files": [
+    "README.md",
+    "LICENSE",
+    "dist",
+    "changes.json"
+  ],
+  "peerDependencies": {
+    "@opentelemetry/api": "^1.10.0"
+  },
+  "devDependencies": {
+    "@opentelemetry/api": "^1.10.0",
+    "@opentelemetry/context-async-hooks": "^3.0.0",
+    "@opentelemetry/contrib-test-utils": "^0.73.1",
+    "@opentelemetry/sdk-trace": "^3.0.0",
+    "@types/tedious": "^4.0.14",
+    "tedious": "17.0.0"
+  },
+  "dependencies": {
+    "@opentelemetry/instrumentation": "^0.302.0",
+    "@opentelemetry/semantic-conventions": "^1.45.0"
+  },
+  "homepage": "https://github.com/open-telemetry/opentelemetry-js-contrib/tree/main/packages/instrumentation-tedious#readme",
+  "gitHead": "1c132aa96a5f4a45f639af540d08de7003600941",
+  "depup": {
+    "changes": {
+      "@opentelemetry/semantic-conventions": {
+        "from": "^1.33.0",
+        "to": "^1.45.0"
+      }
+    },
+    "depsUpdated": 1,
+    "originalPackage": "@opentelemetry/instrumentation-tedious",
+    "originalVersion": "0.45.1",
+    "processedAt": "2026-12-11T02:07:47.596Z",
+    "smokeTest": "passed"
+  }
+}

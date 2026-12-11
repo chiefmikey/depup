@@ -462,5 +462,28 @@
       "timestamp": "2026-09-09T16:12:12.360Z",
       "version": "4.4.0-depup.0"
     }
+  },
+  "4.5.0": {
+    "0": {
+      "changes": {
+        "@chevrotain/regexp-to-ast": {
+          "from": "~13.2.0",
+          "to": "^13.3.0"
+        },
+        "chevrotain": {
+          "from": "~13.2.0",
+          "to": "^13.3.0"
+        },
+        "chevrotain-allstar": {
+          "from": "~0.5.0",
+          "to": "^0.5.1"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T01:54:10.091Z",
+      "version": "4.5.0-depup.0"
+    }
   }
 }

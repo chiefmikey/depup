@@ -12,16 +12,16 @@ npm install @depup/vite-node
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 6.0.0 | **DepUp version**: 6.0.0-depup.3 | **Updated**: 10/12/2026 | **Import test**: passed
+**Original version**: 6.0.0 | **DepUp version**: 6.0.0-depup.4 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| cac | `^7.0.0` | `^7.1.0` |
-| es-module-lexer | `^2.0.0` | `^3.0.3` |
+| cac | `^7.0.0` | `^7.1.1` |
+| es-module-lexer | `^2.0.0` | `^3.0.5` |
 | obug | `^2.1.1` | `^3.0.0` |
-| vite | `^8.0.0` | `^8.3.4` |
+| vite | `^8.0.0` | `^8.4.2` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/vite-node&labels=bug).

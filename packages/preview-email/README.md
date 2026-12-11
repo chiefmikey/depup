@@ -12,16 +12,17 @@ npm install @depup/preview-email
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.4.1 | **DepUp version**: 3.4.1-depup.3 | **Updated**: 10/16/2026 | **Import test**: passed
+**Original version**: 3.4.2 | **DepUp version**: 3.4.2-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| mailparser | `3.9.20` | `^3.9.39` |
-| nodemailer | `^9.1.1` | `^10.1.1` |
+| ci-info | `^4.4.0` | `^4.5.0` |
+| mailparser | `3.14.2` | `^3.15.4` |
+| nodemailer | `^10.3.1` | `^10.6.6` |
 | open | `10` | `^11.0.4` |
-| p-event | `6.0.1` | `^8.0.1` |
+| p-event | `6.0.1` | `^8.0.2` |
 | p-wait-for | `5.0.2` | `^7.0.0` |
 
 

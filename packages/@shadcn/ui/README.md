@@ -12,18 +12,18 @@ npm install @depup/shadcn__ui
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 0.0.4 | **DepUp version**: 0.0.4-depup.10 | **Updated**: 10/18/2026 | **Import test**: failed
+**Original version**: 0.0.4 | **DepUp version**: 0.0.4-depup.11 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | chalk | `5.2.0` | `^6.0.1` |
-| commander | `^10.0.0` | `^15.0.0` |
-| execa | `^7.0.0` | `^10.2.0` |
+| commander | `^10.0.0` | `^15.1.0` |
+| execa | `^7.0.0` | `^10.2.1` |
 | fs-extra | `^11.1.0` | `^11.4.1` |
 | node-fetch | `^3.3.0` | `^3.3.2` |
-| ora | `^6.1.2` | `^9.4.1` |
+| ora | `^6.1.2` | `^10.0.0` |
 | zod | `^3.20.2` | `^4.6.7` |
 
 

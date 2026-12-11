@@ -8991,5 +8991,88 @@
       "timestamp": "2026-10-18T16:08:30.513Z",
       "version": "6.0.10-depup.0"
     }
+  },
+  "6.0.19": {
+    "0": {
+      "changes": {
+        "@aws-sdk/client-cloudfront": {
+          "from": "^3.1155.0",
+          "to": "^3.1189.0"
+        },
+        "@aws-sdk/client-s3": {
+          "from": "^3.1154.0",
+          "to": "^3.1189.0"
+        },
+        "@inquirer/confirm": {
+          "from": "^3.1.22",
+          "to": "^7.0.0"
+        },
+        "@inquirer/input": {
+          "from": "^2.2.4",
+          "to": "^6.0.0"
+        },
+        "@inquirer/select": {
+          "from": "^2.5.0",
+          "to": "^6.0.0"
+        },
+        "@oclif/core": {
+          "from": "^5.0.0",
+          "to": "^5.1.17"
+        },
+        "@oclif/plugin-help": {
+          "from": "^7.0.4",
+          "to": "^7.0.12"
+        },
+        "@oclif/plugin-warn-if-update-available": {
+          "from": "^4.0.4",
+          "to": "^4.0.5"
+        },
+        "ansis": {
+          "from": "^3.16.0",
+          "to": "^4.5.0"
+        },
+        "change-case": {
+          "from": "^4",
+          "to": "^5.4.4"
+        },
+        "cross-spawn": {
+          "from": "^7.0.6",
+          "to": "^8.0.0"
+        },
+        "debug": {
+          "from": "^4.4.0",
+          "to": "^4.4.3"
+        },
+        "ejs": {
+          "from": "^3.1.10",
+          "to": "^7.0.2"
+        },
+        "fs-extra": {
+          "from": "^8.1",
+          "to": "^11.4.1"
+        },
+        "got": {
+          "from": "^13",
+          "to": "^16.3.1"
+        },
+        "normalize-package-data": {
+          "from": "^6",
+          "to": "^9.0.0"
+        },
+        "semver": {
+          "from": "^7.8.5",
+          "to": "^7.8.6"
+        },
+        "validate-npm-package-name": {
+          "from": "^5.0.1",
+          "to": "^8.0.0"
+        }
+      },
+      "depsUpdated": 18,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T01:57:12.530Z",
+      "version": "6.0.19-depup.0"
+    }
   }
 }

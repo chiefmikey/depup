@@ -12,14 +12,11 @@ npm install @depup/radix-ui__react-select
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 2.4.1 | **DepUp version**: 2.4.1-depup.2 | **Updated**: 10/13/2026 | **Import test**: failed
+**Original version**: 2.4.4 | **DepUp version**: 2.4.4-depup.0 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
-| Dependency | Original | Updated |
-|------------|----------|--------|
-| aria-hidden | `^1.2.4` | `^1.2.6` |
-
+No dependencies were updated (all already at latest).
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/radix-ui__react-select&labels=bug).
 

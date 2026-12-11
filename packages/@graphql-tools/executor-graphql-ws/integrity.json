@@ -220,5 +220,20 @@
       "timestamp": "2026-10-16T00:30:05.988Z",
       "version": "3.2.0-depup.5"
     }
+  },
+  "4.0.3": {
+    "0": {
+      "changes": {
+        "graphql-ws": {
+          "from": "^6.4.3",
+          "to": "^6.5.0"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:06:21.637Z",
+      "version": "4.0.3-depup.0"
+    }
   }
 }

@@ -1609,5 +1609,24 @@
       "timestamp": "2026-10-17T08:10:24.278Z",
       "version": "1.170.45-depup.0"
     }
+  },
+  "1.171.0": {
+    "0": {
+      "changes": {
+        "@tanstack/react-store": {
+          "from": "^0.11.2",
+          "to": "^0.11.4"
+        },
+        "isbot": {
+          "from": "^5.1.22",
+          "to": "^5.2.5"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:09:43.299Z",
+      "version": "1.171.0-depup.0"
+    }
   }
 }

@@ -1,0 +1,51 @@
+{
+  "name": "@depup/babel__plugin-transform-react-jsx-development",
+  "version": "8.1.5-depup.0",
+  "description": "Turn JSX into React function calls in development (with updated dependencies)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/babel/babel.git",
+    "directory": "packages/babel-plugin-transform-react-jsx-development"
+  },
+  "license": "MIT",
+  "main": "./lib/index.js",
+  "keywords": [
+    "@babel/plugin-transform-react-jsx-development",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "babel-plugin"
+  ],
+  "dependencies": {
+    "@babel/plugin-transform-react-jsx": "^8.1.5"
+  },
+  "peerDependencies": {
+    "@babel/core": "^8.0.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^8.1.5",
+    "@babel/helper-plugin-test-runner": "^8.1.5"
+  },
+  "engines": {
+    "node": "^22.18.0 || >=24.11.0"
+  },
+  "author": "The Babel Team (https://babel.dev/team)",
+  "exports": {
+    ".": {
+      "types": "./lib/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "type": "module",
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "@babel/plugin-transform-react-jsx-development",
+    "originalVersion": "8.1.5",
+    "processedAt": "2026-12-11T02:05:12.966Z",
+    "smokeTest": "passed"
+  }
+}

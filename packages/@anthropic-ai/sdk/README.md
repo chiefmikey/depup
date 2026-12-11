@@ -12,14 +12,14 @@ npm install @depup/anthropic-ai__sdk
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 0.135.0 | **DepUp version**: 0.135.0-depup.0 | **Updated**: 10/16/2026 | **Import test**: passed
+**Original version**: 1.20.0 | **DepUp version**: 1.20.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @opentelemetry/api | `^1.4.1` | `^1.9.1` |
-| standardwebhooks | `^1.0.0` | `^1.1.1` |
+| @opentelemetry/api | `^1.4.1` | `^1.10.0` |
+| standardwebhooks | `>=1.0.0 <1.4.0` | `^1.4.2` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/anthropic-ai__sdk&labels=bug).

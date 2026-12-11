@@ -1,0 +1,34 @@
+{
+  "name": "@depup/vue-component-type-helpers",
+  "version": "3.4.1-depup.0",
+  "license": "MIT",
+  "files": [
+    "index.d.ts",
+    "index.js",
+    "changes.json",
+    "README.md"
+  ],
+  "sideEffects": false,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vuejs/language-tools.git",
+    "directory": "packages/component-type-helpers"
+  },
+  "description": "vue-component-type-helpers with all dependencies updated to latest",
+  "keywords": [
+    "vue-component-type-helpers",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "vue-component-type-helpers",
+    "originalVersion": "3.4.1",
+    "processedAt": "2026-12-11T02:03:23.661Z",
+    "smokeTest": "passed"
+  }
+}

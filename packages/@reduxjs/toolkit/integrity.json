@@ -135,5 +135,24 @@
       "timestamp": "2026-09-29T08:13:51.462Z",
       "version": "2.13.0-depup.0"
     }
+  },
+  "2.16.0": {
+    "0": {
+      "changes": {
+        "@standard-schema/spec": {
+          "from": "^1.0.0",
+          "to": "^1.1.0"
+        },
+        "reselect": {
+          "from": "^5.1.0",
+          "to": "^5.3.0"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:08:40.491Z",
+      "version": "2.16.0-depup.0"
+    }
   }
 }

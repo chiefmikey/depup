@@ -12,7 +12,7 @@ npm install @depup/typespec__ts-http-runtime
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 0.3.9 | **DepUp version**: 0.3.9-depup.0 | **Updated**: 9/4/2026 | **Import test**: passed
+**Original version**: 0.3.11 | **DepUp version**: 0.3.11-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
@@ -20,7 +20,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 |------------|----------|--------|
 | http-proxy-agent | `^7.0.0` | `^9.1.0` |
 | https-proxy-agent | `^7.0.0` | `^9.1.0` |
-| tslib | `^2.6.2` | `^2.8.1` |
+| tslib | `^2.6.2` | `^2.9.1` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/typespec__ts-http-runtime&labels=bug).

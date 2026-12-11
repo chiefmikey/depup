@@ -476,5 +476,24 @@
       "timestamp": "2026-10-06T16:11:47.084Z",
       "version": "0.71.0-depup.0"
     }
+  },
+  "0.74.1": {
+    "0": {
+      "changes": {
+        "@opentelemetry/core": {
+          "from": "^3.0.0",
+          "to": "^3.1.2"
+        },
+        "@opentelemetry/semantic-conventions": {
+          "from": "^1.36.0",
+          "to": "^1.45.0"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:07:42.721Z",
+      "version": "0.74.1-depup.0"
+    }
   }
 }

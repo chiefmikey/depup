@@ -1,0 +1,76 @@
+{
+  "name": "@depup/graphql-codegen__gql-tag-operations",
+  "version": "7.0.0-depup.0",
+  "description": "GraphQL Code Generator plugin for generating a typed gql tag function (with updated dependencies)",
+  "peerDependencies": {
+    "graphql": "^16.0.0 || ^17.0.0"
+  },
+  "dependencies": {
+    "@graphql-codegen/plugin-helpers": "^8.0.0",
+    "@graphql-codegen/visitor-plugin-common": "^8.0.4",
+    "auto-bind": "^5.0.1",
+    "tslib": "^2.9.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dotansimha/graphql-code-generator.git",
+    "directory": "packages/plugins/typescript/gql-tag-operations"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "main": "cjs/index.js",
+  "module": "esm/index.js",
+  "typings": "typings/index.d.ts",
+  "typescript": {
+    "definition": "typings/index.d.ts"
+  },
+  "type": "module",
+  "exports": {
+    ".": {
+      "require": {
+        "types": "./typings/index.d.cts",
+        "default": "./cjs/index.js"
+      },
+      "import": {
+        "types": "./typings/index.d.ts",
+        "default": "./esm/index.js"
+      },
+      "default": {
+        "types": "./typings/index.d.ts",
+        "default": "./esm/index.js"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "keywords": [
+    "@graphql-codegen/gql-tag-operations",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {
+      "@graphql-codegen/visitor-plugin-common": {
+        "from": "^8.0.0",
+        "to": "^8.0.4"
+      },
+      "auto-bind": {
+        "from": "^5.0.0",
+        "to": "^5.0.1"
+      },
+      "tslib": {
+        "from": "^2.8.0",
+        "to": "^2.9.1"
+      }
+    },
+    "depsUpdated": 3,
+    "originalPackage": "@graphql-codegen/gql-tag-operations",
+    "originalVersion": "7.0.0",
+    "processedAt": "2026-12-11T02:06:07.913Z",
+    "smokeTest": "passed"
+  }
+}

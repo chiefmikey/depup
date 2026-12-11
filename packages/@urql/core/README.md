@@ -12,13 +12,13 @@ npm install @depup/urql__core
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 6.0.3 | **DepUp version**: 6.0.3-depup.22 | **Updated**: 7/21/2026 | **Import test**: passed
+**Original version**: 6.0.4 | **DepUp version**: 6.0.4-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @0no-co/graphql.web | `^1.0.13` | `^1.3.2` |
+| @0no-co/graphql.web | `^1.0.13` | `^1.3.4` |
 | wonka | `^6.3.2` | `^6.3.6` |
 
 

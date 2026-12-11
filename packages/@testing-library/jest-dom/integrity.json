@@ -179,5 +179,32 @@
       "timestamp": "2026-08-10T00:23:12.546Z",
       "version": "7.0.1-depup.0"
     }
+  },
+  "8.0.0": {
+    "0": {
+      "changes": {
+        "@adobe/css-tools": {
+          "from": "^4.4.0",
+          "to": "^5.0.0"
+        },
+        "aria-query": {
+          "from": "^5.0.0",
+          "to": "^5.3.2"
+        },
+        "dom-accessibility-api": {
+          "from": "^0.6.3",
+          "to": "^0.7.1"
+        },
+        "redent": {
+          "from": "^3.0.0",
+          "to": "^4.0.0"
+        }
+      },
+      "depsUpdated": 4,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T02:09:41.853Z",
+      "version": "8.0.0-depup.0"
+    }
   }
 }

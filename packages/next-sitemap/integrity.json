@@ -50,6 +50,23 @@
       "status": "published",
       "timestamp": "2026-10-07T00:38:20.181Z",
       "version": "4.2.3-depup.2"
+    },
+    "3": {
+      "changes": {
+        "@next/env": {
+          "from": "^13.4.3",
+          "to": "^16.5.1"
+        },
+        "fast-glob": {
+          "from": "^3.2.12",
+          "to": "^3.3.3"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T01:56:26.421Z",
+      "version": "4.2.3-depup.3"
     }
   }
 }

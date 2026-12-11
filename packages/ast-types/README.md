@@ -12,13 +12,13 @@ npm install @depup/ast-types
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 0.16.3 | **DepUp version**: 0.16.3-depup.0 | **Updated**: 8/31/2026 | **Import test**: passed
+**Original version**: 0.16.3 | **DepUp version**: 0.16.3-depup.1 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| tslib | `^2.0.1` | `^2.8.1` |
+| tslib | `^2.0.1` | `^2.9.1` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/ast-types&labels=bug).

@@ -1677,6 +1677,31 @@
       "status": "published",
       "timestamp": "2026-10-17T08:10:21.969Z",
       "version": "4.17.2-depup.1"
+    },
+    "2": {
+      "changes": {
+        "@aws/durable-execution-sdk-js": {
+          "from": "1.0.2",
+          "to": "^3.2.0"
+        },
+        "aws4fetch": {
+          "from": "1.0.18",
+          "to": "^1.0.20"
+        },
+        "jose": {
+          "from": "5.2.3",
+          "to": "^6.3.1"
+        },
+        "openid-client": {
+          "from": "5.6.4",
+          "to": "^6.9.1"
+        }
+      },
+      "depsUpdated": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:01:24.106Z",
+      "version": "4.17.2-depup.2"
     }
   }
 }

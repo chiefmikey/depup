@@ -1,0 +1,73 @@
+{
+  "name": "@depup/rspack__plugin-react-refresh",
+  "version": "2.0.4-depup.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rstackjs/rspack-plugin-react-refresh"
+  },
+  "homepage": "https://github.com/rstackjs/rspack-plugin-react-refresh#readme",
+  "bugs": {
+    "url": "https://github.com/rstackjs/rspack-plugin-react-refresh/issues"
+  },
+  "license": "MIT",
+  "description": "React refresh plugin for Rspack (with updated dependencies)",
+  "type": "module",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./react-refresh": "./client/reactRefresh.js",
+    "./react-refresh-entry": "./client/reactRefreshEntry.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "client",
+    "dist",
+    "changes.json",
+    "README.md"
+  ],
+  "devDependencies": {
+    "@rspack/core": "2.3.2",
+    "@types/node": "^24.19.2",
+    "react-refresh": "^0.19.0",
+    "rstack": "^0.9.5",
+    "typescript": "^7.0.2"
+  },
+  "peerDependencies": {
+    "@rspack/core": "^2.0.0",
+    "react-refresh": ">=0.10.0 <1.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@rspack/core": {
+      "optional": true
+    }
+  },
+  "scripts": {
+    "build": "rs lib",
+    "bump": "pnpm version -m \"release: v%s\"",
+    "check": "rs check",
+    "dev": "rs lib -w",
+    "format": "rs fmt",
+    "lint": "rs lint",
+    "release": "node ./scripts/release.js",
+    "test": "rs test"
+  },
+  "keywords": [
+    "@rspack/plugin-react-refresh",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "@rspack/plugin-react-refresh",
+    "originalVersion": "2.0.4",
+    "processedAt": "2026-12-11T02:08:57.978Z",
+    "smokeTest": "passed"
+  }
+}

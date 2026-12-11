@@ -550,5 +550,52 @@
       "timestamp": "2026-10-14T16:10:41.934Z",
       "version": "5.16.1-depup.0"
     }
+  },
+  "5.17.0": {
+    "0": {
+      "changes": {
+        "@types/readable-stream": {
+          "from": "^4.0.21",
+          "to": "^4.0.25"
+        },
+        "@types/ws": {
+          "from": "^8.18.1",
+          "to": "^8.18.2"
+        },
+        "debug": {
+          "from": "^4.4.1",
+          "to": "^4.4.3"
+        },
+        "lru-cache": {
+          "from": "^10.4.3",
+          "to": "^11.6.0"
+        },
+        "mqtt-packet": {
+          "from": "^9.0.2",
+          "to": "^10.0.0"
+        },
+        "readable-stream": {
+          "from": "^4.7.0",
+          "to": "^4.8.0"
+        },
+        "socks": {
+          "from": "^2.8.6",
+          "to": "^2.8.11"
+        },
+        "worker-timers": {
+          "from": "^8.0.23",
+          "to": "^8.0.36"
+        },
+        "ws": {
+          "from": "^8.18.3",
+          "to": "^8.23.2"
+        }
+      },
+      "depsUpdated": 9,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T01:56:29.269Z",
+      "version": "5.17.0-depup.0"
+    }
   }
 }

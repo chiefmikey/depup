@@ -75,5 +75,24 @@
       "timestamp": "2026-08-30T00:55:24.957Z",
       "version": "11.0.5-depup.0"
     }
+  },
+  "11.0.6": {
+    "0": {
+      "changes": {
+        "@octokit/types": {
+          "from": "^18.0.0",
+          "to": "^19.0.0"
+        },
+        "universal-user-agent": {
+          "from": "^7.0.2",
+          "to": "^7.0.3"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:07:27.169Z",
+      "version": "11.0.6-depup.0"
+    }
   }
 }

@@ -12,7 +12,7 @@ npm install @depup/mdast-util-to-markdown
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 2.2.0 | **DepUp version**: 2.2.0-depup.0 | **Updated**: 10/3/2026 | **Import test**: passed
+**Original version**: 2.2.6 | **DepUp version**: 2.2.6-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
@@ -26,7 +26,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | micromark-util-classify-character | `^2.0.0` | `^2.0.1` |
 | micromark-util-decode-string | `^2.0.0` | `^2.0.1` |
 | micromark-util-html-tag-name | `^2.0.0` | `^2.0.1` |
-| unist-util-visit | `^5.0.0` | `^5.1.0` |
+| unist-util-visit | `^5.0.0` | `^5.2.0` |
 | zwitch | `^2.0.0` | `^2.0.4` |
 
 

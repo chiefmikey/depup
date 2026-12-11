@@ -12,15 +12,11 @@ npm install @depup/tar
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 7.5.22 | **DepUp version**: 7.5.22-depup.0 | **Updated**: 7/26/2026 | **Import test**: passed
+**Original version**: 8.1.7 | **DepUp version**: 8.1.7-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
-| Dependency | Original | Updated |
-|------------|----------|--------|
-| @isaacs/fs-minipass | `^4.0.0` | `^4.0.1` |
-| minipass | `^7.1.2` | `^7.1.3` |
-
+No dependencies were updated (all already at latest).
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/tar&labels=bug).
 

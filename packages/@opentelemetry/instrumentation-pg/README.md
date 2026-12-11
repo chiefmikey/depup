@@ -12,14 +12,14 @@ npm install @depup/opentelemetry__instrumentation-pg
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 0.76.0 | **DepUp version**: 0.76.0-depup.0 | **Updated**: 10/16/2026 | **Import test**: passed
+**Original version**: 0.79.1 | **DepUp version**: 0.79.1-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @opentelemetry/core | `^2.9.0` | `^2.12.0` |
-| @opentelemetry/semantic-conventions | `^1.34.0` | `^1.43.0` |
+| @opentelemetry/core | `^3.0.0` | `^3.1.2` |
+| @opentelemetry/semantic-conventions | `^1.34.0` | `^1.45.0` |
 | @types/pg | `8.15.6` | `^8.23.1` |
 
 

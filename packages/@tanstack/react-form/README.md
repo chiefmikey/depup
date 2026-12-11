@@ -12,13 +12,13 @@ npm install @depup/tanstack__react-form
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 1.33.5 | **DepUp version**: 1.33.5-depup.0 | **Updated**: 8/11/2026 | **Import test**: passed
+**Original version**: 1.33.6 | **DepUp version**: 1.33.6-depup.0 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @tanstack/react-store | `^0.11.0` | `^0.11.1` |
+| @tanstack/react-store | `^0.11.0` | `^0.11.4` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/tanstack__react-form&labels=bug).

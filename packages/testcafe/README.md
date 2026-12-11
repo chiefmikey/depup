@@ -12,54 +12,54 @@ npm install @depup/testcafe
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.7.6 | **DepUp version**: 3.7.6-depup.9 | **Updated**: 10/18/2026 | **Import test**: failed
+**Original version**: 3.7.9 | **DepUp version**: 3.7.9-depup.0 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @babel/core | `^7.23.2` | `^8.0.7` |
-| @babel/plugin-proposal-decorators | `^7.23.2` | `^8.0.2` |
-| @babel/plugin-transform-async-generator-functions | `^7.25.4` | `^8.0.6` |
-| @babel/plugin-transform-async-to-generator | `^7.22.5` | `^8.0.1` |
-| @babel/plugin-transform-class-properties | `^7.25.4` | `^8.0.1` |
-| @babel/plugin-transform-class-static-block | `^7.24.7` | `^8.0.5` |
-| @babel/plugin-transform-exponentiation-operator | `^7.22.5` | `^8.0.1` |
-| @babel/plugin-transform-for-of | `^7.22.15` | `^8.0.7` |
-| @babel/plugin-transform-object-rest-spread | `^7.24.7` | `^8.0.1` |
-| @babel/plugin-transform-private-methods | `^7.25.4` | `^8.0.1` |
-| @babel/plugin-transform-runtime | `7.23.3` | `^8.0.6` |
-| @babel/preset-env | `^7.29.5` | `^8.0.7` |
-| @babel/preset-flow | `^7.22.15` | `^8.0.1` |
-| @babel/preset-react | `^7.22.15` | `^8.0.1` |
-| @babel/runtime | `^7.23.2` | `^8.0.7` |
-| @devexpress/callsite-record | `^4.1.6` | `^4.1.7` |
-| @types/node | `20.14.5` | `^26.6.5` |
+| @babel/core | `^7.23.2` | `^8.1.5` |
+| @babel/plugin-proposal-decorators | `^7.23.2` | `^8.1.5` |
+| @babel/plugin-transform-async-generator-functions | `^7.25.4` | `^8.1.5` |
+| @babel/plugin-transform-async-to-generator | `^7.22.5` | `^8.1.5` |
+| @babel/plugin-transform-class-properties | `^7.25.4` | `^8.1.5` |
+| @babel/plugin-transform-class-static-block | `^7.24.7` | `^8.1.5` |
+| @babel/plugin-transform-exponentiation-operator | `^7.22.5` | `^8.1.5` |
+| @babel/plugin-transform-for-of | `^7.22.15` | `^8.1.5` |
+| @babel/plugin-transform-object-rest-spread | `^7.24.7` | `^8.1.5` |
+| @babel/plugin-transform-private-methods | `^7.25.4` | `^8.1.5` |
+| @babel/plugin-transform-runtime | `7.23.3` | `^8.1.6` |
+| @babel/preset-env | `^7.29.5` | `^8.1.5` |
+| @babel/preset-flow | `^7.22.15` | `^8.1.5` |
+| @babel/preset-react | `^7.22.15` | `^8.1.5` |
+| @babel/runtime | `^7.23.2` | `^8.1.5` |
+| @types/node | `20.14.5` | `^26.6.12` |
 | address | `^2.0.2` | `^2.0.3` |
 | async-exit-hook | `^1.1.2` | `^2.0.1` |
 | babel-plugin-module-resolver | `5.0.0` | `^5.0.3` |
-| bowser | `^2.8.1` | `^2.14.1` |
+| bowser | `^2.8.1` | `^2.15.1` |
 | chai | `4.3.4` | `^6.3.0` |
-| chalk | `^2.3.0` | `^6.0.1` |
+| chalk | `^2.4.0` | `^6.0.1` |
 | chrome-remote-interface | `^0.32.2` | `^0.34.0` |
-| coffeescript | `^2.3.1` | `^2.7.0` |
-| commander | `^8.3.0` | `^15.0.0` |
+| coffeescript | `^2.3.1` | `^2.7.1` |
+| commander | `^8.3.0` | `^15.1.0` |
 | debug | `^4.3.1` | `^4.4.3` |
 | dedent | `^0.4.0` | `^1.7.2` |
 | del | `^3.0.0` | `^9.0.1` |
 | device-specs | `^1.0.0` | `^1.0.1` |
-| devtools-protocol | `0.0.1109433` | `^0.0.1721318` |
+| devtools-protocol | `0.0.1109433` | `^0.0.1768055` |
 | diff | `^8.0.3` | `^9.0.0` |
 | elegant-spinner | `^1.0.1` | `^3.0.0` |
-| emittery | `^0.4.1` | `^2.1.0` |
-| execa | `^4.0.3` | `^10.2.0` |
-| globby | `^11.0.4` | `^16.2.4` |
-| graceful-fs | `^4.1.11` | `^4.2.11` |
+| emittery | `^0.4.1` | `^2.2.0` |
+| execa | `^4.0.3` | `^10.2.1` |
+| globby | `^11.0.4` | `^17.0.0` |
+| graceful-fs | `^4.1.11` | `^4.2.12` |
 | graphlib | `^2.1.5` | `^2.1.8` |
+| highlight-es | `^1.0.0` | `^1.0.3` |
 | http-status-codes | `^2.2.0` | `^2.3.0` |
-| humanize-duration | `^3.25.0` | `^3.35.0` |
+| humanize-duration | `^3.25.0` | `^3.36.1` |
 | import-lazy | `^3.1.0` | `^4.0.0` |
-| indent-string | `^1.2.2` | `^5.0.0` |
+| indent-string | `^1.2.2` | `^6.0.0` |
 | is-ci | `^1.0.10` | `^4.1.0` |
 | is-docker | `^2.0.0` | `^4.0.0` |
 | is-glob | `^2.0.1` | `^4.0.3` |
@@ -73,15 +73,16 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | mustache | `^2.1.2` | `^4.2.0` |
 | nanoid | `^3.1.31` | `^6.0.2` |
 | os-family | `^1.0.0` | `^1.1.0` |
-| parse5 | `^1.5.0` | `^8.0.1` |
+| parse5 | `^1.5.0` | `^8.1.1` |
 | pify | `^2.3.0` | `^6.1.0` |
+| pinkie-promise | `^2.0.0` | `^2.0.1` |
 | pngjs | `^3.3.1` | `^7.0.0` |
 | qrcode-terminal | `^0.10.0` | `^0.12.0` |
 | resolve-cwd | `^1.0.0` | `^3.0.0` |
 | resolve-from | `^4.0.0` | `^5.0.0` |
-| sanitize-filename | `^1.6.0` | `^1.6.4` |
-| semver | `^7.5.3` | `^7.8.5` |
-| set-cookie-parser | `^2.5.1` | `^3.1.4` |
+| sanitize-filename | `^1.6.0` | `^1.6.5` |
+| semver | `^7.5.3` | `^7.8.6` |
+| set-cookie-parser | `^2.5.1` | `^4.0.0` |
 | source-map-support | `^0.5.16` | `^0.5.21` |
 | strip-bom | `^2.0.0` | `^5.0.0` |
 | testcafe-legacy-api | `5.1.8` | `^5.1.9` |

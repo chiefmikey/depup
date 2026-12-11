@@ -421,5 +421,28 @@
       "timestamp": "2026-10-16T00:30:04.356Z",
       "version": "6.1.1-depup.2"
     }
+  },
+  "7.0.0": {
+    "0": {
+      "changes": {
+        "@graphql-codegen/visitor-plugin-common": {
+          "from": "^8.0.0",
+          "to": "^8.0.4"
+        },
+        "auto-bind": {
+          "from": "^5.0.0",
+          "to": "^5.0.1"
+        },
+        "tslib": {
+          "from": "^2.8.0",
+          "to": "^2.9.1"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:06:09.046Z",
+      "version": "7.0.0-depup.0"
+    }
   }
 }

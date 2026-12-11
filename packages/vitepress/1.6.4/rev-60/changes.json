@@ -1,0 +1,74 @@
+{
+  "bumped": {
+    "@docsearch/css": {
+      "from": "3.8.2",
+      "to": "^5.2.0"
+    },
+    "@docsearch/js": {
+      "from": "3.8.2",
+      "to": "^5.2.0"
+    },
+    "@iconify-json/simple-icons": {
+      "from": "^1.2.21",
+      "to": "^1.2.106"
+    },
+    "@shikijs/core": {
+      "from": "^2.1.0",
+      "to": "^4.6.1"
+    },
+    "@shikijs/transformers": {
+      "from": "^2.1.0",
+      "to": "^4.6.1"
+    },
+    "@shikijs/types": {
+      "from": "^2.1.0",
+      "to": "^4.6.1"
+    },
+    "@types/markdown-it": {
+      "from": "^14.1.2",
+      "to": "^14.2.0"
+    },
+    "@vitejs/plugin-vue": {
+      "from": "^5.2.1",
+      "to": "^6.1.1"
+    },
+    "@vue/devtools-api": {
+      "from": "^7.7.0",
+      "to": "^8.2.1"
+    },
+    "@vue/shared": {
+      "from": "^3.5.13",
+      "to": "^3.5.47"
+    },
+    "@vueuse/core": {
+      "from": "^12.4.0",
+      "to": "^15.1.0"
+    },
+    "@vueuse/integrations": {
+      "from": "^12.4.0",
+      "to": "^15.1.0"
+    },
+    "focus-trap": {
+      "from": "^7.6.4",
+      "to": "^8.2.6"
+    },
+    "minisearch": {
+      "from": "^7.1.1",
+      "to": "^7.2.0"
+    },
+    "shiki": {
+      "from": "^2.1.0",
+      "to": "^4.6.1"
+    },
+    "vite": {
+      "from": "^5.4.14",
+      "to": "^8.4.2"
+    },
+    "vue": {
+      "from": "^3.5.13",
+      "to": "^3.5.47"
+    }
+  },
+  "timestamp": "2026-12-11T02:03:23.396Z",
+  "totalUpdated": 17
+}

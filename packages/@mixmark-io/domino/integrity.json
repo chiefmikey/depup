@@ -40,5 +40,15 @@
       "timestamp": "2026-10-18T00:52:22.974Z",
       "version": "2.2.0-depup.54"
     }
+  },
+  "2.3.0": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:06:57.660Z",
+      "version": "2.3.0-depup.0"
+    }
   }
 }

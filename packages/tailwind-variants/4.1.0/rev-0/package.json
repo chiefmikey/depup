@@ -1,0 +1,141 @@
+{
+  "name": "@depup/tailwind-variants",
+  "version": "4.1.0-depup.0",
+  "description": "🦄 Tailwindcss first-class variant API (with updated dependencies)",
+  "keywords": [
+    "tailwind-variants",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "tailwindcss",
+    "classes",
+    "responsive",
+    "variants",
+    "styled",
+    "styles"
+  ],
+  "author": "Junior Garcia <jrgarciadev@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/heroui-inc/tailwind-variants"
+  },
+  "bugs": {
+    "url": "https://github.com/heroui-inc/tailwind-variants/issues"
+  },
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./lite": {
+      "import": {
+        "types": "./dist/lite.d.ts",
+        "default": "./dist/lite.js"
+      },
+      "require": {
+        "types": "./dist/lite.d.cts",
+        "default": "./dist/lite.cjs"
+      }
+    },
+    "./merge": {
+      "import": {
+        "types": "./dist/merge-entry.d.ts",
+        "default": "./dist/merge-entry.js"
+      },
+      "require": {
+        "types": "./dist/merge-entry.d.cts",
+        "default": "./dist/merge-entry.cjs"
+      }
+    },
+    "./config": {
+      "import": {
+        "types": "./dist/config-entry.d.ts",
+        "default": "./dist/config-entry.js"
+      },
+      "require": {
+        "types": "./dist/config-entry.d.cts",
+        "default": "./dist/config-entry.cjs"
+      }
+    },
+    "./utils": {
+      "import": {
+        "types": "./dist/utils.d.ts",
+        "default": "./dist/utils.js"
+      },
+      "require": {
+        "types": "./dist/utils.d.cts",
+        "default": "./dist/utils.cjs"
+      }
+    },
+    "./dist/*": "./dist/*",
+    "./package.json": "./package.json"
+  },
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "changes.json"
+  ],
+  "devDependencies": {
+    "@biomejs/biome": "2.6.8",
+    "@commitlint/cli": "21.2.4",
+    "@commitlint/config-conventional": "21.2.4",
+    "@commitlint/types": "21.2.3",
+    "@types/node": "26.6.6",
+    "bumpp": "12.3.0",
+    "changelogithub": "15.0.5",
+    "conventional-changelog": "8.1.3",
+    "conventional-changelog-angular": "9.4.0",
+    "esbuild": "0.28.2",
+    "pkg-pr-new": "0.0.94",
+    "table": "6.10.2",
+    "tailwind-merge": "3.7.1",
+    "tinybench": "6.2.5",
+    "tsup": "9.0.0",
+    "typescript": "5.6.3",
+    "vitest": "5.1.1"
+  },
+  "engines": {
+    "pnpm": ">=7.x",
+    "node": ">=16.9.x"
+  },
+  "scripts": {
+    "dev": "tsup --config .config/tsup.config.ts --watch",
+    "build": "tsup --config .config/tsup.config.ts",
+    "typecheck": "tsc --noEmit && pnpm typecheck:types",
+    "typecheck:types": "tsc -p .config/tsconfig.type-tests.json",
+    "benchmark": "pnpm build && node --expose-gc benchmark/run.mjs",
+    "compile-tables": "node scripts/compile-tables.mjs",
+    "lint": "biome check .",
+    "lint:fix": "biome check --write .",
+    "test": "vitest run --config .config/vitest.config.ts",
+    "test:watch": "vitest --config .config/vitest.config.ts",
+    "changelog": "conventional-changelog -p angular -i CHANGELOG.md -s --commit-path .",
+    "release": "bumpp --execute='pnpm run changelog' --all",
+    "release:check": "pnpm run lint && pnpm run typecheck && pnpm run test && pnpm run build",
+    "clean": "pnpm clean:cache && pnpm i",
+    "clean:cache": "node scripts/clean-cache.mjs"
+  },
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "tailwind-variants",
+    "originalVersion": "4.1.0",
+    "processedAt": "2026-12-11T02:01:35.869Z",
+    "smokeTest": "passed"
+  }
+}
