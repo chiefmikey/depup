@@ -82,5 +82,28 @@
       "timestamp": "2026-08-02T16:23:27.610Z",
       "version": "8.2.1-depup.3"
     }
+  },
+  "8.2.2": {
+    "0": {
+      "changes": {
+        "cosmiconfig": {
+          "from": "^9.0.0",
+          "to": "^10.0.1"
+        },
+        "jiti": {
+          "from": "^2.5.1",
+          "to": "^2.7.0"
+        },
+        "semver": {
+          "from": "^7.6.2",
+          "to": "^7.8.6"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:00:43.171Z",
+      "version": "8.2.2-depup.0"
+    }
   }
 }

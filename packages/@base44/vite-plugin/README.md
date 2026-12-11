@@ -12,16 +12,16 @@ npm install @depup/base44__vite-plugin
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 1.0.47 | **DepUp version**: 1.0.47-depup.2 | **Updated**: 10/16/2026 | **Import test**: failed
+**Original version**: 1.0.56 | **DepUp version**: 1.0.56-depup.0 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @babel/generator | `^7.28.5` | `^8.0.6` |
-| @babel/parser | `^7.28.5` | `^8.0.7` |
-| @babel/traverse | `^7.28.5` | `^8.0.7` |
-| @babel/types | `^7.28.5` | `^8.0.6` |
+| @babel/generator | `^7.28.5` | `^8.1.5` |
+| @babel/parser | `^7.28.5` | `^8.1.6` |
+| @babel/traverse | `^7.28.5` | `^8.1.6` |
+| @babel/types | `^7.28.5` | `^8.1.6` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/base44__vite-plugin&labels=bug).

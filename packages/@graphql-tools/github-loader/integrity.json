@@ -595,5 +595,28 @@
       "timestamp": "2026-10-15T16:10:24.483Z",
       "version": "9.1.13-depup.0"
     }
+  },
+  "10.0.11": {
+    "0": {
+      "changes": {
+        "@graphql-tools/executor-http": {
+          "from": "^4.0.0",
+          "to": "^4.1.0"
+        },
+        "@whatwg-node/fetch": {
+          "from": "^0.12.0",
+          "to": "^0.12.1"
+        },
+        "tslib": {
+          "from": "^2.4.0",
+          "to": "^2.9.1"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:11:46.396Z",
+      "version": "10.0.11-depup.0"
+    }
   }
 }

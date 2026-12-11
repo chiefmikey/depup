@@ -12,13 +12,13 @@ npm install @depup/z-schema
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 12.5.0 | **DepUp version**: 12.5.0-depup.0 | **Updated**: 10/9/2026 | **Import test**: passed
+**Original version**: 12.9.0 | **DepUp version**: 12.9.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| safe-regex2 | `^5.1.0` | `^5.1.1` |
+| safe-regex2 | `^5.1.0` | `^5.1.2` |
 | validator | `^13.15.26` | `^13.15.35` |
 
 

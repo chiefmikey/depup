@@ -1,0 +1,22 @@
+{
+  "bumped": {
+    "@babel/parser": {
+      "from": "^7.29.12",
+      "to": "^8.1.6"
+    },
+    "estree-walker": {
+      "from": "^2.0.2",
+      "to": "^3.0.3"
+    },
+    "magic-string": {
+      "from": "^0.30.21",
+      "to": "^1.4.5"
+    },
+    "postcss": {
+      "from": "^8.5.32",
+      "to": "^8.5.34"
+    }
+  },
+  "timestamp": "2026-12-11T02:16:48.522Z",
+  "totalUpdated": 4
+}

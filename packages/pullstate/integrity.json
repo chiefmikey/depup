@@ -83,6 +83,27 @@
       "status": "published",
       "timestamp": "2026-10-15T00:30:24.074Z",
       "version": "2.0.0-pre.9-depup.3"
+    },
+    "4": {
+      "changes": {
+        "fast-equals": {
+          "from": "^5.2.2",
+          "to": "^6.4.4"
+        },
+        "immer": {
+          "from": "^10.1.1",
+          "to": "^11.2.14"
+        },
+        "react": {
+          "from": "^19.0.0",
+          "to": "^19.3.1"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:01:18.728Z",
+      "version": "2.0.0-pre.9-depup.4"
     }
   }
 }

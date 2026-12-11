@@ -12,16 +12,21 @@ npm install @depup/jotai-devtools
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 0.15.1 | **DepUp version**: 0.15.1-depup.0 | **Updated**: 10/7/2026 | **Import test**: failed
+**Original version**: 0.15.1 | **DepUp version**: 0.15.1-depup.1 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @mantine/code-highlight | `7.17.4` | `^9.7.1` |
-| @mantine/core | `7.17.4` | `^9.7.1` |
-| @mantine/hooks | `7.17.4` | `^9.7.1` |
-| react-resizable-panels | `2.1.7` | `^4.14.2` |
+| @mantine/code-highlight | `7.17.4` | `^9.9.1` |
+| @mantine/core | `7.17.4` | `^9.9.1` |
+| @mantine/hooks | `7.17.4` | `^9.9.1` |
+| @redux-devtools/extension | `^4.0.0` | `^4.0.1` |
+| jsondiffpatch | `^0.7.6` | `^0.7.7` |
+| react-base16-styling | `^0.10.0` | `^0.10.1` |
+| react-error-boundary | `^6.1.6` | `^6.1.7` |
+| react-json-tree | `^0.20.0` | `^0.20.1` |
+| react-resizable-panels | `2.1.7` | `^4.27.2` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/jotai-devtools&labels=bug).

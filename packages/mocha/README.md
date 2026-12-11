@@ -12,18 +12,20 @@ npm install @depup/mocha
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 12.0.3 | **DepUp version**: 12.0.3-depup.1 | **Updated**: 10/16/2026 | **Import test**: failed
+**Original version**: 12.0.3 | **DepUp version**: 12.0.3-depup.2 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
+| chokidar | `^5.0.0` | `^6.0.1` |
 | debug | `^4.3.5` | `^4.4.3` |
-| glob | `^13.0.0` | `^13.0.6` |
+| glob | `^13.0.0` | `^15.0.3` |
 | is-unicode-supported | `^0.1.0` | `^2.1.0` |
-| js-yaml | `^5.0.0` | `^5.5.0` |
-| minimatch | `^10.2.2` | `^10.2.6` |
-| serialize-javascript | `^7.1.1` | `^7.1.2` |
+| js-yaml | `^5.0.0` | `^5.6.0` |
+| minimatch | `^10.2.2` | `^11.0.12` |
+| serialize-javascript | `^7.1.1` | `^7.1.5` |
+| strip-json-comments | `^5.0.3` | `^5.1.0` |
 | supports-color | `^8.1.1` | `^11.0.0` |
 | workerpool | `^10.0.0` | `^10.0.3` |
 

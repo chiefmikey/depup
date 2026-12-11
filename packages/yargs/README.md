@@ -12,14 +12,14 @@ npm install @depup/yargs
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 18.2.0 | **DepUp version**: 18.2.0-depup.0 | **Updated**: 10/9/2026 | **Import test**: passed
+**Original version**: 18.2.1 | **DepUp version**: 18.2.1-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | escalade | `^3.1.1` | `^3.2.0` |
-| string-width | `^8.2.1` | `^8.3.0` |
+| string-width | `^8.2.1` | `^9.0.0` |
 | y18n | `^5.0.5` | `^5.0.8` |
 
 

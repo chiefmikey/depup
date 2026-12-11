@@ -12,7 +12,7 @@ npm install @depup/xstate
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 5.33.3 | **DepUp version**: 5.33.3-depup.0 | **Updated**: 10/17/2026 | **Import test**: passed
+**Original version**: 5.33.5 | **DepUp version**: 5.33.5-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 

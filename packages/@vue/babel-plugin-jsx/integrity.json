@@ -126,6 +126,39 @@
       "status": "published",
       "timestamp": "2026-07-21T17:20:37.866Z",
       "version": "3.0.0-depup.2"
+    },
+    "3": {
+      "changes": {
+        "@babel/helper-module-imports": {
+          "from": "^8.0.0",
+          "to": "^8.1.5"
+        },
+        "@babel/helper-plugin-utils": {
+          "from": "^8.0.1",
+          "to": "^8.1.5"
+        },
+        "@babel/plugin-syntax-jsx": {
+          "from": "^8.0.1",
+          "to": "^8.1.5"
+        },
+        "@babel/template": {
+          "from": "^8.0.0",
+          "to": "^8.1.5"
+        },
+        "@babel/types": {
+          "from": "^8.0.0",
+          "to": "^8.1.6"
+        },
+        "@vue/shared": {
+          "from": "^3.5.38",
+          "to": "^3.5.47"
+        }
+      },
+      "depsUpdated": 6,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:16:54.094Z",
+      "version": "3.0.0-depup.3"
     }
   }
 }

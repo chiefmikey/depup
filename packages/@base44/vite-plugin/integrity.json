@@ -1547,5 +1547,32 @@
       "timestamp": "2026-10-16T08:14:06.084Z",
       "version": "1.0.47-depup.2"
     }
+  },
+  "1.0.56": {
+    "0": {
+      "changes": {
+        "@babel/generator": {
+          "from": "^7.28.5",
+          "to": "^8.1.5"
+        },
+        "@babel/parser": {
+          "from": "^7.28.5",
+          "to": "^8.1.6"
+        },
+        "@babel/traverse": {
+          "from": "^7.28.5",
+          "to": "^8.1.6"
+        },
+        "@babel/types": {
+          "from": "^7.28.5",
+          "to": "^8.1.6"
+        }
+      },
+      "depsUpdated": 4,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T02:10:28.815Z",
+      "version": "1.0.56-depup.0"
+    }
   }
 }

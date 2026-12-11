@@ -12,25 +12,33 @@ npm install @depup/angular-devkit__build-angular
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 22.2.3 | **DepUp version**: 22.2.3-depup.4 | **Updated**: 10/19/2026 | **Import test**: failed
+**Original version**: 22.3.1 | **DepUp version**: 22.3.1-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @babel/core | `8.0.5` | `^8.0.7` |
-| @babel/generator | `8.0.5` | `^8.0.6` |
-| @babel/plugin-transform-async-generator-functions | `8.0.1` | `^8.0.6` |
-| @babel/plugin-transform-runtime | `8.0.1` | `^8.0.6` |
-| @babel/preset-env | `8.0.5` | `^8.0.7` |
-| @babel/runtime | `8.0.5` | `^8.0.7` |
-| autoprefixer | `10.6.0` | `^10.6.1` |
-| beasties | `0.5.4` | `^0.5.5` |
-| browserslist | `^4.26.0` | `^4.29.3` |
-| postcss | `8.5.28` | `^8.5.31` |
-| webpack | `5.111.0` | `^5.112.0` |
-| webpack-dev-middleware | `8.3.0` | `^8.5.0` |
-| webpack-dev-server | `6.0.0` | `^6.1.0` |
+| @babel/core | `8.1.0` | `^8.1.5` |
+| @babel/generator | `8.1.0` | `^8.1.5` |
+| @babel/helper-annotate-as-pure | `8.0.0` | `^8.1.5` |
+| @babel/plugin-transform-async-generator-functions | `8.0.6` | `^8.1.5` |
+| @babel/plugin-transform-async-to-generator | `8.0.1` | `^8.1.5` |
+| @babel/plugin-transform-runtime | `8.0.6` | `^8.1.6` |
+| @babel/preset-env | `8.0.7` | `^8.1.5` |
+| @babel/runtime | `8.1.0` | `^8.1.5` |
+| autoprefixer | `10.6.2` | `^10.7.1` |
+| beasties | `0.5.5` | `^0.5.7` |
+| browserslist | `^4.26.0` | `^4.29.6` |
+| http-proxy-middleware | `4.2.1` | `^4.2.2` |
+| less-loader | `13.1.0` | `^13.1.2` |
+| piscina | `5.3.2` | `^5.4.0` |
+| postcss | `8.5.32` | `^8.5.34` |
+| postcss-loader | `8.2.1` | `^8.2.2` |
+| sass-loader | `17.1.0` | `^17.1.1` |
+| terser | `5.51.2` | `^5.51.4` |
+| webpack | `5.112.2` | `^5.113.0` |
+| webpack-dev-middleware | `8.6.0` | `^8.8.0` |
+| webpack-dev-server | `6.1.0` | `^6.2.1` |
 | webpack-subresource-integrity | `5.1.0` | `^5.2.0-rc.1` |
 
 

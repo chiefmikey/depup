@@ -162,5 +162,20 @@
       "timestamp": "2026-09-05T16:08:24.482Z",
       "version": "6.8.8-depup.0"
     }
+  },
+  "6.9.1": {
+    "0": {
+      "changes": {
+        "jose": {
+          "from": "^6.2.18",
+          "to": "^6.3.1"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T01:58:28.847Z",
+      "version": "6.9.1-depup.0"
+    }
   }
 }

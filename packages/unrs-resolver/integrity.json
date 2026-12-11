@@ -50,5 +50,20 @@
       "timestamp": "2026-10-18T00:56:19.810Z",
       "version": "1.12.2-depup.57"
     }
+  },
+  "1.13.0": {
+    "0": {
+      "changes": {
+        "napi-postinstall": {
+          "from": "^0.3.7",
+          "to": "^0.3.8"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:06:37.733Z",
+      "version": "1.13.0-depup.0"
+    }
   }
 }

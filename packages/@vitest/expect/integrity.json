@@ -459,5 +459,24 @@
       "timestamp": "2026-10-15T16:11:14.838Z",
       "version": "5.0.5-depup.0"
     }
+  },
+  "5.1.2": {
+    "0": {
+      "changes": {
+        "@types/chai": {
+          "from": "^5.2.2",
+          "to": "^5.2.3"
+        },
+        "tinyrainbow": {
+          "from": "^3.2.0",
+          "to": "^3.2.1"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:16:52.005Z",
+      "version": "5.1.2-depup.0"
+    }
   }
 }

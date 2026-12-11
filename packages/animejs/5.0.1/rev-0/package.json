@@ -1,0 +1,261 @@
+{
+  "name": "@depup/animejs",
+  "version": "5.0.1-depup.0",
+  "description": "Fast, versatile and lightweight animation engine for the web (with updated dependencies)",
+  "homepage": "https://animejs.com",
+  "author": "Julian Garnier <julian@animejs.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/juliangarnier/anime.git"
+  },
+  "bugs": {
+    "url": "https://github.com/juliangarnier/anime/issues"
+  },
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/juliangarnier"
+  },
+  "keywords": [
+    "animejs",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "anime",
+    "anime.js",
+    "timer",
+    "animation",
+    "timeline",
+    "animatable",
+    "draggable",
+    "scope",
+    "engine",
+    "scroll",
+    "easings",
+    "cubic-bezier",
+    "spring",
+    "splitText",
+    "CSS",
+    "SVG",
+    "WAAPI",
+    "Canvas",
+    "WebGL",
+    "treejs",
+    "tree.js"
+  ],
+  "files": [
+    "dist",
+    "changes.json",
+    "README.md"
+  ],
+  "sideEffects": [
+    "./dist/modules/adapters/**",
+    "./src/adapters/**"
+  ],
+  "type": "module",
+  "main": "./dist/modules/index.cjs",
+  "module": "./dist/modules/index.js",
+  "types": "./dist/modules/index.d.ts",
+  "jsdelivr": "./dist/bundles/anime.umd.min.js",
+  "unpkg": "./dist/bundles/anime.umd.min.js",
+  "exports": {
+    "./package.json": "./package.json",
+    ".": {
+      "types": "./dist/modules/index.d.ts",
+      "require": "./dist/modules/index.cjs",
+      "import": "./dist/modules/index.js",
+      "default": "./dist/modules/index.cjs"
+    },
+    "./timer": {
+      "types": "./dist/modules/timer/index.d.ts",
+      "require": "./dist/modules/timer/index.cjs",
+      "import": "./dist/modules/timer/index.js",
+      "default": "./dist/modules/timer/index.cjs"
+    },
+    "./animation": {
+      "types": "./dist/modules/animation/index.d.ts",
+      "require": "./dist/modules/animation/index.cjs",
+      "import": "./dist/modules/animation/index.js",
+      "default": "./dist/modules/animation/index.cjs"
+    },
+    "./timeline": {
+      "types": "./dist/modules/timeline/index.d.ts",
+      "require": "./dist/modules/timeline/index.cjs",
+      "import": "./dist/modules/timeline/index.js",
+      "default": "./dist/modules/timeline/index.cjs"
+    },
+    "./animatable": {
+      "types": "./dist/modules/animatable/index.d.ts",
+      "require": "./dist/modules/animatable/index.cjs",
+      "import": "./dist/modules/animatable/index.js",
+      "default": "./dist/modules/animatable/index.cjs"
+    },
+    "./draggable": {
+      "types": "./dist/modules/draggable/index.d.ts",
+      "require": "./dist/modules/draggable/index.cjs",
+      "import": "./dist/modules/draggable/index.js",
+      "default": "./dist/modules/draggable/index.cjs"
+    },
+    "./scope": {
+      "types": "./dist/modules/scope/index.d.ts",
+      "require": "./dist/modules/scope/index.cjs",
+      "import": "./dist/modules/scope/index.js",
+      "default": "./dist/modules/scope/index.cjs"
+    },
+    "./engine": {
+      "types": "./dist/modules/engine/index.d.ts",
+      "require": "./dist/modules/engine/index.cjs",
+      "import": "./dist/modules/engine/index.js",
+      "default": "./dist/modules/engine/index.cjs"
+    },
+    "./events": {
+      "types": "./dist/modules/events/index.d.ts",
+      "require": "./dist/modules/events/index.cjs",
+      "import": "./dist/modules/events/index.js",
+      "default": "./dist/modules/events/index.cjs"
+    },
+    "./layout": {
+      "types": "./dist/modules/layout/index.d.ts",
+      "require": "./dist/modules/layout/index.cjs",
+      "import": "./dist/modules/layout/index.js",
+      "default": "./dist/modules/layout/index.cjs"
+    },
+    "./easings": {
+      "types": "./dist/modules/easings/index.d.ts",
+      "require": "./dist/modules/easings/index.cjs",
+      "import": "./dist/modules/easings/index.js",
+      "default": "./dist/modules/easings/index.cjs"
+    },
+    "./easings/eases": {
+      "types": "./dist/modules/easings/eases/index.d.ts",
+      "require": "./dist/modules/easings/eases/index.cjs",
+      "import": "./dist/modules/easings/eases/index.js",
+      "default": "./dist/modules/easings/eases/index.cjs"
+    },
+    "./easings/linear": {
+      "types": "./dist/modules/easings/linear/index.d.ts",
+      "require": "./dist/modules/easings/linear/index.cjs",
+      "import": "./dist/modules/easings/linear/index.js",
+      "default": "./dist/modules/easings/linear/index.cjs"
+    },
+    "./easings/steps": {
+      "types": "./dist/modules/easings/steps/index.d.ts",
+      "require": "./dist/modules/easings/steps/index.cjs",
+      "import": "./dist/modules/easings/steps/index.js",
+      "default": "./dist/modules/easings/steps/index.cjs"
+    },
+    "./easings/irregular": {
+      "types": "./dist/modules/easings/irregular/index.d.ts",
+      "require": "./dist/modules/easings/irregular/index.cjs",
+      "import": "./dist/modules/easings/irregular/index.js",
+      "default": "./dist/modules/easings/irregular/index.cjs"
+    },
+    "./easings/cubic-bezier": {
+      "types": "./dist/modules/easings/cubic-bezier/index.d.ts",
+      "require": "./dist/modules/easings/cubic-bezier/index.cjs",
+      "import": "./dist/modules/easings/cubic-bezier/index.js",
+      "default": "./dist/modules/easings/cubic-bezier/index.cjs"
+    },
+    "./easings/spring": {
+      "types": "./dist/modules/easings/spring/index.d.ts",
+      "require": "./dist/modules/easings/spring/index.cjs",
+      "import": "./dist/modules/easings/spring/index.js",
+      "default": "./dist/modules/easings/spring/index.cjs"
+    },
+    "./utils": {
+      "types": "./dist/modules/utils/index.d.ts",
+      "require": "./dist/modules/utils/index.cjs",
+      "import": "./dist/modules/utils/index.js",
+      "default": "./dist/modules/utils/index.cjs"
+    },
+    "./svg": {
+      "types": "./dist/modules/svg/index.d.ts",
+      "require": "./dist/modules/svg/index.cjs",
+      "import": "./dist/modules/svg/index.js",
+      "default": "./dist/modules/svg/index.cjs"
+    },
+    "./text": {
+      "types": "./dist/modules/text/index.d.ts",
+      "require": "./dist/modules/text/index.cjs",
+      "import": "./dist/modules/text/index.js",
+      "default": "./dist/modules/text/index.cjs"
+    },
+    "./waapi": {
+      "types": "./dist/modules/waapi/index.d.ts",
+      "require": "./dist/modules/waapi/index.cjs",
+      "import": "./dist/modules/waapi/index.js",
+      "default": "./dist/modules/waapi/index.cjs"
+    },
+    "./adapters": {
+      "types": "./dist/modules/adapters/index.d.ts",
+      "require": "./dist/modules/adapters/index.cjs",
+      "import": "./dist/modules/adapters/index.js",
+      "default": "./dist/modules/adapters/index.cjs"
+    },
+    "./adapters/three": {
+      "types": "./dist/modules/adapters/three/index.d.ts",
+      "require": "./dist/modules/adapters/three/index.cjs",
+      "import": "./dist/modules/adapters/three/index.js",
+      "default": "./dist/modules/adapters/three/index.cjs"
+    }
+  },
+  "peerDependencies": {
+    "@types/three": ">=0.150.0",
+    "three": ">=0.150.0"
+  },
+  "peerDependenciesMeta": {
+    "three": {
+      "optional": true
+    },
+    "@types/three": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@animatorkit/editor": "^0.5.0-beta",
+    "@rollup/plugin-terser": "^0.4.4",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^24.3.0",
+    "@types/three": "^0.184.0",
+    "animejs": "file:",
+    "animejs-4.5.0": "npm:animejs@4.5.0",
+    "chai": "^4.3.10",
+    "mocha": "^10.2.0",
+    "puppeteer-core": "^25.2.1",
+    "rollup": "^4.63.5",
+    "three": "^0.184.0",
+    "typescript": "^5.9.2",
+    "vite": "^5.4.21"
+  },
+  "scripts": {
+    "test": "node tests/full-runner.mjs",
+    "test:perf": "node tests/benchmark-browser-pipeline.mjs",
+    "test:perf:precise": "node tests/benchmark-browser-precise.mjs",
+    "test:perf:quick": "node tests/benchmark-browser-pipeline.mjs --cases quick",
+    "test:perf:node": "node tests/benchmark-node.mjs",
+    "test:tooling": "node --test tests/benchmark.test.mjs",
+    "dev": "node scripts/dev.mjs",
+    "build": "rm -rf dist && build=true rollup -c && node scripts/declarations.mjs && echo '\\n\\033[32m✓ build completed\\n\\033[0m'",
+    "test:browser": "node tests/server.mjs",
+    "test:node": "node --allow-natives-syntax \"node_modules/.bin/mocha\" -u tdd --timeout 20000 \"./tests/suites/node.test.js\"",
+    "test:headless": "node tests/headless-runner.mjs",
+    "test:pipeline": "node --test tests/node/pipeline.test.mjs tests/node/contracts.test.mjs tests/node/engine-scheduler.test.mjs",
+    "test:api-types": "tsc --noEmit --skipLibCheck --module esnext --moduleResolution bundler --target esnext tests/api-types.ts",
+    "test:api-types:strict": "npm run test:api-types -- --strict",
+    "open:examples": "vite examples -c vite.config.js --open",
+    "open:examples:editor": "vite examples -c vite.config.js --open --mode editor",
+    "open:playground": "vite tests/playground -c vite.config.js --open",
+    "open:playground:editor": "vite tests/playground -c vite.config.js --open --mode editor",
+    "typecheck": "tsc -p . && tsc -p tests && tsc -p examples"
+  },
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "animejs",
+    "originalVersion": "5.0.1",
+    "processedAt": "2026-12-11T02:17:13.401Z",
+    "smokeTest": "passed"
+  }
+}

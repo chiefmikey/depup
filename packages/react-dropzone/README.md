@@ -12,13 +12,13 @@ npm install @depup/react-dropzone
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 20.1.4 | **DepUp version**: 20.1.4-depup.2 | **Updated**: 10/18/2026 | **Import test**: failed
+**Original version**: 20.2.1 | **DepUp version**: 20.2.1-depup.0 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| attr-accept | `^4.0.0` | `^4.0.1` |
+| file-selector | `^5.0.2` | `^5.0.3` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/react-dropzone&labels=bug).

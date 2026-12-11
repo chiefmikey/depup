@@ -12,18 +12,18 @@ npm install @depup/rollup__plugin-commonjs
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 29.0.3 | **DepUp version**: 29.0.3-depup.32 | **Updated**: 9/15/2026 | **Import test**: passed
+**Original version**: 29.1.1 | **DepUp version**: 29.1.1-depup.0 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @rollup/pluginutils | `^5.0.1` | `^5.4.0` |
+| @rollup/pluginutils | `^5.6.0` | `^5.6.1` |
 | estree-walker | `^2.0.2` | `^3.0.3` |
 | fdir | `^6.2.0` | `^6.5.0` |
 | is-reference | `1.2.1` | `^3.0.3` |
-| magic-string | `^0.30.3` | `^1.4.1` |
-| picomatch | `^4.0.2` | `^4.0.7` |
+| magic-string | `^0.30.3` | `^1.4.5` |
+| picomatch | `^4.0.4` | `^4.0.7` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/rollup__plugin-commonjs&labels=bug).

@@ -1,0 +1,61 @@
+{
+  "name": "@depup/react-pdf__font",
+  "version": "4.2.0-depup.0",
+  "license": "MIT",
+  "description": "Register font and emoji source for react-pdf document (with updated dependencies)",
+  "author": "Diego Muracciole <diegomuracciole@gmail.com>",
+  "homepage": "https://github.com/diegomura/react-pdf#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/diegomura/react-pdf.git",
+    "directory": "packages/font"
+  },
+  "type": "module",
+  "main": "./lib/index.js",
+  "types": "./lib/index.d.ts",
+  "browser": {
+    "./lib/index.js": "./lib/index.browser.js"
+  },
+  "scripts": {
+    "test": "vitest",
+    "build": "rimraf ./lib && rollup -c --forceExit",
+    "watch": "rimraf ./lib && rollup -c -w",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@react-pdf/types": "^2.15.0",
+    "@types/fontkit": "^2.0.9",
+    "fontkit": "^3.0.0",
+    "is-url": "^1.2.4",
+    "pdfkit": "0.21.0"
+  },
+  "files": [
+    "lib",
+    "changes.json",
+    "README.md"
+  ],
+  "devDependencies": {
+    "@types/is-url": "^1.2.32"
+  },
+  "keywords": [
+    "@react-pdf/font",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {
+      "@types/fontkit": {
+        "from": "^2.0.7",
+        "to": "^2.0.9"
+      }
+    },
+    "depsUpdated": 1,
+    "originalPackage": "@react-pdf/font",
+    "originalVersion": "4.2.0",
+    "processedAt": "2026-12-11T02:14:18.329Z",
+    "smokeTest": "passed"
+  }
+}

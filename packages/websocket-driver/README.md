@@ -12,7 +12,7 @@ npm install @depup/websocket-driver
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 0.7.5 | **DepUp version**: 0.7.5-depup.52 | **Updated**: 7/26/2026 | **Import test**: passed
+**Original version**: 0.8.3 | **DepUp version**: 0.8.3-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
@@ -20,7 +20,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 |------------|----------|--------|
 | http-parser-js | `>=0.5.1` | `^0.5.10` |
 | safe-buffer | `>=5.1.0` | `^5.2.1` |
-| websocket-extensions | `>=0.1.1` | `^0.1.4` |
+| websocket-extensions | `>=0.2.0` | `^0.3.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/websocket-driver&labels=bug).

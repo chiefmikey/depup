@@ -12,15 +12,11 @@ npm install @depup/react-i18next
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 17.1.0 | **DepUp version**: 17.1.0-depup.2 | **Updated**: 10/18/2026 | **Import test**: failed
+**Original version**: 18.0.3 | **DepUp version**: 18.0.3-depup.0 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
-| Dependency | Original | Updated |
-|------------|----------|--------|
-| @babel/runtime | `^7.29.7` | `^8.0.7` |
-| use-sync-external-store | `^1.6.0` | `^1.7.0` |
-
+No dependencies were updated (all already at latest).
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/react-i18next&labels=bug).
 

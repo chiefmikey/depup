@@ -12,11 +12,14 @@ npm install @depup/turndown
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 7.2.4 | **DepUp version**: 7.2.4-depup.0 | **Updated**: 4/3/2026 | **Import test**: passed
+**Original version**: 7.2.5 | **DepUp version**: 7.2.5-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
-No dependencies were updated (all already at latest).
+| Dependency | Original | Updated |
+|------------|----------|--------|
+| @mixmark-io/domino | `^2.2.0` | `^2.3.0` |
+
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/turndown&labels=bug).
 

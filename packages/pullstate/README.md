@@ -12,14 +12,14 @@ npm install @depup/pullstate
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 2.0.0-pre.9 | **DepUp version**: 2.0.0-pre.9-depup.3 | **Updated**: 10/15/2026 | **Import test**: passed
+**Original version**: 2.0.0-pre.9 | **DepUp version**: 2.0.0-pre.9-depup.4 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| fast-equals | `^5.2.2` | `^6.2.1` |
-| immer | `^10.1.1` | `^11.1.21` |
+| fast-equals | `^5.2.2` | `^6.4.4` |
+| immer | `^10.1.1` | `^11.2.14` |
 | react | `^19.0.0` | `^19.3.1` |
 
 

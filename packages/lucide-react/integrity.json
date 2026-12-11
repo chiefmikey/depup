@@ -754,5 +754,15 @@
       "timestamp": "2026-10-18T00:54:16.338Z",
       "version": "1.59.0-depup.2"
     }
+  },
+  "1.89.0": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T01:56:26.911Z",
+      "version": "1.89.0-depup.0"
+    }
   }
 }

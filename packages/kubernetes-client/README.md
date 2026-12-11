@@ -12,21 +12,21 @@ npm install @depup/kubernetes-client
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 9.0.0 | **DepUp version**: 9.0.0-depup.12 | **Updated**: 10/16/2026 | **Import test**: passed
+**Original version**: 9.0.0 | **DepUp version**: 9.0.0-depup.13 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @kubernetes/client-node | `0.10.2` | `^2.0.0` |
+| @kubernetes/client-node | `0.10.2` | `^2.0.2` |
 | camelcase | `^6.0.0` | `^10.0.0` |
 | deepmerge | `^4.2.2` | `^4.3.1` |
-| js-yaml | `^3.13.1` | `^5.5.0` |
-| openid-client | `^3.14.0` | `^6.8.8` |
+| js-yaml | `^3.13.1` | `^5.6.0` |
+| openid-client | `^3.14.0` | `^6.9.1` |
 | pump | `^3.0.0` | `^3.0.4` |
-| qs | `^6.9.0` | `^6.16.1` |
-| url-join | `^4.0.1` | `^5.1.1` |
-| ws | `^7.2.3` | `^8.22.0` |
+| qs | `^6.9.0` | `^6.17.2` |
+| url-join | `^4.0.1` | `^6.0.0` |
+| ws | `^7.2.3` | `^8.23.2` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/kubernetes-client&labels=bug).

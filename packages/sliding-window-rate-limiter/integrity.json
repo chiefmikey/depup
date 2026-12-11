@@ -38,6 +38,19 @@
       "status": "published",
       "timestamp": "2026-10-09T16:18:08.146Z",
       "version": "6.0.1-depup.2"
+    },
+    "3": {
+      "changes": {
+        "ioredis": {
+          "from": "^5.4.1",
+          "to": "^6.1.1"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:05:02.692Z",
+      "version": "6.0.1-depup.3"
     }
   }
 }

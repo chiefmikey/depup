@@ -12,14 +12,18 @@ npm install @depup/vue__babel-plugin-jsx
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.0.0 | **DepUp version**: 3.0.0-depup.2 | **Updated**: 7/21/2026 | **Import test**: passed
+**Original version**: 3.0.0 | **DepUp version**: 3.0.0-depup.3 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @babel/types | `^8.0.0` | `^8.0.4` |
-| @vue/shared | `^3.5.38` | `^3.5.40` |
+| @babel/helper-module-imports | `^8.0.0` | `^8.1.5` |
+| @babel/helper-plugin-utils | `^8.0.1` | `^8.1.5` |
+| @babel/plugin-syntax-jsx | `^8.0.1` | `^8.1.5` |
+| @babel/template | `^8.0.0` | `^8.1.5` |
+| @babel/types | `^8.0.0` | `^8.1.6` |
+| @vue/shared | `^3.5.38` | `^3.5.47` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/vue__babel-plugin-jsx&labels=bug).

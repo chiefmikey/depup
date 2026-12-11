@@ -1,0 +1,103 @@
+{
+  "name": "@depup/graphql-codegen__client-preset",
+  "version": "7.0.1-depup.0",
+  "description": "GraphQL Code Generator preset for client. (with updated dependencies)",
+  "peerDependenciesMeta": {
+    "graphql-sock": {
+      "optional": true
+    }
+  },
+  "peerDependencies": {
+    "graphql": "^16.0.0 || ^17.0.0",
+    "graphql-sock": "^1.0.0"
+  },
+  "dependencies": {
+    "@babel/helper-plugin-utils": "^8.1.5",
+    "@babel/template": "^8.1.5",
+    "@graphql-codegen/add": "^8.0.0",
+    "@graphql-codegen/gql-tag-operations": "^7.0.0",
+    "@graphql-codegen/plugin-helpers": "^8.0.0",
+    "@graphql-codegen/typed-document-node": "^8.0.0",
+    "@graphql-codegen/typescript": "^7.0.1",
+    "@graphql-codegen/typescript-operations": "^7.0.4",
+    "@graphql-codegen/visitor-plugin-common": "^8.0.4",
+    "@graphql-tools/documents": "^2.0.0",
+    "@graphql-tools/utils": "^13.2.3",
+    "@graphql-typed-document-node/core": "3.2.0",
+    "tslib": "^2.9.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dotansimha/graphql-code-generator.git",
+    "directory": "packages/presets/client"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "main": "cjs/index.js",
+  "module": "esm/index.js",
+  "typings": "typings/index.d.ts",
+  "typescript": {
+    "definition": "typings/index.d.ts"
+  },
+  "type": "module",
+  "exports": {
+    ".": {
+      "require": {
+        "types": "./typings/index.d.cts",
+        "default": "./cjs/index.js"
+      },
+      "import": {
+        "types": "./typings/index.d.ts",
+        "default": "./esm/index.js"
+      },
+      "default": {
+        "types": "./typings/index.d.ts",
+        "default": "./esm/index.js"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "keywords": [
+    "@graphql-codegen/client-preset",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {
+      "@babel/helper-plugin-utils": {
+        "from": "^7.20.2",
+        "to": "^8.1.5"
+      },
+      "@babel/template": {
+        "from": "^7.20.7",
+        "to": "^8.1.5"
+      },
+      "@graphql-codegen/typescript-operations": {
+        "from": "^7.0.3",
+        "to": "^7.0.4"
+      },
+      "@graphql-codegen/visitor-plugin-common": {
+        "from": "^8.0.3",
+        "to": "^8.0.4"
+      },
+      "@graphql-tools/utils": {
+        "from": "^13.0.2",
+        "to": "^13.2.3"
+      },
+      "tslib": {
+        "from": "^2.8.0",
+        "to": "^2.9.1"
+      }
+    },
+    "depsUpdated": 6,
+    "originalPackage": "@graphql-codegen/client-preset",
+    "originalVersion": "7.0.1",
+    "processedAt": "2026-12-11T02:11:33.002Z",
+    "smokeTest": "passed"
+  }
+}

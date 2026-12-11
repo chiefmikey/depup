@@ -12,14 +12,16 @@ npm install @depup/vitest
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 5.0.5 | **DepUp version**: 5.0.5-depup.0 | **Updated**: 10/15/2026 | **Import test**: passed
+**Original version**: 5.1.2 | **DepUp version**: 5.1.2-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | @types/chai | `^5.2.2` | `^5.2.3` |
-| es-module-lexer | `^2.3.2` | `^3.0.4` |
+| es-module-lexer | `^2.3.2` | `^3.0.5` |
+| tinybench | `^6.2.3` | `^6.2.5` |
+| tinyexec | `^1.3.1` | `^1.5.1` |
 | why-is-node-running | `3.2.1` | `^3.2.3` |
 
 

@@ -12,14 +12,13 @@ npm install @depup/inquirer__core
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 12.0.4 | **DepUp version**: 12.0.4-depup.0 | **Updated**: 10/5/2026 | **Import test**: failed
+**Original version**: 13.0.0 | **DepUp version**: 13.0.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| fast-wrap-ansi | `^0.2.0` | `^0.2.2` |
-| mute-stream | `^3.0.0` | `^4.0.0` |
+| fast-wrap-ansi | `^0.2.0` | `^0.2.4` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/inquirer__core&labels=bug).

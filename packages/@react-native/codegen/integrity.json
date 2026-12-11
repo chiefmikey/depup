@@ -764,5 +764,36 @@
       "timestamp": "2026-10-16T08:14:22.838Z",
       "version": "0.88.0-depup.2"
     }
+  },
+  "0.89.0": {
+    "0": {
+      "changes": {
+        "@babel/core": {
+          "from": "^7.25.2",
+          "to": "^8.1.5"
+        },
+        "@babel/parser": {
+          "from": "^7.29.9",
+          "to": "^8.1.6"
+        },
+        "flow-parser": {
+          "from": "0.336.0",
+          "to": "^0.346.0"
+        },
+        "tinyglobby": {
+          "from": "^0.2.15",
+          "to": "^0.2.17"
+        },
+        "yargs": {
+          "from": "^17.6.2",
+          "to": "^18.2.1"
+        }
+      },
+      "depsUpdated": 5,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T02:14:10.756Z",
+      "version": "0.89.0-depup.0"
+    }
   }
 }

@@ -34,6 +34,43 @@
       "status": "published",
       "timestamp": "2026-03-17T16:33:38.671Z",
       "version": "1.0.1-depup.0"
+    },
+    "1": {
+      "changes": {
+        "debug": {
+          "from": "^4.1.1",
+          "to": "^4.4.3"
+        },
+        "endent": {
+          "from": "^2.0.1",
+          "to": "^2.1.0"
+        },
+        "find-cache-dir": {
+          "from": "^3.3.1",
+          "to": "^6.0.0"
+        },
+        "flat-cache": {
+          "from": "^3.0.4",
+          "to": "^6.1.23"
+        },
+        "micromatch": {
+          "from": "^4.0.2",
+          "to": "^4.0.8"
+        },
+        "react-docgen-typescript": {
+          "from": "^2.0.0",
+          "to": "^2.4.0"
+        },
+        "tslib": {
+          "from": "^2.0.0",
+          "to": "^2.9.1"
+        }
+      },
+      "depsUpdated": 7,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:15:21.100Z",
+      "version": "1.0.1-depup.1"
     }
   }
 }

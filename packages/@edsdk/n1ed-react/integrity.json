@@ -40,5 +40,28 @@
       "timestamp": "2026-09-10T00:31:19.113Z",
       "version": "1.0.19-depup.1"
     }
+  },
+  "2.0.0": {
+    "0": {
+      "changes": {
+        "@tinymce/tinymce-react": {
+          "from": "^3.0.0 || ^4.0.0",
+          "to": "^6.3.1"
+        },
+        "react": {
+          "from": "^16.0.0 || ^17.0.0 || ^18.0.0",
+          "to": "^19.3.1"
+        },
+        "react-dom": {
+          "from": "^16.0.0 || ^17.0.0 || ^18.0.0",
+          "to": "^19.3.1"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:10:47.171Z",
+      "version": "2.0.0-depup.0"
+    }
   }
 }

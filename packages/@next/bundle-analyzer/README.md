@@ -12,13 +12,13 @@ npm install @depup/next__bundle-analyzer
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 16.4.2 | **DepUp version**: 16.4.2-depup.9 | **Updated**: 10/19/2026 | **Import test**: passed
+**Original version**: 16.5.1 | **DepUp version**: 16.5.1-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| webpack-bundle-analyzer | `4.10.1` | `^5.4.0` |
+| webpack-bundle-analyzer | `4.10.1` | `^5.4.3` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/next__bundle-analyzer&labels=bug).

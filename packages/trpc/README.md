@@ -12,13 +12,13 @@ npm install @depup/trpc
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 0.11.3 | **DepUp version**: 0.11.3-depup.5 | **Updated**: 10/10/2026 | **Import test**: passed
+**Original version**: 0.11.3 | **DepUp version**: 0.11.3-depup.6 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| axios | `^0.19.2` | `^1.20.0` |
+| axios | `^0.19.2` | `^1.22.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/trpc&labels=bug).

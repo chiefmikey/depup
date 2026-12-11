@@ -12,16 +12,13 @@ npm install @depup/webcrypto-core
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 1.9.2 | **DepUp version**: 1.9.2-depup.56 | **Updated**: 10/16/2026 | **Import test**: passed
+**Original version**: 2.0.0 | **DepUp version**: 2.0.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @peculiar/asn1-schema | `^2.7.0` | `^2.11.0` |
-| @peculiar/json-schema | `^1.1.12` | `^3.0.0` |
-| @peculiar/utils | `^2.0.2` | `^4.0.0` |
-| asn1js | `^3.0.10` | `^3.1.0` |
+| @peculiar/utils | `^4.1.0` | `^4.1.1` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/webcrypto-core&labels=bug).

@@ -12,18 +12,18 @@ npm install @depup/tedious
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 20.3.8 | **DepUp version**: 20.3.8-depup.1 | **Updated**: 10/19/2026 | **Import test**: failed
+**Original version**: 20.4.4 | **DepUp version**: 20.4.4-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | @azure/core-auth | `^1.10.1` | `^1.11.0` |
-| @azure/identity | `^4.13.1` | `^4.14.0` |
-| @js-joda/core | `^6.0.1` | `^6.3.0` |
-| @types/node | `>=22` | `^26.6.5` |
-| bl | `^6.1.4` | `^7.0.13` |
+| @azure/keyvault-keys | `^4.10.2` | `^4.11.0` |
+| @types/node | `>=22` | `^26.6.12` |
+| bl | `^6.1.4` | `^7.0.20` |
 | iconv-lite | `^0.7.0` | `^0.7.3` |
+| js-md4 | `^0.3.2` | `^0.5.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/tedious&labels=bug).

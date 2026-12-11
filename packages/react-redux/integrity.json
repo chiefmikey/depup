@@ -102,5 +102,24 @@
       "timestamp": "2026-10-09T16:14:32.244Z",
       "version": "9.3.0-depup.54"
     }
+  },
+  "9.3.1": {
+    "0": {
+      "changes": {
+        "@types/use-sync-external-store": {
+          "from": "^0.0.6",
+          "to": "^1.7.0"
+        },
+        "use-sync-external-store": {
+          "from": "^1.4.0",
+          "to": "^1.7.0"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:03:03.359Z",
+      "version": "9.3.1-depup.0"
+    }
   }
 }

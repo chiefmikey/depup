@@ -1,0 +1,75 @@
+{
+  "name": "@depup/is-ci",
+  "version": "4.1.0-depup.1",
+  "description": "Detect if the current environment is a CI server (with updated dependencies)",
+  "bin": "bin.js",
+  "type": "commonjs",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "author": "Thomas Watson Steen <w@tson.dk> (https://twitter.com/wa7son)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/watson/is-ci.git"
+  },
+  "bugs": {
+    "url": "https://github.com/watson/is-ci/issues"
+  },
+  "homepage": "https://github.com/watson/is-ci",
+  "contributors": [
+    {
+      "name": "Thomas Watson",
+      "url": "https://github.com/watson"
+    },
+    {
+      "name": "Sibiraj",
+      "url": "https://github.com/sibiraj-s"
+    }
+  ],
+  "funding": [
+    {
+      "type": "github",
+      "url": "https://github.com/sponsors/sibiraj-s"
+    }
+  ],
+  "keywords": [
+    "is-ci",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "ci",
+    "continuous",
+    "integration",
+    "test",
+    "detect"
+  ],
+  "coordinates": [
+    55.778272,
+    12.593116
+  ],
+  "scripts": {
+    "test": "standard && node test.js"
+  },
+  "dependencies": {
+    "ci-info": "^4.5.0"
+  },
+  "devDependencies": {
+    "clear-module": "^4.1.2",
+    "standard": "^17.1.2"
+  },
+  "depup": {
+    "changes": {
+      "ci-info": {
+        "from": "^4.1.0",
+        "to": "^4.5.0"
+      }
+    },
+    "depsUpdated": 1,
+    "originalPackage": "is-ci",
+    "originalVersion": "4.1.0",
+    "processedAt": "2026-12-11T01:53:54.821Z",
+    "smokeTest": "passed"
+  }
+}

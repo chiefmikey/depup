@@ -12,7 +12,7 @@ npm install @depup/nunjucks
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.2.4 | **DepUp version**: 3.2.4-depup.24 | **Updated**: 7/21/2026 | **Import test**: passed
+**Original version**: 3.2.4 | **DepUp version**: 3.2.4-depup.25 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
@@ -20,7 +20,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 |------------|----------|--------|
 | a-sync-waterfall | `^1.0.0` | `^1.0.1` |
 | asap | `^2.0.3` | `^2.0.6` |
-| commander | `^5.1.0` | `^15.0.0` |
+| commander | `^5.1.0` | `^15.1.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/nunjucks&labels=bug).

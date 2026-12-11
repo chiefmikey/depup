@@ -12,13 +12,13 @@ npm install @depup/is-ci
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 4.1.0 | **DepUp version**: 4.1.0-depup.0 | **Updated**: 3/17/2026 | **Import test**: unknown
+**Original version**: 4.1.0 | **DepUp version**: 4.1.0-depup.1 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| ci-info | `^4.1.0` | `^4.4.0` |
+| ci-info | `^4.1.0` | `^4.5.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/is-ci&labels=bug).

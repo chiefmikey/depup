@@ -753,5 +753,20 @@
       "timestamp": "2026-10-13T00:41:41.732Z",
       "version": "9.11.2-depup.0"
     }
+  },
+  "9.13.4": {
+    "0": {
+      "changes": {
+        "mongodb": {
+          "from": "~7.9",
+          "to": "^7.10.0"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T01:57:09.899Z",
+      "version": "9.13.4-depup.0"
+    }
   }
 }

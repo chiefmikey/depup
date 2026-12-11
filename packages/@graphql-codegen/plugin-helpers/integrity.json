@@ -411,5 +411,32 @@
       "timestamp": "2026-10-15T16:10:21.882Z",
       "version": "7.4.2-depup.1"
     }
+  },
+  "8.0.0": {
+    "0": {
+      "changes": {
+        "@graphql-tools/apollo-engine-loader": {
+          "from": "^9.0.2",
+          "to": "^9.0.10"
+        },
+        "@graphql-tools/utils": {
+          "from": "^13.0.2",
+          "to": "^13.2.3"
+        },
+        "change-case-all": {
+          "from": "^2.1.0",
+          "to": "^2.2.0"
+        },
+        "tslib": {
+          "from": "^2.8.0",
+          "to": "^2.9.1"
+        }
+      },
+      "depsUpdated": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:11:29.822Z",
+      "version": "8.0.0-depup.0"
+    }
   }
 }

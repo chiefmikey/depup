@@ -1,0 +1,95 @@
+{
+  "name": "@depup/graphql-tools__github-loader",
+  "version": "10.0.11-depup.0",
+  "description": "A set of utils for faster development of GraphQL tools (with updated dependencies)",
+  "sideEffects": false,
+  "peerDependencies": {
+    "graphql": "^16.0.0 || ^17.0.0"
+  },
+  "dependencies": {
+    "@graphql-tools/executor-http": "^4.1.0",
+    "@graphql-tools/graphql-tag-pluck": "^9.0.11",
+    "@graphql-tools/utils": "^13.2.3",
+    "@whatwg-node/fetch": "^0.12.1",
+    "@whatwg-node/promise-helpers": "^2.0.2",
+    "sync-fetch": "0.7.1",
+    "tslib": "^2.9.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ardatan/graphql-tools.git",
+    "directory": "packages/loaders/github"
+  },
+  "author": "Dotan Simha <dotansimha@gmail.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "main": "cjs/index.js",
+  "module": "esm/index.js",
+  "typings": "typings/index.d.ts",
+  "typescript": {
+    "definition": "typings/index.d.ts"
+  },
+  "type": "module",
+  "exports": {
+    ".": {
+      "require": {
+        "types": "./typings/index.d.cts",
+        "default": "./cjs/index.js"
+      },
+      "import": {
+        "types": "./typings/index.d.ts",
+        "default": "./esm/index.js"
+      },
+      "default": {
+        "types": "./typings/index.d.ts",
+        "default": "./esm/index.js"
+      }
+    },
+    "./*": {
+      "require": {
+        "types": "./typings/*.d.cts",
+        "default": "./cjs/*.js"
+      },
+      "import": {
+        "types": "./typings/*.d.ts",
+        "default": "./esm/*.js"
+      },
+      "default": {
+        "types": "./typings/*.d.ts",
+        "default": "./esm/*.js"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "keywords": [
+    "@graphql-tools/github-loader",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {
+      "@graphql-tools/executor-http": {
+        "from": "^4.0.0",
+        "to": "^4.1.0"
+      },
+      "@whatwg-node/fetch": {
+        "from": "^0.12.0",
+        "to": "^0.12.1"
+      },
+      "tslib": {
+        "from": "^2.4.0",
+        "to": "^2.9.1"
+      }
+    },
+    "depsUpdated": 3,
+    "originalPackage": "@graphql-tools/github-loader",
+    "originalVersion": "10.0.11",
+    "processedAt": "2026-12-11T02:11:45.317Z",
+    "smokeTest": "passed"
+  }
+}

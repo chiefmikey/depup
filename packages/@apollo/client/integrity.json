@@ -1262,5 +1262,36 @@
       "timestamp": "2026-10-18T00:52:04.520Z",
       "version": "4.3.4-depup.2"
     }
+  },
+  "4.3.10": {
+    "0": {
+      "changes": {
+        "@graphql-typed-document-node/core": {
+          "from": "^3.1.1",
+          "to": "^3.2.0"
+        },
+        "@wry/caches": {
+          "from": "^1.0.0",
+          "to": "^1.0.1"
+        },
+        "@wry/equality": {
+          "from": "^0.5.6",
+          "to": "^0.5.7"
+        },
+        "optimism": {
+          "from": "^0.18.0",
+          "to": "^0.18.1"
+        },
+        "tslib": {
+          "from": "^2.3.0",
+          "to": "^2.9.1"
+        }
+      },
+      "depsUpdated": 5,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T02:09:11.615Z",
+      "version": "4.3.10-depup.0"
+    }
   }
 }

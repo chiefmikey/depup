@@ -12,13 +12,13 @@ npm install @depup/aws-sdk__region-config-resolver
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.972.52 | **DepUp version**: 3.972.52-depup.0 | **Updated**: 10/13/2026 | **Import test**: passed
+**Original version**: 3.972.66 | **DepUp version**: 3.972.66-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| tslib | `^2.6.2` | `^2.8.1` |
+| tslib | `^2.6.2` | `^2.9.1` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/aws-sdk__region-config-resolver&labels=bug).

@@ -12,7 +12,7 @@ npm install @depup/apollo__client
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 4.3.4 | **DepUp version**: 4.3.4-depup.2 | **Updated**: 10/18/2026 | **Import test**: failed
+**Original version**: 4.3.10 | **DepUp version**: 4.3.10-depup.0 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
@@ -21,9 +21,8 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @graphql-typed-document-node/core | `^3.1.1` | `^3.2.0` |
 | @wry/caches | `^1.0.0` | `^1.0.1` |
 | @wry/equality | `^0.5.6` | `^0.5.7` |
-| graphql-tag | `^2.12.6` | `^2.12.7` |
 | optimism | `^0.18.0` | `^0.18.1` |
-| tslib | `^2.3.0` | `^2.8.1` |
+| tslib | `^2.3.0` | `^2.9.1` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/apollo__client&labels=bug).

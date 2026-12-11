@@ -12,13 +12,13 @@ npm install @depup/nestjs__platform-express
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 12.1.3 | **DepUp version**: 12.1.3-depup.2 | **Updated**: 10/13/2026 | **Import test**: failed
+**Original version**: 12.6.3 | **DepUp version**: 12.6.3-depup.0 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| express | `5.2.1` | `^5.3.0` |
+| path-to-regexp | `8.4.2` | `^9.0.1` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/nestjs__platform-express&labels=bug).

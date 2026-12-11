@@ -1,0 +1,34 @@
+{
+  "bumped": {
+    "@apify/consts": {
+      "from": "^3.2.0",
+      "to": "^3.3.1"
+    },
+    "@apify/input_secrets": {
+      "from": "^2.0.12",
+      "to": "^2.0.14"
+    },
+    "@apify/log": {
+      "from": "^3.1.1",
+      "to": "^3.1.3"
+    },
+    "@apify/pseudo_url": {
+      "from": "^3.0.4",
+      "to": "^3.0.6"
+    },
+    "@apify/utilities": {
+      "from": "^3.2.2",
+      "to": "^3.2.4"
+    },
+    "minimatch": {
+      "from": "^11.0.10",
+      "to": "^11.0.12"
+    },
+    "ws": {
+      "from": "^8.23.1",
+      "to": "^8.23.2"
+    }
+  },
+  "timestamp": "2026-12-11T02:17:17.289Z",
+  "totalUpdated": 7
+}

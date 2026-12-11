@@ -31,6 +31,23 @@
       "status": "failed",
       "timestamp": "2026-05-29T10:03:22.367Z",
       "version": "6.0.0-alpha.2-depup.1"
+    },
+    "2": {
+      "changes": {
+        "@streamparser/json": {
+          "from": "^0.0.6",
+          "to": "^0.0.26"
+        },
+        "commander": {
+          "from": "^6.2.0",
+          "to": "^15.1.0"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T01:55:09.850Z",
+      "version": "6.0.0-alpha.2-depup.2"
     }
   }
 }

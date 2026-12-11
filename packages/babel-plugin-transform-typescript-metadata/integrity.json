@@ -36,6 +36,19 @@
       "status": "published",
       "timestamp": "2026-07-21T17:21:19.314Z",
       "version": "0.4.0-depup.2"
+    },
+    "3": {
+      "changes": {
+        "@babel/helper-plugin-utils": {
+          "from": "^7.0.0",
+          "to": "^8.1.5"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:18:01.058Z",
+      "version": "0.4.0-depup.3"
     }
   }
 }

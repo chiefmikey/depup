@@ -222,5 +222,15 @@
       "timestamp": "2026-10-13T08:18:30.927Z",
       "version": "3.5.44-depup.0"
     }
+  },
+  "3.5.47": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:16:58.327Z",
+      "version": "3.5.47-depup.0"
+    }
   }
 }

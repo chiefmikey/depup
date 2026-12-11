@@ -12,12 +12,14 @@ npm install @depup/axios
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 1.20.0 | **DepUp version**: 1.20.0-depup.0 | **Updated**: 8/26/2026 | **Import test**: failed
+**Original version**: 1.22.0 | **DepUp version**: 1.22.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
+| follow-redirects | `^1.16.2` | `^1.16.3` |
+| form-data | `^4.0.6` | `^4.0.7` |
 | https-proxy-agent | `^5.0.1` | `^9.1.0` |
 
 

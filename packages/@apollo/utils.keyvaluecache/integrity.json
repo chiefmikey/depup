@@ -49,6 +49,19 @@
       "status": "failed",
       "timestamp": "2026-05-20T02:01:55.795Z",
       "version": "4.0.0-depup.3"
+    },
+    "4": {
+      "changes": {
+        "lru-cache": {
+          "from": "^11.0.0",
+          "to": "^11.6.0"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:09:07.851Z",
+      "version": "4.0.0-depup.4"
     }
   }
 }

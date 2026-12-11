@@ -12,16 +12,16 @@ npm install @depup/auth__core
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 0.41.3 | **DepUp version**: 0.41.3-depup.2 | **Updated**: 10/1/2026 | **Import test**: passed
+**Original version**: 0.41.3 | **DepUp version**: 0.41.3-depup.3 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| jose | `^6.0.6` | `^6.2.12` |
-| oauth4webapi | `^3.3.0` | `^3.8.8` |
-| preact | `10.24.3` | `^11.0.0` |
-| preact-render-to-string | `6.5.11` | `^6.8.0` |
+| jose | `^6.0.6` | `^6.3.1` |
+| oauth4webapi | `^3.3.0` | `^3.8.9` |
+| preact | `10.24.3` | `^11.3.0` |
+| preact-render-to-string | `6.5.11` | `^6.8.4` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/auth__core&labels=bug).

@@ -18,5 +18,15 @@
       "timestamp": "2026-10-04T01:30:56.085Z",
       "version": "13.1.0-depup.0"
     }
+  },
+  "13.1.1": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:06:00.685Z",
+      "version": "13.1.1-depup.0"
+    }
   }
 }

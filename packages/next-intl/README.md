@@ -12,15 +12,14 @@ npm install @depup/next-intl
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 4.14.9 | **DepUp version**: 4.14.9-depup.21 | **Updated**: 10/9/2026 | **Import test**: passed
+**Original version**: 4.17.2 | **DepUp version**: 4.17.2-depup.0 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @formatjs/intl-localematcher | `^0.8.1` | `^0.9.0` |
-| @parcel/watcher | `^2.4.1` | `^2.6.0` |
-| @swc/core | `~1.16.0` | `^1.16.13` |
+| @formatjs/intl-localematcher | `^0.10.1` | `^0.10.4` |
+| @swc/core | `~1.16.0` | `^1.16.30` |
 | negotiator | `^1.0.0` | `^1.1.0` |
 
 

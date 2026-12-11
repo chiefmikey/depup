@@ -3188,5 +3188,20 @@
       "timestamp": "2026-10-15T16:10:56.767Z",
       "version": "11.8.0-depup.0"
     }
+  },
+  "11.26.0": {
+    "0": {
+      "changes": {
+        "@opentelemetry/api": {
+          "from": "^1.9.1",
+          "to": "^1.10.0"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T02:14:55.138Z",
+      "version": "11.26.0-depup.0"
+    }
   }
 }

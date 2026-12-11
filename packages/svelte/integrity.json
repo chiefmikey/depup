@@ -1996,5 +1996,40 @@
       "timestamp": "2026-10-10T00:35:35.445Z",
       "version": "5.57.2-depup.0"
     }
+  },
+  "5.60.2": {
+    "0": {
+      "changes": {
+        "@types/estree": {
+          "from": "^1.0.9",
+          "to": "^1.0.11"
+        },
+        "acorn": {
+          "from": "^8.18.0",
+          "to": "^8.19.0"
+        },
+        "aria-query": {
+          "from": "5.3.1",
+          "to": "^5.3.2"
+        },
+        "esm-env": {
+          "from": "^1.2.1",
+          "to": "^1.2.2"
+        },
+        "magic-string": {
+          "from": "^0.30.11",
+          "to": "^1.4.5"
+        },
+        "zimmerframe": {
+          "from": "^1.1.2",
+          "to": "^1.1.5"
+        }
+      },
+      "depsUpdated": 6,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:05:34.333Z",
+      "version": "5.60.2-depup.0"
+    }
   }
 }

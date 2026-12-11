@@ -1,0 +1,95 @@
+{
+  "name": "@depup/opentelemetry__resource-detector-aws",
+  "version": "3.2.1-depup.0",
+  "description": "OpenTelemetry SDK resource detector for AWS (with updated dependencies)",
+  "main": "./dist/index.cjs",
+  "types": "./dist/index.d.cts",
+  "exports": {
+    ".": {
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      },
+      "default": {
+        "types": "./dist/index.d.mts",
+        "default": "./dist/index.mjs"
+      }
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/open-telemetry/opentelemetry-js-contrib.git",
+    "directory": "packages/resource-detector-aws"
+  },
+  "scripts": {
+    "clean": "rimraf dist build",
+    "compile": "tsdown",
+    "compile:with-dependencies": "nx run-many -t compile -p @opentelemetry/resource-detector-aws",
+    "test": "nyc mocha 'test/**/*.test.ts'",
+    "tdd": "npm test -- --watch --watch-files \"**/*.ts\"",
+    "watch": "tsdown --watch --no-clean"
+  },
+  "keywords": [
+    "@opentelemetry/resource-detector-aws",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "opentelemetry",
+    "nodejs",
+    "resources",
+    "stats",
+    "profiling"
+  ],
+  "author": "OpenTelemetry Authors",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=22.15.0"
+  },
+  "files": [
+    "README.md",
+    "LICENSE",
+    "dist",
+    "changes.json"
+  ],
+  "devDependencies": {
+    "@opentelemetry/api": "^1.10.0",
+    "@opentelemetry/contrib-test-utils": "^0.73.1",
+    "@opentelemetry/instrumentation-fs": "^0.45.1",
+    "@opentelemetry/instrumentation-http": "^0.302.0",
+    "@opentelemetry/sdk-trace": "^3.0.0"
+  },
+  "peerDependencies": {
+    "@opentelemetry/api": "^1.10.0"
+  },
+  "dependencies": {
+    "@opentelemetry/core": "^3.1.2",
+    "@opentelemetry/resources": "^3.1.2",
+    "@opentelemetry/semantic-conventions": "^1.45.0"
+  },
+  "homepage": "https://github.com/open-telemetry/opentelemetry-js-contrib/tree/main/packages/resource-detector-aws#readme",
+  "sideEffects": false,
+  "gitHead": "1c132aa96a5f4a45f639af540d08de7003600941",
+  "depup": {
+    "changes": {
+      "@opentelemetry/core": {
+        "from": "^3.0.0",
+        "to": "^3.1.2"
+      },
+      "@opentelemetry/resources": {
+        "from": "^3.0.0",
+        "to": "^3.1.2"
+      },
+      "@opentelemetry/semantic-conventions": {
+        "from": "^1.27.0",
+        "to": "^1.45.0"
+      }
+    },
+    "depsUpdated": 3,
+    "originalPackage": "@opentelemetry/resource-detector-aws",
+    "originalVersion": "3.2.1",
+    "processedAt": "2026-12-11T02:13:23.122Z",
+    "smokeTest": "passed"
+  }
+}

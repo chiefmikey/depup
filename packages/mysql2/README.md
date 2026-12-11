@@ -12,14 +12,13 @@ npm install @depup/mysql2
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.24.6 | **DepUp version**: 3.24.6-depup.0 | **Updated**: 10/13/2026 | **Import test**: passed
+**Original version**: 3.26.6 | **DepUp version**: 3.26.6-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| lru.min | `^1.1.4` | `^1.1.5` |
-| sql-escaper | `^1.5.1` | `^1.5.2` |
+| sql-escaper | `^1.10.0` | `^1.10.3` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/mysql2&labels=bug).

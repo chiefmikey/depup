@@ -12,7 +12,7 @@ npm install @depup/azure__core-rest-pipeline
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 1.25.0 | **DepUp version**: 1.25.0-depup.0 | **Updated**: 7/21/2026 | **Import test**: failed
+**Original version**: 1.25.1 | **DepUp version**: 1.25.1-depup.0 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
@@ -23,8 +23,8 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @azure/core-tracing | `^1.3.0` | `^1.4.0` |
 | @azure/core-util | `^1.13.0` | `^1.14.0` |
 | @azure/logger | `^1.3.0` | `^1.4.0` |
-| @typespec/ts-http-runtime | `^0.3.4` | `^0.3.7` |
-| tslib | `^2.6.2` | `^2.8.1` |
+| @typespec/ts-http-runtime | `^0.3.10` | `^0.3.11` |
+| tslib | `^2.6.2` | `^2.9.1` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/azure__core-rest-pipeline&labels=bug).

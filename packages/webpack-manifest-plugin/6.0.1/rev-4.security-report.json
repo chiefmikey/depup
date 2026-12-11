@@ -1,0 +1,18 @@
+{
+  "duration_ms": 2411,
+  "findings": [
+    {
+      "blocking": false,
+      "detail": "npm audit: 1 critical, 2 high, 18 moderate, 0 low",
+      "kind": "vulnerability",
+      "scan": "vulnerability_scan"
+    }
+  ],
+  "passed": true,
+  "scanned_at": "2026-12-11T02:08:09.645Z",
+  "scans": {
+    "malware_scan": "skipped (clamav unavailable)",
+    "pattern_scan": "passed",
+    "vulnerability_scan": "failed"
+  }
+}

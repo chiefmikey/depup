@@ -12,17 +12,19 @@ npm install @depup/fastify__static
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 10.1.6 | **DepUp version**: 10.1.6-depup.0 | **Updated**: 10/9/2026 | **Import test**: passed
+**Original version**: 11.0.0 | **DepUp version**: 11.0.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @fastify/accept-negotiator | `^2.0.0` | `^2.1.0` |
-| @fastify/error | `^4.0.0` | `^4.2.0` |
-| @fastify/send | `^4.0.0` | `^4.1.1` |
+| @fastify/accept-negotiator | `^2.0.0` | `^2.1.3` |
+| @fastify/error | `^4.0.0` | `^5.0.0` |
+| @fastify/send | `^4.2.0` | `^4.2.1` |
+| content-disposition | `^3.0.0` | `^3.1.0` |
+| fastify-plugin | `^6.0.0` | `^6.0.1` |
 | fastq | `^1.17.1` | `^1.20.3` |
-| glob | `^13.0.0` | `^13.0.6` |
+| glob | `^14.0.0` | `^15.0.3` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/fastify__static&labels=bug).

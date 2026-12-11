@@ -1,0 +1,68 @@
+{
+  "name": "@depup/peculiar__asn1-pkcs9",
+  "version": "3.1.0-depup.0",
+  "description": "ASN.1 schema for PKCS #9 selected attribute types defined in RFC 2985. (with updated dependencies)",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./build/index.js",
+  "module": "./build/index.js",
+  "types": "./build/index.d.ts",
+  "exports": {
+    ".": "./build/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "build/",
+    "README.md",
+    "LICENSE",
+    "changes.json"
+  ],
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "keywords": [
+    "@peculiar/asn1-pkcs9",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "asn",
+    "asn1",
+    "pkcs9",
+    "attribute",
+    "rfc2985"
+  ],
+  "author": "PeculiarVentures, LLC",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PeculiarVentures/asn1-schema",
+    "directory": "packages/pkcs9"
+  },
+  "bugs": {
+    "url": "https://github.com/PeculiarVentures/asn1-schema/issues"
+  },
+  "homepage": "https://github.com/PeculiarVentures/asn1-schema/tree/master/packages/pkcs9#readme",
+  "dependencies": {
+    "@peculiar/asn1-cms": "^3.1.0",
+    "@peculiar/asn1-pfx": "^3.1.0",
+    "@peculiar/asn1-pkcs8": "^3.1.0",
+    "@peculiar/asn1-x509": "^3.1.0",
+    "@peculiar/asn1-x509-attr": "^3.1.0"
+  },
+  "peerDependencies": {
+    "@peculiar/asn1-schema": "^3.1.0"
+  },
+  "devDependencies": {
+    "@peculiar/asn1-schema": "^3.1.0"
+  },
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "@peculiar/asn1-pkcs9",
+    "originalVersion": "3.1.0",
+    "processedAt": "2026-12-11T02:13:22.311Z",
+    "smokeTest": "passed"
+  }
+}

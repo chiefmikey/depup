@@ -457,5 +457,40 @@
       "timestamp": "2026-10-09T15:14:14.076Z",
       "version": "5.4.0-depup.1"
     }
+  },
+  "5.4.3": {
+    "0": {
+      "changes": {
+        "@discoveryjs/json-ext": {
+          "from": "^0.6.3",
+          "to": "^1.1.0"
+        },
+        "acorn": {
+          "from": "^8.0.4",
+          "to": "^8.19.0"
+        },
+        "acorn-walk": {
+          "from": "^8.0.0",
+          "to": "^8.3.5"
+        },
+        "commander": {
+          "from": "^14.0.2",
+          "to": "^15.1.0"
+        },
+        "picocolors": {
+          "from": "^1.0.0",
+          "to": "^1.1.1"
+        },
+        "ws": {
+          "from": "^8.19.0",
+          "to": "^8.23.2"
+        }
+      },
+      "depsUpdated": 6,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:07:51.867Z",
+      "version": "5.4.3-depup.0"
+    }
   }
 }

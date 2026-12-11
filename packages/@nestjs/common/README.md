@@ -12,14 +12,11 @@ npm install @depup/nestjs__common
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 12.1.3 | **DepUp version**: 12.1.3-depup.16 | **Updated**: 10/19/2026 | **Import test**: passed
+**Original version**: 12.6.3 | **DepUp version**: 12.6.3-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
-| Dependency | Original | Updated |
-|------------|----------|--------|
-| file-type | `22.1.1` | `^22.2.0` |
-
+No dependencies were updated (all already at latest).
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/nestjs__common&labels=bug).
 

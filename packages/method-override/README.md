@@ -12,14 +12,16 @@ npm install @depup/method-override
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.0.0 | **DepUp version**: 3.0.0-depup.0 | **Updated**: 3/19/2026 | **Import test**: passed
+**Original version**: 3.0.0 | **DepUp version**: 3.0.0-depup.1 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | debug | `3.1.0` | `^4.4.3` |
+| methods | `~1.1.2` | `^2.0.0` |
 | parseurl | `~1.3.2` | `^1.3.3` |
+| vary | `~1.1.2` | `^2.0.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/method-override&labels=bug).

@@ -12,7 +12,7 @@ npm install @depup/workbox-webpack-plugin
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 7.4.1 | **DepUp version**: 7.4.1-depup.48 | **Updated**: 10/9/2026 | **Import test**: passed
+**Original version**: 7.4.1 | **DepUp version**: 7.4.1-depup.49 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
@@ -20,7 +20,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 |------------|----------|--------|
 | pretty-bytes | `^5.4.1` | `^7.2.0` |
 | upath | `^1.2.0` | `^3.0.8` |
-| webpack-sources | `^1.4.3` | `^3.6.0` |
+| webpack-sources | `^1.4.3` | `^3.8.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/workbox-webpack-plugin&labels=bug).

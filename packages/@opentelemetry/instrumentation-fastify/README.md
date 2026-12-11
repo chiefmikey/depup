@@ -12,15 +12,15 @@ npm install @depup/opentelemetry__instrumentation-fastify
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 0.57.0 | **DepUp version**: 0.57.0-depup.37 | **Updated**: 10/6/2026 | **Import test**: passed
+**Original version**: 0.57.0 | **DepUp version**: 0.57.0-depup.38 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @opentelemetry/core | `^2.0.0` | `^2.12.0` |
-| @opentelemetry/instrumentation | `^0.213.0` | `^0.223.0` |
-| @opentelemetry/semantic-conventions | `^1.27.0` | `^1.43.0` |
+| @opentelemetry/core | `^2.0.0` | `^3.1.2` |
+| @opentelemetry/instrumentation | `^0.213.0` | `^0.302.0` |
+| @opentelemetry/semantic-conventions | `^1.27.0` | `^1.45.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/opentelemetry__instrumentation-fastify&labels=bug).

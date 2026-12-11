@@ -487,5 +487,28 @@
       "timestamp": "2026-10-03T17:24:33.542Z",
       "version": "3.0.260903-beta-depup.6"
     }
+  },
+  "3.0.261103-rc": {
+    "0": {
+      "changes": {
+        "h3": {
+          "from": "^2.0.8",
+          "to": "^2.1.0"
+        },
+        "ocache": {
+          "from": "^0.3.1",
+          "to": "^0.3.2"
+        },
+        "srvx": {
+          "from": "^1.0.8",
+          "to": "^1.0.9"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T01:57:47.521Z",
+      "version": "3.0.261103-rc-depup.0"
+    }
   }
 }

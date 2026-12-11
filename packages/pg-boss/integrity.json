@@ -842,5 +842,20 @@
       "timestamp": "2026-10-15T00:29:58.468Z",
       "version": "12.38.0-depup.2"
     }
+  },
+  "12.41.0": {
+    "0": {
+      "changes": {
+        "rrule-temporal": {
+          "from": "^2.3.0",
+          "to": "^2.3.1"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T02:00:01.874Z",
+      "version": "12.41.0-depup.0"
+    }
   }
 }

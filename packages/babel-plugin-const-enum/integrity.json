@@ -62,6 +62,27 @@
       "status": "published",
       "timestamp": "2026-07-21T17:21:15.310Z",
       "version": "1.2.0-depup.2"
+    },
+    "3": {
+      "changes": {
+        "@babel/helper-plugin-utils": {
+          "from": "^7.0.0",
+          "to": "^8.1.5"
+        },
+        "@babel/plugin-syntax-typescript": {
+          "from": "^7.3.3",
+          "to": "^8.1.5"
+        },
+        "@babel/traverse": {
+          "from": "^7.16.0",
+          "to": "^8.1.6"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:17:56.062Z",
+      "version": "1.2.0-depup.3"
     }
   }
 }

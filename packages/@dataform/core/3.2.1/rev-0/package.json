@@ -1,0 +1,33 @@
+{
+  "homepage": "https://github.com/dataform-co/dataform",
+  "license": "Apache-2.0",
+  "keywords": [
+    "@dataform/core",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "dataform",
+    "etl",
+    "data-pipeline",
+    "big-data",
+    "data-modelling",
+    "sql",
+    "bigquery",
+    "dataops"
+  ],
+  "version": "3.2.1-depup.0",
+  "name": "@depup/dataform__core",
+  "description": "Dataform core API. (with updated dependencies)",
+  "main": "bundle.js",
+  "dependencies": {},
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "@dataform/core",
+    "originalVersion": "3.2.1",
+    "processedAt": "2026-12-11T02:10:41.408Z",
+    "smokeTest": "passed"
+  }
+}

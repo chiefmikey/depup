@@ -12,7 +12,7 @@ npm install @depup/cypress__request
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 4.0.1 | **DepUp version**: 4.0.1-depup.57 | **Updated**: 8/30/2026 | **Import test**: passed
+**Original version**: 4.0.1 | **DepUp version**: 4.0.1-depup.58 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
@@ -20,11 +20,11 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 |------------|----------|--------|
 | aws4 | `^1.8.0` | `^1.13.2` |
 | combined-stream | `~1.0.6` | `^1.0.8` |
-| form-data | `~4.0.4` | `^4.0.6` |
+| form-data | `~4.0.4` | `^4.0.7` |
 | mime-types | `~2.1.19` | `^3.0.2` |
-| qs | `^6.15.2` | `^6.16.0` |
+| qs | `^6.15.2` | `^6.17.2` |
 | safe-buffer | `^5.1.2` | `^5.2.1` |
-| tough-cookie | `^5.0.0` | `^6.0.2` |
+| tough-cookie | `^5.0.0` | `^6.1.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/cypress__request&labels=bug).

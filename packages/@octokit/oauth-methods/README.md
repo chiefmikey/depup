@@ -12,11 +12,15 @@ npm install @depup/octokit__oauth-methods
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 6.0.5 | **DepUp version**: 6.0.5-depup.0 | **Updated**: 8/31/2026 | **Import test**: passed
+**Original version**: 6.0.5 | **DepUp version**: 6.0.5-depup.1 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
-No dependencies were updated (all already at latest).
+| Dependency | Original | Updated |
+|------------|----------|--------|
+| @octokit/request | `^10.0.16` | `^10.0.19` |
+| @octokit/types | `^18.0.0` | `^19.0.0` |
+
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/octokit__oauth-methods&labels=bug).
 

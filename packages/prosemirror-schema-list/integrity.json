@@ -40,5 +40,28 @@
       "timestamp": "2026-03-30T12:27:51.142Z",
       "version": "1.5.1-depup.1"
     }
+  },
+  "1.6.1": {
+    "0": {
+      "changes": {
+        "prosemirror-model": {
+          "from": "^1.0.0",
+          "to": "^1.25.13"
+        },
+        "prosemirror-transform": {
+          "from": "^1.7.3",
+          "to": "^1.12.8"
+        },
+        "prosemirror-state": {
+          "from": "^1.0.0",
+          "to": "^1.4.4"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T02:01:08.166Z",
+      "version": "1.6.1-depup.0"
+    }
   }
 }

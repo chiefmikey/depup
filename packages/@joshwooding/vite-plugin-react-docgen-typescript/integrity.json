@@ -64,5 +64,24 @@
       "timestamp": "2026-09-07T16:10:54.973Z",
       "version": "0.9.0-depup.0"
     }
+  },
+  "0.9.1": {
+    "0": {
+      "changes": {
+        "react-docgen-typescript": {
+          "from": "^2.2.2",
+          "to": "^2.4.0"
+        },
+        "tinyglobby": {
+          "from": "^0.2.16",
+          "to": "^0.2.17"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T02:12:05.666Z",
+      "version": "0.9.1-depup.0"
+    }
   }
 }

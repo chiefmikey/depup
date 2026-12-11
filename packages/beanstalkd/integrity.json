@@ -1,30 +1,5 @@
 {
   "2.2.5": {
-    "1": {
-      "changes": {
-        "babel-runtime": {
-          "from": "^5.8.25",
-          "to": "^6.26.0"
-        },
-        "bluebird": {
-          "from": "^3.4.7",
-          "to": "^3.7.2"
-        },
-        "debug": {
-          "from": "^2.2.0",
-          "to": "^4.4.3"
-        },
-        "js-yaml": {
-          "from": "^3.13.1",
-          "to": "^4.2.0"
-        }
-      },
-      "depsUpdated": 4,
-      "smokeTest": "passed",
-      "status": "failed",
-      "timestamp": "2026-06-01T02:16:55.917Z",
-      "version": "2.2.5-depup.1"
-    },
     "2": {
       "changes": {
         "babel-runtime": {
@@ -124,6 +99,31 @@
       "status": "published",
       "timestamp": "2026-10-16T00:31:41.948Z",
       "version": "2.2.5-depup.5"
+    },
+    "6": {
+      "changes": {
+        "babel-runtime": {
+          "from": "^5.8.25",
+          "to": "^6.26.0"
+        },
+        "bluebird": {
+          "from": "^3.4.7",
+          "to": "^3.7.2"
+        },
+        "debug": {
+          "from": "^2.2.0",
+          "to": "^4.4.3"
+        },
+        "js-yaml": {
+          "from": "^3.13.1",
+          "to": "^5.6.0"
+        }
+      },
+      "depsUpdated": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:18:31.267Z",
+      "version": "2.2.5-depup.6"
     }
   }
 }

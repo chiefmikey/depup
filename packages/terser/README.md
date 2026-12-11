@@ -12,7 +12,7 @@ npm install @depup/terser
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 5.51.2 | **DepUp version**: 5.51.2-depup.0 | **Updated**: 10/10/2026 | **Import test**: passed
+**Original version**: 5.51.4 | **DepUp version**: 5.51.4-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
@@ -20,7 +20,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 |------------|----------|--------|
 | @jridgewell/source-map | `^0.3.3` | `^0.3.11` |
 | acorn | `^8.15.0` | `^8.19.0` |
-| commander | `^2.20.0` | `^15.0.0` |
+| commander | `^2.20.0` | `^15.1.0` |
 | source-map-support | `~0.5.20` | `^0.5.21` |
 
 

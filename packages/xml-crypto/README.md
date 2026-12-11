@@ -12,14 +12,14 @@ npm install @depup/xml-crypto
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 6.4.0 | **DepUp version**: 6.4.0-depup.0 | **Updated**: 10/14/2026 | **Import test**: passed
+**Original version**: 6.4.0 | **DepUp version**: 6.4.0-depup.1 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | @xmldom/xmldom | `^0.8.15` | `^0.9.12` |
-| xpath | `^0.0.33` | `^0.0.35` |
+| xpath | `^0.0.33` | `^0.1.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/xml-crypto&labels=bug).

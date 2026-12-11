@@ -605,5 +605,20 @@
       "timestamp": "2026-10-19T08:16:39.797Z",
       "version": "16.4.2-depup.9"
     }
+  },
+  "16.5.1": {
+    "0": {
+      "changes": {
+        "webpack-bundle-analyzer": {
+          "from": "4.10.1",
+          "to": "^5.4.3"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "passed",
+      "status": "failed",
+      "timestamp": "2026-12-11T02:12:38.325Z",
+      "version": "16.5.1-depup.0"
+    }
   }
 }
