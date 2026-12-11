@@ -1,0 +1,195 @@
+{
+  "name": "@depup/react-i18next",
+  "version": "18.0.3-depup.1",
+  "description": "Internationalization for react done right. Using the i18next i18n ecosystem. (with updated dependencies)",
+  "main": "dist/commonjs/index.js",
+  "types": "./index.d.mts",
+  "jsnext:main": "dist/es/index.js",
+  "module": "dist/es/index.js",
+  "files": [
+    "dist",
+    "src",
+    "*.d.ts",
+    "*.d.mts",
+    "augment-react.js",
+    "react-i18next.js",
+    "react-i18next.min.js",
+    "CHANGELOG.md",
+    "changes.json",
+    "README.md"
+  ],
+  "keywords": [
+    "react-i18next",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "i18next",
+    "internationalization",
+    "i18n",
+    "translation",
+    "localization",
+    "l10n",
+    "globalization",
+    "react",
+    "reactjs"
+  ],
+  "exports": {
+    "./package.json": "./package.json",
+    ".": {
+      "types": {
+        "require": "./index.d.ts",
+        "import": "./index.d.mts"
+      },
+      "react-server": {
+        "import": "./dist/es/index.react-server.js",
+        "require": "./dist/commonjs/index.react-server.js",
+        "default": "./dist/es/index.react-server.js"
+      },
+      "module": "./dist/es/index.js",
+      "import": "./dist/es/index.js",
+      "require": "./dist/commonjs/index.js",
+      "default": "./dist/es/index.js"
+    },
+    "./TransWithoutContext": {
+      "types": {
+        "require": "./TransWithoutContext.d.ts",
+        "import": "./TransWithoutContext.d.mts"
+      },
+      "module": "./dist/es/TransWithoutContext.js",
+      "import": "./dist/es/TransWithoutContext.js",
+      "require": "./dist/commonjs/TransWithoutContext.js",
+      "default": "./dist/es/TransWithoutContext.js"
+    },
+    "./IcuTransWithoutContext": {
+      "types": {
+        "require": "./IcuTransWithoutContext.d.ts",
+        "import": "./IcuTransWithoutContext.d.mts"
+      },
+      "module": "./dist/es/IcuTransWithoutContext.js",
+      "import": "./dist/es/IcuTransWithoutContext.js",
+      "require": "./dist/commonjs/IcuTransWithoutContext.js",
+      "default": "./dist/es/IcuTransWithoutContext.js"
+    },
+    "./initReactI18next": {
+      "types": {
+        "require": "./initReactI18next.d.ts",
+        "import": "./initReactI18next.d.mts"
+      },
+      "module": "./dist/es/initReactI18next.js",
+      "import": "./dist/es/initReactI18next.js",
+      "require": "./dist/commonjs/initReactI18next.js",
+      "default": "./dist/es/initReactI18next.js"
+    },
+    "./augment-react": {
+      "types": {
+        "require": "./augment-react.d.ts",
+        "import": "./augment-react.d.mts"
+      },
+      "default": "./augment-react.js"
+    }
+  },
+  "homepage": "https://github.com/i18next/react-i18next",
+  "bugs": "https://github.com/i18next/react-i18next/issues",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/i18next/react-i18next.git"
+  },
+  "dependencies": {
+    "html-parse-stringify": "^4.0.1"
+  },
+  "peerDependencies": {
+    "@types/react": "*",
+    "i18next": ">= 27.0.1",
+    "react": ">= 18.0.0",
+    "typescript": "^5 || ^6 || ^7"
+  },
+  "peerDependenciesMeta": {
+    "@types/react": {
+      "optional": true
+    },
+    "typescript": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.29.7",
+    "@babel/core": "^7.29.7",
+    "@babel/preset-env": "^7.29.7",
+    "@babel/preset-react": "^7.29.7",
+    "@eslint-react/eslint-plugin": "^5.28.8",
+    "@rollup/plugin-babel": "^7.1.0",
+    "@rollup/plugin-commonjs": "^29.0.3",
+    "@rollup/plugin-node-resolve": "^16.0.3",
+    "@rollup/plugin-replace": "^6.0.3",
+    "@rollup/plugin-terser": "^1.0.2",
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/jest-dom": "^7.0.1",
+    "@testing-library/react": "^16.3.3",
+    "@types/react": "^19.3.0",
+    "@vitest/coverage-v8": "^5.1.0",
+    "cpy-cli": "^7.0.0",
+    "cross-env": "^10.1.0",
+    "eslint": "^10.14.0",
+    "eslint-plugin-jest-dom": "^5.10.1",
+    "eslint-plugin-testing-library": "^7.16.2",
+    "happy-dom": "^21.0.4",
+    "husky": "^9.1.7",
+    "i18next": "^27.0.1",
+    "lint-staged": "^17.6.0",
+    "mkdirp": "^3.0.1",
+    "neostandard": "^0.14.1",
+    "prettier": "^3.9.10",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "rimraf": "^6.1.4",
+    "rollup": "^4.67.4",
+    "typescript": "~6.0.3",
+    "vitest": "^5.1.0",
+    "yargs": "^18.2.0"
+  },
+  "scripts": {
+    "clean": "rimraf dist && mkdirp dist",
+    "lint": "eslint --cache .",
+    "lint:fix": "eslint --cache --fix .",
+    "format": "prettier . --check",
+    "format:fix": "prettier . --write --list-different",
+    "copy": "cpy ./dist/umd/react-i18next.min.js ./dist/umd/react-i18next.js . --flat && echo '{\"type\":\"module\",\"sideEffects\":false}' > dist/es/package.json",
+    "build:es": "cross-env BABEL_ENV=ESNext babel src --out-dir dist/es",
+    "build:cjs": "babel src --out-dir dist/commonjs",
+    "build:umd": "rollup -c rollup.config.mjs --format umd && rollup -c rollup.config.mjs --format umd --uglify",
+    "build:iife": "rollup -c rollup.config.mjs --format iife && rollup -c rollup.config.mjs --format iife --uglify",
+    "build": "npm run clean && npm run build:cjs && npm run build:es && npm run build:umd && npm run copy",
+    "fix_dist_package": "node -e 'console.log(`{\"type\":\"module\",\"version\":\"${process.env.npm_package_version}\",\"sideEffects\":false}`)' > dist/es/package.json",
+    "preversion": "npm run build && git push",
+    "postversion": "npm run fix_dist_package && git push && git push --tags",
+    "test": "vitest",
+    "test:coverage": "npm run test -- --coverage --run",
+    "test:typescript": "npm run test:typescript:issue-1899 && vitest --config vitest.workspace.typescript.mts",
+    "test:typescript:issue-1899": "bash test/typescript/issue-1899/check-types.sh",
+    "contributors:add": "npx all-contributors-cli add",
+    "contributors:generate": "npx all-contributors-cli generate"
+  },
+  "author": "Jan Mühlemann <jan.muehlemann@gmail.com> (https://github.com/jamuhl)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "lock": false,
+  "sideEffects": false,
+  "overrides": {
+    "minimatch": "^11.0.4",
+    "@babel/cli": {
+      "glob": "^14.0.3"
+    }
+  },
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "react-i18next",
+    "originalVersion": "18.0.3",
+    "processedAt": "2026-12-11T08:16:10.263Z",
+    "smokeTest": "failed"
+  }
+}

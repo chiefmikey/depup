@@ -12,11 +12,15 @@ npm install @depup/focus-trap-react
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 12.0.3 | **DepUp version**: 12.0.3-depup.33 | **Updated**: 10/4/2026 | **Import test**: failed
+**Original version**: 12.0.4 | **DepUp version**: 12.0.4-depup.0 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
-No dependencies were updated (all already at latest).
+| Dependency | Original | Updated |
+|------------|----------|--------|
+| focus-trap | `^8.2.5` | `^8.2.6` |
+| tabbable | `^6.5.2` | `^6.5.3` |
+
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/focus-trap-react&labels=bug).
 

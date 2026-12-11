@@ -14,6 +14,31 @@
       "status": "published",
       "timestamp": "2026-03-17T16:36:34.569Z",
       "version": "2.1.1-depup.0"
+    },
+    "1": {
+      "changes": {
+        "debug": {
+          "from": "^4.4.0",
+          "to": "^4.4.3"
+        },
+        "encodeurl": {
+          "from": "^2.0.0",
+          "to": "^3.0.1"
+        },
+        "on-finished": {
+          "from": "^2.4.1",
+          "to": "^2.4.2"
+        },
+        "statuses": {
+          "from": "^2.0.1",
+          "to": "^3.0.0"
+        }
+      },
+      "depsUpdated": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T08:12:53.232Z",
+      "version": "2.1.1-depup.1"
     }
   }
 }

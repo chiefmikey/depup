@@ -1,0 +1,101 @@
+{
+  "name": "@depup/cronstrue",
+  "title": "cRonstrue",
+  "version": "3.67.0-depup.0",
+  "description": "Convert cron expressions into human readable descriptions (with updated dependencies)",
+  "author": "Brady Holt",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/bradymholt/cronstrue/issues"
+  },
+  "homepage": "https://github.com/bradymholt/cronstrue",
+  "keywords": [
+    "cronstrue",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "cron",
+    "cronjob",
+    "crontab",
+    "schedule",
+    "parser",
+    "cron expression",
+    "cron description",
+    "pretty cron",
+    "cron for humans",
+    "cron translated",
+    "cron english",
+    "cron schedule"
+  ],
+  "main": "dist/cronstrue.js",
+  "bin": {
+    "cronstrue": "bin/cli.js"
+  },
+  "typings": "dist/cronstrue.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/cronstrue.d.ts",
+      "default": "./dist/cronstrue.js"
+    },
+    "./i18n": {
+      "types": "./i18n.d.ts",
+      "default": "./i18n.js"
+    },
+    "./locales/*.js": "./locales/*.js",
+    "./locales/*": "./locales/*.js",
+    "./dist/*.js": "./dist/*.js",
+    "./dist/*.d.ts": "./dist/*.d.ts",
+    "./dist/*": "./dist/*.js",
+    "./bin/*.js": "./bin/*.js",
+    "./bin/*": "./bin/*.js",
+    "./package.json": "./package.json",
+    "./*": "./*"
+  },
+  "files": [
+    "dist/",
+    "locales/",
+    "i18n.js",
+    "i18n.d.ts",
+    "changes.json",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bradymholt/cRonstrue.git"
+  },
+  "prettier": {
+    "printWidth": 120
+  },
+  "devDependencies": {
+    "@types/chai": "^4.2.11",
+    "@types/mocha": "^10.0.10",
+    "chai": "^4.2.0",
+    "mocha": "^12.0.1",
+    "pixl-xml": "^1.0.13",
+    "prettier": "^3.10.1",
+    "terser-webpack-plugin": "^5.3.1",
+    "ts-loader": "^9.2.6",
+    "ts-node": "^10.5.0",
+    "typescript": "^5.9.3",
+    "webpack": "^5.69.1",
+    "webpack-cli": "^4.9.2"
+  },
+  "scripts": {
+    "start": "npm run build",
+    "build": "npx tsc -p ./src --emitDeclarationOnly",
+    "bundle": "rm -rf ./dist && webpack",
+    "test": "npx mocha --reporter spec --require ts-node/register \"./test/**/*.ts\"",
+    "format": "prettier --write \"src/**/*.ts\" \"test/**/*.ts\"",
+    "format:check": "prettier --check \"src/**/*.ts\" \"test/**/*.ts\""
+  },
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "cronstrue",
+    "originalVersion": "3.67.0",
+    "processedAt": "2026-12-11T08:10:56.052Z",
+    "smokeTest": "passed"
+  }
+}

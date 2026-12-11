@@ -1306,6 +1306,51 @@
       "status": "published",
       "timestamp": "2026-10-03T17:23:01.427Z",
       "version": "8.0.0-depup.0"
+    },
+    "1": {
+      "changes": {
+        "@alcalzone/ansi-tokenize": {
+          "from": "^0.3.1",
+          "to": "^0.4.0"
+        },
+        "cli-cursor": {
+          "from": "^4.0.0",
+          "to": "^5.0.0"
+        },
+        "cli-truncate": {
+          "from": "^6.0.0",
+          "to": "^6.2.0"
+        },
+        "es-toolkit": {
+          "from": "^1.52.0",
+          "to": "^1.54.0"
+        },
+        "indent-string": {
+          "from": "^5.0.0",
+          "to": "^6.0.0"
+        },
+        "quick-lru": {
+          "from": "^7.3.0",
+          "to": "^8.0.0"
+        },
+        "signal-exit": {
+          "from": "^3.0.7",
+          "to": "^4.1.0"
+        },
+        "string-width": {
+          "from": "^8.3.0",
+          "to": "^9.0.0"
+        },
+        "type-fest": {
+          "from": "^5.10.0",
+          "to": "^6.0.3"
+        }
+      },
+      "depsUpdated": 9,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T08:14:40.032Z",
+      "version": "8.0.0-depup.1"
     }
   }
 }

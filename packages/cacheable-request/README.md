@@ -12,14 +12,14 @@ npm install @depup/cacheable-request
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 13.0.19 | **DepUp version**: 13.0.19-depup.56 | **Updated**: 10/15/2026 | **Import test**: passed
+**Original version**: 13.0.19 | **DepUp version**: 13.0.19-depup.57 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | http-cache-semantics | `^4.2.0` | `^4.3.0` |
-| keyv | `^5.6.0` | `^6.1.0` |
+| keyv | `^5.6.0` | `^6.2.0` |
 | normalize-url | `^8.1.1` | `^10.0.0` |
 
 

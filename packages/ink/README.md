@@ -12,15 +12,21 @@ npm install @depup/ink
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 8.0.0 | **DepUp version**: 8.0.0-depup.0 | **Updated**: 10/3/2026 | **Import test**: failed
+**Original version**: 8.0.0 | **DepUp version**: 8.0.0-depup.1 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
+| @alcalzone/ansi-tokenize | `^0.3.1` | `^0.4.0` |
 | cli-cursor | `^4.0.0` | `^5.0.0` |
-| cli-truncate | `^6.0.0` | `^6.1.1` |
+| cli-truncate | `^6.0.0` | `^6.2.0` |
+| es-toolkit | `^1.52.0` | `^1.54.0` |
+| indent-string | `^5.0.0` | `^6.0.0` |
+| quick-lru | `^7.3.0` | `^8.0.0` |
 | signal-exit | `^3.0.7` | `^4.1.0` |
+| string-width | `^8.3.0` | `^9.0.0` |
+| type-fest | `^5.10.0` | `^6.0.3` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/ink&labels=bug).

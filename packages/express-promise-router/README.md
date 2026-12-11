@@ -12,14 +12,14 @@ npm install @depup/express-promise-router
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 4.1.1 | **DepUp version**: 4.1.1-depup.0 | **Updated**: 3/19/2026 | **Import test**: failed
+**Original version**: 4.1.1 | **DepUp version**: 4.1.1-depup.1 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | lodash.flattendeep | `^4.0.0` | `^4.4.0` |
-| methods | `^1.0.0` | `^1.1.2` |
+| methods | `^1.0.0` | `^2.0.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/express-promise-router&labels=bug).

@@ -12,24 +12,21 @@ npm install @depup/fork-ts-checker-webpack-plugin
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 9.1.0 | **DepUp version**: 9.1.0-depup.23 | **Updated**: 10/19/2026 | **Import test**: passed
+**Original version**: 9.2.4 | **DepUp version**: 9.2.4-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @babel/code-frame | `^7.16.7` | `^8.0.6` |
+| @babel/code-frame | `^7.29.7` | `^8.1.5` |
 | chalk | `^4.1.2` | `^6.0.1` |
-| chokidar | `^4.0.1` | `^5.0.0` |
-| cosmiconfig | `^8.2.0` | `^10.0.1` |
-| deepmerge | `^4.2.2` | `^4.3.1` |
-| fs-extra | `^10.0.0` | `^11.4.1` |
-| memfs | `^3.4.1` | `^4.80.0` |
-| minimatch | `^3.0.4` | `^10.2.6` |
+| chokidar | `^4.0.3` | `^6.0.1` |
+| cosmiconfig | `^9.0.2` | `^10.0.1` |
+| memfs | `^3.6.0` | `^4.80.1` |
+| minimatch | `^9.0.9` | `^11.0.12` |
 | node-abort-controller | `^3.0.1` | `^3.1.1` |
-| schema-utils | `^3.1.1` | `^4.8.0` |
-| semver | `^7.3.5` | `^7.8.5` |
-| tapable | `^2.2.1` | `^2.3.3` |
+| schema-utils | `^4.8.3` | `^4.8.7` |
+| tapable | `^2.3.4` | `^2.3.6` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/fork-ts-checker-webpack-plugin&labels=bug).

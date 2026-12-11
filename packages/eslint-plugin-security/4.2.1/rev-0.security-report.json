@@ -1,0 +1,42 @@
+{
+  "duration_ms": 2422,
+  "findings": [
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: .eslint-doc-generatorrc.js",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: .markdownlint.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: .markdownlintignore",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: .release-please-manifest.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "npm audit: 4 critical, 13 high, 26 moderate, 1 low",
+      "kind": "vulnerability",
+      "scan": "vulnerability_scan"
+    }
+  ],
+  "passed": true,
+  "scanned_at": "2026-12-11T08:12:23.766Z",
+  "scans": {
+    "malware_scan": "skipped (clamav unavailable)",
+    "pattern_scan": "passed",
+    "vulnerability_scan": "failed"
+  }
+}

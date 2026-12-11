@@ -438,6 +438,99 @@
       "status": "published",
       "timestamp": "2026-10-09T16:10:12.323Z",
       "version": "5.3.0-depup.0"
+    },
+    "1": {
+      "changes": {
+        "body-parser": {
+          "from": "^2.3.0",
+          "to": "^2.4.0"
+        },
+        "content-disposition": {
+          "from": "^2.0.1",
+          "to": "^3.1.0"
+        },
+        "content-type": {
+          "from": "^2.0.0",
+          "to": "^3.1.1"
+        },
+        "cookie": {
+          "from": "^0.7.1",
+          "to": "^2.0.2"
+        },
+        "cookie-signature": {
+          "from": "^1.2.1",
+          "to": "^1.2.2"
+        },
+        "debug": {
+          "from": "^4.4.0",
+          "to": "^4.4.3"
+        },
+        "encodeurl": {
+          "from": "^2.0.0",
+          "to": "^3.0.1"
+        },
+        "etag": {
+          "from": "^1.8.1",
+          "to": "^2.0.0"
+        },
+        "finalhandler": {
+          "from": "^2.1.0",
+          "to": "^2.1.1"
+        },
+        "fresh": {
+          "from": "^2.0.0",
+          "to": "^3.0.0"
+        },
+        "http-errors": {
+          "from": "^2.0.0",
+          "to": "^2.0.1"
+        },
+        "mime-types": {
+          "from": "^3.0.0",
+          "to": "^3.0.2"
+        },
+        "on-finished": {
+          "from": "^2.4.1",
+          "to": "^2.4.2"
+        },
+        "qs": {
+          "from": "^6.16.0",
+          "to": "^6.17.2"
+        },
+        "range-parser": {
+          "from": "^1.2.1",
+          "to": "^2.0.0"
+        },
+        "router": {
+          "from": "^2.2.0",
+          "to": "^2.3.0"
+        },
+        "send": {
+          "from": "^1.1.0",
+          "to": "^1.2.1"
+        },
+        "serve-static": {
+          "from": "^2.2.0",
+          "to": "^2.2.1"
+        },
+        "statuses": {
+          "from": "^2.0.1",
+          "to": "^3.0.0"
+        },
+        "type-is": {
+          "from": "^2.1.0",
+          "to": "^3.0.0"
+        },
+        "vary": {
+          "from": "^1.1.2",
+          "to": "^2.0.0"
+        }
+      },
+      "depsUpdated": 21,
+      "smokeTest": "passed",
+      "status": "failed",
+      "timestamp": "2026-12-11T08:12:38.750Z",
+      "version": "5.3.0-depup.1"
     }
   }
 }

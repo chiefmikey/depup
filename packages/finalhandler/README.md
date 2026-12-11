@@ -12,14 +12,16 @@ npm install @depup/finalhandler
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 2.1.1 | **DepUp version**: 2.1.1-depup.0 | **Updated**: 3/17/2026 | **Import test**: unknown
+**Original version**: 2.1.1 | **DepUp version**: 2.1.1-depup.1 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | debug | `^4.4.0` | `^4.4.3` |
-| statuses | `^2.0.1` | `^2.0.2` |
+| encodeurl | `^2.0.0` | `^3.0.1` |
+| on-finished | `^2.4.1` | `^2.4.2` |
+| statuses | `^2.0.1` | `^3.0.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/finalhandler&labels=bug).

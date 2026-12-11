@@ -12,13 +12,15 @@ npm install @depup/command-line-usage
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 7.0.4 | **DepUp version**: 7.0.4-depup.0 | **Updated**: 3/19/2026 | **Import test**: passed
+**Original version**: 7.0.4 | **DepUp version**: 7.0.4-depup.1 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| chalk-template | `^0.4.0` | `^1.1.2` |
+| array-back | `^6.2.2` | `^6.2.3` |
+| chalk-template | `^0.4.0` | `^1.1.3` |
+| typical | `^7.3.0` | `^8.0.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/command-line-usage&labels=bug).

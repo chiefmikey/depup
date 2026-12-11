@@ -67,6 +67,23 @@
       "status": "published",
       "timestamp": "2026-09-09T00:33:48.479Z",
       "version": "6.1.35-depup.3"
+    },
+    "4": {
+      "changes": {
+        "@graphql-tools/delegate": {
+          "from": "^8.8.1",
+          "to": "^14.0.2"
+        },
+        "@graphql-tools/schema": {
+          "from": "^8.5.1",
+          "to": "^11.0.10"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T08:14:08.413Z",
+      "version": "6.1.35-depup.4"
     }
   }
 }

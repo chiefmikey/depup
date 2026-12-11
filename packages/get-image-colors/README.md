@@ -12,13 +12,13 @@ npm install @depup/get-image-colors
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 4.0.1 | **DepUp version**: 4.0.1-depup.0 | **Updated**: 3/19/2026 | **Import test**: failed
+**Original version**: 4.0.1 | **DepUp version**: 4.0.1-depup.1 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| chroma-js | `^2.1.0` | `^3.2.0` |
+| chroma-js | `^2.1.0` | `^3.3.0` |
 | get-pixels | `^3.3.2` | `^3.3.3` |
 | get-svg-colors | `^2.0.0` | `^2.0.1` |
 | pify | `^5.0.0` | `^6.1.0` |

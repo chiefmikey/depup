@@ -12,22 +12,22 @@ npm install @depup/graphql-config
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 5.1.8 | **DepUp version**: 5.1.8-depup.1 | **Updated**: 10/15/2026 | **Import test**: passed
+**Original version**: 6.0.0 | **DepUp version**: 6.0.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @graphql-tools/graphql-file-loader | `^8.1.22` | `^8.1.24` |
-| @graphql-tools/json-file-loader | `^8.0.36` | `^8.0.38` |
-| @graphql-tools/load | `^8.1.19` | `^8.1.21` |
-| @graphql-tools/merge | `^9.2.6` | `^9.2.8` |
-| @graphql-tools/url-loader | `^9.1.12` | `^9.1.14` |
-| @graphql-tools/utils | `^12.0.3` | `^12.1.0` |
+| @graphql-tools/graphql-file-loader | `^9.0.6` | `^9.1.3` |
+| @graphql-tools/json-file-loader | `^9.0.6` | `^9.0.10` |
+| @graphql-tools/load | `^9.0.6` | `^9.1.4` |
+| @graphql-tools/merge | `^10.0.6` | `^10.0.10` |
+| @graphql-tools/url-loader | `^10.0.6` | `^10.0.10` |
+| @graphql-tools/utils | `^13.1.3` | `^13.2.3` |
 | cosmiconfig | `^8.1.0` | `^10.0.1` |
 | jiti | `^2.0.0` | `^2.7.0` |
-| minimatch | `^10.0.0` | `^10.2.6` |
-| tslib | `^2.4.0` | `^2.8.1` |
+| minimatch | `^10.0.0` | `^11.0.12` |
+| tslib | `^2.4.0` | `^2.9.1` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/graphql-config&labels=bug).

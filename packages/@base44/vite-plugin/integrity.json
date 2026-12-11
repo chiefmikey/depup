@@ -1573,6 +1573,31 @@
       "status": "failed",
       "timestamp": "2026-12-11T02:10:28.815Z",
       "version": "1.0.56-depup.0"
+    },
+    "1": {
+      "changes": {
+        "@babel/generator": {
+          "from": "^7.28.5",
+          "to": "^8.1.5"
+        },
+        "@babel/parser": {
+          "from": "^7.28.5",
+          "to": "^8.1.6"
+        },
+        "@babel/traverse": {
+          "from": "^7.28.5",
+          "to": "^8.1.6"
+        },
+        "@babel/types": {
+          "from": "^7.28.5",
+          "to": "^8.1.6"
+        }
+      },
+      "depsUpdated": 4,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T08:17:23.293Z",
+      "version": "1.0.56-depup.1"
     }
   }
 }

@@ -259,6 +259,23 @@
       "status": "published",
       "timestamp": "2026-10-16T00:32:47.548Z",
       "version": "10.0.1-depup.1"
+    },
+    "2": {
+      "changes": {
+        "env-paths": {
+          "from": "^2.2.1",
+          "to": "^4.0.0"
+        },
+        "js-yaml": {
+          "from": "^5.4.1",
+          "to": "^5.6.0"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T08:10:52.128Z",
+      "version": "10.0.1-depup.2"
     }
   }
 }

@@ -12,24 +12,24 @@ npm install @depup/eslint-config-react-app
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 7.0.1 | **DepUp version**: 7.0.1-depup.61 | **Updated**: 10/13/2026 | **Import test**: passed
+**Original version**: 7.0.1 | **DepUp version**: 7.0.1-depup.62 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @babel/core | `^7.16.0` | `^8.0.7` |
-| @babel/eslint-parser | `^7.16.3` | `^8.0.7` |
+| @babel/core | `^7.16.0` | `^8.1.5` |
+| @babel/eslint-parser | `^7.16.3` | `^8.1.5` |
 | @rushstack/eslint-patch | `^1.1.0` | `^1.16.1` |
-| @typescript-eslint/eslint-plugin | `^5.5.0` | `^8.71.2` |
-| @typescript-eslint/parser | `^5.5.0` | `^8.71.2` |
+| @typescript-eslint/eslint-plugin | `^5.5.0` | `^8.75.0` |
+| @typescript-eslint/parser | `^5.5.0` | `^8.75.0` |
 | babel-preset-react-app | `^10.0.1` | `^10.1.0` |
 | eslint-plugin-import | `^2.25.3` | `^2.32.0` |
-| eslint-plugin-jest | `^25.3.0` | `^29.17.0` |
+| eslint-plugin-jest | `^25.3.0` | `^29.17.5` |
 | eslint-plugin-jsx-a11y | `^6.5.1` | `^6.10.2` |
 | eslint-plugin-react | `^7.27.1` | `^7.37.5` |
 | eslint-plugin-react-hooks | `^4.3.0` | `^7.1.1` |
-| eslint-plugin-testing-library | `^5.0.1` | `^7.16.2` |
+| eslint-plugin-testing-library | `^5.0.1` | `^7.16.3` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/eslint-config-react-app&labels=bug).

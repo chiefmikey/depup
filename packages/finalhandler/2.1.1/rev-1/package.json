@@ -1,0 +1,82 @@
+{
+  "name": "@depup/finalhandler",
+  "description": "Node.js final http responder (with updated dependencies)",
+  "version": "2.1.1-depup.1",
+  "author": "Douglas Christopher Wilson <doug@somethingdoug.com>",
+  "license": "MIT",
+  "repository": "pillarjs/finalhandler",
+  "funding": {
+    "type": "opencollective",
+    "url": "https://opencollective.com/express"
+  },
+  "dependencies": {
+    "debug": "^4.4.3",
+    "encodeurl": "^3.0.1",
+    "escape-html": "^1.0.3",
+    "on-finished": "^2.4.2",
+    "parseurl": "^1.3.3",
+    "statuses": "^3.0.0"
+  },
+  "devDependencies": {
+    "eslint": "^7.32.0",
+    "eslint-config-standard": "^14.1.1",
+    "eslint-plugin-import": "^2.31.0",
+    "eslint-plugin-markdown": "^2.2.1",
+    "eslint-plugin-node": "^11.1.0",
+    "eslint-plugin-promise": "^5.2.0",
+    "eslint-plugin-standard": "^4.1.0",
+    "mocha": "^11.0.1",
+    "nyc": "^17.1.0",
+    "supertest": "^7.0.0"
+  },
+  "files": [
+    "LICENSE",
+    "HISTORY.md",
+    "index.js",
+    "changes.json",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">= 18.0.0"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "test": "mocha --reporter spec --check-leaks test/",
+    "test-ci": "nyc --reporter=lcovonly --reporter=text npm test",
+    "test-cov": "nyc --reporter=html --reporter=text npm test",
+    "test-inspect": "mocha --reporter spec --inspect --inspect-brk test/"
+  },
+  "keywords": [
+    "finalhandler",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {
+      "debug": {
+        "from": "^4.4.0",
+        "to": "^4.4.3"
+      },
+      "encodeurl": {
+        "from": "^2.0.0",
+        "to": "^3.0.1"
+      },
+      "on-finished": {
+        "from": "^2.4.1",
+        "to": "^2.4.2"
+      },
+      "statuses": {
+        "from": "^2.0.1",
+        "to": "^3.0.0"
+      }
+    },
+    "depsUpdated": 4,
+    "originalPackage": "finalhandler",
+    "originalVersion": "2.1.1",
+    "processedAt": "2026-12-11T08:12:52.191Z",
+    "smokeTest": "passed"
+  }
+}

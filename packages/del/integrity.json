@@ -62,6 +62,23 @@
       "status": "published",
       "timestamp": "2026-10-09T23:42:44.840Z",
       "version": "9.0.1-depup.1"
+    },
+    "2": {
+      "changes": {
+        "globby": {
+          "from": "^16.2.4",
+          "to": "^17.0.0"
+        },
+        "p-map": {
+          "from": "^7.0.8",
+          "to": "^7.1.2"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "failed",
+      "timestamp": "2026-12-11T08:11:29.124Z",
+      "version": "9.0.1-depup.2"
     }
   }
 }

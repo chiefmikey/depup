@@ -12,16 +12,22 @@ npm install @depup/eslint-plugin-unicorn
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 78.0.0 | **DepUp version**: 78.0.0-depup.16 | **Updated**: 10/19/2026 | **Import test**: passed
+**Original version**: 80.0.0 | **DepUp version**: 80.0.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @eslint/css-tree | `^4.1.1` | `^4.1.2` |
-| browserslist | `^4.29.1` | `^4.29.3` |
-| globals | `^17.12.0` | `^17.13.0` |
-| regjsparser | `^0.13.3` | `^0.13.4` |
+| @eslint/css-tree | `^4.1.1` | `^4.1.5` |
+| browserslist | `^4.29.1` | `^4.29.6` |
+| ci-info | `^4.4.0` | `^4.5.0` |
+| core-js-compat | `^3.50.0` | `^3.51.0` |
+| entities | `^8.1.0` | `^9.0.0` |
+| globals | `^17.12.0` | `^17.15.0` |
+| indent-string | `^5.0.0` | `^6.0.0` |
+| parse5 | `^8.0.1` | `^8.1.1` |
+| regjsparser | `^0.13.3` | `^1.0.1` |
+| semver | `^7.8.5` | `^7.8.6` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/eslint-plugin-unicorn&labels=bug).

@@ -1,0 +1,168 @@
+{
+  "name": "@depup/fork-ts-checker-webpack-plugin",
+  "version": "9.2.4-depup.0",
+  "description": "Runs typescript type checker and linter on separate process. (with updated dependencies)",
+  "keywords": [
+    "fork-ts-checker-webpack-plugin",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "webpack",
+    "plugin",
+    "typescript",
+    "typecheck",
+    "ts-loader",
+    "fork",
+    "fast"
+  ],
+  "bugs": {
+    "url": "https://github.com/TypeStrong/fork-ts-checker-webpack-plugin/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TypeStrong/fork-ts-checker-webpack-plugin.git"
+  },
+  "license": "MIT",
+  "author": "Piotr Oleś <piotrek.oles@gmail.com>",
+  "contributors": [
+    "Piotr Oleś <piotrek.oles@gmail.com> (https://github.com/piotr-oles)",
+    "John Reilly <johnny_reilly@hotmail.com> (https://johnnyreilly.com)"
+  ],
+  "files": [
+    "lib",
+    "changes.json",
+    "README.md"
+  ],
+  "main": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "scripts": {
+    "build": "cross-env rimraf lib && cross-env tsc --version && cross-env tsc",
+    "lint": "cross-env eslint ./src ./test",
+    "test": "npm run build && npm run test:unit && npm run test:e2e",
+    "test:unit": "cross-env jest --config=test/unit/jest.config.js",
+    "test:e2e": "npm pack && cross-env jest --config=test/e2e/jest.config.js --ci -i -b",
+    "commit": "cross-env git-cz",
+    "semantic-release": "semantic-release"
+  },
+  "commitlint": {
+    "extends": [
+      "@commitlint/config-conventional"
+    ]
+  },
+  "lint-staged": {
+    "*.ts": "eslint --fix"
+  },
+  "config": {
+    "commitizen": {
+      "path": "cz-conventional-changelog"
+    }
+  },
+  "dependencies": {
+    "@babel/code-frame": "^8.1.5",
+    "chalk": "^6.0.1",
+    "chokidar": "^6.0.1",
+    "cosmiconfig": "^10.0.1",
+    "deepmerge": "^4.3.1",
+    "fs-extra": "^11.4.1",
+    "memfs": "^4.80.1",
+    "minimatch": "^11.0.12",
+    "node-abort-controller": "^3.1.1",
+    "schema-utils": "^4.8.7",
+    "semver": "^7.8.6",
+    "tapable": "^2.3.6"
+  },
+  "peerDependencies": {
+    "typescript": ">3.6.0",
+    "webpack": "^5.11.0"
+  },
+  "devDependencies": {
+    "@commitlint/config-conventional": "^20.5.3",
+    "@eslint/js": "^9.39.5",
+    "@semantic-release/commit-analyzer": "^13.0.1",
+    "@semantic-release/exec": "^7.1.0",
+    "@semantic-release/github": "^12.0.11",
+    "@semantic-release/npm": "^13.2.0",
+    "@semantic-release/release-notes-generator": "^14.1.1",
+    "@types/babel__code-frame": "^7.0.3",
+    "@types/fs-extra": "^11.0.4",
+    "@types/jest": "^30.0.0",
+    "@types/json-schema": "^7.0.15",
+    "@types/node": "^22.20.5",
+    "@types/semver": "^7.8.0",
+    "@typescript-eslint/eslint-plugin": "^8.72.2",
+    "@typescript-eslint/parser": "^8.72.2",
+    "@yarnpkg/cli-dist": "4.7.0",
+    "commitlint": "^20.5.3",
+    "cross-env": "^7.0.3",
+    "eslint": "^9.39.5",
+    "eslint-plugin-import": "^2.32.0",
+    "eslint-plugin-n": "^17.24.0",
+    "eslint-plugin-prettier": "^5.5.7",
+    "git-cz": "^4.9.0",
+    "husky": "^9.1.7",
+    "jest": "^30.5.2",
+    "jest-circus": "^30.5.2",
+    "jest-environment-node": "^30.5.2",
+    "json-schema": "^0.4.0",
+    "karton": "^0.4.1",
+    "lint-staged": "^15.5.2",
+    "prettier": "^3.10.1",
+    "rimraf": "^5.0.10",
+    "semantic-release": "^25.0.9",
+    "strip-ansi": "^6.0.0",
+    "ts-jest": "^29.4.15",
+    "typescript": "6.0.3",
+    "webpack": "^5.112.2"
+  },
+  "engines": {
+    "node": ">=14.21.3"
+  },
+  "packageManager": "npm@11.21.2",
+  "depup": {
+    "changes": {
+      "@babel/code-frame": {
+        "from": "^7.29.7",
+        "to": "^8.1.5"
+      },
+      "chalk": {
+        "from": "^4.1.2",
+        "to": "^6.0.1"
+      },
+      "chokidar": {
+        "from": "^4.0.3",
+        "to": "^6.0.1"
+      },
+      "cosmiconfig": {
+        "from": "^9.0.2",
+        "to": "^10.0.1"
+      },
+      "memfs": {
+        "from": "^3.6.0",
+        "to": "^4.80.1"
+      },
+      "minimatch": {
+        "from": "^9.0.9",
+        "to": "^11.0.12"
+      },
+      "node-abort-controller": {
+        "from": "^3.0.1",
+        "to": "^3.1.1"
+      },
+      "schema-utils": {
+        "from": "^4.8.3",
+        "to": "^4.8.7"
+      },
+      "tapable": {
+        "from": "^2.3.4",
+        "to": "^2.3.6"
+      }
+    },
+    "depsUpdated": 9,
+    "originalPackage": "fork-ts-checker-webpack-plugin",
+    "originalVersion": "9.2.4",
+    "processedAt": "2026-12-11T08:13:07.392Z",
+    "smokeTest": "passed"
+  }
+}

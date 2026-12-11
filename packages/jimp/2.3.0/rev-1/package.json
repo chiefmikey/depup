@@ -1,0 +1,192 @@
+{
+  "name": "@depup/jimp",
+  "version": "2.3.0-depup.1",
+  "sideEffects": false,
+  "description": "An image processing library written entirely in JavaScript. (with updated dependencies)",
+  "files": [
+    "dist",
+    "changes.json",
+    "README.md"
+  ],
+  "repository": "jimp-dev/jimp",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "test": "tsc -p tsconfig.bundler.json && vitest --typecheck --typecheck.ignoreSourceErrors --exclude \"**/*.browser.test.ts\"",
+    "test:browser": "vitest --config vitest.config.browser.mjs",
+    "build": "tshy && rollup -c",
+    "dev": "tshy --watch",
+    "clean": "rimraf node_modules .tshy .tshy-build dist .turbo"
+  },
+  "keywords": [
+    "jimp",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "image",
+    "image processing",
+    "image manipulation",
+    "png",
+    "jpg",
+    "jpeg",
+    "bmp",
+    "ico",
+    "resize",
+    "scale",
+    "crop"
+  ],
+  "author": "Andrew Lisowski <lisowski54@gmail.com>",
+  "license": "MIT",
+  "dependencies": {
+    "@jimp/core": "2.3.0",
+    "@jimp/diff": "2.3.0",
+    "@jimp/js-bmp": "2.3.0",
+    "@jimp/js-gif": "2.3.0",
+    "@jimp/js-ico": "2.3.0",
+    "@jimp/js-jpeg": "2.3.0",
+    "@jimp/js-png": "2.3.0",
+    "@jimp/js-tiff": "2.3.0",
+    "@jimp/plugin-blit": "2.3.0",
+    "@jimp/plugin-blur": "2.3.0",
+    "@jimp/plugin-border": "2.3.0",
+    "@jimp/plugin-circle": "2.3.0",
+    "@jimp/plugin-color": "2.3.0",
+    "@jimp/plugin-contain": "2.3.0",
+    "@jimp/plugin-cover": "2.3.0",
+    "@jimp/plugin-crop": "2.3.0",
+    "@jimp/plugin-displace": "2.3.0",
+    "@jimp/plugin-dither": "2.3.0",
+    "@jimp/plugin-draw": "2.3.0",
+    "@jimp/plugin-fisheye": "2.3.0",
+    "@jimp/plugin-flip": "2.3.0",
+    "@jimp/plugin-hash": "2.3.0",
+    "@jimp/plugin-lut": "2.3.0",
+    "@jimp/plugin-mask": "2.3.0",
+    "@jimp/plugin-morphology": "2.3.0",
+    "@jimp/plugin-print": "2.3.0",
+    "@jimp/plugin-quantize": "2.3.0",
+    "@jimp/plugin-resize": "2.3.0",
+    "@jimp/plugin-rotate": "2.3.0",
+    "@jimp/plugin-threshold": "2.3.0",
+    "@jimp/types": "2.3.0",
+    "@jimp/utils": "2.3.0"
+  },
+  "devDependencies": {
+    "@jimp/config-eslint": "2.3.0",
+    "@jimp/config-typescript": "2.3.0",
+    "@jimp/config-vitest": "2.3.0",
+    "@jimp/test-utils": "2.3.0",
+    "@jimp/wasm-avif": "2.3.0",
+    "@jimp/wasm-jpeg": "2.3.0",
+    "@jimp/wasm-jpeg2000": "2.3.0",
+    "@jimp/wasm-jxl": "2.3.0",
+    "@jimp/wasm-png": "2.3.0",
+    "@jimp/wasm-svg": "2.3.0",
+    "@jimp/wasm-webp": "2.3.0",
+    "@rollup/plugin-commonjs": "^29.0.3",
+    "@rollup/plugin-inject": "^5.0.5",
+    "@rollup/plugin-node-resolve": "^16.0.3",
+    "@rollup/plugin-terser": "^1.0.2",
+    "@typescript/typescript6": "^6.0.2",
+    "@vitest/browser": "^5.1.1",
+    "buffer": "^6.0.3",
+    "eslint": "^10.15.0",
+    "node-self": "^1.0.2",
+    "path-browserify": "^1.0.1",
+    "rollup": "^4.68.8",
+    "rollup-plugin-dts": "^6.5.1",
+    "rollup-plugin-esbuild": "^6.2.1",
+    "rollup-plugin-polyfill-node": "^0.13.0",
+    "tshy": "~4.0.0",
+    "typescript": "^7.0.2",
+    "vite-plugin-node-polyfills": "^0.28.0",
+    "vitest": "^5.1.1"
+  },
+  "tshy": {
+    "exclude": [
+      "**/*.test.ts",
+      "**/*.test-d.ts"
+    ],
+    "esmDialects": [
+      "browser"
+    ],
+    "exports": {
+      "./package.json": "./package.json",
+      ".": "./src/index.ts",
+      "./fonts": "./src/fonts.ts",
+      "./load-ttf": "./src/load-ttf.ts"
+    }
+  },
+  "exports": {
+    "./package.json": "./package.json",
+    ".": {
+      "browser": {
+        "types": "./dist/browser/index.d.ts",
+        "default": "./dist/browser/index.js"
+      },
+      "import": {
+        "types": "./dist/esm/index.d.ts",
+        "default": "./dist/esm/index.js"
+      },
+      "require": {
+        "types": "./dist/commonjs/index.d.ts",
+        "default": "./dist/commonjs/index.js"
+      }
+    },
+    "./fonts": {
+      "browser": {
+        "types": "./dist/browser/fonts.d.ts",
+        "default": "./dist/browser/fonts.js"
+      },
+      "import": {
+        "types": "./dist/esm/fonts.d.ts",
+        "default": "./dist/esm/fonts.js"
+      },
+      "require": {
+        "types": "./dist/commonjs/fonts.d.ts",
+        "default": "./dist/commonjs/fonts.js"
+      }
+    },
+    "./load-ttf": {
+      "browser": {
+        "types": "./dist/browser/load-ttf.d.ts",
+        "default": "./dist/browser/load-ttf.js"
+      },
+      "import": {
+        "types": "./dist/esm/load-ttf.d.ts",
+        "default": "./dist/esm/load-ttf.js"
+      },
+      "require": {
+        "types": "./dist/commonjs/load-ttf.d.ts",
+        "default": "./dist/commonjs/load-ttf.js"
+      }
+    }
+  },
+  "main": "./dist/commonjs/index.js",
+  "types": "./dist/commonjs/index.d.ts",
+  "typesVersions": {
+    "*": {
+      "fonts": [
+        "./dist/commonjs/fonts.d.ts"
+      ],
+      "load-ttf": [
+        "./dist/commonjs/load-ttf.d.ts"
+      ]
+    }
+  },
+  "type": "module",
+  "module": "./dist/esm/index.js",
+  "gitHead": "d0749e04bf9b4ea2f4739105d59b4576f8e2cfbc",
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "jimp",
+    "originalVersion": "2.3.0",
+    "processedAt": "2026-12-11T08:14:46.564Z",
+    "smokeTest": "failed"
+  }
+}

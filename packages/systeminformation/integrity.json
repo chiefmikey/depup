@@ -338,5 +338,15 @@
       "timestamp": "2026-12-11T02:05:26.164Z",
       "version": "5.33.33-depup.0"
     }
+  },
+  "5.33.34": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T08:16:53.596Z",
+      "version": "5.33.34-depup.0"
+    }
   }
 }

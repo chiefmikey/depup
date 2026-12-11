@@ -12,16 +12,16 @@ npm install @depup/electron-builder
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 26.15.3 | **DepUp version**: 26.15.3-depup.16 | **Updated**: 9/21/2026 | **Import test**: passed
+**Original version**: 26.18.0 | **DepUp version**: 26.18.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| chalk | `^4.1.2` | `^6.0.0` |
-| ci-info | `^4.2.0` | `^4.4.0` |
-| fs-extra | `^10.1.0` | `^11.4.0` |
-| yargs | `^17.6.2` | `^18.2.0` |
+| chalk | `^4.1.2` | `^6.0.1` |
+| ci-info | `^4.2.0` | `^4.5.0` |
+| fs-extra | `^10.1.0` | `^11.4.1` |
+| yargs | `^17.6.2` | `^18.2.1` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/electron-builder&labels=bug).
