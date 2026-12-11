@@ -12,12 +12,13 @@ npm install @depup/nestjs__swagger
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 12.1.3 | **DepUp version**: 12.1.3-depup.0 | **Updated**: 12/11/2026 | **Import test**: failed
+**Original version**: 12.1.3 | **DepUp version**: 12.1.3-depup.1 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
+| es-toolkit | `1.53.2` | `^1.54.0` |
 | js-yaml | `5.5.0` | `^5.6.0` |
 | path-to-regexp | `8.4.2` | `^9.0.1` |
 | swagger-ui-dist | `5.35.0` | `^5.36.0` |

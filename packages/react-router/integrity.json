@@ -472,6 +472,19 @@
       "status": "failed",
       "timestamp": "2026-12-11T08:18:45.255Z",
       "version": "8.5.4-depup.1"
+    },
+    "2": {
+      "changes": {
+        "@remix-run/route-pattern": {
+          "from": "^0.22.1",
+          "to": "^1.1.0"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T16:14:11.284Z",
+      "version": "8.5.4-depup.2"
     }
   }
 }

@@ -1989,5 +1989,20 @@
       "timestamp": "2026-12-11T08:09:52.228Z",
       "version": "11.0.4-depup.0"
     }
+  },
+  "11.0.5": {
+    "0": {
+      "changes": {
+        "webpack": {
+          "from": "5",
+          "to": "^5.113.0"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T16:10:18.088Z",
+      "version": "11.0.5-depup.0"
+    }
   }
 }

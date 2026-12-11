@@ -827,5 +827,15 @@
       "timestamp": "2026-12-11T08:09:39.999Z",
       "version": "11.26.0-depup.0"
     }
+  },
+  "11.27.0": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T16:10:07.629Z",
+      "version": "11.27.0-depup.0"
+    }
   }
 }

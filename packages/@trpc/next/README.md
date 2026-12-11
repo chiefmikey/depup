@@ -12,7 +12,7 @@ npm install @depup/trpc__next
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 11.36.9 | **DepUp version**: 11.36.9-depup.0 | **Updated**: 12/11/2026 | **Import test**: failed
+**Original version**: 11.36.12 | **DepUp version**: 11.36.12-depup.0 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 

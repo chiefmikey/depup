@@ -12,7 +12,7 @@ npm install @depup/nuxt
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 4.7.1 | **DepUp version**: 4.7.1-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 4.7.1 | **DepUp version**: 4.7.1-depup.1 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
@@ -22,13 +22,14 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @unhead/vue | `^3.5.4` | `^3.5.5` |
 | @vue/shared | `^3.5.46` | `^3.5.47` |
 | chokidar | `^6.0.0` | `^6.0.1` |
+| exsolve | `^1.2.0` | `^1.3.1` |
 | fetchdts | `^0.2.0` | `^0.2.2` |
 | rou3 | `^0.9.2` | `^1.0.0` |
 | undici | `^8.14.0` | `^8.14.1` |
 | unhead | `^3.5.4` | `^3.5.5` |
 | vue | `^3.5.46` | `^3.5.47` |
 | vue-component-type-helpers | `^3.3.14` | `^3.4.1` |
-| vue-router | `^5.5.3` | `^5.7.0` |
+| vue-router | `^5.5.3` | `^5.7.1` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/nuxt&labels=bug).

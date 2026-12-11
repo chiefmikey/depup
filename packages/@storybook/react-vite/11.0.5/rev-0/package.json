@@ -1,0 +1,106 @@
+{
+  "name": "@depup/storybook__react-vite",
+  "version": "11.0.5-depup.0",
+  "description": "Storybook for React and Vite: Develop, document, and test UI components in isolation (with updated dependencies)",
+  "keywords": [
+    "@storybook/react-vite",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "storybook",
+    "storybook-framework",
+    "react",
+    "vite",
+    "component",
+    "components"
+  ],
+  "homepage": "https://github.com/storybookjs/storybook/tree/next/code/frameworks/react-vite",
+  "bugs": {
+    "url": "https://github.com/storybookjs/storybook/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/storybookjs/storybook.git",
+    "directory": "code/frameworks/react-vite"
+  },
+  "funding": {
+    "type": "opencollective",
+    "url": "https://opencollective.com/storybook"
+  },
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "code": "./src/index.ts",
+      "default": "./dist/index.js"
+    },
+    "./node": {
+      "types": "./dist/node/index.d.ts",
+      "code": "./src/node/index.ts",
+      "default": "./dist/node/index.js"
+    },
+    "./package.json": "./package.json",
+    "./preset": {
+      "types": "./dist/preset.d.ts",
+      "code": "./src/preset.ts",
+      "default": "./dist/preset.js"
+    }
+  },
+  "files": [
+    "dist/**/*",
+    "template/**/*",
+    "README.md",
+    "*.js",
+    "*.d.ts",
+    "!src/**/*",
+    "changes.json"
+  ],
+  "dependencies": {
+    "@storybook/builder-vite": "11.0.5",
+    "@storybook/react": "11.0.5"
+  },
+  "devDependencies": {
+    "@joshwooding/vite-plugin-react-docgen-typescript": "^0.7.0",
+    "@rollup/pluginutils": "^5.0.2",
+    "@types/node": "^22.19.1",
+    "magic-string": "^1.1.0",
+    "react-docgen": "^8.0.2",
+    "resolve": "^1.22.8",
+    "tsconfig-paths": "^4.2.0",
+    "typescript": "^6.0.3",
+    "vite": "^7.3.8"
+  },
+  "peerDependencies": {
+    "@joshwooding/vite-plugin-react-docgen-typescript": "^0.7.0",
+    "react": "^18.0.0 || ^19.0.0",
+    "react-docgen": "^8.0.2",
+    "react-docgen-typescript": "^2.2.2",
+    "react-dom": "^18.0.0 || ^19.0.0",
+    "storybook": "^11.0.5",
+    "typescript": "^5.9.0 || ^6.0.0 || ^7.0.0",
+    "vite": "^6.3.0 || ^7.0.0 || ^8.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@joshwooding/vite-plugin-react-docgen-typescript": {
+      "optional": true
+    },
+    "react-docgen": {
+      "optional": true
+    },
+    "react-docgen-typescript": {
+      "optional": true
+    }
+  },
+  "gitHead": "a8e7fd8a655c69780bc20b9749d2699e45beae1l",
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "@storybook/react-vite",
+    "originalVersion": "11.0.5",
+    "processedAt": "2026-12-11T16:10:16.930Z",
+    "smokeTest": "passed"
+  }
+}

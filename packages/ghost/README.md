@@ -12,14 +12,14 @@ npm install @depup/ghost
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 6.83.0 | **DepUp version**: 6.83.0-depup.1 | **Updated**: 12/11/2026 | **Import test**: failed
+**Original version**: 6.83.0 | **DepUp version**: 6.83.0-depup.2 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | @aws-sdk/client-s3 | `3.1185.0` | `^3.1189.0` |
-| @sentry/node | `7.120.4` | `^11.26.0` |
+| @sentry/node | `7.120.4` | `^11.27.0` |
 | @x402/core | `2.29.0` | `^2.34.0` |
 | @x402/evm | `2.29.0` | `^2.34.0` |
 | @x402/hono | `2.29.0` | `^2.34.0` |
@@ -48,7 +48,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | otplib | `12.0.1` | `^13.6.0` |
 | stripe | `8.222.0` | `^23.3.0` |
 | temporal-polyfill | `0.3.2` | `^1.0.9` |
-| tldts | `^7.4.4` | `^7.6.6` |
+| tldts | `^7.4.4` | `^7.6.7` |
 | type-fest | `5.10.0` | `^6.0.3` |
 | ua-parser-js | `1.0.42` | `^2.0.11` |
 

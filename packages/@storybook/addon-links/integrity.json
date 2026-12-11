@@ -452,5 +452,15 @@
       "timestamp": "2026-12-11T08:09:37.764Z",
       "version": "11.0.4-depup.0"
     }
+  },
+  "11.0.5": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T16:10:06.191Z",
+      "version": "11.0.5-depup.0"
+    }
   }
 }

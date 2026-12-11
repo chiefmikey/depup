@@ -360,6 +360,19 @@
       "status": "failed",
       "timestamp": "2026-12-11T02:13:07.910Z",
       "version": "12.6.3-depup.0"
+    },
+    "1": {
+      "changes": {
+        "path-to-regexp": {
+          "from": "8.4.2",
+          "to": "^9.0.1"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T16:09:02.736Z",
+      "version": "12.6.3-depup.1"
     }
   }
 }

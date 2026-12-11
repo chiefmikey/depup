@@ -361,5 +361,24 @@
       "timestamp": "2026-12-11T02:11:09.082Z",
       "version": "8.1.5-depup.0"
     }
+  },
+  "8.1.7": {
+    "0": {
+      "changes": {
+        "@types/convert-source-map": {
+          "from": "^2.0.0",
+          "to": "^2.0.3"
+        },
+        "empathic": {
+          "from": "^2.0.1",
+          "to": "^2.1.0"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T16:08:12.018Z",
+      "version": "8.1.7-depup.0"
+    }
   }
 }

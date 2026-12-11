@@ -2267,6 +2267,43 @@
       "status": "failed",
       "timestamp": "2026-12-11T08:15:59.890Z",
       "version": "16.5.1-depup.1"
+    },
+    "2": {
+      "changes": {
+        "eslint-import-resolver-node": {
+          "from": "^0.3.6",
+          "to": "^0.4.0"
+        },
+        "eslint-import-resolver-typescript": {
+          "from": "^3.5.2",
+          "to": "^4.4.6"
+        },
+        "eslint-plugin-jsx-a11y": {
+          "from": "^6.10.0",
+          "to": "^6.10.2"
+        },
+        "eslint-plugin-react": {
+          "from": "^7.37.0",
+          "to": "^7.37.5"
+        },
+        "eslint-plugin-react-hooks": {
+          "from": "^7.1.0",
+          "to": "^7.1.1"
+        },
+        "globals": {
+          "from": "16.4.0",
+          "to": "^17.15.0"
+        },
+        "typescript-eslint": {
+          "from": "^8.56.0",
+          "to": "^8.75.0"
+        }
+      },
+      "depsUpdated": 7,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T16:11:08.487Z",
+      "version": "16.5.1-depup.2"
     }
   }
 }

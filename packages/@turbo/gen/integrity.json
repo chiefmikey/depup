@@ -1266,6 +1266,23 @@
       "status": "failed",
       "timestamp": "2026-12-11T08:11:39.294Z",
       "version": "2.11.14-depup.0"
+    },
+    "1": {
+      "changes": {
+        "@inquirer/prompts": {
+          "from": "^7.10.1",
+          "to": "^9.0.0"
+        },
+        "esbuild": {
+          "from": "^0.28.1",
+          "to": "^0.28.2"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T16:10:35.629Z",
+      "version": "2.11.14-depup.1"
     }
   }
 }

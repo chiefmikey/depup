@@ -1,0 +1,26 @@
+{
+  "bumped": {
+    "@redocly/config": {
+      "from": "^0.87.0",
+      "to": "^0.88.0"
+    },
+    "graphql": {
+      "from": "^16.14.1",
+      "to": "^17.1.0"
+    },
+    "js-yaml": {
+      "from": "^5.2.2",
+      "to": "^5.6.0"
+    },
+    "json-schema-to-ts": {
+      "from": "^3.1.0",
+      "to": "^3.1.1"
+    },
+    "picomatch": {
+      "from": "^4.0.4",
+      "to": "^4.0.7"
+    }
+  },
+  "timestamp": "2026-12-11T16:09:41.293Z",
+  "totalUpdated": 5
+}
