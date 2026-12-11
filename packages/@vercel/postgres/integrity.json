@@ -1,26 +1,5 @@
 {
   "0.10.0": {
-    "1": {
-      "changes": {
-        "@neondatabase/serverless": {
-          "from": "^0.9.3",
-          "to": "^1.0.2"
-        },
-        "bufferutil": {
-          "from": "^4.0.8",
-          "to": "^4.1.0"
-        },
-        "ws": {
-          "from": "^8.17.1",
-          "to": "^8.20.0"
-        }
-      },
-      "depsUpdated": 3,
-      "smokeTest": "failed",
-      "status": "published",
-      "timestamp": "2026-03-21T20:10:00.529Z",
-      "version": "0.10.0-depup.1"
-    },
     "2": {
       "changes": {
         "@neondatabase/serverless": {
@@ -104,6 +83,27 @@
       "status": "published",
       "timestamp": "2026-10-02T00:36:32.684Z",
       "version": "0.10.0-depup.5"
+    },
+    "6": {
+      "changes": {
+        "@neondatabase/serverless": {
+          "from": "^0.9.3",
+          "to": "^1.2.2"
+        },
+        "bufferutil": {
+          "from": "^4.0.8",
+          "to": "^4.2.0"
+        },
+        "ws": {
+          "from": "^8.17.1",
+          "to": "^8.23.2"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T08:12:01.467Z",
+      "version": "0.10.0-depup.6"
     }
   }
 }

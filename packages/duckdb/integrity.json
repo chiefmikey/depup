@@ -1,26 +1,5 @@
 {
   "1.4.4": {
-    "3": {
-      "changes": {
-        "@mapbox/node-pre-gyp": {
-          "from": "^2.0.0",
-          "to": "^2.0.3"
-        },
-        "node-addon-api": {
-          "from": "^7.0.0",
-          "to": "^8.8.0"
-        },
-        "node-gyp": {
-          "from": "^9.4.1",
-          "to": "^12.3.0"
-        }
-      },
-      "depsUpdated": 3,
-      "smokeTest": "failed",
-      "status": "failed",
-      "timestamp": "2026-05-22T18:06:00.368Z",
-      "version": "1.4.4-depup.3"
-    },
     "4": {
       "changes": {
         "@mapbox/node-pre-gyp": {
@@ -104,6 +83,27 @@
       "status": "published",
       "timestamp": "2026-10-02T08:12:38.698Z",
       "version": "1.4.4-depup.7"
+    },
+    "8": {
+      "changes": {
+        "@mapbox/node-pre-gyp": {
+          "from": "^2.0.0",
+          "to": "^2.0.3"
+        },
+        "node-addon-api": {
+          "from": "^7.0.0",
+          "to": "^8.9.2"
+        },
+        "node-gyp": {
+          "from": "^9.4.1",
+          "to": "^13.2.0"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T08:15:57.643Z",
+      "version": "1.4.4-depup.8"
     }
   }
 }

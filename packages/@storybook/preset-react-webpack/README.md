@@ -12,18 +12,13 @@ npm install @depup/storybook__preset-react-webpack
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 10.6.2 | **DepUp version**: 10.6.2-depup.3 | **Updated**: 10/16/2026 | **Import test**: failed
+**Original version**: 11.0.4 | **DepUp version**: 11.0.4-depup.0 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @types/semver | `^7.7.1` | `^7.8.0` |
-| magic-string | `^1.1.0` | `^1.4.3` |
-| react-docgen | `^8.0.2` | `^8.0.4` |
-| resolve | `^1.22.8` | `^1.22.13` |
-| semver | `^7.7.3` | `^7.8.5` |
-| webpack | `5` | `^5.112.0` |
+| webpack | `5` | `^5.113.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/storybook__preset-react-webpack&labels=bug).

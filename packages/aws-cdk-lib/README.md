@@ -12,20 +12,19 @@ npm install @depup/aws-cdk-lib
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 2.273.0 | **DepUp version**: 2.273.0-depup.0 | **Updated**: 10/9/2026 | **Import test**: passed
+**Original version**: 2.278.0 | **DepUp version**: 2.278.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @aws-cdk/asset-awscli-v1 | `2.2.292` | `^2.2.295` |
-| @aws-cdk/asset-node-proxy-agent-v6 | `^2.1.2` | `^2.1.3` |
-| @aws-cdk/cloud-assembly-api | `^2.2.6` | `^2.5.0` |
-| @aws-cdk/cloud-assembly-schema | `^54.24.0` | `^55.0.0` |
-| fs-extra | `^11.3.6` | `^11.4.1` |
-| ignore | `^5.3.2` | `^7.0.12` |
+| @aws-cdk/asset-awscli-v1 | `2.2.297` | `^2.2.298` |
+| @aws-cdk/cloud-assembly-api | `^2.5.0` | `^3.1.1` |
+| @aws-cdk/cloud-assembly-schema | `^55.6.0` | `^56.0.0` |
+| @aws/cloudformation-validate | `~1.17.0` | `^1.17.1` |
+| ignore | `^5.3.2` | `^7.0.17` |
 | mime-types | `^2.1.35` | `^3.0.2` |
-| minimatch | `^10.2.5` | `^10.2.6` |
+| minimatch | `^11.0.9` | `^11.0.12` |
 | yaml | `1.10.3` | `^2.9.1` |
 
 

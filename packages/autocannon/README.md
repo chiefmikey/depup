@@ -12,24 +12,23 @@ npm install @depup/autocannon
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 8.0.0 | **DepUp version**: 8.0.0-depup.4 | **Updated**: 9/26/2026 | **Import test**: passed
+**Original version**: 9.0.0 | **DepUp version**: 9.0.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| chalk | `^4.1.0` | `^6.0.0` |
+| chalk | `^4.1.0` | `^6.0.1` |
 | char-spinner | `^1.0.1` | `^2.0.0` |
 | cli-table3 | `^0.6.0` | `^0.6.5` |
 | color-support | `^1.1.1` | `^1.1.3` |
-| form-data | `^4.0.0` | `^4.0.6` |
+| form-data | `^4.0.0` | `^4.0.7` |
 | hdr-histogram-js | `^3.0.0` | `^3.0.1` |
 | http-parser-js | `^0.5.2` | `^0.5.10` |
-| hyperid | `^3.0.0` | `^4.0.0` |
 | on-net-listen | `^1.1.1` | `^1.1.2` |
 | pretty-bytes | `^5.4.1` | `^7.2.0` |
 | retimer | `^3.0.0` | `^4.0.0` |
-| semver | `^7.3.2` | `^7.8.5` |
+| semver | `^7.3.2` | `^7.8.6` |
 | timestring | `^6.0.0` | `^7.0.0` |
 
 

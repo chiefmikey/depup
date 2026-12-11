@@ -1248,5 +1248,24 @@
       "timestamp": "2026-10-17T16:10:55.228Z",
       "version": "2.11.9-depup.2"
     }
+  },
+  "2.11.14": {
+    "0": {
+      "changes": {
+        "@inquirer/prompts": {
+          "from": "^7.10.1",
+          "to": "^9.0.0"
+        },
+        "esbuild": {
+          "from": "^0.28.1",
+          "to": "^0.28.2"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T08:11:39.294Z",
+      "version": "2.11.14-depup.0"
+    }
   }
 }

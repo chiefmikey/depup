@@ -1,0 +1,122 @@
+{
+  "name": "@depup/otplib",
+  "version": "13.6.0-depup.1",
+  "description": "TypeScript-first library for TOTP and HOTP with multi-runtime and plugin support (with updated dependencies)",
+  "license": "MIT",
+  "author": "Gerald Yeo <support@yeojz.dev>",
+  "homepage": "https://otplib.yeojz.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yeojz/otplib.git",
+    "directory": "packages/otplib"
+  },
+  "bugs": {
+    "url": "https://github.com/yeojz/otplib/issues"
+  },
+  "keywords": [
+    "otplib",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "otp",
+    "hotp",
+    "totp",
+    "rfc4226",
+    "rfc6238",
+    "2fa",
+    "mfa",
+    "authenticator",
+    "google-authenticator",
+    "one-time-password"
+  ],
+  "sideEffects": false,
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "browser": "./dist/index.global.js",
+  "unpkg": "./dist/index.global.js",
+  "jsdelivr": "./dist/index.global.js",
+  "typesVersions": {
+    "*": {
+      "functional": [
+        "./dist/functional.d.ts"
+      ],
+      "class": [
+        "./dist/class.d.ts"
+      ]
+    }
+  },
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./functional": {
+      "import": {
+        "types": "./dist/functional.d.ts",
+        "default": "./dist/functional.js"
+      },
+      "require": {
+        "types": "./dist/functional.d.cts",
+        "default": "./dist/functional.cjs"
+      }
+    },
+    "./class": {
+      "import": {
+        "types": "./dist/class.d.ts",
+        "default": "./dist/class.js"
+      },
+      "require": {
+        "types": "./dist/class.d.cts",
+        "default": "./dist/class.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "changes.json"
+  ],
+  "dependencies": {
+    "@otplib/core": "13.6.0",
+    "@otplib/uri": "13.6.0",
+    "@otplib/hotp": "13.6.0",
+    "@otplib/totp": "13.6.0",
+    "@otplib/plugin-crypto-noble": "13.6.0",
+    "@otplib/plugin-base32-scure": "13.6.0"
+  },
+  "devDependencies": {
+    "@repo/build-config": "1.0.0",
+    "@repo/testing": "13.0.1",
+    "tsdown": "^0.23.0",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.11"
+  },
+  "scripts": {
+    "build": "tsdown",
+    "dev": "tsdown --watch",
+    "test": "vitest",
+    "test:ci": "vitest run --coverage",
+    "typecheck": "tsc --noEmit",
+    "lint": "oxlint src/",
+    "clean": "rm -rf dist .tsbuildinfo"
+  },
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "otplib",
+    "originalVersion": "13.6.0",
+    "processedAt": "2026-12-11T08:18:14.849Z",
+    "smokeTest": "failed"
+  }
+}

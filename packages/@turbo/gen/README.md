@@ -12,13 +12,13 @@ npm install @depup/turbo__gen
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 2.11.9 | **DepUp version**: 2.11.9-depup.2 | **Updated**: 10/17/2026 | **Import test**: failed
+**Original version**: 2.11.14 | **DepUp version**: 2.11.14-depup.0 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @inquirer/prompts | `^7.10.1` | `^8.7.3` |
+| @inquirer/prompts | `^7.10.1` | `^9.0.0` |
 | esbuild | `^0.28.1` | `^0.28.2` |
 
 

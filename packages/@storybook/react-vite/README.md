@@ -12,19 +12,11 @@ npm install @depup/storybook__react-vite
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 10.6.2 | **DepUp version**: 10.6.2-depup.0 | **Updated**: 10/13/2026 | **Import test**: passed
+**Original version**: 11.0.4 | **DepUp version**: 11.0.4-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
-| Dependency | Original | Updated |
-|------------|----------|--------|
-| @joshwooding/vite-plugin-react-docgen-typescript | `^0.7.0` | `^0.9.0` |
-| @rollup/pluginutils | `^5.0.2` | `^5.4.0` |
-| empathic | `^2.0.0` | `^2.1.0` |
-| magic-string | `^1.1.0` | `^1.4.3` |
-| react-docgen | `^8.0.2` | `^8.0.4` |
-| resolve | `^1.22.8` | `^1.22.13` |
-
+No dependencies were updated (all already at latest).
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/storybook__react-vite&labels=bug).
 

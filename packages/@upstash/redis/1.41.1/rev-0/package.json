@@ -1,0 +1,101 @@
+{
+  "name": "@depup/upstash__redis",
+  "version": "1.41.1-depup.0",
+  "main": "./nodejs.js",
+  "module": "./nodejs.mjs",
+  "types": "./nodejs.d.ts",
+  "exports": {
+    ".": {
+      "import": "./nodejs.mjs",
+      "require": "./nodejs.js"
+    },
+    "./node": {
+      "import": "./nodejs.mjs",
+      "require": "./nodejs.js"
+    },
+    "./cloudflare": {
+      "import": "./cloudflare.mjs",
+      "require": "./cloudflare.js"
+    },
+    "./cloudflare.js": {
+      "import": "./cloudflare.mjs",
+      "require": "./cloudflare.js"
+    },
+    "./cloudflare.mjs": {
+      "import": "./cloudflare.mjs",
+      "require": "./cloudflare.js"
+    },
+    "./fastly": {
+      "import": "./fastly.mjs",
+      "require": "./fastly.js"
+    },
+    "./fastly.js": {
+      "import": "./fastly.mjs",
+      "require": "./fastly.js"
+    },
+    "./fastly.mjs": {
+      "import": "./fastly.mjs",
+      "require": "./fastly.js"
+    }
+  },
+  "description": "An HTTP/REST based Redis client built on top of Upstash REST API. (with updated dependencies)",
+  "repository": {
+    "type": "git",
+    "url": "git@github.com:upstash/redis-js.git"
+  },
+  "keywords": [
+    "@upstash/redis",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "redis",
+    "database",
+    "serverless",
+    "edge",
+    "upstash"
+  ],
+  "files": [
+    "./*",
+    "!src/**/*.test.*",
+    "!src/**/*.test-d.*",
+    "!src/**/*.spec.*",
+    "!src/**/test-utils.*",
+    "!src/**/__tests__/**",
+    "!src/**/__snapshots__/**",
+    "changes.json",
+    "README.md"
+  ],
+  "directories": {
+    "doc": "./docs"
+  },
+  "scripts": {
+    "build": "tsup && mkdir -p dist/src && cp -R pkg platforms version.ts dist/src/ && find dist/src \\( -name '*.test.ts' -o -name test-utils.ts \\) -delete && cp package.json README.md ../../LICENSE dist/",
+    "test": "bun test ./pkg --bail --timeout 20000",
+    "check-exports": "bun run build && cd dist && attw -P"
+  },
+  "author": "Andreas Thomas <dev@chronark.com>",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/upstash/upstash-redis/issues"
+  },
+  "homepage": "https://github.com/upstash/upstash-redis#readme",
+  "devDependencies": {
+    "@types/bun": "1.3.6",
+    "giget": "3.3.1",
+    "tsup": "^8.2.3",
+    "typescript": "latest"
+  },
+  "dependencies": {
+    "uncrypto": "^0.1.3"
+  },
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "@upstash/redis",
+    "originalVersion": "1.41.1",
+    "processedAt": "2026-12-11T08:11:44.495Z",
+    "smokeTest": "passed"
+  }
+}

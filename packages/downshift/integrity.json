@@ -229,5 +229,32 @@
       "timestamp": "2026-09-10T00:34:57.030Z",
       "version": "9.4.0-depup.15"
     }
+  },
+  "9.5.3": {
+    "0": {
+      "changes": {
+        "@babel/runtime": {
+          "from": "^7.28.6",
+          "to": "^8.1.5"
+        },
+        "compute-scroll-into-view": {
+          "from": "^3.1.1",
+          "to": "^4.0.0"
+        },
+        "react-is": {
+          "from": "^18.2.0",
+          "to": "^19.3.1"
+        },
+        "tslib": {
+          "from": "^2.8.1",
+          "to": "^2.9.1"
+        }
+      },
+      "depsUpdated": 4,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T08:15:43.115Z",
+      "version": "9.5.3-depup.0"
+    }
   }
 }

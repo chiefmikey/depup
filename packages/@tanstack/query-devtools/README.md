@@ -12,16 +12,21 @@ npm install @depup/tanstack__query-devtools
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 5.104.4 | **DepUp version**: 5.104.4-depup.0 | **Updated**: 10/18/2026 | **Import test**: passed
+**Original version**: 5.108.7 | **DepUp version**: 5.108.7-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @solid-primitives/storage | `^1.3.11` | `^4.4.0` |
+| @kobalte/core | `^0.13.14` | `^2.1.0` |
+| @solid-primitives/keyed | `^1.5.3` | `^3.0.0` |
+| @solid-primitives/resize-observer | `^2.2.0` | `^4.1.0` |
+| @solid-primitives/storage | `^1.3.11` | `^5.0.2` |
 | @tanstack/match-sorter-utils | `^9.1.2` | `^9.2.6` |
-| solid-js | `^1.9.15` | `^1.9.17` |
+| @tanstack/solid-virtual | `^3.13.52` | `^3.13.61` |
+| solid-js | `^1.9.20` | `^2.0.5` |
 | solid-transition-group | `^0.2.3` | `^0.3.0` |
+| superjson | `^2.2.6` | `^2.2.7` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/tanstack__query-devtools&labels=bug).

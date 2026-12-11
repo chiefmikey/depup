@@ -1,0 +1,77 @@
+{
+  "name": "@depup/ora",
+  "version": "10.0.0-depup.1",
+  "description": "Elegant terminal spinner (with updated dependencies)",
+  "license": "MIT",
+  "repository": "sindresorhus/ora",
+  "funding": "https://github.com/sponsors/sindresorhus",
+  "author": "Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)",
+  "type": "module",
+  "exports": {
+    "types": "./index.d.ts",
+    "default": "./index.js"
+  },
+  "sideEffects": false,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "xo && NODE_ENV=test node --test test.js"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "changes.json",
+    "README.md"
+  ],
+  "keywords": [
+    "ora",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "cli",
+    "spinner",
+    "spinners",
+    "terminal",
+    "term",
+    "console",
+    "ascii",
+    "unicode",
+    "loading",
+    "indicator",
+    "progress",
+    "busy",
+    "wait",
+    "idle"
+  ],
+  "dependencies": {
+    "chalk": "^6.0.1",
+    "cli-cursor": "^5.0.0",
+    "cli-spinners": "^3.4.0",
+    "is-interactive": "^2.0.0",
+    "is-unicode-supported": "^2.1.0",
+    "log-symbols": "^7.0.1",
+    "stdin-discarder": "^0.3.2",
+    "string-width": "^9.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.3",
+    "get-stream": "^9.0.1",
+    "xo": "^5.0.1"
+  },
+  "depup": {
+    "changes": {
+      "string-width": {
+        "from": "^8.3.0",
+        "to": "^9.0.0"
+      }
+    },
+    "depsUpdated": 1,
+    "originalPackage": "ora",
+    "originalVersion": "10.0.0",
+    "processedAt": "2026-12-11T08:17:41.329Z",
+    "smokeTest": "passed"
+  }
+}

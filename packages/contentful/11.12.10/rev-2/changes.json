@@ -1,0 +1,30 @@
+{
+  "bumped": {
+    "@contentful/content-source-maps": {
+      "from": "^0.12.0",
+      "to": "^0.12.3"
+    },
+    "@contentful/rich-text-types": {
+      "from": "^17.2.7",
+      "to": "^17.3.0"
+    },
+    "axios": {
+      "from": "^1.15.0",
+      "to": "^1.22.0"
+    },
+    "contentful-resolve-response": {
+      "from": "^2.0.0",
+      "to": "^2.0.1"
+    },
+    "tslib": {
+      "from": "^2.8.1",
+      "to": "^2.9.1"
+    },
+    "type-fest": {
+      "from": "^4.0.0",
+      "to": "^6.0.3"
+    }
+  },
+  "timestamp": "2026-12-11T08:14:53.075Z",
+  "totalUpdated": 6
+}

@@ -310,6 +310,31 @@
       "status": "published",
       "timestamp": "2026-10-16T16:10:12.776Z",
       "version": "0.8.4-depup.1"
+    },
+    "2": {
+      "changes": {
+        "axios": {
+          "from": "1.18.1",
+          "to": "^1.22.0"
+        },
+        "google-libphonenumber": {
+          "from": "3.2.44",
+          "to": "^3.2.49"
+        },
+        "joi": {
+          "from": "18.2.3",
+          "to": "^18.3.2"
+        },
+        "body-parser": {
+          "from": "2.3.0",
+          "to": "^2.4.0"
+        }
+      },
+      "depsUpdated": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T08:12:24.372Z",
+      "version": "0.8.4-depup.2"
     }
   }
 }

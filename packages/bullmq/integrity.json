@@ -1944,5 +1944,15 @@
       "timestamp": "2026-10-18T23:16:16.328Z",
       "version": "6.3.17-depup.0"
     }
+  },
+  "6.7.13": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T08:13:49.579Z",
+      "version": "6.7.13-depup.0"
+    }
   }
 }

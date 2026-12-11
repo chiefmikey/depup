@@ -402,5 +402,15 @@
       "timestamp": "2026-10-18T16:08:29.729Z",
       "version": "4.64.10-depup.0"
     }
+  },
+  "4.70.2": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T08:09:26.842Z",
+      "version": "4.70.2-depup.0"
+    }
   }
 }

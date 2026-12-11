@@ -1,0 +1,11 @@
+{
+  "duration_ms": 1089,
+  "findings": [],
+  "passed": true,
+  "scanned_at": "2026-12-11T08:10:15.238Z",
+  "scans": {
+    "malware_scan": "skipped (clamav unavailable)",
+    "pattern_scan": "passed",
+    "vulnerability_scan": "passed"
+  }
+}

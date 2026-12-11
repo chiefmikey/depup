@@ -12,14 +12,14 @@ npm install @depup/typescript-eslint__typescript-estree
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 8.71.2 | **DepUp version**: 8.71.2-depup.0 | **Updated**: 10/13/2026 | **Import test**: passed
+**Original version**: 8.75.0 | **DepUp version**: 8.75.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| minimatch | `^10.2.2` | `^10.2.6` |
-| semver | `^7.7.3` | `^7.8.5` |
+| minimatch | `^11.0.1` | `^11.0.12` |
+| semver | `^7.7.3` | `^7.8.6` |
 | tinyglobby | `^0.2.15` | `^0.2.17` |
 
 

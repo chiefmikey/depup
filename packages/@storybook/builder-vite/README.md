@@ -12,14 +12,11 @@ npm install @depup/storybook__builder-vite
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 10.6.2 | **DepUp version**: 10.6.2-depup.2 | **Updated**: 10/14/2026 | **Import test**: failed
+**Original version**: 11.0.4 | **DepUp version**: 11.0.4-depup.0 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
-| Dependency | Original | Updated |
-|------------|----------|--------|
-| ts-dedent | `^2.0.0` | `^2.3.0` |
-
+No dependencies were updated (all already at latest).
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/storybook__builder-vite&labels=bug).
 

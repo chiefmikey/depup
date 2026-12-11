@@ -84,6 +84,35 @@
       "status": "published",
       "timestamp": "2026-07-21T17:21:00.770Z",
       "version": "8.1.0-depup.2"
+    },
+    "3": {
+      "changes": {
+        "@babel/core": {
+          "from": "^7.21.3",
+          "to": "^8.1.5"
+        },
+        "@babel/plugin-transform-react-constant-elements": {
+          "from": "^7.21.3",
+          "to": "^8.1.5"
+        },
+        "@babel/preset-env": {
+          "from": "^7.20.2",
+          "to": "^8.1.5"
+        },
+        "@babel/preset-react": {
+          "from": "^7.18.6",
+          "to": "^8.1.5"
+        },
+        "@babel/preset-typescript": {
+          "from": "^7.21.0",
+          "to": "^8.1.5"
+        }
+      },
+      "depsUpdated": 5,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T08:10:17.536Z",
+      "version": "8.1.0-depup.3"
     }
   }
 }

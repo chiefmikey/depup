@@ -105,5 +105,28 @@
       "timestamp": "2026-10-09T16:14:08.293Z",
       "version": "3.0.1-depup.295"
     }
+  },
+  "3.0.2": {
+    "0": {
+      "changes": {
+        "commander": {
+          "from": "7",
+          "to": "^15.1.0"
+        },
+        "iconv-lite": {
+          "from": "0.6",
+          "to": "^0.7.3"
+        },
+        "rw": {
+          "from": "1",
+          "to": "^1.3.3"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T08:15:18.663Z",
+      "version": "3.0.2-depup.0"
+    }
   }
 }

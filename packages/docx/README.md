@@ -12,16 +12,15 @@ npm install @depup/docx
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 9.12.0 | **DepUp version**: 9.12.0-depup.0 | **Updated**: 10/17/2026 | **Import test**: passed
+**Original version**: 9.16.2 | **DepUp version**: 9.16.2-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @types/node | `^26.6.2` | `^26.6.5` |
-| jszip | `^3.10.1` | `^3.10.2` |
+| @types/node | `^26.6.2` | `^26.6.12` |
+| fflate | `^0.8.3` | `^0.8.4` |
 | nanoid | `^6.0.1` | `^6.0.2` |
-| xml-js | `^1.6.8` | `^1.6.11` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/docx&labels=bug).

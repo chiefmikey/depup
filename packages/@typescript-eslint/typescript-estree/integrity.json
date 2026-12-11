@@ -1094,5 +1094,28 @@
       "timestamp": "2026-10-13T00:40:57.107Z",
       "version": "8.71.2-depup.0"
     }
+  },
+  "8.75.0": {
+    "0": {
+      "changes": {
+        "minimatch": {
+          "from": "^11.0.1",
+          "to": "^11.0.12"
+        },
+        "semver": {
+          "from": "^7.7.3",
+          "to": "^7.8.6"
+        },
+        "tinyglobby": {
+          "from": "^0.2.15",
+          "to": "^0.2.17"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T08:11:32.613Z",
+      "version": "8.75.0-depup.0"
+    }
   }
 }

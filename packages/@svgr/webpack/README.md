@@ -12,17 +12,17 @@ npm install @depup/svgr__webpack
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 8.1.0 | **DepUp version**: 8.1.0-depup.2 | **Updated**: 7/21/2026 | **Import test**: failed
+**Original version**: 8.1.0 | **DepUp version**: 8.1.0-depup.3 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @babel/core | `^7.21.3` | `^8.0.1` |
-| @babel/plugin-transform-react-constant-elements | `^7.21.3` | `^8.0.1` |
-| @babel/preset-env | `^7.20.2` | `^8.0.2` |
-| @babel/preset-react | `^7.18.6` | `^8.0.1` |
-| @babel/preset-typescript | `^7.21.0` | `^8.0.1` |
+| @babel/core | `^7.21.3` | `^8.1.5` |
+| @babel/plugin-transform-react-constant-elements | `^7.21.3` | `^8.1.5` |
+| @babel/preset-env | `^7.20.2` | `^8.1.5` |
+| @babel/preset-react | `^7.18.6` | `^8.1.5` |
+| @babel/preset-typescript | `^7.21.0` | `^8.1.5` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/svgr__webpack&labels=bug).

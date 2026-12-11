@@ -12,7 +12,7 @@ npm install @depup/boxen-cli
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 4.0.0 | **DepUp version**: 4.0.0-depup.1 | **Updated**: 9/22/2026 | **Import test**: failed
+**Original version**: 4.0.0 | **DepUp version**: 4.0.0-depup.2 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
@@ -20,6 +20,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 |------------|----------|--------|
 | boxen | `^7.0.0` | `^9.0.0` |
 | get-stdin | `^9.0.0` | `^10.0.0` |
+| indent-string | `^5.0.0` | `^6.0.0` |
 | meow | `^10.1.3` | `^14.1.0` |
 
 

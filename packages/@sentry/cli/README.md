@@ -12,16 +12,11 @@ npm install @depup/sentry__cli
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.8.0 | **DepUp version**: 3.8.0-depup.2 | **Updated**: 10/14/2026 | **Import test**: passed
+**Original version**: 4.8.0 | **DepUp version**: 4.8.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
-| Dependency | Original | Updated |
-|------------|----------|--------|
-| proxy-from-env | `^1.1.0` | `^2.1.0` |
-| undici | `^6.22.0` | `^8.12.1` |
-| which | `^2.0.2` | `^7.0.0` |
-
+No dependencies were updated (all already at latest).
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/sentry__cli&labels=bug).
 

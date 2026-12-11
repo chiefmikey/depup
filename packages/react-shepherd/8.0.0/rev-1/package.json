@@ -1,0 +1,77 @@
+{
+  "name": "@depup/react-shepherd",
+  "version": "8.0.0-depup.1",
+  "license": "AGPL-3.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shipshapecode/shepherd.git"
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "type": "module",
+  "files": [
+    "dist",
+    "src",
+    "LICENSE.md",
+    "changes.json",
+    "README.md"
+  ],
+  "dependencies": {
+    "shepherd.js": "16.0.0"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^7.0.1",
+    "@testing-library/react": "^16.3.3",
+    "@types/react": "^19.3.0",
+    "@vitejs/plugin-react": "^6.2.1",
+    "@vitest/ui": "^5.1.0",
+    "happy-dom": "^21.0.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tsdown": "^0.23.7",
+    "typescript": "^6.0.3",
+    "vite": "^8.3.6",
+    "vitest": "^5.1.0"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0 || ^19.0.0",
+    "react-dom": "^18.0.0 || ^19.0.0",
+    "typescript": "^5.0.0 || ^6.0.0 || ^7.0.0"
+  },
+  "scripts": {
+    "build": "tsdown",
+    "test:ci": "vitest --run",
+    "test:dev": "vitest"
+  },
+  "description": "react-shepherd with all dependencies updated to latest",
+  "keywords": [
+    "react-shepherd",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "react-shepherd",
+    "originalVersion": "8.0.0",
+    "processedAt": "2026-12-11T08:18:44.444Z",
+    "smokeTest": "failed"
+  }
+}

@@ -85,6 +85,27 @@
       "status": "published",
       "timestamp": "2026-09-10T00:35:41.118Z",
       "version": "6.1.1-depup.2"
+    },
+    "3": {
+      "changes": {
+        "@babel/runtime": {
+          "from": "^7.22.6",
+          "to": "^8.1.5"
+        },
+        "immer": {
+          "from": "^9.0.21",
+          "to": "^11.2.14"
+        },
+        "use-sync-external-store": {
+          "from": "^1.4.0",
+          "to": "^1.7.0"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T08:16:05.516Z",
+      "version": "6.1.1-depup.3"
     }
   }
 }

@@ -50,5 +50,15 @@
       "timestamp": "2026-07-25T00:41:45.900Z",
       "version": "10.0.0-depup.0"
     }
+  },
+  "11.0.0": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T08:14:55.055Z",
+      "version": "11.0.0-depup.0"
+    }
   }
 }

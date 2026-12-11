@@ -503,5 +503,28 @@
       "timestamp": "2026-10-16T16:10:17.756Z",
       "version": "5.0.5-depup.2"
     }
+  },
+  "5.1.2": {
+    "0": {
+      "changes": {
+        "fflate": {
+          "from": "^0.8.3",
+          "to": "^0.8.4"
+        },
+        "flatted": {
+          "from": "^3.4.4",
+          "to": "^3.6.1"
+        },
+        "tinyrainbow": {
+          "from": "^3.2.0",
+          "to": "^3.2.1"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T08:12:15.310Z",
+      "version": "5.1.2-depup.0"
+    }
   }
 }

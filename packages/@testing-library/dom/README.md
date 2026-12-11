@@ -12,14 +12,14 @@ npm install @depup/testing-library__dom
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 10.4.2 | **DepUp version**: 10.4.2-depup.0 | **Updated**: 9/14/2026 | **Import test**: passed
+**Original version**: 10.4.2 | **DepUp version**: 10.4.2-depup.1 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @babel/code-frame | `^7.10.4` | `^8.0.0` |
-| @babel/runtime | `^7.12.5` | `^8.0.5` |
+| @babel/code-frame | `^7.10.4` | `^8.1.5` |
+| @babel/runtime | `^7.12.5` | `^8.1.5` |
 | @types/aria-query | `^5.0.1` | `^5.0.4` |
 | aria-query | `5.3.0` | `^5.3.2` |
 | dom-accessibility-api | `^0.5.9` | `^0.7.1` |
