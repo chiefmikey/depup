@@ -31,6 +31,23 @@
       "status": "published",
       "timestamp": "2026-07-21T17:19:14.051Z",
       "version": "1.17.1-depup.1"
+    },
+    "2": {
+      "changes": {
+        "pako": {
+          "from": "^1.0.11",
+          "to": "^3.0.3"
+        },
+        "tslib": {
+          "from": "^1.11.1",
+          "to": "^2.9.1"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:03:20.718Z",
+      "version": "1.17.1-depup.2"
     }
   }
 }

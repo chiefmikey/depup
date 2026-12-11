@@ -3188,5 +3188,28 @@
       "timestamp": "2026-10-18T01:00:00.995Z",
       "version": "22.2.3-depup.2"
     }
+  },
+  "22.3.1": {
+    "0": {
+      "changes": {
+        "@inquirer/prompts": {
+          "from": "8.8.0",
+          "to": "^9.0.0"
+        },
+        "@modelcontextprotocol/server": {
+          "from": "2.4.0",
+          "to": "^2.5.0"
+        },
+        "yargs": {
+          "from": "18.2.0",
+          "to": "^18.2.1"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:09:47.381Z",
+      "version": "22.3.1-depup.0"
+    }
   }
 }

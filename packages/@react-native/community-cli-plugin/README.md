@@ -12,15 +12,16 @@ npm install @depup/react-native__community-cli-plugin
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 0.88.0 | **DepUp version**: 0.88.0-depup.0 | **Updated**: 10/15/2026 | **Import test**: passed
+**Original version**: 0.89.0 | **DepUp version**: 0.89.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| commander | `^12.0.0` | `^15.0.0` |
+| commander | `^12.0.0` | `^15.1.0` |
 | debug | `^4.4.0` | `^4.4.3` |
-| semver | `^7.1.3` | `^7.8.5` |
+| metro | `^0.88.0` | `^0.88.2` |
+| semver | `^7.1.3` | `^7.8.6` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/react-native__community-cli-plugin&labels=bug).

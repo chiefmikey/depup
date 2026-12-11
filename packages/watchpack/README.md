@@ -12,13 +12,13 @@ npm install @depup/watchpack
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 2.6.3 | **DepUp version**: 2.6.3-depup.0 | **Updated**: 10/19/2026 | **Import test**: passed
+**Original version**: 2.6.4 | **DepUp version**: 2.6.4-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| graceful-fs | `^4.1.2` | `^4.2.11` |
+| graceful-fs | `^4.1.2` | `^4.2.12` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/watchpack&labels=bug).

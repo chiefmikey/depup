@@ -12,13 +12,13 @@ npm install @depup/lezer__markdown
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 1.8.0 | **DepUp version**: 1.8.0-depup.0 | **Updated**: 10/7/2026 | **Import test**: passed
+**Original version**: 1.8.3 | **DepUp version**: 1.8.3-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @lezer/common | `^1.5.0` | `^1.5.3` |
+| @lezer/common | `^1.5.0` | `^1.5.7` |
 | @lezer/highlight | `^1.0.0` | `^1.2.5` |
 
 

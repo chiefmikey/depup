@@ -67,6 +67,23 @@
       "status": "published",
       "timestamp": "2026-10-09T15:15:42.683Z",
       "version": "3.0.1-depup.3"
+    },
+    "4": {
+      "changes": {
+        "inquirer": {
+          "from": "^7.0.0",
+          "to": "^15.0.0"
+        },
+        "yargs": {
+          "from": "^14.0.0",
+          "to": "^18.2.1"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:09:36.952Z",
+      "version": "3.0.1-depup.4"
     }
   }
 }

@@ -1,0 +1,103 @@
+{
+  "name": "@depup/light-my-request",
+  "version": "7.0.2-depup.0",
+  "description": "Fake HTTP injection library (with updated dependencies)",
+  "main": "index.js",
+  "type": "commonjs",
+  "types": "types/index.d.ts",
+  "dependencies": {
+    "@fastify/deepmerge": "^4.0.0",
+    "cookie": "^2.0.2",
+    "process-warning": "^6.0.0",
+    "set-cookie-parser": "^4.0.0"
+  },
+  "devDependencies": {
+    "@fastify/ajv-compiler": "^4.0.5",
+    "@types/node": "^26.0.0",
+    "c8": "^12.0.0",
+    "end-of-stream": "^1.4.5",
+    "eslint": "^9.39.2",
+    "express": "^5.2.1",
+    "form-auto-content": "^3.2.1",
+    "form-data": "^4.0.5",
+    "formdata-node": "^6.0.3",
+    "multer": "^2.0.2",
+    "neostandard": "^0.13.0",
+    "tstyche": "^7.0.0",
+    "undici": "^8.14.0"
+  },
+  "scripts": {
+    "benchmark": "node benchmark/benchmark.js",
+    "coverage": "npm run unit -- --cov --coverage-report=html",
+    "lint": "eslint",
+    "lint:fix": "eslint --fix",
+    "test": "npm run lint && npm run test:unit && npm run test:typescript",
+    "test:typescript": "tstyche",
+    "test:unit": "c8 --100 node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fastify/light-my-request.git"
+  },
+  "keywords": [
+    "light-my-request",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "http",
+    "inject",
+    "fake",
+    "request",
+    "server"
+  ],
+  "author": "Tomas Della Vedova - @delvedor (https://delvedor.dev)",
+  "contributors": [
+    {
+      "name": "Matteo Collina",
+      "email": "hello@matteocollina.com"
+    },
+    {
+      "name": "Manuel Spigolon",
+      "email": "behemoth89@gmail.com"
+    },
+    {
+      "name": "Aras Abbasi",
+      "email": "aras.abbasi@gmail.com"
+    },
+    {
+      "name": "Frazer Smith",
+      "email": "frazer.dev@icloud.com",
+      "url": "https://github.com/fdawgs"
+    }
+  ],
+  "license": "BSD-3-Clause",
+  "bugs": {
+    "url": "https://github.com/fastify/light-my-request/issues"
+  },
+  "homepage": "https://github.com/fastify/light-my-request#readme",
+  "funding": [
+    {
+      "type": "github",
+      "url": "https://github.com/sponsors/fastify"
+    },
+    {
+      "type": "opencollective",
+      "url": "https://opencollective.com/fastify"
+    }
+  ],
+  "depup": {
+    "changes": {
+      "cookie": {
+        "from": "^2.0.0",
+        "to": "^2.0.2"
+      }
+    },
+    "depsUpdated": 1,
+    "originalPackage": "light-my-request",
+    "originalVersion": "7.0.2",
+    "processedAt": "2026-12-11T02:01:02.624Z",
+    "smokeTest": "passed"
+  }
+}

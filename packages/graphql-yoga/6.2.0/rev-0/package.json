@@ -1,0 +1,107 @@
+{
+  "name": "@depup/graphql-yoga",
+  "version": "6.2.0-depup.0",
+  "description": "graphql-yoga with all dependencies updated to latest",
+  "sideEffects": false,
+  "peerDependencies": {
+    "graphql": "^16.0.0 || ^17.0.0"
+  },
+  "dependencies": {
+    "@graphql-hive/logger": "^2.0.0",
+    "@graphql-tools/executor": "^4.1.10",
+    "@graphql-tools/schema": "^11.0.10",
+    "@graphql-tools/utils": "^13.2.3",
+    "@whatwg-node/fetch": "^0.12.1",
+    "@whatwg-node/promise-helpers": "^2.0.2",
+    "@whatwg-node/server": "^0.13.3",
+    "lru-cache": "^11.6.0",
+    "tslib": "^2.9.1",
+    "@envelop/core": "^6.0.2",
+    "@envelop/instrumentation": "^2.0.1",
+    "@graphql-yoga/subscription": "^6.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/graphql-hive/graphql-yoga.git",
+    "directory": "packages/graphql-yoga"
+  },
+  "homepage": "https://github.com/graphql-hive/graphql-yoga/tree/main/packages/graphql-yoga#readme",
+  "keywords": [
+    "graphql-yoga",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "graphql",
+    "server",
+    "api",
+    "graphql-server"
+  ],
+  "author": "Saihajpreet Singh <saihajpreet.singh@gmail.com> (https://saihaj.dev/)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.15.0"
+  },
+  "main": "cjs/index.js",
+  "module": "esm/index.js",
+  "typings": "typings/index.d.ts",
+  "typescript": {
+    "definition": "typings/index.d.ts"
+  },
+  "type": "module",
+  "exports": {
+    ".": {
+      "require": {
+        "types": "./typings/index.d.cts",
+        "default": "./cjs/index.js"
+      },
+      "import": {
+        "types": "./typings/index.d.ts",
+        "default": "./esm/index.js"
+      },
+      "default": {
+        "types": "./typings/index.d.ts",
+        "default": "./esm/index.js"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "depup": {
+    "changes": {
+      "@graphql-hive/logger": {
+        "from": "^1.1.1",
+        "to": "^2.0.0"
+      },
+      "@graphql-tools/executor": {
+        "from": "^4.1.2",
+        "to": "^4.1.10"
+      },
+      "@graphql-tools/schema": {
+        "from": "^11.0.0",
+        "to": "^11.0.10"
+      },
+      "@graphql-tools/utils": {
+        "from": "^13.1.1",
+        "to": "^13.2.3"
+      },
+      "@whatwg-node/fetch": {
+        "from": "^0.12.0",
+        "to": "^0.12.1"
+      },
+      "lru-cache": {
+        "from": "^10.0.0",
+        "to": "^11.6.0"
+      },
+      "tslib": {
+        "from": "^2.8.1",
+        "to": "^2.9.1"
+      }
+    },
+    "depsUpdated": 7,
+    "originalPackage": "graphql-yoga",
+    "originalVersion": "6.2.0",
+    "processedAt": "2026-12-11T01:57:52.222Z",
+    "smokeTest": "passed"
+  }
+}

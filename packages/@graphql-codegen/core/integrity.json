@@ -386,5 +386,28 @@
       "timestamp": "2026-10-15T16:10:41.038Z",
       "version": "6.2.2-depup.1"
     }
+  },
+  "7.0.0": {
+    "0": {
+      "changes": {
+        "@graphql-tools/schema": {
+          "from": "^11.0.2",
+          "to": "^11.0.10"
+        },
+        "@graphql-tools/utils": {
+          "from": "^13.0.2",
+          "to": "^13.2.3"
+        },
+        "tslib": {
+          "from": "^2.8.0",
+          "to": "^2.9.1"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:12:36.400Z",
+      "version": "7.0.0-depup.0"
+    }
   }
 }

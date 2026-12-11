@@ -12,11 +12,15 @@ npm install @depup/tar-stream
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.2.2 | **DepUp version**: 3.2.2-depup.0 | **Updated**: 10/4/2026 | **Import test**: passed
+**Original version**: 3.3.0 | **DepUp version**: 3.3.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
-No dependencies were updated (all already at latest).
+| Dependency | Original | Updated |
+|------------|----------|--------|
+| b4a | `^1.9.0` | `^1.9.1` |
+| bare-fs | `^4.8.2` | `^4.8.8` |
+
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/tar-stream&labels=bug).
 

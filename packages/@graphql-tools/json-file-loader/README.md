@@ -12,14 +12,13 @@ npm install @depup/graphql-tools__json-file-loader
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 8.0.38 | **DepUp version**: 8.0.38-depup.2 | **Updated**: 10/16/2026 | **Import test**: failed
+**Original version**: 9.0.10 | **DepUp version**: 9.0.10-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| globby | `^11.0.3` | `^16.2.4` |
-| tslib | `^2.4.0` | `^2.8.1` |
+| tslib | `^2.4.0` | `^2.9.1` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/graphql-tools__json-file-loader&labels=bug).

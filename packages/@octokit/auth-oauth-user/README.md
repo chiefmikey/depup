@@ -12,12 +12,14 @@ npm install @depup/octokit__auth-oauth-user
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 6.0.4 | **DepUp version**: 6.0.4-depup.0 | **Updated**: 8/31/2026 | **Import test**: passed
+**Original version**: 6.0.4 | **DepUp version**: 6.0.4-depup.1 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
+| @octokit/request | `^10.0.16` | `^10.0.19` |
+| @octokit/types | `^18.0.0` | `^19.0.0` |
 | universal-user-agent | `^7.0.0` | `^7.0.3` |
 
 

@@ -51,6 +51,43 @@
       "status": "published",
       "timestamp": "2026-10-03T17:23:35.658Z",
       "version": "3.1.0-depup.1"
+    },
+    "2": {
+      "changes": {
+        "mdast-util-from-markdown": {
+          "from": "^2.0.0",
+          "to": "^2.1.0"
+        },
+        "mdast-util-gfm-autolink-literal": {
+          "from": "^2.0.0",
+          "to": "^2.1.2"
+        },
+        "mdast-util-gfm-footnote": {
+          "from": "^2.0.0",
+          "to": "^2.1.0"
+        },
+        "mdast-util-gfm-strikethrough": {
+          "from": "^2.0.0",
+          "to": "^2.0.1"
+        },
+        "mdast-util-gfm-table": {
+          "from": "^2.0.0",
+          "to": "^2.0.1"
+        },
+        "mdast-util-gfm-task-list-item": {
+          "from": "^2.0.0",
+          "to": "^2.0.1"
+        },
+        "mdast-util-to-markdown": {
+          "from": "^2.0.0",
+          "to": "^2.2.6"
+        }
+      },
+      "depsUpdated": 7,
+      "smokeTest": "passed",
+      "status": "failed",
+      "timestamp": "2026-12-11T02:01:19.362Z",
+      "version": "3.1.0-depup.2"
     }
   }
 }

@@ -1,0 +1,61 @@
+{
+  "name": "@depup/remend",
+  "version": "1.5.2-depup.0",
+  "description": "Self-healing markdown. Intelligently parses and styles incomplete Markdown blocks. (with updated dependencies)",
+  "homepage": "https://streamdown.ai/docs/termination",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vercel/streamdown.git",
+    "directory": "packages/remend"
+  },
+  "license": "Apache-2.0",
+  "author": "Hayden Bleasel <hayden.bleasel@vercel.com>",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "changes.json"
+  ],
+  "devDependencies": {
+    "@vitest/coverage-v8": "^4.1.12",
+    "fast-check": "^4.11.0",
+    "mdast-util-from-markdown": "^2.1.0",
+    "mdast-util-gfm-strikethrough": "^2.0.1",
+    "micromark-extension-gfm-strikethrough": "^2.1.0",
+    "tsup": "^8.5.1",
+    "vitest": "^5.1.1"
+  },
+  "scripts": {
+    "bench": "vitest bench --run > results.txt",
+    "bench:ui": "vitest bench --ui --run",
+    "build": "tsup",
+    "test": "vitest run",
+    "test:coverage": "vitest --coverage run",
+    "test:ui": "vitest --ui run"
+  },
+  "keywords": [
+    "remend",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "remend",
+    "originalVersion": "1.5.2",
+    "processedAt": "2026-12-11T02:05:45.174Z",
+    "smokeTest": "passed"
+  }
+}

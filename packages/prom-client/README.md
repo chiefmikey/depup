@@ -12,14 +12,14 @@ npm install @depup/prom-client
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 15.1.3 | **DepUp version**: 15.1.3-depup.0 | **Updated**: 3/17/2026 | **Import test**: unknown
+**Original version**: 15.1.3 | **DepUp version**: 15.1.3-depup.1 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @opentelemetry/api | `^1.4.0` | `^1.9.0` |
-| tdigest | `^0.1.1` | `^0.1.2` |
+| @opentelemetry/api | `^1.4.0` | `^1.10.0` |
+| tdigest | `^0.1.1` | `^0.1.3` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/prom-client&labels=bug).

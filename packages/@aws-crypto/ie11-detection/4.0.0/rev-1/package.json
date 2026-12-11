@@ -1,0 +1,47 @@
+{
+  "name": "@depup/aws-crypto__ie11-detection",
+  "version": "4.0.0-depup.1",
+  "description": "Provides functions and types for detecting if the host environment is IE11 (with updated dependencies)",
+  "scripts": {
+    "pretest": "tsc -p tsconfig.json",
+    "test": "mocha --require ts-node/register test/**/*test.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git@github.com:aws/aws-sdk-js-crypto-helpers.git"
+  },
+  "author": {
+    "name": "AWS Crypto Tools Team",
+    "email": "aws-cryptools@amazon.com",
+    "url": "https://docs.aws.amazon.com/aws-crypto-tools/index.html?id=docs_gateway#lang/en_us"
+  },
+  "homepage": "https://github.com/aws/aws-sdk-js-crypto-helpers/tree/master/packages/ie11-detection",
+  "license": "Apache-2.0",
+  "main": "./build/index.js",
+  "types": "./build/index.d.ts",
+  "dependencies": {
+    "tslib": "^2.9.1"
+  },
+  "gitHead": "137e4190b67172548a71f632478da060a914fbfb",
+  "keywords": [
+    "@aws-crypto/ie11-detection",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {
+      "tslib": {
+        "from": "^1.11.1",
+        "to": "^2.9.1"
+      }
+    },
+    "depsUpdated": 1,
+    "originalPackage": "@aws-crypto/ie11-detection",
+    "originalVersion": "4.0.0",
+    "processedAt": "2026-12-11T02:09:50.009Z",
+    "smokeTest": "passed"
+  }
+}

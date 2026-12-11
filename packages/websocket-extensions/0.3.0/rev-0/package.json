@@ -1,0 +1,45 @@
+{
+  "name": "@depup/websocket-extensions",
+  "description": "Generic extension manager for WebSocket connections (with updated dependencies)",
+  "homepage": "http://github.com/faye/websocket-extensions-node",
+  "author": "James Coglan <jcoglan@gmail.com> (http://jcoglan.com/)",
+  "keywords": [
+    "websocket-extensions",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "websocket"
+  ],
+  "license": "Apache-2.0",
+  "version": "0.3.0-depup.0",
+  "engines": {
+    "node": ">=0.10.0"
+  },
+  "files": [
+    "lib",
+    "changes.json",
+    "README.md"
+  ],
+  "main": "./lib/websocket_extensions",
+  "devDependencies": {
+    "jstest": "*"
+  },
+  "scripts": {
+    "test": "jstest spec/runner.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git://github.com/faye/websocket-extensions-node.git"
+  },
+  "bugs": "http://github.com/faye/websocket-extensions-node/issues",
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "websocket-extensions",
+    "originalVersion": "0.3.0",
+    "processedAt": "2026-12-11T02:08:53.078Z",
+    "smokeTest": "passed"
+  }
+}

@@ -28,5 +28,15 @@
       "timestamp": "2026-08-30T00:58:53.899Z",
       "version": "7.0.6-depup.0"
     }
+  },
+  "8.0.0": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T02:05:06.021Z",
+      "version": "8.0.0-depup.0"
+    }
   }
 }

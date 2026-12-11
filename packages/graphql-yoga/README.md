@@ -12,19 +12,19 @@ npm install @depup/graphql-yoga
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 5.24.6 | **DepUp version**: 5.24.6-depup.1 | **Updated**: 10/18/2026 | **Import test**: passed
+**Original version**: 6.2.0 | **DepUp version**: 6.2.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @graphql-tools/executor | `^2.0.3` | `^2.1.0` |
-| @graphql-tools/schema | `^10.1.3` | `^10.1.5` |
-| @graphql-tools/utils | `^12.0.3` | `^12.1.0` |
-| @whatwg-node/fetch | `^0.10.6` | `^0.12.1` |
-| @whatwg-node/promise-helpers | `^1.3.2` | `^2.0.0` |
-| @whatwg-node/server | `^0.11.0` | `^0.13.0` |
-| lru-cache | `^10.0.0` | `^11.5.3` |
+| @graphql-hive/logger | `^1.1.1` | `^2.0.0` |
+| @graphql-tools/executor | `^4.1.2` | `^4.1.10` |
+| @graphql-tools/schema | `^11.0.0` | `^11.0.10` |
+| @graphql-tools/utils | `^13.1.1` | `^13.2.3` |
+| @whatwg-node/fetch | `^0.12.0` | `^0.12.1` |
+| lru-cache | `^10.0.0` | `^11.6.0` |
+| tslib | `^2.8.1` | `^2.9.1` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/graphql-yoga&labels=bug).

@@ -232,5 +232,24 @@
       "timestamp": "2026-07-21T16:13:38.452Z",
       "version": "4.4.5-depup.55"
     }
+  },
+  "4.4.6": {
+    "0": {
+      "changes": {
+        "eslint-import-context": {
+          "from": "^0.1.9 || ^0.2.2",
+          "to": "^0.2.2"
+        },
+        "get-tsconfig": {
+          "from": "^4.14.3",
+          "to": "^4.14.7"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T01:53:54.218Z",
+      "version": "4.4.6-depup.0"
+    }
   }
 }

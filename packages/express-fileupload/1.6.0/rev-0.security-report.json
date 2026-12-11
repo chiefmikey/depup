@@ -1,0 +1,24 @@
+{
+  "duration_ms": 1479,
+  "findings": [
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: .mocharc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "npm audit: 2 critical, 1 high, 14 moderate, 0 low",
+      "kind": "vulnerability",
+      "scan": "vulnerability_scan"
+    }
+  ],
+  "passed": true,
+  "scanned_at": "2026-12-11T01:54:23.386Z",
+  "scans": {
+    "malware_scan": "skipped (clamav unavailable)",
+    "pattern_scan": "passed",
+    "vulnerability_scan": "failed"
+  }
+}

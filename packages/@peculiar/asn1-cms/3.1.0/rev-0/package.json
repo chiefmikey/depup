@@ -1,0 +1,66 @@
+{
+  "name": "@depup/peculiar__asn1-cms",
+  "version": "3.1.0-depup.0",
+  "description": "ASN.1 schema for Cryptographic Message Syntax (CMS) defined in RFC 5652. (with updated dependencies)",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./build/index.js",
+  "module": "./build/index.js",
+  "types": "./build/index.d.ts",
+  "exports": {
+    ".": "./build/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "build/",
+    "README.md",
+    "LICENSE",
+    "changes.json"
+  ],
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "keywords": [
+    "@peculiar/asn1-cms",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "asn",
+    "asn1",
+    "cms",
+    "pkcs7",
+    "cryptography",
+    "rfc5652"
+  ],
+  "author": "PeculiarVentures, LLC",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PeculiarVentures/asn1-schema",
+    "directory": "packages/cms"
+  },
+  "bugs": {
+    "url": "https://github.com/PeculiarVentures/asn1-schema/issues"
+  },
+  "homepage": "https://github.com/PeculiarVentures/asn1-schema/tree/master/packages/cms#readme",
+  "dependencies": {
+    "@peculiar/asn1-x509": "^3.1.0",
+    "@peculiar/asn1-x509-attr": "^3.1.0"
+  },
+  "peerDependencies": {
+    "@peculiar/asn1-schema": "^3.1.0"
+  },
+  "devDependencies": {
+    "@peculiar/asn1-schema": "^3.1.0"
+  },
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "@peculiar/asn1-cms",
+    "originalVersion": "3.1.0",
+    "processedAt": "2026-12-11T02:13:59.623Z",
+    "smokeTest": "passed"
+  }
+}

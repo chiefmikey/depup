@@ -70,5 +70,24 @@
       "timestamp": "2026-10-04T01:31:58.044Z",
       "version": "7.3.1-depup.0"
     }
+  },
+  "7.3.2": {
+    "0": {
+      "changes": {
+        "methods": {
+          "from": "^1.1.2",
+          "to": "^2.0.0"
+        },
+        "superagent": {
+          "from": "^10.4.1",
+          "to": "^10.4.2"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T02:07:33.541Z",
+      "version": "7.3.2-depup.0"
+    }
   }
 }

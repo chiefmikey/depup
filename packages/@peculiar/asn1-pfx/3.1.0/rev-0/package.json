@@ -1,0 +1,67 @@
+{
+  "name": "@depup/peculiar__asn1-pfx",
+  "version": "3.1.0-depup.0",
+  "description": "ASN.1 schema for PKCS #12 personal information exchange structures defined in RFC 7292. (with updated dependencies)",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./build/index.js",
+  "module": "./build/index.js",
+  "types": "./build/index.d.ts",
+  "exports": {
+    ".": "./build/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "build/",
+    "README.md",
+    "LICENSE",
+    "changes.json"
+  ],
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "keywords": [
+    "@peculiar/asn1-pfx",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "asn",
+    "asn1",
+    "pfx",
+    "pkcs12",
+    "p12",
+    "rfc7292"
+  ],
+  "author": "PeculiarVentures, LLC",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PeculiarVentures/asn1-schema",
+    "directory": "packages/pfx"
+  },
+  "bugs": {
+    "url": "https://github.com/PeculiarVentures/asn1-schema/issues"
+  },
+  "homepage": "https://github.com/PeculiarVentures/asn1-schema/tree/master/packages/pfx#readme",
+  "dependencies": {
+    "@peculiar/asn1-cms": "^3.1.0",
+    "@peculiar/asn1-pkcs8": "^3.1.0",
+    "@peculiar/asn1-rsa": "^3.1.0"
+  },
+  "peerDependencies": {
+    "@peculiar/asn1-schema": "^3.1.0"
+  },
+  "devDependencies": {
+    "@peculiar/asn1-schema": "^3.1.0"
+  },
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "@peculiar/asn1-pfx",
+    "originalVersion": "3.1.0",
+    "processedAt": "2026-12-11T02:13:59.683Z",
+    "smokeTest": "passed"
+  }
+}

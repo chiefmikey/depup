@@ -12,17 +12,16 @@ npm install @depup/mathjs
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 15.2.0 | **DepUp version**: 15.2.0-depup.1 | **Updated**: 7/21/2026 | **Import test**: passed
+**Original version**: 15.3.0 | **DepUp version**: 15.3.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @babel/runtime | `^7.26.10` | `^8.0.0` |
-| complex.js | `^2.2.5` | `^2.4.3` |
-| decimal.js | `^10.4.3` | `^10.6.0` |
-| fraction.js | `^5.2.1` | `^5.3.4` |
-| typed-function | `^4.2.1` | `^4.2.2` |
+| @babel/runtime | `^7.26.10` | `^8.1.5` |
+| complex.js | `2.4.2` | `^2.4.3` |
+| fraction.js | `5.2.1` | `^5.3.4` |
+| typed-function | `4.2.1` | `^4.2.2` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/mathjs&labels=bug).

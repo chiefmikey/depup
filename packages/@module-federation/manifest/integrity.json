@@ -282,5 +282,15 @@
       "timestamp": "2026-09-27T01:08:09.235Z",
       "version": "2.9.2-depup.0"
     }
+  },
+  "2.9.7": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:13:18.099Z",
+      "version": "2.9.7-depup.0"
+    }
   }
 }

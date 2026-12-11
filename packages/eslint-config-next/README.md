@@ -12,19 +12,19 @@ npm install @depup/eslint-config-next
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 16.4.2 | **DepUp version**: 16.4.2-depup.2 | **Updated**: 10/17/2026 | **Import test**: failed
+**Original version**: 16.5.1 | **DepUp version**: 16.5.1-depup.0 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | eslint-import-resolver-node | `^0.3.6` | `^0.4.0` |
-| eslint-import-resolver-typescript | `^3.5.2` | `^4.4.5` |
+| eslint-import-resolver-typescript | `^3.5.2` | `^4.4.6` |
 | eslint-plugin-jsx-a11y | `^6.10.0` | `^6.10.2` |
 | eslint-plugin-react | `^7.37.0` | `^7.37.5` |
 | eslint-plugin-react-hooks | `^7.1.0` | `^7.1.1` |
-| globals | `16.4.0` | `^17.13.0` |
-| typescript-eslint | `^8.56.0` | `^8.71.2` |
+| globals | `16.4.0` | `^17.15.0` |
+| typescript-eslint | `^8.56.0` | `^8.75.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/eslint-config-next&labels=bug).

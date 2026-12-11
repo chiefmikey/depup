@@ -12,26 +12,22 @@ npm install @depup/sanity
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 6.19.0 | **DepUp version**: 6.19.0-depup.8 | **Updated**: 10/19/2026 | **Import test**: failed
+**Original version**: 7.0.0 | **DepUp version**: 7.0.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @sanity/cli | `^8.16.0` | `^8.20.0` |
-| @sanity/media-library-types | `^1.7.1` | `^1.8.0` |
-| @sanity/sdk | `^3.8.0` | `^3.9.1` |
-| @sanity/sdk-react | `^3.8.0` | `^3.9.1` |
-| @sanity/ui | `^4.4.4` | `^4.4.9` |
-| @sentry/react | `^11.7.0` | `^11.8.0` |
-| @tanstack/react-virtual | `^3.14.18` | `^3.14.21` |
-| i18next | `^26.4.4` | `^26.5.2` |
-| isomorphic-dompurify | `2.36.0` | `^4.6.0` |
-| motion | `^14.1.1` | `^14.3.0` |
-| react-i18next | `^17.0.16` | `^17.1.0` |
-| react-is | `^19.3.0` | `^19.3.1` |
-| react-rx | `^7.0.1` | `^7.1.0` |
-| xstate | `^5.33.2` | `^5.33.3` |
+| @portabletext/plugin-markdown-shortcuts | `^9.0.32` | `^9.0.35` |
+| @portabletext/sanity-bridge | `^5.0.2` | `^5.0.4` |
+| @sanity/cli | `^8.39.1` | `^8.40.1` |
+| @sanity/migrate | `^8.0.5` | `^8.0.6` |
+| @sanity/sdk | `^3.19.0` | `^3.20.0` |
+| @sanity/sdk-react | `^3.19.0` | `^3.20.0` |
+| @sentry/react | `^11.23.0` | `^11.26.0` |
+| @tanstack/react-virtual | `^3.14.32` | `^3.14.34` |
+| motion | `^15.0.1` | `^15.0.2` |
+| xstate | `^5.33.4` | `^5.33.5` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/sanity&labels=bug).

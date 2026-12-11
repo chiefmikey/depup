@@ -12,13 +12,18 @@ npm install @depup/send
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 1.2.1 | **DepUp version**: 1.2.1-depup.1 | **Updated**: 10/9/2026 | **Import test**: passed
+**Original version**: 1.2.1 | **DepUp version**: 1.2.1-depup.2 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| range-parser | `^1.2.1` | `^1.3.0` |
+| encodeurl | `^2.0.0` | `^3.0.1` |
+| etag | `^1.8.1` | `^2.0.0` |
+| fresh | `^2.0.0` | `^3.0.0` |
+| on-finished | `^2.4.1` | `^2.4.2` |
+| range-parser | `^1.2.1` | `^2.0.0` |
+| statuses | `^2.0.2` | `^3.0.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/send&labels=bug).

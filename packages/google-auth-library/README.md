@@ -12,16 +12,16 @@ npm install @depup/google-auth-library
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 11.3.1 | **DepUp version**: 11.3.1-depup.0 | **Updated**: 10/16/2026 | **Import test**: passed
+**Original version**: 11.4.0 | **DepUp version**: 11.4.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | base64-js | `^1.3.0` | `^1.5.1` |
-| gaxios | `^8.3.0` | `^8.3.1` |
-| gcp-metadata | `^9.0.0` | `^9.2.1` |
-| google-logging-utils | `^2.0.0` | `^2.1.0` |
+| gaxios | `^8.3.1` | `^8.4.0` |
+| gcp-metadata | `^9.2.1` | `^9.3.0` |
+| google-logging-utils | `^2.1.0` | `^2.4.0` |
 | jws | `^4.0.0` | `^4.0.1` |
 
 

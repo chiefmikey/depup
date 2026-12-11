@@ -199,6 +199,39 @@
       "status": "failed",
       "timestamp": "2026-10-13T08:19:07.375Z",
       "version": "4.2.2-depup.1"
+    },
+    "2": {
+      "changes": {
+        "got": {
+          "from": "^14.2.1",
+          "to": "^16.3.1"
+        },
+        "header-generator": {
+          "from": "^2.1.41",
+          "to": "^3.0.0"
+        },
+        "http2-wrapper": {
+          "from": "^2.2.0",
+          "to": "^2.2.4"
+        },
+        "ow": {
+          "from": "^1.1.1",
+          "to": "^3.1.1"
+        },
+        "quick-lru": {
+          "from": "^7.0.0",
+          "to": "^8.0.0"
+        },
+        "tslib": {
+          "from": "^2.6.2",
+          "to": "^2.9.1"
+        }
+      },
+      "depsUpdated": 6,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T01:57:33.744Z",
+      "version": "4.2.2-depup.2"
     }
   }
 }

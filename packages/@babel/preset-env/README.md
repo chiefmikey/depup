@@ -12,13 +12,15 @@ npm install @depup/babel__preset-env
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 8.0.7 | **DepUp version**: 8.0.7-depup.0 | **Updated**: 10/7/2026 | **Import test**: passed
+**Original version**: 8.1.5 | **DepUp version**: 8.1.5-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| core-js-compat | `^3.48.0` | `^3.50.0` |
+| @babel/plugin-transform-modules-systemjs | `^8.1.5` | `^8.1.6` |
+| @babel/plugin-transform-regenerator | `^8.1.5` | `^8.1.6` |
+| @babel/plugin-transform-spread | `^8.1.5` | `^8.1.6` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/babel__preset-env&labels=bug).

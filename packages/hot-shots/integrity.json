@@ -150,5 +150,15 @@
       "timestamp": "2026-09-14T00:35:22.649Z",
       "version": "17.1.1-depup.0"
     }
+  },
+  "18.0.2": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T01:58:07.042Z",
+      "version": "18.0.2-depup.0"
+    }
   }
 }

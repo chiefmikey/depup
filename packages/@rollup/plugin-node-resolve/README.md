@@ -12,16 +12,16 @@ npm install @depup/rollup__plugin-node-resolve
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 16.0.3 | **DepUp version**: 16.0.3-depup.29 | **Updated**: 7/21/2026 | **Import test**: passed
+**Original version**: 16.1.0 | **DepUp version**: 16.1.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @rollup/pluginutils | `^5.0.1` | `^5.4.0` |
+| @rollup/pluginutils | `^5.6.0` | `^5.6.1` |
 | @types/resolve | `1.20.2` | `^1.20.6` |
 | deepmerge | `^4.2.2` | `^4.3.1` |
-| resolve | `^1.22.1` | `^1.22.12` |
+| resolve | `^1.22.1` | `^1.22.14` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/rollup__plugin-node-resolve&labels=bug).

@@ -379,5 +379,20 @@
       "timestamp": "2026-10-16T00:32:55.938Z",
       "version": "16.0.5-depup.1"
     }
+  },
+  "16.1.1": {
+    "0": {
+      "changes": {
+        "js-yaml": {
+          "from": "^5.5.0",
+          "to": "^5.6.0"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:09:57.769Z",
+      "version": "16.1.1-depup.0"
+    }
   }
 }

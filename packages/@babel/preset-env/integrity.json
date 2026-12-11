@@ -462,5 +462,28 @@
       "timestamp": "2026-10-07T16:10:50.486Z",
       "version": "8.0.7-depup.0"
     }
+  },
+  "8.1.5": {
+    "0": {
+      "changes": {
+        "@babel/plugin-transform-modules-systemjs": {
+          "from": "^8.1.5",
+          "to": "^8.1.6"
+        },
+        "@babel/plugin-transform-regenerator": {
+          "from": "^8.1.5",
+          "to": "^8.1.6"
+        },
+        "@babel/plugin-transform-spread": {
+          "from": "^8.1.5",
+          "to": "^8.1.6"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:11:09.546Z",
+      "version": "8.1.5-depup.0"
+    }
   }
 }

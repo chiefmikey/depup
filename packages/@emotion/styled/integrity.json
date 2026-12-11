@@ -36,6 +36,23 @@
       "status": "published",
       "timestamp": "2026-07-21T17:09:48.155Z",
       "version": "11.14.1-depup.2"
+    },
+    "3": {
+      "changes": {
+        "@babel/runtime": {
+          "from": "^7.18.3",
+          "to": "^8.1.5"
+        },
+        "@emotion/is-prop-valid": {
+          "from": "^1.3.0",
+          "to": "^1.4.0"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T02:11:33.349Z",
+      "version": "11.14.1-depup.3"
     }
   }
 }

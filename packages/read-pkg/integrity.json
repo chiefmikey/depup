@@ -1,18 +1,5 @@
 {
   "10.1.0": {
-    "1": {
-      "changes": {
-        "type-fest": {
-          "from": "^5.4.4",
-          "to": "^5.5.0"
-        }
-      },
-      "depsUpdated": 1,
-      "smokeTest": "passed",
-      "status": "published",
-      "timestamp": "2026-03-19T08:21:13.417Z",
-      "version": "10.1.0-depup.1"
-    },
     "2": {
       "changes": {
         "type-fest": {
@@ -80,6 +67,27 @@
       "status": "published",
       "timestamp": "2026-10-09T16:10:20.804Z",
       "version": "10.1.0-depup.5"
+    },
+    "6": {
+      "changes": {
+        "normalize-package-data": {
+          "from": "^8.0.0",
+          "to": "^9.0.0"
+        },
+        "type-fest": {
+          "from": "^5.4.4",
+          "to": "^6.0.3"
+        },
+        "unicorn-magic": {
+          "from": "^0.4.0",
+          "to": "^0.4.1"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "passed",
+      "status": "failed",
+      "timestamp": "2026-12-11T02:05:26.949Z",
+      "version": "10.1.0-depup.6"
     }
   }
 }

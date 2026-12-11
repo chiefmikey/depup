@@ -12,7 +12,7 @@ npm install @depup/loadtest
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 8.2.1 | **DepUp version**: 8.2.1-depup.2 | **Updated**: 6/8/2026 | **Import test**: passed
+**Original version**: 8.2.1 | **DepUp version**: 8.2.1-depup.3 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
@@ -20,7 +20,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 |------------|----------|--------|
 | agentkeepalive | `^2.0.3` | `^4.6.0` |
 | https-proxy-agent | `^2.2.1` | `^9.1.0` |
-| stdio | `0.2.7` | `^2.1.3` |
+| stdio | `0.2.7` | `^2.2.0` |
 | websocket | `^1.0.34` | `^1.0.35` |
 
 

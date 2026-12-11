@@ -12,7 +12,7 @@ npm install @depup/victory
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 37.3.6 | **DepUp version**: 37.3.6-depup.0 | **Updated**: 3/19/2026 | **Import test**: passed
+**Original version**: 38.1.1 | **DepUp version**: 38.1.1-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 

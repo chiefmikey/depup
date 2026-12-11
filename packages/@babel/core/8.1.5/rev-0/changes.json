@@ -1,0 +1,26 @@
+{
+  "bumped": {
+    "@babel/parser": {
+      "from": "^8.1.5",
+      "to": "^8.1.6"
+    },
+    "@babel/traverse": {
+      "from": "^8.1.5",
+      "to": "^8.1.6"
+    },
+    "@babel/types": {
+      "from": "^8.1.5",
+      "to": "^8.1.6"
+    },
+    "@types/convert-source-map": {
+      "from": "^2.0.0",
+      "to": "^2.0.3"
+    },
+    "empathic": {
+      "from": "^2.0.1",
+      "to": "^2.1.0"
+    }
+  },
+  "timestamp": "2026-12-11T02:11:01.896Z",
+  "totalUpdated": 5
+}

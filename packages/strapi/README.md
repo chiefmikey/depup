@@ -12,7 +12,7 @@ npm install @depup/strapi
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.6.11 | **DepUp version**: 3.6.11-depup.62 | **Updated**: 10/18/2026 | **Import test**: passed
+**Original version**: 3.6.11 | **DepUp version**: 3.6.11-depup.63 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
@@ -22,35 +22,35 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | async | `^2.1.2` | `^3.2.6` |
 | boxen | `4.2.0` | `^9.0.0` |
 | chalk | `^4.1.1` | `^6.0.1` |
-| chokidar | `3.5.1` | `^5.0.0` |
-| ci-info | `3.1.1` | `^4.4.0` |
+| chokidar | `3.5.1` | `^6.0.1` |
+| ci-info | `3.1.1` | `^4.5.0` |
 | cli-table3 | `^0.6.0` | `^0.6.5` |
-| commander | `6.1.0` | `^15.0.0` |
+| commander | `6.1.0` | `^15.1.0` |
 | configstore | `5.0.1` | `^8.0.0` |
-| cross-spawn | `^7.0.3` | `^7.0.6` |
+| cross-spawn | `^7.0.3` | `^8.0.0` |
 | debug | `^4.1.1` | `^4.4.3` |
-| dotenv | `8.2.0` | `^18.0.8` |
-| execa | `^1.0.0` | `^10.2.0` |
+| dotenv | `8.2.0` | `^18.0.10` |
+| execa | `^1.0.0` | `^10.2.1` |
 | fs-extra | `^9.1.0` | `^11.4.1` |
-| glob | `^7.1.2` | `^13.0.6` |
-| inquirer | `^6.2.1` | `^14.2.3` |
+| glob | `^7.1.2` | `^15.0.3` |
+| inquirer | `^6.2.1` | `^15.0.0` |
 | is-docker | `2.2.1` | `^4.0.0` |
-| koa | `^2.13.1` | `^3.2.1` |
+| koa | `^2.13.1` | `^3.3.0` |
 | koa-body | `^4.2.0` | `^8.0.1` |
-| koa-compress | `^5.0.1` | `^5.2.2` |
+| koa-compress | `^5.0.1` | `^5.3.0` |
 | koa-favicon | `^2.0.0` | `^2.1.0` |
 | koa-ip | `^2.0.0` | `^2.1.4` |
 | koa-router | `^7.4.0` | `^14.0.0` |
 | koa-session | `^6.2.0` | `^7.0.2` |
 | lodash | `4.17.21` | `^4.18.1` |
 | node-fetch | `2.6.1` | `^3.3.2` |
-| node-schedule | `1.3.2` | `^2.1.1` |
+| node-schedule | `1.3.2` | `^2.1.2` |
 | opn | `^5.3.0` | `^6.0.0` |
-| ora | `^5.4.0` | `^9.4.1` |
+| ora | `^5.4.0` | `^10.0.0` |
 | package-json | `7.0.0` | `^10.0.1` |
-| qs | `^6.10.1` | `^6.16.1` |
-| rimraf | `^3.0.2` | `^6.1.3` |
-| semver | `7.3.5` | `^7.8.5` |
+| qs | `^6.10.1` | `^6.17.2` |
+| rimraf | `^3.0.2` | `^6.1.4` |
+| semver | `7.3.5` | `^7.8.6` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/strapi&labels=bug).

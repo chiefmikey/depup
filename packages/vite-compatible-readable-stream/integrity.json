@@ -20,6 +20,27 @@
       "status": "published",
       "timestamp": "2026-08-02T01:01:19.606Z",
       "version": "3.6.1-depup.0"
+    },
+    "1": {
+      "changes": {
+        "inherits": {
+          "from": "^2.0.3",
+          "to": "^2.0.4"
+        },
+        "string_decoder": {
+          "from": "^1.1.1",
+          "to": "^1.4.0"
+        },
+        "util-deprecate": {
+          "from": "^1.0.1",
+          "to": "^1.0.2"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:08:34.764Z",
+      "version": "3.6.1-depup.1"
     }
   }
 }

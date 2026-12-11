@@ -1,0 +1,92 @@
+{
+  "name": "@depup/opentelemetry__instrumentation-connect",
+  "version": "0.69.1-depup.0",
+  "description": "OpenTelemetry instrumentation for `connect` http middleware framework (with updated dependencies)",
+  "main": "./dist/index.cjs",
+  "types": "./dist/index.d.cts",
+  "exports": {
+    ".": {
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      },
+      "default": {
+        "types": "./dist/index.d.mts",
+        "default": "./dist/index.mjs"
+      }
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/open-telemetry/opentelemetry-js-contrib.git",
+    "directory": "packages/instrumentation-connect"
+  },
+  "scripts": {
+    "clean": "rimraf dist build",
+    "compile:with-dependencies": "nx run-many -t compile -p @opentelemetry/instrumentation-connect",
+    "compile": "tsdown",
+    "lint:readme": "node ../../scripts/lint-readme.js",
+    "test": "nyc --no-clean mocha 'test/**/*.test.ts'",
+    "version:update": "node ../../scripts/version-update.js",
+    "watch": "tsdown --watch --no-clean"
+  },
+  "keywords": [
+    "@opentelemetry/instrumentation-connect",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "connect",
+    "instrumentation",
+    "nodejs",
+    "opentelemetry",
+    "profiling",
+    "tracing"
+  ],
+  "author": "OpenTelemetry Authors",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=22.15.0"
+  },
+  "files": [
+    "README.md",
+    "LICENSE",
+    "dist",
+    "changes.json"
+  ],
+  "peerDependencies": {
+    "@opentelemetry/api": "^1.10.0"
+  },
+  "devDependencies": {
+    "@opentelemetry/api": "^1.10.0",
+    "@opentelemetry/context-async-hooks": "^3.0.0",
+    "@opentelemetry/sdk-trace": "^3.0.0",
+    "connect": "3.7.0"
+  },
+  "dependencies": {
+    "@opentelemetry/core": "^3.1.2",
+    "@opentelemetry/instrumentation": "^0.302.0",
+    "@opentelemetry/semantic-conventions": "^1.45.0",
+    "@types/connect": "3.4.38"
+  },
+  "homepage": "https://github.com/open-telemetry/opentelemetry-js-contrib/tree/main/packages/instrumentation-connect#readme",
+  "gitHead": "1c132aa96a5f4a45f639af540d08de7003600941",
+  "depup": {
+    "changes": {
+      "@opentelemetry/core": {
+        "from": "^3.0.0",
+        "to": "^3.1.2"
+      },
+      "@opentelemetry/semantic-conventions": {
+        "from": "^1.27.0",
+        "to": "^1.45.0"
+      }
+    },
+    "depsUpdated": 2,
+    "originalPackage": "@opentelemetry/instrumentation-connect",
+    "originalVersion": "0.69.1",
+    "processedAt": "2026-12-11T02:13:45.107Z",
+    "smokeTest": "passed"
+  }
+}

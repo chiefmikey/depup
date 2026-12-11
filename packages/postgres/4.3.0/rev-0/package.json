@@ -1,0 +1,72 @@
+{
+  "name": "@depup/postgres",
+  "version": "4.3.0-depup.0",
+  "description": "Fastest full featured PostgreSQL client for Node.js, Bun and Cloudflare Workers (with updated dependencies)",
+  "type": "module",
+  "main": "src/index.js",
+  "types": "types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "workerd": "./src/cf.js",
+      "default": "./src/index.js"
+    }
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --harmony-temporal tests/unit && node --harmony-temporal tests/index.js && node tests/simulate.js",
+    "test:unit": "node --harmony-temporal tests/unit",
+    "test:integration": "node --harmony-temporal tests/index.js",
+    "test:simulate": "node tests/simulate.js",
+    "coverage": "node tests/coverage.js",
+    "test:types": "cd types && npm install && npm test",
+    "test:cf": "sh tests/cf/run.sh",
+    "lint": "eslint --max-warnings 0 src tests"
+  },
+  "files": [
+    "/src/*.js",
+    "/types/index.d.ts",
+    "/UNLICENSE",
+    "changes.json",
+    "README.md"
+  ],
+  "author": "Rasmus Porsager <rasmus@porsager.com> (https://www.porsager.com)",
+  "keywords": [
+    "postgres",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "postgresql",
+    "pg",
+    "client",
+    "driver",
+    "sql",
+    "database",
+    "cloudflare-workers"
+  ],
+  "funding": {
+    "type": "individual",
+    "url": "https://github.com/sponsors/porsager"
+  },
+  "homepage": "https://github.com/porsager/postgres#readme",
+  "bugs": {
+    "url": "https://github.com/porsager/postgres/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/porsager/postgres.git"
+  },
+  "license": "Unlicense",
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "postgres",
+    "originalVersion": "4.3.0",
+    "processedAt": "2026-12-11T02:03:41.633Z",
+    "smokeTest": "passed"
+  }
+}

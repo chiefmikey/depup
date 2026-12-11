@@ -12,13 +12,13 @@ npm install @depup/lovable.dev__vite-tanstack-config
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 2.26.7 | **DepUp version**: 2.26.7-depup.0 | **Updated**: 10/13/2026 | **Import test**: passed
+**Original version**: 2.30.1 | **DepUp version**: 2.30.1-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @tanstack/devtools-vite | `^0.8.1` | `^0.8.5` |
+| @tanstack/devtools-vite | `^0.8.1` | `^0.8.7` |
 | lightningcss | `^1.30.0` | `^1.33.0` |
 
 

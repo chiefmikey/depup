@@ -12,13 +12,14 @@ npm install @depup/globalart__nestjs-grpc
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 4.3.0 | **DepUp version**: 4.3.0-depup.0 | **Updated**: 10/1/2026 | **Import test**: passed
+**Original version**: 4.3.0 | **DepUp version**: 4.3.0-depup.1 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @grpc/grpc-js | `^1.14.4` | `^1.14.5` |
+| @grpc/grpc-js | `^1.14.4` | `^1.14.7` |
+| nestjs-cls | `7.0.1` | `^7.1.0` |
 | rxjs | `^7.8.1` | `^7.8.2` |
 
 

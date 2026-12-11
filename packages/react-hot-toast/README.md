@@ -12,14 +12,14 @@ npm install @depup/react-hot-toast
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 2.6.1 | **DepUp version**: 2.6.1-depup.0 | **Updated**: 9/20/2026 | **Import test**: failed
+**Original version**: 2.6.1 | **DepUp version**: 2.6.1-depup.1 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| csstype | `^3.1.3` | `^3.2.3` |
-| goober | `^2.1.16` | `^2.1.19` |
+| csstype | `^3.1.3` | `^3.2.4` |
+| goober | `^2.1.16` | `^2.2.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/react-hot-toast&labels=bug).

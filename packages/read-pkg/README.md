@@ -12,14 +12,14 @@ npm install @depup/read-pkg
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 10.1.0 | **DepUp version**: 10.1.0-depup.5 | **Updated**: 10/9/2026 | **Import test**: passed
+**Original version**: 10.1.0 | **DepUp version**: 10.1.0-depup.6 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | normalize-package-data | `^8.0.0` | `^9.0.0` |
-| type-fest | `^5.4.4` | `^5.10.0` |
+| type-fest | `^5.4.4` | `^6.0.3` |
 | unicorn-magic | `^0.4.0` | `^0.4.1` |
 
 

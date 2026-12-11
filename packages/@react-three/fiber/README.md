@@ -12,15 +12,15 @@ npm install @depup/react-three__fiber
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 9.8.2 | **DepUp version**: 9.8.2-depup.12 | **Updated**: 10/19/2026 | **Import test**: passed
+**Original version**: 9.8.2 | **DepUp version**: 9.8.2-depup.13 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @babel/runtime | `^7.17.8` | `^8.0.7` |
+| @babel/runtime | `^7.17.8` | `^8.1.5` |
 | use-sync-external-store | `^1.4.0` | `^1.7.0` |
-| zustand | `^5.0.3` | `^5.0.15` |
+| zustand | `^5.0.3` | `^5.1.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/react-three__fiber&labels=bug).

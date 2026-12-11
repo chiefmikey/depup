@@ -12,17 +12,18 @@ npm install @depup/react-select
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 5.10.2 | **DepUp version**: 5.10.2-depup.2 | **Updated**: 10/9/2026 | **Import test**: passed
+**Original version**: 5.10.2 | **DepUp version**: 5.10.2-depup.3 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @babel/runtime | `^7.12.0` | `^8.0.7` |
+| @babel/runtime | `^7.12.0` | `^8.1.5` |
 | @emotion/cache | `^11.4.0` | `^11.14.0` |
 | @emotion/react | `^11.8.1` | `^11.14.0` |
 | @floating-ui/dom | `^1.0.1` | `^1.8.0` |
 | @types/react-transition-group | `^4.4.0` | `^4.4.12` |
+| memoize-one | `^6.0.0` | `^7.0.0` |
 | prop-types | `^15.6.0` | `^15.8.1` |
 | react-transition-group | `^4.3.0` | `^4.4.5` |
 | use-isomorphic-layout-effect | `^1.2.0` | `^1.2.1` |

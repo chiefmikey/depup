@@ -1,0 +1,90 @@
+{
+  "name": "@depup/victory",
+  "version": "38.1.1-depup.0",
+  "description": "Data viz for React (with updated dependencies)",
+  "keywords": [
+    "victory",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "data visualization",
+    "React",
+    "d3",
+    "charting"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FormidableLabs/victory"
+  },
+  "homepage": "https://commerce.nearform.com/open-source/victory",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.cts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "CHANGELOG.md",
+    "changes.json",
+    "README.md"
+  ],
+  "author": "Formidable",
+  "license": "MIT",
+  "dependencies": {
+    "victory-area": "38.1.1",
+    "victory-axis": "38.1.1",
+    "victory-bar": "38.1.1",
+    "victory-box-plot": "38.1.1",
+    "victory-brush-container": "38.1.1",
+    "victory-brush-line": "38.1.1",
+    "victory-candlestick": "38.1.1",
+    "victory-canvas": "38.1.1",
+    "victory-chart": "38.1.1",
+    "victory-core": "38.1.1",
+    "victory-create-container": "38.1.1",
+    "victory-cursor-container": "38.1.1",
+    "victory-errorbar": "38.1.1",
+    "victory-group": "38.1.1",
+    "victory-histogram": "38.1.1",
+    "victory-legend": "38.1.1",
+    "victory-line": "38.1.1",
+    "victory-pie": "38.1.1",
+    "victory-polar-axis": "38.1.1",
+    "victory-scatter": "38.1.1",
+    "victory-selection-container": "38.1.1",
+    "victory-shared-events": "38.1.1",
+    "victory-stack": "38.1.1",
+    "victory-tooltip": "38.1.1",
+    "victory-voronoi": "38.1.1",
+    "victory-voronoi-container": "38.1.1",
+    "victory-zoom-container": "38.1.1"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "devDependencies": {
+    "react": "^19.3.1"
+  },
+  "scripts": {
+    "build": "tsdown -c ../../tsdown.config.mts",
+    "types:check": "tsc --pretty --noEmit",
+    "test": "vitest run --config ../../test/vitest.config.mts --passWithNoTests",
+    "pack:check": "node ../../scripts/pack-check.mjs"
+  },
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "victory",
+    "originalVersion": "38.1.1",
+    "processedAt": "2026-12-11T02:08:31.100Z",
+    "smokeTest": "passed"
+  }
+}

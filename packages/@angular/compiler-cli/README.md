@@ -12,19 +12,19 @@ npm install @depup/angular__compiler-cli
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 22.2.3 | **DepUp version**: 22.2.3-depup.0 | **Updated**: 10/15/2026 | **Import test**: passed
+**Original version**: 22.3.3 | **DepUp version**: 22.3.3-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @babel/core | `8.0.1` | `^8.0.7` |
-| @jridgewell/sourcemap-codec | `^1.4.14` | `^1.6.0` |
+| @babel/core | `8.1.0` | `^8.1.5` |
 | reflect-metadata | `^0.2.0` | `^0.2.2` |
+| chokidar | `^6.0.0` | `^6.0.1` |
 | convert-source-map | `^1.5.1` | `^2.0.0` |
-| semver | `^7.0.0` | `^7.8.5` |
-| tslib | `^2.3.0` | `^2.8.1` |
-| yargs | `^18.0.0` | `^18.2.0` |
+| semver | `^7.0.0` | `^7.8.6` |
+| tslib | `^2.3.0` | `^2.9.1` |
+| yargs | `^18.0.0` | `^18.2.1` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/angular__compiler-cli&labels=bug).

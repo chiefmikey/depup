@@ -87,5 +87,32 @@
       "timestamp": "2026-07-21T17:17:58.868Z",
       "version": "15.2.0-depup.1"
     }
+  },
+  "15.3.0": {
+    "0": {
+      "changes": {
+        "@babel/runtime": {
+          "from": "^7.26.10",
+          "to": "^8.1.5"
+        },
+        "complex.js": {
+          "from": "2.4.2",
+          "to": "^2.4.3"
+        },
+        "fraction.js": {
+          "from": "5.2.1",
+          "to": "^5.3.4"
+        },
+        "typed-function": {
+          "from": "4.2.1",
+          "to": "^4.2.2"
+        }
+      },
+      "depsUpdated": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:01:24.949Z",
+      "version": "15.3.0-depup.0"
+    }
   }
 }

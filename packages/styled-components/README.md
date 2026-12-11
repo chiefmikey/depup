@@ -12,12 +12,13 @@ npm install @depup/styled-components
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 6.6.0 | **DepUp version**: 6.6.0-depup.2 | **Updated**: 10/13/2026 | **Import test**: failed
+**Original version**: 6.7.0 | **DepUp version**: 6.7.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
+| csstype | `3.2.3` | `^3.2.4` |
 | stylis | `4.3.6` | `^4.4.0` |
 
 

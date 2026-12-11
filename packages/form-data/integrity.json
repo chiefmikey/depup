@@ -192,5 +192,24 @@
       "timestamp": "2026-07-21T17:15:11.394Z",
       "version": "4.0.6-depup.12"
     }
+  },
+  "4.0.7": {
+    "0": {
+      "changes": {
+        "asynckit": {
+          "from": "^0.4.0",
+          "to": "^0.5.0"
+        },
+        "mime-types": {
+          "from": "^2.1.35",
+          "to": "^3.0.2"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T01:56:12.440Z",
+      "version": "4.0.7-depup.0"
+    }
   }
 }

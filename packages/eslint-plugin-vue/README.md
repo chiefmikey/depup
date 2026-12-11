@@ -12,7 +12,7 @@ npm install @depup/eslint-plugin-vue
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 10.11.1 | **DepUp version**: 10.11.1-depup.0 | **Updated**: 9/24/2026 | **Import test**: failed
+**Original version**: 10.13.0 | **DepUp version**: 10.13.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
@@ -20,7 +20,8 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 |------------|----------|--------|
 | @eslint-community/eslint-utils | `^4.9.1` | `^4.10.1` |
 | nth-check | `^2.1.1` | `^3.0.1` |
-| postcss-selector-parser | `^7.1.4` | `^7.1.6` |
+| postcss-selector-parser | `^7.1.7` | `^7.2.1` |
+| semver | `^7.8.5` | `^7.8.6` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/eslint-plugin-vue&labels=bug).

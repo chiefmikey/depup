@@ -1,0 +1,168 @@
+{
+  "name": "@depup/puppeteer",
+  "version": "26.1.0-depup.0",
+  "description": "A high-level API to control headless Chrome over the DevTools Protocol (with updated dependencies)",
+  "keywords": [
+    "puppeteer",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "chrome",
+    "headless",
+    "automation"
+  ],
+  "type": "module",
+  "bin": "./lib/puppeteer/node/cli.js",
+  "main": "./lib/puppeteer/puppeteer.js",
+  "module": "./lib/puppeteer/puppeteer.js",
+  "types": "./lib/types.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types.d.ts",
+      "import": "./lib/puppeteer/puppeteer.js",
+      "require": "./lib/puppeteer/puppeteer.js"
+    },
+    "./internal/*": {
+      "import": "./lib/puppeteer/*",
+      "require": "./lib/puppeteer/*"
+    },
+    "./*": {
+      "import": "./*",
+      "require": "./*"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/puppeteer/puppeteer/tree/main/packages/puppeteer"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "build:docs": "wireit",
+    "build": "wireit",
+    "clean": "node ../../tools/clean.mjs",
+    "unit": "wireit",
+    "unit:only": "wireit"
+  },
+  "wireit": {
+    "prepack": {
+      "command": "node --experimental-strip-types ../../tools/cp.ts ../../README.md README.md",
+      "files": [
+        "../../README.md"
+      ],
+      "output": [
+        "README.md"
+      ]
+    },
+    "build": {
+      "dependencies": [
+        "build:tsc",
+        "build:types"
+      ]
+    },
+    "build:docs": {
+      "command": "api-extractor run --local --config \"./api-extractor.docs.json\"",
+      "files": [
+        "api-extractor.docs.json",
+        "lib/puppeteer/puppeteer.docs.d.ts",
+        "tsconfig.json"
+      ],
+      "dependencies": [
+        "build:tsc"
+      ]
+    },
+    "build:tsc": {
+      "command": "tsc -b && node --experimental-strip-types ../../tools/chmod.ts 755 lib/puppeteer/node/cli.js",
+      "clean": "if-file-deleted",
+      "dependencies": [
+        "../puppeteer-core:build",
+        "../browsers:build"
+      ],
+      "files": [
+        "src/**"
+      ],
+      "output": [
+        "lib/**",
+        "!lib/package.json",
+        "!lib/types.d.ts"
+      ]
+    },
+    "build:types": {
+      "command": "api-extractor run --local && eslint --fix lib/types.d.ts --no-ignore",
+      "files": [
+        "api-extractor.json",
+        "lib/puppeteer/types.d.ts",
+        "tsconfig.json"
+      ],
+      "output": [
+        "lib/types.d.ts"
+      ],
+      "dependencies": [
+        "build:tsc"
+      ]
+    },
+    "unit": {
+      "command": "node --test --test-reporter=spec \"lib/**/*.test.js\"",
+      "dependencies": [
+        "build"
+      ]
+    },
+    "unit:only": {
+      "command": "node --test --test-only --test-reporter=spec \"lib/**/*.test.js\"",
+      "dependencies": [
+        "build"
+      ]
+    }
+  },
+  "files": [
+    "lib",
+    "src",
+    "install.mjs",
+    "!*.test.ts",
+    "!*.test.js",
+    "!*.test.d.ts",
+    "!*.test.js.map",
+    "!*.test.d.ts.map",
+    "!*.docs.ts",
+    "!*.docs.js",
+    "!*.docs.d.ts",
+    "!*.docs.js.map",
+    "!*.docs.d.ts.map",
+    "!*.tsbuildinfo",
+    "changes.json",
+    "README.md"
+  ],
+  "author": "The Chromium Authors",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@puppeteer/browsers": "3.3.2",
+    "chromium-bidi": "^161.0.8213-0",
+    "devtools-protocol": "^0.0.1768055",
+    "lilconfig": "^3.1.5",
+    "puppeteer-core": "26.1.0",
+    "typed-query-selector": "^2.12.4"
+  },
+  "devDependencies": {
+    "@types/node": "^18.17.15"
+  },
+  "depup": {
+    "changes": {
+      "chromium-bidi": {
+        "from": "157.0.8090-0",
+        "to": "^161.0.8213-0"
+      },
+      "devtools-protocol": {
+        "from": "0.0.1734725",
+        "to": "^0.0.1768055"
+      }
+    },
+    "depsUpdated": 2,
+    "originalPackage": "puppeteer",
+    "originalVersion": "26.1.0",
+    "processedAt": "2026-12-11T02:03:59.510Z",
+    "smokeTest": "passed"
+  }
+}

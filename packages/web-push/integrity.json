@@ -87,5 +87,20 @@
       "timestamp": "2026-10-09T15:13:36.445Z",
       "version": "3.6.7-depup.2"
     }
+  },
+  "4.0.0": {
+    "0": {
+      "changes": {
+        "asn1.js": {
+          "from": "^5.3.0",
+          "to": "^5.4.1"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:08:41.208Z",
+      "version": "4.0.0-depup.0"
+    }
   }
 }

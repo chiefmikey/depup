@@ -194,6 +194,27 @@
       "status": "published",
       "timestamp": "2026-10-01T00:41:32.990Z",
       "version": "4.3.0-depup.0"
+    },
+    "1": {
+      "changes": {
+        "@grpc/grpc-js": {
+          "from": "^1.14.4",
+          "to": "^1.14.7"
+        },
+        "nestjs-cls": {
+          "from": "7.0.1",
+          "to": "^7.1.0"
+        },
+        "rxjs": {
+          "from": "^7.8.1",
+          "to": "^7.8.2"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:12:28.627Z",
+      "version": "4.3.0-depup.1"
     }
   }
 }

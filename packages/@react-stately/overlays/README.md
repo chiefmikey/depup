@@ -12,14 +12,14 @@ npm install @depup/react-stately__overlays
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.7.1 | **DepUp version**: 3.7.1-depup.53 | **Updated**: 10/8/2026 | **Import test**: passed
+**Original version**: 3.7.1 | **DepUp version**: 3.7.1-depup.54 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @swc/helpers | `^0.5.0` | `^0.5.23` |
-| react-stately | `^3.46.0` | `^3.51.0` |
+| @swc/helpers | `^0.5.0` | `^0.5.24` |
+| react-stately | `^3.46.0` | `^3.52.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/react-stately__overlays&labels=bug).

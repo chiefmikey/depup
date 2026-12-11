@@ -610,5 +610,32 @@
       "timestamp": "2026-10-08T16:11:45.813Z",
       "version": "0.21.2-depup.0"
     }
+  },
+  "1.0.3": {
+    "0": {
+      "changes": {
+        "@opentelemetry/core": {
+          "from": "^3.0.0",
+          "to": "^3.1.2"
+        },
+        "@opentelemetry/instrumentation": {
+          "from": "^0.301.0",
+          "to": "^0.302.0"
+        },
+        "@opentelemetry/semantic-conventions": {
+          "from": "^1.28.0",
+          "to": "^1.45.0"
+        },
+        "minimatch": {
+          "from": "^11.0.1",
+          "to": "^11.0.12"
+        }
+      },
+      "depsUpdated": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:12:06.326Z",
+      "version": "1.0.3-depup.0"
+    }
   }
 }

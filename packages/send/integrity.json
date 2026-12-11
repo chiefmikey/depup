@@ -18,6 +18,39 @@
       "status": "published",
       "timestamp": "2026-10-09T16:12:40.472Z",
       "version": "1.2.1-depup.1"
+    },
+    "2": {
+      "changes": {
+        "encodeurl": {
+          "from": "^2.0.0",
+          "to": "^3.0.1"
+        },
+        "etag": {
+          "from": "^1.8.1",
+          "to": "^2.0.0"
+        },
+        "fresh": {
+          "from": "^2.0.0",
+          "to": "^3.0.0"
+        },
+        "on-finished": {
+          "from": "^2.4.1",
+          "to": "^2.4.2"
+        },
+        "range-parser": {
+          "from": "^1.2.1",
+          "to": "^2.0.0"
+        },
+        "statuses": {
+          "from": "^2.0.2",
+          "to": "^3.0.0"
+        }
+      },
+      "depsUpdated": 6,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:06:03.266Z",
+      "version": "1.2.1-depup.2"
     }
   }
 }

@@ -1,0 +1,34 @@
+{
+  "bumped": {
+    "@graphql-hive/logger": {
+      "from": "^1.1.1",
+      "to": "^2.0.0"
+    },
+    "@graphql-tools/executor": {
+      "from": "^4.1.2",
+      "to": "^4.1.10"
+    },
+    "@graphql-tools/schema": {
+      "from": "^11.0.0",
+      "to": "^11.0.10"
+    },
+    "@graphql-tools/utils": {
+      "from": "^13.1.1",
+      "to": "^13.2.3"
+    },
+    "@whatwg-node/fetch": {
+      "from": "^0.12.0",
+      "to": "^0.12.1"
+    },
+    "lru-cache": {
+      "from": "^10.0.0",
+      "to": "^11.6.0"
+    },
+    "tslib": {
+      "from": "^2.8.1",
+      "to": "^2.9.1"
+    }
+  },
+  "timestamp": "2026-12-11T01:57:47.216Z",
+  "totalUpdated": 7
+}

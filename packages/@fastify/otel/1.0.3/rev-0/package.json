@@ -1,0 +1,108 @@
+{
+  "name": "@depup/fastify__otel",
+  "version": "1.0.3-depup.0",
+  "description": "Official Fastify OpenTelemetry Instrumentation (with updated dependencies)",
+  "main": "index.js",
+  "type": "commonjs",
+  "types": "types/index.d.ts",
+  "engines": {
+    "node": ">=22.15.0"
+  },
+  "scripts": {
+    "lint": "eslint",
+    "lint:fix": "eslint --fix",
+    "test": "npm run test:all && npm run test:typescript",
+    "test:unit": "c8 --include=index.js --100 node --test",
+    "test:all": "npm run test:v4 && npm run test:v5",
+    "test:v4": "cross-env FASTIFY_VERSION=fastifyv4 npm run test:unit",
+    "test:v5": "cross-env FASTIFY_VERSION=fastify npm run test:unit",
+    "test:coverage": "c8 --include=index.js node --test && c8 report --reporter=html",
+    "test:typescript": "tstyche",
+    "test:consumer": "node scripts/verify-sdk3-consumer.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fastify/otel.git"
+  },
+  "keywords": [
+    "@fastify/otel",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "plugin",
+    "helper",
+    "fastify",
+    "instrumentation",
+    "otel",
+    "opentelemetry"
+  ],
+  "author": "Carlos Fuentes - @metcoder95 (https://metcoder.dev)",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/fastify/otel/issues"
+  },
+  "homepage": "https://github.com/fastify/otel#readme",
+  "funding": [
+    {
+      "type": "github",
+      "url": "https://github.com/sponsors/fastify"
+    },
+    {
+      "type": "opencollective",
+      "url": "https://opencollective.com/fastify"
+    }
+  ],
+  "devDependencies": {
+    "@fastify/type-provider-typebox": "^6.1.0",
+    "@opentelemetry/context-async-hooks": "^3.0.0",
+    "@opentelemetry/instrumentation-http": "^0.301.0",
+    "@opentelemetry/resources": "^3.0.0",
+    "@opentelemetry/sdk-node": "^0.301.0",
+    "@opentelemetry/sdk-trace": "^3.0.0",
+    "@types/node": "^26.0.0",
+    "c8": "^12.0.0",
+    "cross-env": "^10.0.0",
+    "eslint": "^9.16.0",
+    "fastify": "^5.1.0",
+    "fastify-plugin": "^6.0.0",
+    "fastifyv4": "npm:fastify@^4.0.0",
+    "neostandard": "^0.13.0",
+    "tstyche": "^7.0.0"
+  },
+  "dependencies": {
+    "@opentelemetry/core": "^3.1.2",
+    "@opentelemetry/instrumentation": "^0.302.0",
+    "@opentelemetry/semantic-conventions": "^1.45.0",
+    "minimatch": "^11.0.12"
+  },
+  "peerDependencies": {
+    "@opentelemetry/api": ">=1.10.0 <1.11.0"
+  },
+  "depup": {
+    "changes": {
+      "@opentelemetry/core": {
+        "from": "^3.0.0",
+        "to": "^3.1.2"
+      },
+      "@opentelemetry/instrumentation": {
+        "from": "^0.301.0",
+        "to": "^0.302.0"
+      },
+      "@opentelemetry/semantic-conventions": {
+        "from": "^1.28.0",
+        "to": "^1.45.0"
+      },
+      "minimatch": {
+        "from": "^11.0.1",
+        "to": "^11.0.12"
+      }
+    },
+    "depsUpdated": 4,
+    "originalPackage": "@fastify/otel",
+    "originalVersion": "1.0.3",
+    "processedAt": "2026-12-11T02:12:05.216Z",
+    "smokeTest": "passed"
+  }
+}

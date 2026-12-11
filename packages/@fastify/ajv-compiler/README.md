@@ -12,14 +12,14 @@ npm install @depup/fastify__ajv-compiler
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 4.0.7 | **DepUp version**: 4.0.7-depup.0 | **Updated**: 10/11/2026 | **Import test**: passed
+**Original version**: 5.0.0 | **DepUp version**: 5.0.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | ajv | `^8.12.0` | `^8.20.0` |
-| fast-uri | `^4.0.0` | `^4.2.2` |
+| fast-uri | `^4.0.0` | `^4.2.4` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/fastify__ajv-compiler&labels=bug).

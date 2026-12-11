@@ -48,5 +48,24 @@
       "timestamp": "2026-10-18T00:51:59.561Z",
       "version": "4.5.0-depup.65"
     }
+  },
+  "5.0.0": {
+    "0": {
+      "changes": {
+        "postcss": {
+          "from": "^8.5.30",
+          "to": "^8.5.34"
+        },
+        "postcss-safe-parser": {
+          "from": "^7.0.1",
+          "to": "^7.1.0"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:09:28.819Z",
+      "version": "5.0.0-depup.0"
+    }
   }
 }

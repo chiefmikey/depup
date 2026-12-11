@@ -12,7 +12,7 @@ npm install @depup/npm-run-all
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 4.1.5 | **DepUp version**: 4.1.5-depup.5 | **Updated**: 10/2/2026 | **Import test**: passed
+**Original version**: 4.1.5 | **DepUp version**: 4.1.5-depup.6 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
@@ -20,8 +20,8 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 |------------|----------|--------|
 | ansi-styles | `^3.2.1` | `^7.0.0` |
 | chalk | `^2.4.1` | `^6.0.1` |
-| cross-spawn | `^6.0.5` | `^7.0.6` |
-| minimatch | `^3.0.4` | `^10.2.6` |
+| cross-spawn | `^6.0.5` | `^8.0.0` |
+| minimatch | `^3.0.4` | `^11.0.12` |
 | pidtree | `^0.3.0` | `^1.0.0` |
 | read-pkg | `^3.0.0` | `^10.1.0` |
 | shell-quote | `^1.6.1` | `^1.12.0` |

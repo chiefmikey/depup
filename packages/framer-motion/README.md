@@ -12,14 +12,11 @@ npm install @depup/framer-motion
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 14.3.0 | **DepUp version**: 14.3.0-depup.0 | **Updated**: 10/15/2026 | **Import test**: passed
+**Original version**: 15.0.2 | **DepUp version**: 15.0.2-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
-| Dependency | Original | Updated |
-|------------|----------|--------|
-| tslib | `^2.4.0` | `^2.8.1` |
-
+No dependencies were updated (all already at latest).
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/framer-motion&labels=bug).
 

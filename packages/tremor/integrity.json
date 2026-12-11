@@ -16,6 +16,23 @@
       "status": "published",
       "timestamp": "2026-03-18T22:41:16.556Z",
       "version": "0.0.1-depup.0"
+    },
+    "1": {
+      "changes": {
+        "glob": {
+          "from": "~3.2.6",
+          "to": "^15.0.3"
+        },
+        "underscore": {
+          "from": "~1.5.1",
+          "to": "^1.13.8"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:08:01.159Z",
+      "version": "0.0.1-depup.1"
     }
   }
 }

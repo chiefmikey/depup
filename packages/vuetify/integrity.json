@@ -206,5 +206,20 @@
       "timestamp": "2026-10-16T00:30:50.705Z",
       "version": "4.2.6-depup.2"
     }
+  },
+  "4.4.0": {
+    "0": {
+      "changes": {
+        "@vuetify/v0": {
+          "from": "^1.2.3",
+          "to": "^1.4.0"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T02:08:50.916Z",
+      "version": "4.4.0-depup.0"
+    }
   }
 }

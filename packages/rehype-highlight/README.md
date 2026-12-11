@@ -12,16 +12,16 @@ npm install @depup/rehype-highlight
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 7.0.2 | **DepUp version**: 7.0.2-depup.0 | **Updated**: 3/18/2026 | **Import test**: unknown
+**Original version**: 7.0.2 | **DepUp version**: 7.0.2-depup.1 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @types/hast | `^3.0.0` | `^3.0.4` |
-| hast-util-to-text | `^4.0.0` | `^4.0.2` |
+| @types/hast | `^3.0.0` | `^3.0.5` |
+| hast-util-to-text | `^4.0.0` | `^4.0.5` |
 | lowlight | `^3.0.0` | `^3.3.0` |
-| unist-util-visit | `^5.0.0` | `^5.1.0` |
+| unist-util-visit | `^5.0.0` | `^5.2.0` |
 | vfile | `^6.0.0` | `^6.0.3` |
 
 

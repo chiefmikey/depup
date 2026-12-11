@@ -181,5 +181,24 @@
       "timestamp": "2026-09-01T00:39:13.940Z",
       "version": "9.5.1-depup.0"
     }
+  },
+  "9.6.1": {
+    "0": {
+      "changes": {
+        "@elastic/transport": {
+          "from": "^9.6.0",
+          "to": "^9.6.2"
+        },
+        "tslib": {
+          "from": "^2.4.0",
+          "to": "^2.9.1"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:11:45.078Z",
+      "version": "9.6.1-depup.0"
+    }
   }
 }

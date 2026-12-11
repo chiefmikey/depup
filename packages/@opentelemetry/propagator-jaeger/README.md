@@ -12,11 +12,14 @@ npm install @depup/opentelemetry__propagator-jaeger
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 2.12.0 | **DepUp version**: 2.12.0-depup.0 | **Updated**: 10/6/2026 | **Import test**: passed
+**Original version**: 2.12.0 | **DepUp version**: 2.12.0-depup.1 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
-No dependencies were updated (all already at latest).
+| Dependency | Original | Updated |
+|------------|----------|--------|
+| @opentelemetry/core | `2.12.0` | `^3.1.2` |
+
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/opentelemetry__propagator-jaeger&labels=bug).
 

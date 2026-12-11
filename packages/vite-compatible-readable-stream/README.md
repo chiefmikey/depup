@@ -12,14 +12,14 @@ npm install @depup/vite-compatible-readable-stream
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.6.1 | **DepUp version**: 3.6.1-depup.0 | **Updated**: 8/2/2026 | **Import test**: passed
+**Original version**: 3.6.1 | **DepUp version**: 3.6.1-depup.1 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | inherits | `^2.0.3` | `^2.0.4` |
-| string_decoder | `^1.1.1` | `^1.3.0` |
+| string_decoder | `^1.1.1` | `^1.4.0` |
 | util-deprecate | `^1.0.1` | `^1.0.2` |
 
 

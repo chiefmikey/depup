@@ -1,0 +1,93 @@
+{
+  "name": "@depup/angular__cli",
+  "version": "22.3.1-depup.0",
+  "description": "CLI tool for Angular (with updated dependencies)",
+  "main": "lib/cli/index.js",
+  "typings": "index.d.ts",
+  "type": "module",
+  "bin": {
+    "ng": "bin/ng.js"
+  },
+  "keywords": [
+    "@angular/cli",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "Angular CLI",
+    "Angular DevKit",
+    "angular",
+    "angular-cli",
+    "devkit",
+    "sdk"
+  ],
+  "imports": {
+    "#version": "./bin/version.js"
+  },
+  "dependencies": {
+    "@angular-devkit/architect": "0.2203.1",
+    "@angular-devkit/core": "22.3.1",
+    "@angular-devkit/schematics": "22.3.1",
+    "@inquirer/prompts": "^9.0.0",
+    "@listr2/prompt-adapter-inquirer": "4.3.4",
+    "@modelcontextprotocol/server": "^2.5.0",
+    "@schematics/angular": "22.3.1",
+    "jsonc-parser": "3.3.1",
+    "listr2": "11.4.1",
+    "npm-package-arg": "14.0.0",
+    "parse5-html-rewriting-stream": "8.1.1",
+    "semver": "7.8.6",
+    "yargs": "^18.2.1",
+    "zod": "4.6.7"
+  },
+  "ng-update": {
+    "migrations": "@schematics/angular/migrations/migration-collection.json",
+    "packageGroup": {
+      "@angular/cli": "22.3.1",
+      "@angular/build": "22.3.1",
+      "@angular/ssr": "22.3.1",
+      "@angular-devkit/architect": "0.2203.1",
+      "@angular-devkit/build-angular": "22.3.1",
+      "@angular-devkit/build-webpack": "0.2203.1",
+      "@angular-devkit/core": "22.3.1",
+      "@angular-devkit/schematics": "22.3.1"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/angular/angular-cli.git"
+  },
+  "engines": {
+    "node": "^22.22.3 || ^24.15.0 || >=26.0.0",
+    "npm": "^6.11.0 || ^7.5.6 || >=8.0.0",
+    "yarn": ">= 1.13.0"
+  },
+  "author": "Angular Authors",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/angular/angular-cli/issues"
+  },
+  "homepage": "https://github.com/angular/angular-cli",
+  "depup": {
+    "changes": {
+      "@inquirer/prompts": {
+        "from": "8.8.0",
+        "to": "^9.0.0"
+      },
+      "@modelcontextprotocol/server": {
+        "from": "2.4.0",
+        "to": "^2.5.0"
+      },
+      "yargs": {
+        "from": "18.2.0",
+        "to": "^18.2.1"
+      }
+    },
+    "depsUpdated": 3,
+    "originalPackage": "@angular/cli",
+    "originalVersion": "22.3.1",
+    "processedAt": "2026-12-11T02:09:46.263Z",
+    "smokeTest": "passed"
+  }
+}

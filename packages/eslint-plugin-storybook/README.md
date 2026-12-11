@@ -12,14 +12,14 @@ npm install @depup/eslint-plugin-storybook
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 10.6.2 | **DepUp version**: 10.6.2-depup.0 | **Updated**: 10/13/2026 | **Import test**: passed
+**Original version**: 11.0.4 | **DepUp version**: 11.0.4-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @typescript-eslint/types | `^8.60.0` | `^8.71.2` |
-| @typescript-eslint/utils | `^8.60.0` | `^8.71.2` |
+| @typescript-eslint/types | `^8.60.0` | `^8.75.0` |
+| @typescript-eslint/utils | `^8.60.0` | `^8.75.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/eslint-plugin-storybook&labels=bug).

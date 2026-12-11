@@ -99,6 +99,19 @@
       "status": "failed",
       "timestamp": "2026-10-15T08:13:27.902Z",
       "version": "4.1.0-depup.2"
+    },
+    "3": {
+      "changes": {
+        "nostics": {
+          "from": "^1.2.0",
+          "to": "^1.4.0"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T02:03:27.786Z",
+      "version": "4.1.0-depup.3"
     }
   }
 }

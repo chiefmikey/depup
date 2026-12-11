@@ -12,22 +12,23 @@ npm install @depup/pm2
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 7.0.4 | **DepUp version**: 7.0.4-depup.5 | **Updated**: 10/16/2026 | **Import test**: passed
+**Original version**: 7.1.4 | **DepUp version**: 7.1.4-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| ansis | `4.0.0-node10` | `^4.4.0` |
-| chokidar | `3.6.0` | `^5.0.0` |
-| commander | `2.15.1` | `^15.0.0` |
-| croner | `4.1.97` | `^10.0.1` |
+| ansis | `4.0.0-node10` | `^4.5.0` |
+| commander | `2.15.1` | `^15.1.0` |
+| croner | `4.1.97` | `^11.1.0` |
 | dayjs | `1.11.15` | `^1.11.23` |
-| js-yaml | `4.3.1` | `^5.5.0` |
-| pidusage | `4.0.1` | `^4.1.0` |
-| proxy-agent | `6.5.0` | `^8.0.2` |
-| semver | `7.7.2` | `^7.8.5` |
-| ws | `8.21.0` | `^8.22.0` |
+| fast-json-patch | `3.1.1` | `^3.1.3` |
+| glob-parent | `5.1.2` | `^7.0.0` |
+| is-binary-path | `2.1.0` | `^3.0.0` |
+| js-yaml | `4.3.2` | `^5.6.0` |
+| readdirp | `3.6.0` | `^5.1.1` |
+| semver | `7.7.2` | `^7.8.6` |
+| ws | `8.23.1` | `^8.23.2` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/pm2&labels=bug).

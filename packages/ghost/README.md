@@ -12,60 +12,45 @@ npm install @depup/ghost
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 6.71.0 | **DepUp version**: 6.71.0-depup.3 | **Updated**: 10/17/2026 | **Import test**: failed
+**Original version**: 6.83.0 | **DepUp version**: 6.83.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @aws-sdk/client-s3 | `3.1079.0` | `^3.1152.0` |
-| @faker-js/faker | `10.5.0` | `^10.6.0` |
-| @isaacs/ttlcache | `1.4.1` | `^2.1.5` |
-| @sentry/node | `7.120.4` | `^11.8.0` |
-| @tryghost/brute-knex | `3.2.2` | `^3.2.3` |
-| @tryghost/mg-clean-html | `0.12.6` | `^0.12.7` |
-| @x402/core | `2.27.0` | `^2.28.0` |
-| @x402/evm | `2.27.0` | `^2.28.0` |
-| @x402/hono | `2.27.0` | `^2.28.0` |
-| body-parser | `1.20.8` | `^2.3.0` |
+| @aws-sdk/client-s3 | `3.1185.0` | `^3.1189.0` |
+| @sentry/node | `7.120.4` | `^11.26.0` |
+| @x402/core | `2.29.0` | `^2.34.0` |
+| @x402/evm | `2.29.0` | `^2.34.0` |
+| @x402/hono | `2.29.0` | `^2.34.0` |
 | cache-manager | `4.1.0` | `^7.2.9` |
-| chalk | `4.1.2` | `^6.0.1` |
-| chrono-node | `2.10.1` | `^2.10.3` |
-| countries-and-timezones | `3.9.0` | `^3.11.0` |
-| cron-validate | `1.4.5` | `^1.5.3` |
-| dompurify | `3.4.16` | `^3.4.17` |
-| entities | `4.5.0` | `^8.1.0` |
+| entities | `4.5.0` | `^9.0.0` |
 | express | `4.22.3` | `^5.3.0` |
-| express-hbs | `2.5.0` | `^3.0.0` |
 | fastq | `^1.20.1` | `^1.20.3` |
-| file-type | `21.3.4` | `^22.2.0` |
-| fs-extra | `11.3.6` | `^11.4.1` |
-| got | `16.0.0` | `^16.1.0` |
+| file-type | `21.3.4` | `^22.3.0` |
+| form-data | `4.0.6` | `^4.0.7` |
+| glob | `14.0.8` | `^15.0.3` |
+| got | `16.2.0` | `^16.3.1` |
+| hono | `4.13.23` | `^5.0.1` |
 | html5parser | `2.0.2` | `^3.0.0` |
-| intl-messageformat | `5.4.3` | `^12.1.3` |
-| js-yaml | `4.3.2` | `^5.5.0` |
-| jsdom | `30.0.1` | `^30.1.3` |
-| jsonwebtoken | `8.5.1` | `^9.0.3` |
-| juice | `11.1.1` | `^12.2.0` |
-| knex | `2.4.2` | `^3.3.0` |
-| knex-migrator | `6.2.1` | `^6.3.0` |
-| leaky-bucket | `2.2.0` | `^4.1.4` |
-| mailgun.js | `10.4.0` | `^14.1.0` |
+| intl-messageformat | `5.4.3` | `^12.2.1` |
+| jose | `6.3.0` | `^6.3.1` |
+| js-yaml | `4.3.3` | `^5.6.0` |
+| jsdom | `30.1.3` | `^31.2.0` |
+| juice | `11.1.1` | `^12.2.8` |
+| lru-cache | `11.5.4` | `^11.6.0` |
+| mailgun.js | `10.4.0` | `^14.1.2` |
 | mime-types | `2.1.35` | `^3.0.2` |
-| mingo | `2.5.3` | `^7.2.5` |
-| mppx | `0.6.20` | `^0.13.5` |
-| mysql2 | `3.24.5` | `^3.24.6` |
-| nodemailer | `10.0.16` | `^10.1.2` |
-| otplib | `12.0.1` | `^13.5.0` |
-| papaparse | `5.5.4` | `^5.7.0` |
-| sanitize-html | `2.17.7` | `^2.18.1` |
-| stripe | `8.222.0` | `^23.0.0` |
-| temporal-polyfill | `0.3.2` | `^1.0.6` |
-| terser | `5.48.0` | `^5.51.2` |
-| tldts | `^7.4.4` | `^7.4.18` |
-| type-fest | `5.7.0` | `^5.10.0` |
-| ua-parser-js | `1.0.41` | `^2.0.10` |
-| zod | `4.6.5` | `^4.6.7` |
+| mingo | `2.5.3` | `^7.2.8` |
+| mppx | `0.17.4` | `^0.22.10` |
+| mysql2 | `3.26.4` | `^3.26.6` |
+| nodemailer | `10.6.4` | `^10.6.6` |
+| otplib | `12.0.1` | `^13.6.0` |
+| stripe | `8.222.0` | `^23.3.0` |
+| temporal-polyfill | `0.3.2` | `^1.0.9` |
+| tldts | `^7.4.4` | `^7.6.6` |
+| type-fest | `5.10.0` | `^6.0.3` |
+| ua-parser-js | `1.0.42` | `^2.0.11` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/ghost&labels=bug).

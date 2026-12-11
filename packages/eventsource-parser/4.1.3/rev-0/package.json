@@ -1,0 +1,100 @@
+{
+  "name": "@depup/eventsource-parser",
+  "version": "4.1.3-depup.0",
+  "description": "Streaming, source-agnostic EventSource/Server-Sent Events parser (with updated dependencies)",
+  "keywords": [
+    "eventsource-parser",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "eventsource",
+    "server-sent-events",
+    "sse"
+  ],
+  "homepage": "https://github.com/rexxars/eventsource-parser#readme",
+  "bugs": {
+    "url": "https://github.com/rexxars/eventsource-parser/issues"
+  },
+  "license": "MIT",
+  "author": "Espen Hovlandsdal <espen@hovlandsdal.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/rexxars/eventsource-parser.git"
+  },
+  "files": [
+    "dist",
+    "!dist/stats.html",
+    "!dist/*.min.js",
+    "src",
+    "changes.json",
+    "README.md"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "source": "./src/index.ts",
+      "default": "./dist/index.js"
+    },
+    "./stream": {
+      "source": "./src/stream.ts",
+      "default": "./dist/stream.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build": "npm run clean && tsc --build tsconfig.build.json",
+    "clean": "tsc --build tsconfig.build.json --clean",
+    "check": "npm run format && npm run lint && npm run build && vitest run",
+    "format": "oxfmt",
+    "format:check": "oxfmt --check",
+    "bench": "node --expose-gc bench/parse.bench.ts",
+    "bundle-size": "node scripts/bundle-size.ts",
+    "knip": "knip",
+    "lint": "oxlint && tsc --noEmit",
+    "posttest": "npm run lint",
+    "release:publish": "changeset publish",
+    "release:version": "changeset version && npm install --package-lock-only --ignore-scripts",
+    "test": "npm run test:node",
+    "test:bun": "bun test",
+    "test:deno": "deno run --allow-write --allow-net --allow-run --allow-sys --allow-ffi --allow-env --allow-read npm:vitest",
+    "test:node": "vitest --reporter=verbose"
+  },
+  "devDependencies": {
+    "@changesets/changelog-github": "^1.0.1",
+    "@changesets/cli": "^3.0.3",
+    "@types/node": "^22.12.0",
+    "esbuild": "^0.28.2",
+    "eventsource-encoder": "^1.0.2",
+    "knip": "^6.41.0",
+    "mitata": "^1.0.34",
+    "oxfmt": "^0.72.0",
+    "oxlint": "^1.87.0",
+    "terser": "^5.51.2",
+    "typescript": "^7.0.2",
+    "vitest": "^5.0.4"
+  },
+  "browserslist": [
+    "node >= 22.12",
+    "chrome >= 71",
+    "safari >= 14.1",
+    "firefox >= 105",
+    "edge >= 79"
+  ],
+  "engines": {
+    "node": ">=22.12"
+  },
+  "packageManager": "npm@11.19.0",
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "eventsource-parser",
+    "originalVersion": "4.1.3",
+    "processedAt": "2026-12-11T01:54:25.265Z",
+    "smokeTest": "passed"
+  }
+}

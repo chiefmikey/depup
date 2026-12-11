@@ -1,0 +1,26 @@
+{
+  "bumped": {
+    "@types/hast": {
+      "from": "^3.0.0",
+      "to": "^3.0.5"
+    },
+    "hast-util-to-text": {
+      "from": "^4.0.0",
+      "to": "^4.0.5"
+    },
+    "lowlight": {
+      "from": "^3.0.0",
+      "to": "^3.3.0"
+    },
+    "unist-util-visit": {
+      "from": "^5.0.0",
+      "to": "^5.2.0"
+    },
+    "vfile": {
+      "from": "^6.0.0",
+      "to": "^6.0.3"
+    }
+  },
+  "timestamp": "2026-12-11T02:05:39.540Z",
+  "totalUpdated": 5
+}

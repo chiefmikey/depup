@@ -18091,5 +18091,208 @@
       "timestamp": "2026-10-18T08:12:26.293Z",
       "version": "27.13.0-depup.3"
     }
+  },
+  "27.27.0": {
+    "0": {
+      "changes": {
+        "@fastify/static": {
+          "from": "^10.0.0",
+          "to": "^11.0.0"
+        },
+        "@inquirer/prompts": {
+          "from": "^8.7.2",
+          "to": "^9.0.0"
+        },
+        "@netlify/ai": {
+          "from": "^1.0.2",
+          "to": "^1.0.4"
+        },
+        "@netlify/api": {
+          "from": "^15.1.6",
+          "to": "^15.1.7"
+        },
+        "@netlify/blobs": {
+          "from": "^11.1.9",
+          "to": "^11.1.13"
+        },
+        "@netlify/build": {
+          "from": "^37.10.2",
+          "to": "^37.11.0"
+        },
+        "@netlify/config": {
+          "from": "^25.8.0",
+          "to": "^25.9.0"
+        },
+        "@netlify/dev": {
+          "from": "^5.2.6",
+          "to": "^5.2.8"
+        },
+        "@netlify/dev-utils": {
+          "from": "^6.1.1",
+          "to": "^6.1.2"
+        },
+        "@netlify/edge-functions": {
+          "from": "^4.0.3",
+          "to": "^5.0.0"
+        },
+        "@netlify/edge-functions-bootstrap": {
+          "from": "^3.2.0",
+          "to": "^4.0.0"
+        },
+        "@netlify/images": {
+          "from": "^2.0.5",
+          "to": "^2.0.9"
+        },
+        "@netlify/local-functions-proxy": {
+          "from": "^2.0.3",
+          "to": "^2.0.4"
+        },
+        "@netlify/redirect-matcher": {
+          "from": "^0.7.0",
+          "to": "^0.10.0"
+        },
+        "@netlify/server-dev": {
+          "from": "^0.1.11",
+          "to": "^0.1.12"
+        },
+        "@netlify/zip-it-and-ship-it": {
+          "from": "^16.7.0",
+          "to": "^16.8.0"
+        },
+        "@opentelemetry/api": {
+          "from": "~1.9.0",
+          "to": "^1.10.0"
+        },
+        "chalk": {
+          "from": "^6.0.0",
+          "to": "^6.0.1"
+        },
+        "chokidar": {
+          "from": "^5.0.0",
+          "to": "^6.0.1"
+        },
+        "ci-info": {
+          "from": "^4.4.0",
+          "to": "^4.5.0"
+        },
+        "commander": {
+          "from": "^12.1.0",
+          "to": "^15.1.0"
+        },
+        "cookie": {
+          "from": "^2.0.0",
+          "to": "^2.0.2"
+        },
+        "cron-parser": {
+          "from": "^5.0.0",
+          "to": "^5.10.7"
+        },
+        "dotenv": {
+          "from": "^17.3.1",
+          "to": "^18.0.10"
+        },
+        "etag": {
+          "from": "^1.8.1",
+          "to": "^2.0.0"
+        },
+        "execa": {
+          "from": "^5.1.1",
+          "to": "^10.2.1"
+        },
+        "express": {
+          "from": "^5.2.1",
+          "to": "^5.3.0"
+        },
+        "fastify": {
+          "from": "^5.8.5",
+          "to": "^5.12.8"
+        },
+        "get-port": {
+          "from": "^5.1.1",
+          "to": "^7.2.0"
+        },
+        "http-proxy-middleware": {
+          "from": "^3.0.5",
+          "to": "^4.2.2"
+        },
+        "https-proxy-agent": {
+          "from": "^8.0.0",
+          "to": "^9.1.0"
+        },
+        "is-wsl": {
+          "from": "^3.1.0",
+          "to": "^3.1.1"
+        },
+        "modern-tar": {
+          "from": "^0.8.0",
+          "to": "^0.8.7"
+        },
+        "multiparty": {
+          "from": "^4.2.3",
+          "to": "^4.3.1"
+        },
+        "normalize-package-data": {
+          "from": "^7.0.1",
+          "to": "^9.0.0"
+        },
+        "open": {
+          "from": "^11.0.0",
+          "to": "^11.0.4"
+        },
+        "p-map": {
+          "from": "^7.0.3",
+          "to": "^7.1.2"
+        },
+        "p-wait-for": {
+          "from": "^6.0.0",
+          "to": "^7.0.0"
+        },
+        "parse-duration": {
+          "from": "^2.1.6",
+          "to": "^2.1.11"
+        },
+        "parse-github-url": {
+          "from": "^1.0.3",
+          "to": "^1.0.4"
+        },
+        "pg": {
+          "from": "^8.20.0",
+          "to": "^8.23.1"
+        },
+        "readdirp": {
+          "from": "^5.0.0",
+          "to": "^5.1.1"
+        },
+        "semver": {
+          "from": "^7.7.2",
+          "to": "^7.8.6"
+        },
+        "toml": {
+          "from": "^5.0.0",
+          "to": "^5.0.1"
+        },
+        "ulid": {
+          "from": "^3.0.1",
+          "to": "^3.0.2"
+        },
+        "write-file-atomic": {
+          "from": "^5.0.1",
+          "to": "^8.0.0"
+        },
+        "ws": {
+          "from": "^8.19.0",
+          "to": "^8.23.2"
+        },
+        "yauzl": {
+          "from": "^3.3.1",
+          "to": "^3.4.0"
+        }
+      },
+      "depsUpdated": 48,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T02:02:10.614Z",
+      "version": "27.27.0-depup.0"
+    }
   }
 }

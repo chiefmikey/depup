@@ -213,6 +213,23 @@
       "status": "published",
       "timestamp": "2026-10-09T16:12:48.468Z",
       "version": "22.1.0-depup.0"
+    },
+    "1": {
+      "changes": {
+        "@sinonjs/commons": {
+          "from": "^3.0.1",
+          "to": "^4.0.0-alpha.0"
+        },
+        "@sinonjs/fake-timers": {
+          "from": "^15.4.0",
+          "to": "^15.5.0"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:07:05.726Z",
+      "version": "22.1.0-depup.1"
     }
   }
 }

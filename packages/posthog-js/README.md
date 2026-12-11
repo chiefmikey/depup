@@ -12,16 +12,16 @@ npm install @depup/posthog-js
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 1.438.12 | **DepUp version**: 1.438.12-depup.0 | **Updated**: 10/16/2026 | **Import test**: passed
+**Original version**: 1.458.7 | **DepUp version**: 1.458.7-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| core-js | `^3.49.0` | `^3.50.0` |
-| dompurify | `^3.4.13` | `^3.4.17` |
-| fflate | `^0.4.8` | `^0.8.3` |
-| preact | `^10.29.3` | `^11.0.1` |
+| core-js | `^3.49.0` | `^3.51.0` |
+| dompurify | `^3.5.0` | `^3.5.1` |
+| fflate | `^0.4.8` | `^0.8.4` |
+| preact | `^10.29.3` | `^11.3.0` |
 | web-vitals | `^6.2.1` | `^6.2.3` |
 
 

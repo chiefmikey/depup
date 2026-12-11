@@ -342,5 +342,15 @@
       "timestamp": "2026-10-16T00:33:30.980Z",
       "version": "16.4.2-depup.0"
     }
+  },
+  "16.5.1": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:13:27.051Z",
+      "version": "16.5.1-depup.0"
+    }
   }
 }

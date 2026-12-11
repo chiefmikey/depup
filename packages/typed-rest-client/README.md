@@ -12,11 +12,15 @@ npm install @depup/typed-rest-client
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.1.2 | **DepUp version**: 3.1.2-depup.0 | **Updated**: 9/20/2026 | **Import test**: passed
+**Original version**: 3.1.3 | **DepUp version**: 3.1.3-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
-No dependencies were updated (all already at latest).
+| Dependency | Original | Updated |
+|------------|----------|--------|
+| js-md4 | `^0.3.2` | `^0.5.0` |
+| qs | `^6.16.1` | `^6.17.2` |
+
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/typed-rest-client&labels=bug).
 

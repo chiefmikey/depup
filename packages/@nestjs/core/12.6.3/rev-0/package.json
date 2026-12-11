@@ -1,0 +1,91 @@
+{
+  "name": "@depup/nestjs__core",
+  "version": "12.6.3-depup.0",
+  "description": "The core of NestJS, a TypeScript framework for Node.js backends: modules, dependency injection and the request pipeline, on Express, Fastify or node:http. (with updated dependencies)",
+  "keywords": [
+    "@nestjs/core",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "nestjs",
+    "nest",
+    "framework",
+    "web-framework",
+    "typescript",
+    "node",
+    "nodejs",
+    "backend",
+    "api",
+    "rest-api",
+    "dependency-injection"
+  ],
+  "author": "Kamil Mysliwiec",
+  "license": "MIT",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./internal": "./internal.js",
+    "./*.js": "./*.js",
+    "./*": "./*.js"
+  },
+  "homepage": "https://nestjs.com",
+  "funding": {
+    "type": "opencollective",
+    "url": "https://opencollective.com/nest"
+  },
+  "engines": {
+    "node": ">= 20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nestjs/nest.git",
+    "directory": "packages/core"
+  },
+  "dependencies": {
+    "fast-safe-stringify": "2.1.1",
+    "iterare": "1.2.1",
+    "path-to-regexp": "^9.0.1",
+    "tslib": "2.9.1",
+    "uid": "2.0.2"
+  },
+  "devDependencies": {
+    "@nestjs/common": "12.6.3"
+  },
+  "peerDependencies": {
+    "@nestjs/common": "^12.0.0",
+    "@nestjs/microservices": "^12.0.0",
+    "@nestjs/platform-express": "^12.0.0",
+    "@nestjs/websockets": "^12.0.0",
+    "reflect-metadata": "^0.1.12 || ^0.2.0",
+    "rxjs": "^7.1.0"
+  },
+  "peerDependenciesMeta": {
+    "@nestjs/websockets": {
+      "optional": true
+    },
+    "@nestjs/microservices": {
+      "optional": true
+    },
+    "@nestjs/platform-express": {
+      "optional": true
+    }
+  },
+  "gitHead": "b05385b100593e55a5a40c26803675eb701e0b7c",
+  "depup": {
+    "changes": {
+      "path-to-regexp": {
+        "from": "8.4.2",
+        "to": "^9.0.1"
+      }
+    },
+    "depsUpdated": 1,
+    "originalPackage": "@nestjs/core",
+    "originalVersion": "12.6.3",
+    "processedAt": "2026-12-11T02:13:07.743Z",
+    "smokeTest": "failed"
+  }
+}

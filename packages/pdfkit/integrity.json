@@ -372,5 +372,32 @@
       "timestamp": "2026-08-30T08:11:22.261Z",
       "version": "0.20.2-depup.0"
     }
+  },
+  "0.21.0": {
+    "0": {
+      "changes": {
+        "@noble/ciphers": {
+          "from": "^2.4.0",
+          "to": "^2.5.0"
+        },
+        "@noble/hashes": {
+          "from": "^2.4.0",
+          "to": "^2.5.0"
+        },
+        "fflate": {
+          "from": "^0.8.3",
+          "to": "^0.8.4"
+        },
+        "linebreak": {
+          "from": "^2.0.0",
+          "to": "^2.2.0"
+        }
+      },
+      "depsUpdated": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:03:32.071Z",
+      "version": "0.21.0-depup.0"
+    }
   }
 }

@@ -12,13 +12,13 @@ npm install @depup/clerk__backend
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.25.0 | **DepUp version**: 3.25.0-depup.0 | **Updated**: 10/17/2026 | **Import test**: passed
+**Original version**: 3.38.0 | **DepUp version**: 3.38.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| standardwebhooks | `^1.0.0` | `^1.1.1` |
+| standardwebhooks | `^1.0.0` | `^1.4.2` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/clerk__backend&labels=bug).

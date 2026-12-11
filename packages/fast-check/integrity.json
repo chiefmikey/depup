@@ -231,5 +231,20 @@
       "timestamp": "2026-09-20T00:57:28.731Z",
       "version": "4.10.2-depup.0"
     }
+  },
+  "4.11.0": {
+    "0": {
+      "changes": {
+        "pure-rand": {
+          "from": "^8.0.0",
+          "to": "^8.4.2"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T01:54:44.382Z",
+      "version": "4.11.0-depup.0"
+    }
   }
 }

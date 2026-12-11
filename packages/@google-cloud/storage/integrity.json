@@ -1065,5 +1065,44 @@
       "timestamp": "2026-10-13T00:39:36.990Z",
       "version": "8.4.0-depup.1"
     }
+  },
+  "9.0.0": {
+    "0": {
+      "changes": {
+        "@google-cloud/paginator": {
+          "from": "^7.2.0",
+          "to": "^7.3.0"
+        },
+        "@google-cloud/promisify": {
+          "from": "^6.2.0",
+          "to": "^6.3.0"
+        },
+        "fast-xml-parser": {
+          "from": "^5.3.4",
+          "to": "^5.12.1"
+        },
+        "gaxios": {
+          "from": "^8.3.1",
+          "to": "^8.4.0"
+        },
+        "google-auth-library": {
+          "from": "^11.3.1",
+          "to": "^11.4.0"
+        },
+        "mime": {
+          "from": "^3.0.0",
+          "to": "^4.1.2"
+        },
+        "p-limit": {
+          "from": "^3.0.1",
+          "to": "^7.3.3"
+        }
+      },
+      "depsUpdated": 7,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:12:28.379Z",
+      "version": "9.0.0-depup.0"
+    }
   }
 }

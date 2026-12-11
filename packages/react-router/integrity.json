@@ -445,5 +445,20 @@
       "timestamp": "2026-10-09T16:09:56.197Z",
       "version": "8.4.0-depup.1"
     }
+  },
+  "8.5.4": {
+    "0": {
+      "changes": {
+        "@remix-run/route-pattern": {
+          "from": "^0.22.1",
+          "to": "^1.1.0"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-11T02:05:06.634Z",
+      "version": "8.5.4-depup.0"
+    }
   }
 }

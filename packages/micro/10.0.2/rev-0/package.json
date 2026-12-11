@@ -1,0 +1,79 @@
+{
+  "name": "@depup/micro",
+  "version": "10.0.2-depup.0",
+  "description": "Asynchronous HTTP microservices (with updated dependencies)",
+  "license": "MIT",
+  "main": "./dist/src/lib/index.js",
+  "types": "./types/src/lib",
+  "files": [
+    "src",
+    "dist",
+    "types",
+    "changes.json",
+    "README.md"
+  ],
+  "bin": {
+    "micro": "./dist/src/bin/micro.js"
+  },
+  "engines": {
+    "node": ">= 16.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vercel/micro.git",
+    "directory": "packages/micro"
+  },
+  "keywords": [
+    "micro",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "service",
+    "microservice",
+    "serverless",
+    "API"
+  ],
+  "dependencies": {
+    "arg": "^5.0.2",
+    "content-type": "^3.1.1",
+    "raw-body": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/content-type": "1.1.5",
+    "@types/node": "18.0.3",
+    "@vercel/style-guide": "3.0.0",
+    "eslint": "8.19.0",
+    "prettier": "2.7.1",
+    "typescript": "4.7.4"
+  },
+  "prettier": "@vercel/style-guide/prettier",
+  "scripts": {
+    "build": "tsc",
+    "eslint-check": "eslint --max-warnings=0 .",
+    "prettier-check": "prettier --check .",
+    "type-check": "tsc --noEmit"
+  },
+  "depup": {
+    "changes": {
+      "arg": {
+        "from": "4.1.0",
+        "to": "^5.0.2"
+      },
+      "content-type": {
+        "from": "1.0.4",
+        "to": "^3.1.1"
+      },
+      "raw-body": {
+        "from": "2.4.1",
+        "to": "^4.0.0"
+      }
+    },
+    "depsUpdated": 3,
+    "originalPackage": "micro",
+    "originalVersion": "10.0.2",
+    "processedAt": "2026-12-11T02:01:34.597Z",
+    "smokeTest": "passed"
+  }
+}

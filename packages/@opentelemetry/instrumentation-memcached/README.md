@@ -12,13 +12,13 @@ npm install @depup/opentelemetry__instrumentation-memcached
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 0.66.0 | **DepUp version**: 0.66.0-depup.0 | **Updated**: 10/6/2026 | **Import test**: passed
+**Original version**: 0.69.1 | **DepUp version**: 0.69.1-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @opentelemetry/semantic-conventions | `^1.33.0` | `^1.43.0` |
+| @opentelemetry/semantic-conventions | `^1.33.0` | `^1.45.0` |
 | @types/memcached | `^2.2.6` | `^2.2.10` |
 
 

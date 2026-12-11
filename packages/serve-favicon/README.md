@@ -12,12 +12,14 @@ npm install @depup/serve-favicon
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 2.5.1 | **DepUp version**: 2.5.1-depup.1 | **Updated**: 10/9/2026 | **Import test**: passed
+**Original version**: 2.5.1 | **DepUp version**: 2.5.1-depup.2 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
+| etag | `~1.8.1` | `^2.0.0` |
+| fresh | `~0.5.2` | `^3.0.0` |
 | parseurl | `~1.3.2` | `^1.3.3` |
 
 

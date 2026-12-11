@@ -1,0 +1,72 @@
+{
+  "name": "@depup/ocache",
+  "version": "0.3.2-depup.0",
+  "description": "Composable caching primitives with TTL, SWR, and HTTP response caching (with updated dependencies)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "unjs/ocache"
+  },
+  "files": [
+    "dist",
+    "lib",
+    "changes.json",
+    "README.md"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "types": "./dist/index.d.mts",
+  "imports": {
+    "#crypto": {
+      "node": "./lib/digest.node.mjs",
+      "default": "./lib/digest.mjs"
+    }
+  },
+  "exports": {
+    ".": "./dist/index.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@vitest/coverage-v8": "^5.1.0",
+    "automd": "^0.4.3",
+    "changelogen": "^0.6.2",
+    "docs4ts": "^0.0.4",
+    "mitata": "^1.0.34",
+    "obuild": "^0.4.45",
+    "oxfmt": "^0.76.0",
+    "oxlint": "^1.91.0",
+    "rolldown": "^1.3.0",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.0"
+  },
+  "scripts": {
+    "bench": "node --expose-gc bench/index.ts",
+    "bench:chart": "node bench/chart.ts",
+    "bench:docs": "node bench/docs.ts",
+    "bench:micro": "node --expose-gc bench/micro.ts",
+    "build": "obuild",
+    "bundle": "node test/bundle.ts",
+    "dev": "vitest dev",
+    "fmt": "automd && oxlint . --fix && oxfmt .",
+    "lint": "oxlint . && oxfmt --check .",
+    "release": "pnpm test && pnpm build && changelogen --release && pnpm publish && git push --follow-tags",
+    "test": "pnpm lint && pnpm typecheck && vitest run --coverage",
+    "typecheck": "tsc --noEmit --skipLibCheck"
+  },
+  "keywords": [
+    "ocache",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "ocache",
+    "originalVersion": "0.3.2",
+    "processedAt": "2026-12-11T02:02:19.054Z",
+    "smokeTest": "passed"
+  }
+}

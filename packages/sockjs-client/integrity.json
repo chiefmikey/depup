@@ -33,6 +33,27 @@
       "status": "published",
       "timestamp": "2026-10-09T16:12:44.061Z",
       "version": "1.6.1-depup.1"
+    },
+    "2": {
+      "changes": {
+        "debug": {
+          "from": "^3.2.7",
+          "to": "^4.4.3"
+        },
+        "eventsource": {
+          "from": "^2.0.2",
+          "to": "^5.1.7"
+        },
+        "faye-websocket": {
+          "from": "^0.11.4",
+          "to": "^0.12.0"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:07:03.288Z",
+      "version": "1.6.1-depup.2"
     }
   }
 }

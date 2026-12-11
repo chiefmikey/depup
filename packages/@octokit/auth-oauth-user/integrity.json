@@ -90,6 +90,27 @@
       "status": "published",
       "timestamp": "2026-08-31T00:35:34.050Z",
       "version": "6.0.4-depup.0"
+    },
+    "1": {
+      "changes": {
+        "@octokit/request": {
+          "from": "^10.0.16",
+          "to": "^10.0.19"
+        },
+        "@octokit/types": {
+          "from": "^18.0.0",
+          "to": "^19.0.0"
+        },
+        "universal-user-agent": {
+          "from": "^7.0.0",
+          "to": "^7.0.3"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:13:39.059Z",
+      "version": "6.0.4-depup.1"
     }
   }
 }

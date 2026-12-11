@@ -119,5 +119,20 @@
       "timestamp": "2026-07-26T00:59:41.340Z",
       "version": "6.0.2-depup.8"
     }
+  },
+  "6.1.0": {
+    "0": {
+      "changes": {
+        "tldts": {
+          "from": "^7.0.5",
+          "to": "^7.6.6"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-11T02:08:05.650Z",
+      "version": "6.1.0-depup.0"
+    }
   }
 }

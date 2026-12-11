@@ -1,0 +1,66 @@
+{
+  "name": "@depup/babel__plugin-transform-react-jsx",
+  "version": "8.1.5-depup.0",
+  "description": "Turn JSX into React function calls (with updated dependencies)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/babel/babel.git",
+    "directory": "packages/babel-plugin-transform-react-jsx"
+  },
+  "homepage": "https://babel.dev/docs/en/next/babel-plugin-transform-react-jsx",
+  "license": "MIT",
+  "main": "./lib/index.js",
+  "keywords": [
+    "@babel/plugin-transform-react-jsx",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "babel-plugin"
+  ],
+  "dependencies": {
+    "@babel/helper-annotate-as-pure": "^8.1.5",
+    "@babel/helper-module-imports": "^8.1.5",
+    "@babel/helper-plugin-utils": "^8.1.5",
+    "@babel/plugin-syntax-jsx": "^8.1.5",
+    "@babel/types": "^8.1.6"
+  },
+  "peerDependencies": {
+    "@babel/core": "^8.0.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^8.1.5",
+    "@babel/helper-plugin-test-runner": "^8.1.5",
+    "@babel/traverse": "^8.1.5"
+  },
+  "engines": {
+    "node": "^22.18.0 || >=24.11.0"
+  },
+  "author": "The Babel Team (https://babel.dev/team)",
+  "exports": {
+    ".": {
+      "types": "./lib/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./lib/development": {
+      "types": "./lib/index.d.ts",
+      "default": "./lib/development.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "type": "module",
+  "depup": {
+    "changes": {
+      "@babel/types": {
+        "from": "^8.1.5",
+        "to": "^8.1.6"
+      }
+    },
+    "depsUpdated": 1,
+    "originalPackage": "@babel/plugin-transform-react-jsx",
+    "originalVersion": "8.1.5",
+    "processedAt": "2026-12-11T02:11:05.255Z",
+    "smokeTest": "passed"
+  }
+}

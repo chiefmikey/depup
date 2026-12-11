@@ -12,17 +12,17 @@ npm install @depup/nodemon
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.1.14 | **DepUp version**: 3.1.14-depup.63 | **Updated**: 7/26/2026 | **Import test**: passed
+**Original version**: 3.1.14 | **DepUp version**: 3.1.14-depup.64 | **Updated**: 12/11/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| chokidar | `^3.5.2` | `^5.0.0` |
+| chokidar | `^3.5.2` | `^6.0.1` |
 | debug | `^4` | `^4.4.3` |
 | ignore-by-default | `^1.0.1` | `^2.1.0` |
-| minimatch | `^10.2.1` | `^10.2.5` |
-| semver | `^7.5.3` | `^7.8.5` |
+| minimatch | `^10.2.1` | `^11.0.12` |
+| semver | `^7.5.3` | `^7.8.6` |
 | supports-color | `^5.5.0` | `^11.0.0` |
 | touch | `^3.1.0` | `^3.1.1` |
 
