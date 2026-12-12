@@ -13013,5 +13013,28 @@
       "timestamp": "2026-12-11T16:10:33.508Z",
       "version": "7.5.0-depup.1"
     }
+  },
+  "7.5.1": {
+    "0": {
+      "changes": {
+        "rolldown": {
+          "from": "~1.4.0",
+          "to": "^1.5.0"
+        },
+        "unifont": {
+          "from": "^1.0.3",
+          "to": "^1.1.0"
+        },
+        "unstorage": {
+          "from": "^1.17.6",
+          "to": "^2.0.0-beta.0"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-12T00:27:07.957Z",
+      "version": "7.5.1-depup.0"
+    }
   }
 }

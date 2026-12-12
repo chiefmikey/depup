@@ -158,6 +158,23 @@
       "status": "failed",
       "timestamp": "2026-12-11T08:17:40.333Z",
       "version": "1.1.7-depup.1"
+    },
+    "2": {
+      "changes": {
+        "faye-websocket": {
+          "from": "0.11.4",
+          "to": "^0.12.0"
+        },
+        "tslib": {
+          "from": "^2.1.0",
+          "to": "^2.9.1"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-12T00:24:40.116Z",
+      "version": "1.1.7-depup.2"
     }
   }
 }

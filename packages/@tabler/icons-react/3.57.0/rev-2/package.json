@@ -1,0 +1,99 @@
+{
+  "name": "@depup/tabler__icons-react",
+  "version": "3.57.0-depup.2",
+  "license": "MIT",
+  "author": "codecalm",
+  "description": "A set of free MIT-licensed high-quality SVG icons for you to use in your web projects. (with updated dependencies)",
+  "homepage": "https://tabler.io/icons",
+  "bugs": {
+    "url": "https://github.com/tabler/tabler-icons/issues"
+  },
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/codecalm"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tabler/tabler-icons.git",
+    "directory": "packages/icons-react"
+  },
+  "main": "./dist/cjs/tabler-icons-react.cjs",
+  "module": "./dist/esm/tabler-icons-react.mjs",
+  "types": "./dist/tabler-icons-react.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/tabler-icons-react.d.ts",
+      "module": "./dist/esm/tabler-icons-react.mjs",
+      "node": "./dist/cjs/tabler-icons-react.cjs",
+      "import": "./dist/esm/tabler-icons-react.mjs",
+      "default": "./dist/cjs/tabler-icons-react.cjs"
+    },
+    "./icons/*": {
+      "types": "./dist/icon.d.mts",
+      "default": "./dist/esm/icons/*.mjs"
+    },
+    "./icons-list": {
+      "types": "./dist/icons-list.d.mts",
+      "default": "./dist/esm/icons-list.mjs"
+    },
+    "./dynamic-imports": {
+      "types": "./dist/dynamic-imports.d.mts",
+      "default": "./dist/esm/dynamic-imports.mjs"
+    },
+    "./dist/esm/icons/*.mjs": {
+      "types": "./dist/icon.d.mts",
+      "default": "./dist/esm/icons/*.mjs"
+    },
+    "./dist/*": "./dist/*",
+    "./package.json": "./package.json"
+  },
+  "amdName": "TablerIconsReact",
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "changes.json",
+    "README.md"
+  ],
+  "dependencies": {
+    "@tabler/icons": "3.57.0"
+  },
+  "devDependencies": {
+    "@testing-library/react": "16.3.3",
+    "@types/react": "19.3.0",
+    "@vitejs/plugin-react": "6.3.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-test-renderer": "19.3.1"
+  },
+  "peerDependencies": {
+    "react": ">= 16"
+  },
+  "optionalDependencies": {},
+  "scripts": {
+    "build": "pnpm run clean && pnpm run copy:license && pnpm run build:icons && pnpm typecheck && pnpm run build:bundles",
+    "build:icons": "node build.mjs",
+    "build:bundles": "rollup -c ./rollup.config.mjs",
+    "copy:license": "cp ../../LICENSE ./LICENSE",
+    "clean": "find dist -mindepth 1 -delete 2>/dev/null; rm -rf dist && find . ! -name '.gitkeep' -path '*/src/icons/*' -exec rm -rf {} +",
+    "test": "vitest run --typecheck",
+    "typecheck": "tsc",
+    "imports-check": "attw $(npm pack)",
+    "smoke-test": "node ../../.build/smoke-test-package.mjs"
+  },
+  "keywords": [
+    "@tabler/icons-react",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "@tabler/icons-react",
+    "originalVersion": "3.57.0",
+    "processedAt": "2026-12-12T00:26:16.253Z",
+    "smokeTest": "failed"
+  }
+}

@@ -220,6 +220,14 @@
       "status": "failed",
       "timestamp": "2026-12-11T16:09:22.446Z",
       "version": "11.27.0-depup.0"
+    },
+    "1": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-12T00:26:04.212Z",
+      "version": "11.27.0-depup.1"
     }
   }
 }

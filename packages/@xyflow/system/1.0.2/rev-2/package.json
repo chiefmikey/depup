@@ -1,0 +1,112 @@
+{
+  "name": "@depup/xyflow__system",
+  "version": "1.0.2-depup.2",
+  "description": "xyflow core system that powers React Flow and Svelte Flow. (with updated dependencies)",
+  "keywords": [
+    "@xyflow/system",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "node-based UI",
+    "graph",
+    "diagram",
+    "workflow",
+    "reactflow",
+    "svelteflow",
+    "xyflow"
+  ],
+  "files": [
+    "dist",
+    "src",
+    "changes.json",
+    "README.md"
+  ],
+  "source": "src/index.ts",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "exports": {
+    "./package.json": "./package.json",
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "sideEffects": false,
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xyflow/xyflow.git",
+    "directory": "packages/system"
+  },
+  "dependencies": {
+    "@types/d3-drag": "^3.0.7",
+    "@types/d3-interpolate": "^3.0.4",
+    "@types/d3-selection": "^3.0.14",
+    "@types/d3-transition": "^3.0.9",
+    "@types/d3-zoom": "^3.0.9",
+    "d3-drag": "^3.0.1",
+    "d3-interpolate": "^3.0.2",
+    "d3-selection": "^3.0.1",
+    "d3-zoom": "^3.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "@xyflow/eslint": "0.0.1",
+    "@xyflow/tsconfig": "0.0.0",
+    "eslint": "^10.15.0",
+    "prettier": "^3.10.1",
+    "tsdown": "^0.23.7",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.12"
+  },
+  "scripts": {
+    "dev": "tsdown --watch",
+    "build": "tsdown",
+    "format": "prettier --write .",
+    "lint": "eslint src",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "depup": {
+    "changes": {
+      "@types/d3-selection": {
+        "from": "^3.0.11",
+        "to": "^3.0.14"
+      },
+      "@types/d3-zoom": {
+        "from": "^3.0.8",
+        "to": "^3.0.9"
+      },
+      "d3-drag": {
+        "from": "^3.0.0",
+        "to": "^3.0.1"
+      },
+      "d3-interpolate": {
+        "from": "^3.0.1",
+        "to": "^3.0.2"
+      },
+      "d3-selection": {
+        "from": "^3.0.0",
+        "to": "^3.0.1"
+      },
+      "d3-zoom": {
+        "from": "^3.0.0",
+        "to": "^3.0.1"
+      }
+    },
+    "depsUpdated": 6,
+    "originalPackage": "@xyflow/system",
+    "originalVersion": "1.0.2",
+    "processedAt": "2026-12-12T00:26:59.866Z",
+    "smokeTest": "failed"
+  }
+}

@@ -12,14 +12,14 @@ npm install @depup/react-three__drei
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 10.7.9 | **DepUp version**: 10.7.9-depup.3 | **Updated**: 12/11/2026 | **Import test**: failed
+**Original version**: 10.7.9 | **DepUp version**: 10.7.9-depup.4 | **Updated**: 12/12/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @babel/runtime | `^7.26.0` | `^8.1.5` |
-| @mediapipe/tasks-vision | `0.10.17` | `^1.3.0` |
+| @babel/runtime | `^7.26.0` | `^8.1.7` |
+| @mediapipe/tasks-vision | `0.10.17` | `^1.4.0` |
 | @monogrid/gainmap-js | `^3.0.6` | `^3.7.5` |
 | camera-controls | `^3.1.0` | `^3.1.2` |
 | cross-env | `^7.0.3` | `^10.1.0` |

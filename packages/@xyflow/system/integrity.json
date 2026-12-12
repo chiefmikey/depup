@@ -438,6 +438,39 @@
       "status": "failed",
       "timestamp": "2026-12-11T16:10:22.841Z",
       "version": "1.0.2-depup.1"
+    },
+    "2": {
+      "changes": {
+        "@types/d3-selection": {
+          "from": "^3.0.11",
+          "to": "^3.0.14"
+        },
+        "@types/d3-zoom": {
+          "from": "^3.0.8",
+          "to": "^3.0.9"
+        },
+        "d3-drag": {
+          "from": "^3.0.0",
+          "to": "^3.0.1"
+        },
+        "d3-interpolate": {
+          "from": "^3.0.1",
+          "to": "^3.0.2"
+        },
+        "d3-selection": {
+          "from": "^3.0.0",
+          "to": "^3.0.1"
+        },
+        "d3-zoom": {
+          "from": "^3.0.0",
+          "to": "^3.0.1"
+        }
+      },
+      "depsUpdated": 6,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-12T00:26:59.873Z",
+      "version": "1.0.2-depup.2"
     }
   }
 }

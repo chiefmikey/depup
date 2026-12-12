@@ -1,0 +1,68 @@
+{
+  "name": "@depup/joshwooding__vite-plugin-react-docgen-typescript",
+  "version": "0.9.1-depup.2",
+  "description": "A vite plugin to inject react typescript docgen information (with updated dependencies)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/joshwooding/vite-plugin-react-docgen-typescript.git"
+  },
+  "license": "MIT",
+  "author": "Josh Wooding",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs"
+    }
+  },
+  "types": "./dist/index.d.ts",
+  "engines": {
+    "node": "20 || >=22"
+  },
+  "files": [
+    "dist/**/*",
+    "README.md",
+    "changes.json"
+  ],
+  "scripts": {
+    "build": "unbuild",
+    "typecheck": "tsc6 --noEmit"
+  },
+  "dependencies": {
+    "react-docgen-typescript": "^2.4.0",
+    "tinyglobby": "^0.2.17"
+  },
+  "peerDependencies": {
+    "typescript": ">=4.3.0 <7 || >=7.1.0-0 <8",
+    "vite": "^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0"
+  },
+  "peerDependenciesMeta": {
+    "typescript": {
+      "optional": true
+    }
+  },
+  "keywords": [
+    "@joshwooding/vite-plugin-react-docgen-typescript",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {
+      "react-docgen-typescript": {
+        "from": "^2.2.2",
+        "to": "^2.4.0"
+      },
+      "tinyglobby": {
+        "from": "^0.2.16",
+        "to": "^0.2.17"
+      }
+    },
+    "depsUpdated": 2,
+    "originalPackage": "@joshwooding/vite-plugin-react-docgen-typescript",
+    "originalVersion": "0.9.1",
+    "processedAt": "2026-12-12T00:24:58.103Z",
+    "smokeTest": "failed"
+  }
+}

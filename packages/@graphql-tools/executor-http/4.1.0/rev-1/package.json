@@ -1,0 +1,91 @@
+{
+  "name": "@depup/graphql-tools__executor-http",
+  "version": "4.1.0-depup.1",
+  "description": "HTTP GraphQL executor (with updated dependencies)",
+  "sideEffects": false,
+  "peerDependencies": {
+    "graphql": "^16.0.0 || ^17.0.0"
+  },
+  "dependencies": {
+    "@graphql-hive/signal": "^3.1.0",
+    "@graphql-mesh/hash-sha256": "^0.0.0",
+    "@graphql-tools/executor-common": "^2.1.0",
+    "@graphql-tools/utils": "^13.2.3",
+    "@repeaterjs/repeater": "^3.1.0",
+    "@whatwg-node/disposablestack": "^0.1.0",
+    "@whatwg-node/fetch": "^0.12.1",
+    "@whatwg-node/promise-helpers": "^2.0.2",
+    "extract-files": "14.0.0",
+    "meros": "^1.3.2",
+    "tslib": "^2.9.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "ardatan/graphql-mesh",
+    "directory": "packages/executors/http"
+  },
+  "author": "Arda TANRIKULU <ardatanrikulu@gmail.com>",
+  "license": "MIT",
+  "engines": {
+    "node": "^22.13.0 || ^24.0.0 || >=26.0.0"
+  },
+  "main": "cjs/index.js",
+  "module": "esm/index.js",
+  "typings": "typings/index.d.ts",
+  "typescript": {
+    "definition": "typings/index.d.ts"
+  },
+  "type": "module",
+  "exports": {
+    ".": {
+      "require": {
+        "types": "./typings/index.d.cts",
+        "default": "./cjs/index.js"
+      },
+      "import": {
+        "types": "./typings/index.d.ts",
+        "default": "./esm/index.js"
+      },
+      "default": {
+        "types": "./typings/index.d.ts",
+        "default": "./esm/index.js"
+      }
+    },
+    "./*": {
+      "require": {
+        "types": "./typings/*.d.cts",
+        "default": "./cjs/*.js"
+      },
+      "import": {
+        "types": "./typings/*.d.ts",
+        "default": "./esm/*.js"
+      },
+      "default": {
+        "types": "./typings/*.d.ts",
+        "default": "./esm/*.js"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "keywords": [
+    "@graphql-tools/executor-http",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {
+      "@graphql-hive/signal": {
+        "from": "^3.0.0",
+        "to": "^3.1.0"
+      }
+    },
+    "depsUpdated": 1,
+    "originalPackage": "@graphql-tools/executor-http",
+    "originalVersion": "4.1.0",
+    "processedAt": "2026-12-12T00:24:52.012Z",
+    "smokeTest": "passed"
+  }
+}

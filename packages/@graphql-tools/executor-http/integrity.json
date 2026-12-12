@@ -293,6 +293,19 @@
       "status": "published",
       "timestamp": "2026-12-11T02:11:45.361Z",
       "version": "4.1.0-depup.0"
+    },
+    "1": {
+      "changes": {
+        "@graphql-hive/signal": {
+          "from": "^3.0.0",
+          "to": "^3.1.0"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-12T00:24:53.107Z",
+      "version": "4.1.0-depup.1"
     }
   }
 }

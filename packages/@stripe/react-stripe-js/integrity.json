@@ -382,6 +382,19 @@
       "status": "failed",
       "timestamp": "2026-12-11T16:09:54.704Z",
       "version": "8.0.0-depup.1"
+    },
+    "2": {
+      "changes": {
+        "prop-types": {
+          "from": "^15.7.2",
+          "to": "^15.8.1"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-12T00:26:22.431Z",
+      "version": "8.0.0-depup.2"
     }
   }
 }

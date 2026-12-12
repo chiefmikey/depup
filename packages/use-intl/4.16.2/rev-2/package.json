@@ -1,0 +1,137 @@
+{
+  "name": "@depup/use-intl",
+  "version": "4.16.2-depup.2",
+  "sideEffects": false,
+  "author": "Jan Amann <jan@amann.work>",
+  "funding": [
+    {
+      "type": "individual",
+      "url": "https://github.com/sponsors/amannn"
+    }
+  ],
+  "description": "Internationalization (i18n) for React (with updated dependencies)",
+  "license": "MIT",
+  "homepage": "https://next-intl.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/amannn/next-intl.git"
+  },
+  "type": "module",
+  "main": "./dist/esm/production/index.js",
+  "typings": "./dist/esm/production/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/esm/production/index.d.ts",
+      "development": "./dist/esm/development/index.js",
+      "default": "./dist/esm/production/index.js"
+    },
+    "./core": {
+      "types": "./dist/esm/production/core.d.ts",
+      "development": "./dist/esm/development/core.js",
+      "default": "./dist/esm/production/core.js"
+    },
+    "./react": {
+      "types": "./dist/esm/production/react.d.ts",
+      "development": "./dist/esm/development/react.js",
+      "default": "./dist/esm/production/react.js"
+    },
+    "./format-message": {
+      "types": "./dist/esm/production/format-message/index.d.ts",
+      "development": "./dist/esm/development/format-message/index.js",
+      "default": "./dist/esm/production/format-message/index.js"
+    },
+    "./format-message/format-only": {
+      "types": "./dist/esm/production/format-message/format-only.d.ts",
+      "development": "./dist/esm/development/format-message/format-only.js",
+      "default": "./dist/esm/production/format-message/format-only.js"
+    }
+  },
+  "files": [
+    "dist",
+    "core.d.ts",
+    "react.d.ts",
+    "format-message.d.ts",
+    "format-message",
+    "changes.json",
+    "README.md"
+  ],
+  "keywords": [
+    "use-intl",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "react",
+    "intl",
+    "i18n",
+    "internationalization",
+    "localization",
+    "translate",
+    "translation",
+    "format",
+    "formatting"
+  ],
+  "dependencies": {
+    "@eloqnt/icu-minify": "^4.16.1",
+    "@formatjs/fast-memoize": "^3.1.8",
+    "@schummar/icu-type-parser": "^1.29.0",
+    "intl-messageformat": "^12.2.1"
+  },
+  "peerDependencies": {
+    "@types/react": "^17.0.0 || ^18.0.0 || ^19.0.0",
+    "react": "^17.0.0 || ^18.0.0 || >=19.0.0-rc <19.0.0 || ^19.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@types/react": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@arethetypeswrong/core": "^0.18.5",
+    "@size-limit/preset-small-lib": "^11.2.0",
+    "@testing-library/react": "^16.3.3",
+    "@types/node": "^20.19.43",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "date-fns": "^4.4.0",
+    "prettier": "^3.10.1",
+    "publint": "^0.3.25",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "size-limit": "^11.2.0",
+    "tinyspy": "^4.0.6",
+    "tools": "^1.0.0",
+    "typescript": "^6.0.3",
+    "vite-plus": "^1.9.0",
+    "vitest": "^3.2.7"
+  },
+  "scripts": {
+    "build": "vp pack",
+    "test": "TZ=Europe/Berlin vitest",
+    "lint": "vp lint && pnpm run lint:prettier",
+    "lint:prettier": "prettier src --check",
+    "size": "size-limit"
+  },
+  "depup": {
+    "changes": {
+      "@formatjs/fast-memoize": {
+        "from": "^3.1.0",
+        "to": "^3.1.8"
+      },
+      "@schummar/icu-type-parser": {
+        "from": "1.21.5",
+        "to": "^1.29.0"
+      },
+      "intl-messageformat": {
+        "from": "^11.1.0 || ^12.0.0",
+        "to": "^12.2.1"
+      }
+    },
+    "depsUpdated": 3,
+    "originalPackage": "use-intl",
+    "originalVersion": "4.16.2",
+    "processedAt": "2026-12-12T00:23:45.570Z",
+    "smokeTest": "failed"
+  }
+}

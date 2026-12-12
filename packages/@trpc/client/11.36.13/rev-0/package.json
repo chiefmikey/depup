@@ -1,0 +1,149 @@
+{
+  "name": "@depup/trpc__client",
+  "type": "module",
+  "sideEffects": false,
+  "version": "11.36.13-depup.0",
+  "description": "The tRPC client library (with updated dependencies)",
+  "author": "KATT",
+  "license": "MIT",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.cts",
+  "homepage": "https://trpc.io",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/trpc/trpc.git",
+    "directory": "packages/client"
+  },
+  "exports": {
+    "./package.json": "./package.json",
+    ".": {
+      "import": {
+        "types": "./dist/index.d.mts",
+        "default": "./dist/index.mjs"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./links/httpBatchLink": {
+      "import": {
+        "types": "./dist/links/httpBatchLink.d.mts",
+        "default": "./dist/links/httpBatchLink.mjs"
+      },
+      "require": {
+        "types": "./dist/links/httpBatchLink.d.cts",
+        "default": "./dist/links/httpBatchLink.cjs"
+      }
+    },
+    "./links/httpLink": {
+      "import": {
+        "types": "./dist/links/httpLink.d.mts",
+        "default": "./dist/links/httpLink.mjs"
+      },
+      "require": {
+        "types": "./dist/links/httpLink.d.cts",
+        "default": "./dist/links/httpLink.cjs"
+      }
+    },
+    "./links/loggerLink": {
+      "import": {
+        "types": "./dist/links/loggerLink.d.mts",
+        "default": "./dist/links/loggerLink.mjs"
+      },
+      "require": {
+        "types": "./dist/links/loggerLink.d.cts",
+        "default": "./dist/links/loggerLink.cjs"
+      }
+    },
+    "./links/splitLink": {
+      "import": {
+        "types": "./dist/links/splitLink.d.mts",
+        "default": "./dist/links/splitLink.mjs"
+      },
+      "require": {
+        "types": "./dist/links/splitLink.d.cts",
+        "default": "./dist/links/splitLink.cjs"
+      }
+    },
+    "./links/wsLink/wsLink": {
+      "import": {
+        "types": "./dist/links/wsLink/wsLink.d.mts",
+        "default": "./dist/links/wsLink/wsLink.mjs"
+      },
+      "require": {
+        "types": "./dist/links/wsLink/wsLink.d.cts",
+        "default": "./dist/links/wsLink/wsLink.cjs"
+      }
+    },
+    "./unstable-internals": {
+      "import": {
+        "types": "./dist/unstable-internals.d.mts",
+        "default": "./dist/unstable-internals.mjs"
+      },
+      "require": {
+        "types": "./dist/unstable-internals.d.cts",
+        "default": "./dist/unstable-internals.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "package.json",
+    "links",
+    "unstable-internals",
+    "!**/*.test.*",
+    "!**/__tests__",
+    "skills",
+    "changes.json"
+  ],
+  "peerDependencies": {
+    "@trpc/server": "11.36.13",
+    "typescript": ">=5.7.2"
+  },
+  "devDependencies": {
+    "@tanstack/intent": "0.5.6",
+    "@trpc/server": "11.36.13",
+    "@types/isomorphic-fetch": "^0.0.39",
+    "@types/node": "^24.19.2",
+    "dataloader": "^2.2.3",
+    "isomorphic-fetch": "^3.0.0",
+    "node-fetch": "^3.3.2",
+    "oxlint": "^1.92.0",
+    "oxlint-tsgolint": "^7.0.2006",
+    "tsdown": "0.23.7",
+    "tslib": "^2.9.1",
+    "typescript": "7.1.0-beta",
+    "undici": "^8.12.2",
+    "ws": "^8.22.1"
+  },
+  "funding": [
+    "https://trpc.io/sponsor"
+  ],
+  "keywords": [
+    "@trpc/client",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "tanstack-intent"
+  ],
+  "scripts": {
+    "build": "tsdown",
+    "dev": "tsdown --watch",
+    "lint": "oxlint src",
+    "typecheck": "tsc --noEmit --preserveWatchOutput --pretty"
+  },
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "@trpc/client",
+    "originalVersion": "11.36.13",
+    "processedAt": "2026-12-12T00:26:33.148Z",
+    "smokeTest": "failed"
+  }
+}

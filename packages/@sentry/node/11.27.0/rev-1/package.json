@@ -1,0 +1,188 @@
+{
+  "name": "@depup/sentry__node",
+  "version": "11.27.0-depup.1",
+  "description": "Sentry Node SDK using OpenTelemetry for performance instrumentation (with updated dependencies)",
+  "repository": {
+    "type": "git",
+    "url": "git://github.com/getsentry/sentry-javascript.git"
+  },
+  "homepage": "https://github.com/getsentry/sentry-javascript/tree/master/packages/node",
+  "author": "Sentry",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.19.0 <22.0.0 || >=22.12.0 <23.0.0 || >=23.2.0"
+  },
+  "files": [
+    "/build",
+    "changes.json",
+    "README.md"
+  ],
+  "main": "build/cjs/index.js",
+  "module": "build/esm/index.js",
+  "types": "build/types/index.d.ts",
+  "exports": {
+    "./package.json": "./package.json",
+    ".": {
+      "import": {
+        "types": "./build/types/index.d.ts",
+        "workerd": "./build/esm/index.js",
+        "worker": "./build/esm/index.js",
+        "edge-light": "./build/esm/index.js",
+        "node": "./build/esm-flat/index.js",
+        "browser": "./build/esm/index.js",
+        "module": "./build/esm/index.js",
+        "default": "./build/esm-flat/index.js"
+      },
+      "require": {
+        "types": "./build/types/index.d.ts",
+        "default": "./build/cjs/index.js"
+      }
+    },
+    "./import": {
+      "import": {
+        "default": "./build/import-hook.mjs"
+      }
+    },
+    "./vite": {
+      "import": {
+        "types": "./build/types/bundler-plugin/vite.d.ts",
+        "workerd": "./build/esm/bundler-plugin/vite.js",
+        "worker": "./build/esm/bundler-plugin/vite.js",
+        "edge-light": "./build/esm/bundler-plugin/vite.js",
+        "node": "./build/esm-flat/bundler-plugin/vite.js",
+        "browser": "./build/esm/bundler-plugin/vite.js",
+        "module": "./build/esm/bundler-plugin/vite.js",
+        "default": "./build/esm-flat/bundler-plugin/vite.js"
+      },
+      "require": {
+        "types": "./build/types/bundler-plugin/vite.d.ts",
+        "default": "./build/cjs/bundler-plugin/vite.js"
+      }
+    },
+    "./rollup": {
+      "import": {
+        "types": "./build/types/bundler-plugin/rollup.d.ts",
+        "workerd": "./build/esm/bundler-plugin/rollup.js",
+        "worker": "./build/esm/bundler-plugin/rollup.js",
+        "edge-light": "./build/esm/bundler-plugin/rollup.js",
+        "node": "./build/esm-flat/bundler-plugin/rollup.js",
+        "browser": "./build/esm/bundler-plugin/rollup.js",
+        "module": "./build/esm/bundler-plugin/rollup.js",
+        "default": "./build/esm-flat/bundler-plugin/rollup.js"
+      },
+      "require": {
+        "types": "./build/types/bundler-plugin/rollup.d.ts",
+        "default": "./build/cjs/bundler-plugin/rollup.js"
+      }
+    },
+    "./webpack": {
+      "import": {
+        "types": "./build/types/bundler-plugin/webpack.d.ts",
+        "workerd": "./build/esm/bundler-plugin/webpack.js",
+        "worker": "./build/esm/bundler-plugin/webpack.js",
+        "edge-light": "./build/esm/bundler-plugin/webpack.js",
+        "node": "./build/esm-flat/bundler-plugin/webpack.js",
+        "browser": "./build/esm/bundler-plugin/webpack.js",
+        "module": "./build/esm/bundler-plugin/webpack.js",
+        "default": "./build/esm-flat/bundler-plugin/webpack.js"
+      },
+      "require": {
+        "types": "./build/types/bundler-plugin/webpack.d.ts",
+        "default": "./build/cjs/bundler-plugin/webpack.js"
+      }
+    },
+    "./esbuild": {
+      "import": {
+        "types": "./build/types/bundler-plugin/esbuild.d.ts",
+        "workerd": "./build/esm/bundler-plugin/esbuild.js",
+        "worker": "./build/esm/bundler-plugin/esbuild.js",
+        "edge-light": "./build/esm/bundler-plugin/esbuild.js",
+        "node": "./build/esm-flat/bundler-plugin/esbuild.js",
+        "browser": "./build/esm/bundler-plugin/esbuild.js",
+        "module": "./build/esm/bundler-plugin/esbuild.js",
+        "default": "./build/esm-flat/bundler-plugin/esbuild.js"
+      },
+      "require": {
+        "types": "./build/types/bundler-plugin/esbuild.d.ts",
+        "default": "./build/cjs/bundler-plugin/esbuild.js"
+      }
+    },
+    "./nitro": {
+      "import": {
+        "types": "./build/types/nitro.d.ts",
+        "workerd": "./build/esm/nitro.js",
+        "worker": "./build/esm/nitro.js",
+        "edge-light": "./build/esm/nitro.js",
+        "node": "./build/esm-flat/nitro.js",
+        "browser": "./build/esm/nitro.js",
+        "module": "./build/esm/nitro.js",
+        "default": "./build/esm-flat/nitro.js"
+      }
+    }
+  },
+  "dependencies": {
+    "@opentelemetry/api": "^1.10.0",
+    "@sentry/conventions": "^0.38.0",
+    "@sentry/core": "11.27.0",
+    "@sentry/opentelemetry": "11.27.0",
+    "@sentry/server-runtime-injection": "11.27.0",
+    "@sentry/server-utils": "11.27.0",
+    "@sentry/bundler-plugins": "11.27.0"
+  },
+  "devDependencies": {
+    "@sentry-internal/rollup-utils": "11.27.0",
+    "@types/node": "^20.19.0"
+  },
+  "sideEffects": false,
+  "nx": {
+    "targets": {
+      "build:transpile": {
+        "outputs": [
+          "{projectRoot}/build/esm",
+          "{projectRoot}/build/esm-flat",
+          "{projectRoot}/build/cjs",
+          "{projectRoot}/build/npm/esm",
+          "{projectRoot}/build/npm/cjs",
+          "{projectRoot}/build/import-hook.mjs"
+        ]
+      }
+    }
+  },
+  "scripts": {
+    "build": "pnpm run \"/^build:(transpile|types)$/\"",
+    "build:dev": "pnpm run build",
+    "build:transpile": "rolldown -c rollup.npm.config.mjs",
+    "build:types": "tsc -p tsconfig.types.json",
+    "build:tarball": "pnpm pack",
+    "clean": "node ../../scripts/rm.mjs build coverage sentry-node-*.tgz",
+    "lint:fix": "oxlint . --fix --type-aware",
+    "lint": "oxlint . --type-aware",
+    "lint:types": "oxlint src --type-aware --type-check",
+    "lint:es-compatibility": "node ../../scripts/es-check.mjs es2022",
+    "test": "pnpm run test:unit",
+    "test:unit": "vitest run",
+    "test:watch": "vitest --watch",
+    "yalc:publish": "pnpm dlx yalc publish --push --sig"
+  },
+  "keywords": [
+    "@sentry/node",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {
+      "@opentelemetry/api": {
+        "from": "^1.9.1",
+        "to": "^1.10.0"
+      }
+    },
+    "depsUpdated": 1,
+    "originalPackage": "@sentry/node",
+    "originalVersion": "11.27.0",
+    "processedAt": "2026-12-12T00:26:05.313Z",
+    "smokeTest": "failed"
+  }
+}
