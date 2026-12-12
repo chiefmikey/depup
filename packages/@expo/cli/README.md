@@ -12,13 +12,12 @@ npm install @depup/expo__cli
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 58.1.24 | **DepUp version**: 58.1.24-depup.2 | **Updated**: 12/12/2026 | **Import test**: failed
+**Original version**: 58.1.25 | **DepUp version**: 58.1.25-depup.0 | **Updated**: 12/12/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @expo/ws-tunnel | `^2.0.1` | `^2.1.2` |
 | @expo/xcpretty | `^4.4.6` | `^4.4.7` |
 | @react-native/asset-utils | `0.88.2` | `^0.89.0` |
 | @react-native/dev-middleware | `0.88.2` | `^0.89.0` |

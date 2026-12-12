@@ -12,14 +12,16 @@ npm install @depup/angular__cli
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 22.3.1 | **DepUp version**: 22.3.1-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 22.3.1 | **DepUp version**: 22.3.1-depup.1 | **Updated**: 12/12/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | @inquirer/prompts | `8.8.0` | `^9.0.0` |
+| @listr2/prompt-adapter-inquirer | `4.3.4` | `^5.0.1` |
 | @modelcontextprotocol/server | `2.4.0` | `^2.5.0` |
+| listr2 | `11.4.1` | `^12.0.0` |
 | yargs | `18.2.0` | `^18.2.1` |
 
 
