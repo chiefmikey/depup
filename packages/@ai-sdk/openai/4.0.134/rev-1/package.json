@@ -1,0 +1,109 @@
+{
+  "name": "@depup/ai-sdk__openai",
+  "version": "4.0.134-depup.1",
+  "description": "OpenAI provider for the AI SDK — use OpenAI models in TypeScript with typed structured outputs, streaming, tool loops, and agents. (with updated dependencies)",
+  "type": "module",
+  "license": "Apache-2.0",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist/**/*",
+    "docs/**/*",
+    "src",
+    "!src/**/*.test.ts",
+    "!src/**/*.test-d.ts",
+    "!src/**/__snapshots__",
+    "!src/**/__fixtures__",
+    "CHANGELOG.md",
+    "README.md",
+    "internal.d.ts",
+    "changes.json"
+  ],
+  "directories": {
+    "doc": "./docs"
+  },
+  "exports": {
+    "./package.json": "./package.json",
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./internal": {
+      "types": "./dist/internal/index.d.ts",
+      "import": "./dist/internal/index.js",
+      "default": "./dist/internal/index.js"
+    }
+  },
+  "dependencies": {
+    "@ai-sdk/provider": "4.0.40",
+    "@ai-sdk/provider-utils": "5.0.92"
+  },
+  "devDependencies": {
+    "@ai-sdk/test-server": "2.0.5",
+    "@types/node": "22.19.19",
+    "@typescript/native": "npm:typescript@7.0.2",
+    "@vercel/ai-tsconfig": "0.0.0",
+    "@vercel/ai-tsdown-config": "0.0.0",
+    "tsdown": "^0.23.0",
+    "typescript": "npm:@typescript/typescript6@6.0.2",
+    "zod": "4.6.7"
+  },
+  "peerDependencies": {
+    "zod": "^3.25.76 || ^4.1.8"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "homepage": "https://ai-sdk.dev/docs",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vercel/ai",
+    "directory": "packages/openai"
+  },
+  "bugs": {
+    "url": "https://github.com/vercel/ai/issues"
+  },
+  "keywords": [
+    "@ai-sdk/openai",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "ai",
+    "ai-sdk",
+    "openai",
+    "gpt",
+    "typescript",
+    "llm",
+    "agents",
+    "tool-calling",
+    "structured-output",
+    "streaming"
+  ],
+  "scripts": {
+    "build": "pnpm clean && tsdown",
+    "build:watch": "pnpm clean && tsdown --watch",
+    "clean": "del-cli docs",
+    "type-check": "tsc --noEmit",
+    "lint:types": "cd ../.. && oxlint --type-aware packages/openai",
+    "test": "pnpm test:node && pnpm test:edge",
+    "test:node22": "node ../../tools/with-node.mjs 22 pnpm test",
+    "test:node24": "node ../../tools/with-node.mjs 24 pnpm test",
+    "test:node26": "node ../../tools/with-node.mjs 26 pnpm test",
+    "test:update": "pnpm test:node -u",
+    "test:watch": "vitest --config vitest.node.config.js",
+    "test:edge": "vitest --config vitest.edge.config.js --run",
+    "test:node": "vitest --config vitest.node.config.js --run"
+  },
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "@ai-sdk/openai",
+    "originalVersion": "4.0.134",
+    "processedAt": "2026-12-12T16:09:31.148Z",
+    "smokeTest": "failed"
+  }
+}

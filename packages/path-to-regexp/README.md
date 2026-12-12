@@ -12,7 +12,7 @@ npm install @depup/path-to-regexp
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 9.0.1 | **DepUp version**: 9.0.1-depup.3 | **Updated**: 12/12/2026 | **Import test**: passed
+**Original version**: 9.0.1 | **DepUp version**: 9.0.1-depup.4 | **Updated**: 12/12/2026 | **Import test**: passed
 
 ## What changed
 

@@ -632,6 +632,19 @@
       "status": "failed",
       "timestamp": "2026-12-12T08:10:03.456Z",
       "version": "16.5.1-depup.3"
+    },
+    "4": {
+      "changes": {
+        "source-map": {
+          "from": "^0.7.0",
+          "to": "^0.8.0"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "passed",
+      "status": "failed",
+      "timestamp": "2026-12-12T16:09:49.137Z",
+      "version": "16.5.1-depup.4"
     }
   }
 }

@@ -12,12 +12,13 @@ npm install @depup/music-metadata
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 13.3.0 | **DepUp version**: 13.3.0-depup.0 | **Updated**: 12/12/2026 | **Import test**: passed
+**Original version**: 13.4.0 | **DepUp version**: 13.4.0-depup.0 | **Updated**: 12/12/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
+| strtok3 | `^10.8.0` | `^10.9.0` |
 | token-types | `^6.1.2` | `^6.2.0` |
 
 

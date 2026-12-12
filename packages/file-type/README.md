@@ -12,14 +12,14 @@ npm install @depup/file-type
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 22.3.0 | **DepUp version**: 22.3.0-depup.3 | **Updated**: 12/12/2026 | **Import test**: passed
+**Original version**: 22.3.0 | **DepUp version**: 22.3.0-depup.4 | **Updated**: 12/12/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | @tokenizer/inflate | `^0.6.0` | `^0.6.1` |
-| strtok3 | `^10.6.3` | `^10.8.0` |
+| strtok3 | `^10.6.3` | `^10.9.0` |
 | token-types | `^6.1.2` | `^6.2.0` |
 
 

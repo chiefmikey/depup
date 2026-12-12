@@ -3239,6 +3239,35 @@
       "status": "published",
       "timestamp": "2026-12-12T08:10:10.693Z",
       "version": "22.3.1-depup.1"
+    },
+    "2": {
+      "changes": {
+        "@inquirer/prompts": {
+          "from": "8.8.0",
+          "to": "^9.0.0"
+        },
+        "@listr2/prompt-adapter-inquirer": {
+          "from": "4.3.4",
+          "to": "^5.0.2"
+        },
+        "@modelcontextprotocol/server": {
+          "from": "2.4.0",
+          "to": "^2.5.0"
+        },
+        "listr2": {
+          "from": "11.4.1",
+          "to": "^12.1.0"
+        },
+        "yargs": {
+          "from": "18.2.0",
+          "to": "^18.2.1"
+        }
+      },
+      "depsUpdated": 5,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-12T16:09:27.720Z",
+      "version": "22.3.1-depup.2"
     }
   }
 }
