@@ -1,0 +1,42 @@
+{
+  "bumped": {
+    "@angular-devkit/core": {
+      "from": "22.2.7",
+      "to": "^22.3.1"
+    },
+    "@angular-devkit/schematics": {
+      "from": "22.2.7",
+      "to": "^22.3.1"
+    },
+    "@angular-devkit/schematics-cli": {
+      "from": "22.2.7",
+      "to": "^22.3.1"
+    },
+    "@inquirer/prompts": {
+      "from": "8.7.5",
+      "to": "^9.0.0"
+    },
+    "@nestjs/schematics": {
+      "from": "^12.0.13",
+      "to": "^12.0.17"
+    },
+    "chokidar": {
+      "from": "5.0.0",
+      "to": "^6.0.1"
+    },
+    "minimatch": {
+      "from": "11.0.9",
+      "to": "^11.0.12"
+    },
+    "ora": {
+      "from": "9.4.1",
+      "to": "^10.0.0"
+    },
+    "typescript": {
+      "from": "~6.0.2",
+      "to": "^7.0.2"
+    }
+  },
+  "timestamp": "2026-12-12T00:25:08.453Z",
+  "totalUpdated": 9
+}

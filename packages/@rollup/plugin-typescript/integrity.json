@@ -120,6 +120,23 @@
       "status": "failed",
       "timestamp": "2026-12-11T16:09:39.783Z",
       "version": "12.4.0-depup.1"
+    },
+    "2": {
+      "changes": {
+        "@rollup/pluginutils": {
+          "from": "^5.6.0",
+          "to": "^5.6.1"
+        },
+        "resolve": {
+          "from": "^1.22.1",
+          "to": "^1.22.14"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-12T00:26:07.759Z",
+      "version": "12.4.0-depup.2"
     }
   }
 }

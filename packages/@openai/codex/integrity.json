@@ -512,5 +512,15 @@
       "timestamp": "2026-12-11T16:09:04.974Z",
       "version": "0.177.1-depup.0"
     }
+  },
+  "0.177.3": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-12T00:25:40.565Z",
+      "version": "0.177.3-depup.0"
+    }
   }
 }

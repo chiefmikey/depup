@@ -1,0 +1,179 @@
+{
+  "name": "@depup/nestjs__cli",
+  "version": "12.0.15-depup.2",
+  "type": "module",
+  "description": "The Nest CLI: create NestJS applications, generate modules, controllers and CRUD resources, and build, run and watch projects and monorepos. (with updated dependencies)",
+  "keywords": [
+    "@nestjs/cli",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "nestjs",
+    "nest",
+    "cli",
+    "nest-cli",
+    "scaffolding",
+    "generator",
+    "typescript"
+  ],
+  "engines": {
+    "node": ">= 20.11"
+  },
+  "bin": {
+    "nest": "bin/nest.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "clean": "node tools/clean.js",
+    "format": "prettier --write \"**/*.ts\"",
+    "lint": "oxlint lib/ commands/ actions/",
+    "start": "node bin/nest.js",
+    "prepublish:next": "npm run build",
+    "publish:next": "npm publish --access public --tag next",
+    "prepublish:npm": "npm run build",
+    "publish:npm": "npm publish --access public",
+    "test": "vitest run",
+    "test:e2e": "vitest run -c vitest.e2e.config.ts",
+    "test:dev": "npm run clean && vitest --watch",
+    "prerelease": "npm run build",
+    "release": "release-it"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nestjs/nest-cli.git"
+  },
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/nestjs/nest-cli/issues"
+  },
+  "homepage": "https://github.com/nestjs/nest-cli#readme",
+  "dependencies": {
+    "@angular-devkit/core": "^22.3.1",
+    "@angular-devkit/schematics": "^22.3.1",
+    "@angular-devkit/schematics-cli": "^22.3.1",
+    "@inquirer/prompts": "^9.0.0",
+    "@nestjs/schematics": "^12.0.17",
+    "ansis": "4.5.0",
+    "chokidar": "^6.0.1",
+    "cli-table3": "0.6.5",
+    "commander": "15.1.0",
+    "jsonc-parser": "3.3.1",
+    "minimatch": "^11.0.12",
+    "node-emoji": "2.2.0",
+    "ora": "^10.0.0",
+    "tsconfig-paths": "4.2.0",
+    "typescript": "^7.0.2"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "21.2.4",
+    "@commitlint/config-angular": "21.2.4",
+    "@rspack/core": "^2.0.0",
+    "@swc/cli": "0.8.2",
+    "@swc/core": "1.16.22",
+    "@types/node": "26.6.6",
+    "@types/webpack-node-externals": "3.0.4",
+    "delete-empty": "3.0.0",
+    "fork-ts-checker-webpack-plugin": "9.2.0",
+    "gulp": "5.0.1",
+    "gulp-clean": "0.4.0",
+    "husky": "9.1.7",
+    "lint-staged": "17.6.1",
+    "oxlint": "1.94.0",
+    "prettier": "3.10.1",
+    "release-it": "21.1.2",
+    "ts-loader": "9.6.2",
+    "tsconfig-paths-webpack-plugin": "4.2.0",
+    "vite": "8.3.8",
+    "vitest": "5.1.1",
+    "webpack": "5.113.0",
+    "webpack-node-externals": "3.0.0"
+  },
+  "lint-staged": {
+    "**/*.{ts,json}": [
+      "prettier --write"
+    ]
+  },
+  "peerDependencies": {
+    "@rspack/core": "^1.7.7 || ^2.1.10",
+    "@swc/cli": "^0.8.0",
+    "@swc/core": "^1.15.18",
+    "fork-ts-checker-webpack-plugin": "^9.1.0",
+    "ts-loader": "^9.5.4",
+    "tsconfig-paths-webpack-plugin": "^4.2.0",
+    "webpack": "^5.105.4",
+    "webpack-node-externals": "^3.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@rspack/core": {
+      "optional": true
+    },
+    "@swc/cli": {
+      "optional": true
+    },
+    "@swc/core": {
+      "optional": true
+    },
+    "fork-ts-checker-webpack-plugin": {
+      "optional": true
+    },
+    "ts-loader": {
+      "optional": true
+    },
+    "tsconfig-paths-webpack-plugin": {
+      "optional": true
+    },
+    "webpack": {
+      "optional": true
+    },
+    "webpack-node-externals": {
+      "optional": true
+    }
+  },
+  "depup": {
+    "changes": {
+      "@angular-devkit/core": {
+        "from": "22.2.7",
+        "to": "^22.3.1"
+      },
+      "@angular-devkit/schematics": {
+        "from": "22.2.7",
+        "to": "^22.3.1"
+      },
+      "@angular-devkit/schematics-cli": {
+        "from": "22.2.7",
+        "to": "^22.3.1"
+      },
+      "@inquirer/prompts": {
+        "from": "8.7.5",
+        "to": "^9.0.0"
+      },
+      "@nestjs/schematics": {
+        "from": "^12.0.13",
+        "to": "^12.0.17"
+      },
+      "chokidar": {
+        "from": "5.0.0",
+        "to": "^6.0.1"
+      },
+      "minimatch": {
+        "from": "11.0.9",
+        "to": "^11.0.12"
+      },
+      "ora": {
+        "from": "9.4.1",
+        "to": "^10.0.0"
+      },
+      "typescript": {
+        "from": "~6.0.2",
+        "to": "^7.0.2"
+      }
+    },
+    "depsUpdated": 9,
+    "originalPackage": "@nestjs/cli",
+    "originalVersion": "12.0.15",
+    "processedAt": "2026-12-12T00:25:25.504Z",
+    "smokeTest": "failed"
+  }
+}

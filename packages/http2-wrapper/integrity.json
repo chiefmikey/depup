@@ -50,6 +50,23 @@
       "status": "failed",
       "timestamp": "2026-12-11T16:12:39.684Z",
       "version": "2.2.4-depup.1"
+    },
+    "2": {
+      "changes": {
+        "quick-lru": {
+          "from": "^5.1.1",
+          "to": "^8.0.0"
+        },
+        "resolve-alpn": {
+          "from": "^1.2.0",
+          "to": "^1.2.1"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-12T00:29:57.311Z",
+      "version": "2.2.4-depup.2"
     }
   }
 }

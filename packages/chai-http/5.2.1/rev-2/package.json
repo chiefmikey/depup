@@ -1,0 +1,118 @@
+{
+  "name": "@depup/chai-http",
+  "version": "5.2.1-depup.2",
+  "description": "Extend Chai Assertion library with tests for http apis (with updated dependencies)",
+  "author": "Jake Luer <jake@alogicalparadox.com>",
+  "license": "MIT",
+  "keywords": [
+    "chai-http",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "chai",
+    "chai-plugin",
+    "browser",
+    "http",
+    "request",
+    "vendor",
+    "supertest",
+    "superagent"
+  ],
+  "contributors": [
+    "Jake Luer <jake@alogicalparadox.com>",
+    "Veselin Todorov <hi@vesln.com>",
+    "Keith Cirkel <oss@keithcirkel.co.uk> (http://keithcirkel.co.uk)"
+  ],
+  "files": [
+    "lib/*.js",
+    "index.js",
+    "types/index.d.ts",
+    "changes.json",
+    "README.md"
+  ],
+  "main": "./index.js",
+  "exports": {
+    ".": {
+      "default": "./index.js",
+      "types": "./types/index.d.ts"
+    }
+  },
+  "types": "./types/index.d.ts",
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/chaijs/chai-http.git"
+  },
+  "scripts": {
+    "build": "npm run build:ts",
+    "build:ts": "cd types && tsc",
+    "start": "npm-run-all --parallel watch server",
+    "server": "http-server -o -c-1",
+    "test": "c8 --reporter=lcovonly --reporter=text-summary mocha",
+    "coverage": "if [ -z \"$COVERALLS_REPO_TOKEN\" ]; then cat coverage/lcov.info | coveralls; fi",
+    "eslint": "eslint"
+  },
+  "browser": {
+    "http": false,
+    "https": false,
+    "net": "./lib/net.js"
+  },
+  "dependencies": {
+    "@types/superagent": "^8.1.11",
+    "charset": "^1.0.1",
+    "cookiejar": "^2.1.4",
+    "is-ip": "^5.0.1",
+    "methods": "^2.0.0",
+    "picoquery": "^3.0.2",
+    "superagent": "^10.4.2"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.0",
+    "@types/chai": "^5.0.0",
+    "c8": "^12.0.0",
+    "chai": "^6.0.0",
+    "coveralls": "^3.1.1",
+    "eslint": "^10.0.0",
+    "eslint-plugin-mocha": "^12.0.0",
+    "http-server": "^14.1.1",
+    "mocha": "^12.0.0",
+    "npm-run-all2": "^9.0.0",
+    "polka": "^1.0.0-next.28",
+    "prettier": "^3.2.5",
+    "typescript": "^7.0.0"
+  },
+  "engines": {
+    "node": ">=18.20.0"
+  },
+  "type": "module",
+  "mocha": {
+    "reporter": "spec",
+    "require": "./test/bootstrap/index.js"
+  },
+  "depup": {
+    "changes": {
+      "@types/superagent": {
+        "from": "^8.1.7",
+        "to": "^8.1.11"
+      },
+      "methods": {
+        "from": "^1.1.2",
+        "to": "^2.0.0"
+      },
+      "picoquery": {
+        "from": "^2.0.0",
+        "to": "^3.0.2"
+      },
+      "superagent": {
+        "from": "^10.0.0",
+        "to": "^10.4.2"
+      }
+    },
+    "depsUpdated": 4,
+    "originalPackage": "chai-http",
+    "originalVersion": "5.2.1",
+    "processedAt": "2026-12-12T00:27:52.090Z",
+    "smokeTest": "failed"
+  }
+}

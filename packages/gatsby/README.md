@@ -12,19 +12,19 @@ npm install @depup/gatsby
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 5.16.1 | **DepUp version**: 5.16.1-depup.137 | **Updated**: 12/11/2026 | **Import test**: failed
+**Original version**: 5.16.1 | **DepUp version**: 5.16.1-depup.138 | **Updated**: 12/12/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | @babel/code-frame | `^7.18.6` | `^8.1.5` |
-| @babel/core | `^7.20.12` | `^8.1.5` |
-| @babel/eslint-parser | `^7.19.1` | `^8.1.5` |
+| @babel/core | `^7.20.12` | `^8.1.7` |
+| @babel/eslint-parser | `^7.19.1` | `^8.1.7` |
 | @babel/helper-plugin-utils | `^7.20.2` | `^8.1.5` |
-| @babel/parser | `^7.20.13` | `^8.1.6` |
-| @babel/runtime | `^7.20.13` | `^8.1.5` |
-| @babel/traverse | `^7.20.13` | `^8.1.6` |
+| @babel/parser | `^7.20.13` | `^8.1.7` |
+| @babel/runtime | `^7.20.13` | `^8.1.7` |
+| @babel/traverse | `^7.20.13` | `^8.1.7` |
 | @babel/types | `^7.20.7` | `^8.1.6` |
 | @builder.io/partytown | `^0.7.5` | `^0.10.3` |
 | @expo/devcert | `^1.2.0` | `^1.2.2` |
@@ -68,7 +68,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | detect-port | `^1.5.1` | `^2.1.0` |
 | dotenv | `^8.6.0` | `^18.0.10` |
 | enhanced-resolve | `^5.15.0` | `^5.27.2` |
-| eslint | `^7.32.0` | `^10.16.0` |
+| eslint | `^7.32.0` | `^10.17.0` |
 | eslint-config-react-app | `^6.0.0` | `^7.0.1` |
 | eslint-plugin-flowtype | `^5.10.0` | `^8.0.3` |
 | eslint-plugin-import | `^2.27.5` | `^2.32.0` |
@@ -104,10 +104,10 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | moment | `^2.29.4` | `^2.31.0` |
 | multer | `^2.0.1` | `^2.5.0` |
 | node-fetch | `^2.6.11` | `^3.3.2` |
-| node-html-parser | `^5.4.2` | `^9.0.17` |
+| node-html-parser | `^5.4.2` | `^9.0.18` |
 | p-defer | `^3.0.0` | `^4.0.1` |
 | path-to-regexp | `0.1.12` | `^9.0.1` |
-| postcss | `^8.4.24` | `^8.5.34` |
+| postcss | `^8.4.24` | `^8.5.35` |
 | postcss-loader | `^5.3.0` | `^8.2.2` |
 | query-string | `^6.14.1` | `^10.0.1` |
 | react-refresh | `^0.14.1` | `^0.19.0` |

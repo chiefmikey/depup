@@ -12,7 +12,7 @@ npm install @depup/graphql-upload
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 18.0.3 | **DepUp version**: 18.0.3-depup.1 | **Updated**: 12/11/2026 | **Import test**: failed
+**Original version**: 18.0.3 | **DepUp version**: 18.0.3-depup.2 | **Updated**: 12/12/2026 | **Import test**: failed
 
 ## What changed
 

@@ -313,6 +313,19 @@
       "status": "failed",
       "timestamp": "2026-12-11T16:09:58.755Z",
       "version": "1.33.6-depup.1"
+    },
+    "2": {
+      "changes": {
+        "@tanstack/react-store": {
+          "from": "^0.11.0",
+          "to": "^0.11.4"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-12T00:26:19.803Z",
+      "version": "1.33.6-depup.2"
     }
   }
 }

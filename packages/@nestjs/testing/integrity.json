@@ -398,6 +398,14 @@
       "status": "failed",
       "timestamp": "2026-12-11T16:08:37.248Z",
       "version": "12.6.3-depup.1"
+    },
+    "2": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "passed",
+      "status": "failed",
+      "timestamp": "2026-12-12T00:25:15.292Z",
+      "version": "12.6.3-depup.2"
     }
   }
 }

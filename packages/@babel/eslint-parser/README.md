@@ -12,13 +12,13 @@ npm install @depup/babel__eslint-parser
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 8.1.5 | **DepUp version**: 8.1.5-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 8.1.7 | **DepUp version**: 8.1.7-depup.0 | **Updated**: 12/12/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| eslint-scope | `^9.1.0` | `^9.1.2` |
+| eslint-scope | `^9.1.0` | `^9.1.3` |
 | eslint-visitor-keys | `^5.0.0` | `^5.0.1` |
 
 

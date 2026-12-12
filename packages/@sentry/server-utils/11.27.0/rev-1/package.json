@@ -1,0 +1,290 @@
+{
+  "name": "@depup/sentry__server-utils",
+  "version": "11.27.0-depup.1",
+  "description": "Server Utilities for all Sentry JavaScript SDKs (with updated dependencies)",
+  "repository": {
+    "type": "git",
+    "url": "git://github.com/getsentry/sentry-javascript.git"
+  },
+  "homepage": "https://github.com/getsentry/sentry-javascript/tree/master/packages/server-utils",
+  "author": "Sentry",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.19.0 <22.0.0 || >=22.12.0 <23.0.0 || >=23.2.0"
+  },
+  "files": [
+    "/build",
+    "changes.json",
+    "README.md"
+  ],
+  "main": "build/cjs/index.js",
+  "module": "build/esm/index.js",
+  "types": "build/types/index.d.ts",
+  "exports": {
+    "./package.json": "./package.json",
+    ".": {
+      "types": "./build/types/index.d.ts",
+      "import": {
+        "workerd": "./build/esm/index.js",
+        "worker": "./build/esm/index.js",
+        "edge-light": "./build/esm/index.js",
+        "node": "./build/esm-flat/index.js",
+        "browser": "./build/esm/index.js",
+        "module": "./build/esm/index.js",
+        "default": "./build/esm-flat/index.js"
+      },
+      "require": "./build/cjs/index.js"
+    },
+    "./no-diagnostic-channels": {
+      "types": "./build/types/index.no-diagnostic-channels.d.ts",
+      "import": {
+        "workerd": "./build/esm/index.no-diagnostic-channels.js",
+        "worker": "./build/esm/index.no-diagnostic-channels.js",
+        "edge-light": "./build/esm/index.no-diagnostic-channels.js",
+        "node": "./build/esm-flat/index.no-diagnostic-channels.js",
+        "browser": "./build/esm/index.no-diagnostic-channels.js",
+        "module": "./build/esm/index.no-diagnostic-channels.js",
+        "default": "./build/esm-flat/index.no-diagnostic-channels.js"
+      },
+      "require": "./build/cjs/index.no-diagnostic-channels.js"
+    },
+    "./request-handler": {
+      "types": "./build/types/index.request-handler.d.ts",
+      "import": {
+        "workerd": "./build/esm/index.request-handler.js",
+        "worker": "./build/esm/index.request-handler.js",
+        "edge-light": "./build/esm/index.request-handler.js",
+        "node": "./build/esm-flat/index.request-handler.js",
+        "browser": "./build/esm/index.request-handler.js",
+        "module": "./build/esm/index.request-handler.js",
+        "default": "./build/esm-flat/index.request-handler.js"
+      },
+      "require": "./build/cjs/index.request-handler.js"
+    },
+    "./orchestrion/config": {
+      "types": "./build/types/orchestrion/config/index.d.ts",
+      "import": {
+        "workerd": "./build/esm/orchestrion/config/index.js",
+        "worker": "./build/esm/orchestrion/config/index.js",
+        "edge-light": "./build/esm/orchestrion/config/index.js",
+        "node": "./build/esm-flat/orchestrion/config/index.js",
+        "browser": "./build/esm/orchestrion/config/index.js",
+        "module": "./build/esm/orchestrion/config/index.js",
+        "default": "./build/esm-flat/orchestrion/config/index.js"
+      },
+      "require": "./build/cjs/orchestrion/config/index.js"
+    },
+    "./orchestrion/vite": {
+      "types": "./build/types/orchestrion/bundler/vite.d.ts",
+      "import": {
+        "workerd": "./build/esm/orchestrion/bundler/vite.js",
+        "worker": "./build/esm/orchestrion/bundler/vite.js",
+        "edge-light": "./build/esm/orchestrion/bundler/vite.js",
+        "node": "./build/esm-flat/orchestrion/bundler/vite.js",
+        "browser": "./build/esm/orchestrion/bundler/vite.js",
+        "module": "./build/esm/orchestrion/bundler/vite.js",
+        "default": "./build/esm-flat/orchestrion/bundler/vite.js"
+      },
+      "require": "./build/cjs/orchestrion/bundler/vite.js"
+    },
+    "./orchestrion/rollup": {
+      "types": "./build/types/orchestrion/bundler/rollup.d.ts",
+      "import": {
+        "workerd": "./build/esm/orchestrion/bundler/rollup.js",
+        "worker": "./build/esm/orchestrion/bundler/rollup.js",
+        "edge-light": "./build/esm/orchestrion/bundler/rollup.js",
+        "node": "./build/esm-flat/orchestrion/bundler/rollup.js",
+        "browser": "./build/esm/orchestrion/bundler/rollup.js",
+        "module": "./build/esm/orchestrion/bundler/rollup.js",
+        "default": "./build/esm-flat/orchestrion/bundler/rollup.js"
+      },
+      "require": "./build/cjs/orchestrion/bundler/rollup.js"
+    },
+    "./orchestrion/webpack": {
+      "types": "./build/types/orchestrion/bundler/webpack.d.ts",
+      "import": {
+        "workerd": "./build/esm/orchestrion/bundler/webpack.js",
+        "worker": "./build/esm/orchestrion/bundler/webpack.js",
+        "edge-light": "./build/esm/orchestrion/bundler/webpack.js",
+        "node": "./build/esm-flat/orchestrion/bundler/webpack.js",
+        "browser": "./build/esm/orchestrion/bundler/webpack.js",
+        "module": "./build/esm/orchestrion/bundler/webpack.js",
+        "default": "./build/esm-flat/orchestrion/bundler/webpack.js"
+      },
+      "require": "./build/cjs/orchestrion/bundler/webpack.js"
+    },
+    "./orchestrion/webpack-loader": {
+      "import": {
+        "workerd": "./build/esm/orchestrion/bundler/webpack-loader.js",
+        "worker": "./build/esm/orchestrion/bundler/webpack-loader.js",
+        "edge-light": "./build/esm/orchestrion/bundler/webpack-loader.js",
+        "node": "./build/esm-flat/orchestrion/bundler/webpack-loader.js",
+        "browser": "./build/esm/orchestrion/bundler/webpack-loader.js",
+        "module": "./build/esm/orchestrion/bundler/webpack-loader.js",
+        "default": "./build/esm-flat/orchestrion/bundler/webpack-loader.js"
+      },
+      "require": "./build/cjs/orchestrion/bundler/webpack-loader.js"
+    },
+    "./orchestrion/load-hook": {
+      "types": "./build/types/orchestrion/bundler/load-hook.d.ts",
+      "import": {
+        "workerd": "./build/esm/orchestrion/bundler/load-hook.js",
+        "worker": "./build/esm/orchestrion/bundler/load-hook.js",
+        "edge-light": "./build/esm/orchestrion/bundler/load-hook.js",
+        "node": "./build/esm-flat/orchestrion/bundler/load-hook.js",
+        "browser": "./build/esm/orchestrion/bundler/load-hook.js",
+        "module": "./build/esm/orchestrion/bundler/load-hook.js",
+        "default": "./build/esm-flat/orchestrion/bundler/load-hook.js"
+      },
+      "require": "./build/cjs/orchestrion/bundler/load-hook.js"
+    },
+    "./orchestrion/esbuild": {
+      "types": "./build/types/orchestrion/bundler/esbuild.d.ts",
+      "import": {
+        "workerd": "./build/esm/orchestrion/bundler/esbuild.js",
+        "worker": "./build/esm/orchestrion/bundler/esbuild.js",
+        "edge-light": "./build/esm/orchestrion/bundler/esbuild.js",
+        "node": "./build/esm-flat/orchestrion/bundler/esbuild.js",
+        "browser": "./build/esm/orchestrion/bundler/esbuild.js",
+        "module": "./build/esm/orchestrion/bundler/esbuild.js",
+        "default": "./build/esm-flat/orchestrion/bundler/esbuild.js"
+      },
+      "require": "./build/cjs/orchestrion/bundler/esbuild.js"
+    },
+    "./orchestrion/bun": {
+      "types": "./build/types/orchestrion/bundler/bun.d.ts",
+      "import": {
+        "workerd": "./build/esm/orchestrion/bundler/bun.js",
+        "worker": "./build/esm/orchestrion/bundler/bun.js",
+        "edge-light": "./build/esm/orchestrion/bundler/bun.js",
+        "node": "./build/esm-flat/orchestrion/bundler/bun.js",
+        "browser": "./build/esm/orchestrion/bundler/bun.js",
+        "module": "./build/esm/orchestrion/bundler/bun.js",
+        "default": "./build/esm-flat/orchestrion/bundler/bun.js"
+      },
+      "require": "./build/cjs/orchestrion/bundler/bun.js"
+    },
+    "./nitro": {
+      "types": "./build/types/nitro/module.d.ts",
+      "import": {
+        "workerd": "./build/esm/nitro/module.js",
+        "worker": "./build/esm/nitro/module.js",
+        "edge-light": "./build/esm/nitro/module.js",
+        "node": "./build/esm-flat/nitro/module.js",
+        "browser": "./build/esm/nitro/module.js",
+        "module": "./build/esm/nitro/module.js",
+        "default": "./build/esm-flat/nitro/module.js"
+      }
+    },
+    "./nitro/vite": {
+      "types": "./build/types/nitro/vite.d.ts",
+      "import": {
+        "workerd": "./build/esm/nitro/vite.js",
+        "worker": "./build/esm/nitro/vite.js",
+        "edge-light": "./build/esm/nitro/vite.js",
+        "node": "./build/esm-flat/nitro/vite.js",
+        "browser": "./build/esm/nitro/vite.js",
+        "module": "./build/esm/nitro/vite.js",
+        "default": "./build/esm-flat/nitro/vite.js"
+      },
+      "require": "./build/cjs/nitro/vite.js"
+    }
+  },
+  "typesVersions": {
+    "*": {
+      "orchestrion/config": [
+        "build/types/orchestrion/config/index.d.ts"
+      ],
+      "orchestrion/vite": [
+        "build/types/orchestrion/bundler/vite.d.ts"
+      ],
+      "orchestrion/rollup": [
+        "build/types/orchestrion/bundler/rollup.d.ts"
+      ],
+      "orchestrion/webpack": [
+        "build/types/orchestrion/bundler/webpack.d.ts"
+      ],
+      "orchestrion/esbuild": [
+        "build/types/orchestrion/bundler/esbuild.d.ts"
+      ],
+      "orchestrion/bun": [
+        "build/types/orchestrion/bundler/bun.d.ts"
+      ],
+      "orchestrion/load-hook": [
+        "build/types/orchestrion/bundler/load-hook.d.ts"
+      ],
+      "nitro": [
+        "build/types/nitro/module.d.ts"
+      ],
+      "nitro/vite": [
+        "build/types/nitro/vite.d.ts"
+      ]
+    }
+  },
+  "dependencies": {
+    "@opentelemetry/api": "^1.10.0",
+    "@sentry/conventions": "^0.38.0",
+    "@sentry/core": "11.27.0"
+  },
+  "devDependencies": {
+    "@apm-js-collab/code-transformer-bundler-plugins": "^0.7.7",
+    "@neondatabase/serverless": "1.2.0",
+    "@sentry-internal/rollup-utils": "11.27.0",
+    "@types/node": "^20.19.0",
+    "meriyah": "^6.1.4",
+    "vite": "^8.4.1",
+    "webpack": "^5.112.2"
+  },
+  "sideEffects": false,
+  "nx": {
+    "targets": {
+      "build:transpile": {
+        "outputs": [
+          "{projectRoot}/build/esm",
+          "{projectRoot}/build/esm-flat",
+          "{projectRoot}/build/cjs",
+          "{projectRoot}/build/npm/esm",
+          "{projectRoot}/build/npm/cjs",
+          "{projectRoot}/build/THIRD-PARTY-LICENSES.txt"
+        ]
+      }
+    }
+  },
+  "scripts": {
+    "build": "pnpm run \"/^build:(transpile|types)$/\"",
+    "build:dev": "pnpm run build",
+    "build:transpile": "rolldown -c rollup.npm.config.mjs",
+    "build:types": "tsc -p tsconfig.types.json",
+    "build:tarball": "pnpm pack",
+    "clean": "node ../../scripts/rm.mjs build coverage sentry-server-utils-*.tgz",
+    "lint:fix": "oxlint . --fix --type-aware",
+    "lint": "oxlint . --type-aware",
+    "lint:types": "oxlint src --type-aware --type-check",
+    "lint:es-compatibility": "node ../../scripts/es-check.mjs es2020",
+    "test:unit": "vitest run",
+    "test": "vitest run",
+    "test:watch": "vitest --watch",
+    "yalc:publish": "pnpm dlx yalc publish --push --sig"
+  },
+  "keywords": [
+    "@sentry/server-utils",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {
+      "@opentelemetry/api": {
+        "from": "^1.9.1",
+        "to": "^1.10.0"
+      }
+    },
+    "depsUpdated": 1,
+    "originalPackage": "@sentry/server-utils",
+    "originalVersion": "11.27.0",
+    "processedAt": "2026-12-12T00:26:24.637Z",
+    "smokeTest": "failed"
+  }
+}

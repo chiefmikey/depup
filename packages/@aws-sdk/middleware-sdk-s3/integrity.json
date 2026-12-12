@@ -1715,6 +1715,23 @@
       "status": "failed",
       "timestamp": "2026-12-11T08:17:10.320Z",
       "version": "3.972.95-depup.1"
+    },
+    "2": {
+      "changes": {
+        "@smithy/core": {
+          "from": "^3.42.0",
+          "to": "^3.42.1"
+        },
+        "tslib": {
+          "from": "^2.6.2",
+          "to": "^2.9.1"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-12T00:24:21.688Z",
+      "version": "3.972.95-depup.2"
     }
   }
 }
