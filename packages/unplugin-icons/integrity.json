@@ -103,5 +103,36 @@
       "timestamp": "2026-12-11T02:03:22.152Z",
       "version": "24.0.0-depup.2"
     }
+  },
+  "24.0.1": {
+    "0": {
+      "changes": {
+        "@antfu/install-pkg": {
+          "from": "^1.1.0",
+          "to": "^2.1.0"
+        },
+        "@iconify/utils": {
+          "from": "^3.1.7",
+          "to": "^3.1.8"
+        },
+        "local-pkg": {
+          "from": "^1.2.1",
+          "to": "^2.0.0"
+        },
+        "obug": {
+          "from": "^2.2.1",
+          "to": "^3.0.0"
+        },
+        "unplugin": {
+          "from": "^3.3.0",
+          "to": "^3.7.0"
+        }
+      },
+      "depsUpdated": 5,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-12T16:08:08.620Z",
+      "version": "24.0.1-depup.0"
+    }
   }
 }

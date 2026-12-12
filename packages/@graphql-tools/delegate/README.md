@@ -12,7 +12,7 @@ npm install @depup/graphql-tools__delegate
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 14.0.2 | **DepUp version**: 14.0.2-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 14.0.3 | **DepUp version**: 14.0.3-depup.0 | **Updated**: 12/12/2026 | **Import test**: passed
 
 ## What changed
 

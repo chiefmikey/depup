@@ -1,0 +1,61 @@
+{
+  "name": "@depup/vercel",
+  "version": "69.1.0-depup.2",
+  "type": "module",
+  "preferGlobal": true,
+  "license": "Apache-2.0",
+  "description": "The command-line interface for Vercel (with updated dependencies)",
+  "homepage": "https://vercel.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vercel/vercel.git",
+    "directory": "packages/cli"
+  },
+  "bin": {
+    "vc": "./dist/vc.js",
+    "vercel": "./dist/vc.js"
+  },
+  "files": [
+    "dist",
+    "help.json",
+    "changes.json",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">= 22"
+  },
+  "optionalDependencies": {
+    "@vercel/vc-native-darwin-arm64": "69.1.0",
+    "@vercel/vc-native-darwin-x64": "69.1.0",
+    "@vercel/vc-native-linux-arm64": "69.1.0",
+    "@vercel/vc-native-linux-arm64-musl": "69.1.0",
+    "@vercel/vc-native-linux-x64": "69.1.0",
+    "@vercel/vc-native-linux-x64-musl": "69.1.0",
+    "@vercel/vc-native-win32-arm64": "69.1.0",
+    "@vercel/vc-native-win32-x64": "69.1.0",
+    "@vercel/cli-support": "69.1.0"
+  },
+  "devDependencies": {
+    "@vercel-internals/cli-core": "69.1.0",
+    "@vercel/cli-config": "0.5.1"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "keywords": [
+    "vercel",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "vercel",
+    "originalVersion": "69.1.0",
+    "processedAt": "2026-12-12T16:08:05.914Z",
+    "smokeTest": "failed"
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "name": "@depup/globby",
+  "version": "17.0.0-depup.3",
+  "description": "User-friendly glob matching (with updated dependencies)",
+  "license": "MIT",
+  "repository": "sindresorhus/globby",
+  "funding": "https://github.com/sponsors/sindresorhus",
+  "author": "Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)",
+  "type": "module",
+  "exports": {
+    "types": "./index.d.ts",
+    "default": "./index.js"
+  },
+  "sideEffects": false,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "bench": "npm update @globby/main-branch glob-stream fast-glob && node bench.js",
+    "test": "xo && node --test \"tests/[!_]*.js\" && tsd"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "ignore.js",
+    "paths.js",
+    "utilities.js",
+    "changes.json",
+    "README.md"
+  ],
+  "keywords": [
+    "globby",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "all",
+    "array",
+    "directories",
+    "expand",
+    "files",
+    "filesystem",
+    "filter",
+    "find",
+    "fnmatch",
+    "folders",
+    "fs",
+    "glob",
+    "globbing",
+    "globs",
+    "gulpfriendly",
+    "match",
+    "matcher",
+    "minimatch",
+    "multi",
+    "multiple",
+    "paths",
+    "pattern",
+    "patterns",
+    "traverse",
+    "util",
+    "utility",
+    "wildcard",
+    "wildcards",
+    "promise",
+    "gitignore",
+    "git"
+  ],
+  "dependencies": {
+    "@sindresorhus/merge-streams": "^4.0.0",
+    "fast-glob": "^3.3.3",
+    "ignore": "7.0.17",
+    "is-path-inside": "^4.0.0",
+    "micromatch": "^4.0.8",
+    "unicorn-magic": "^0.4.1"
+  },
+  "devDependencies": {
+    "@globby/main-branch": "sindresorhus/globby#main",
+    "@types/node": "^26.6.11",
+    "glob-stream": "^8.0.4",
+    "slash": "^5.1.0",
+    "tempy": "^3.2.0",
+    "tsd": "^0.33.0",
+    "xo": "^5.0.1"
+  },
+  "xo": [
+    {
+      "ignores": [
+        "fixtures"
+      ]
+    },
+    {
+      "rules": {
+        "require-unicode-regexp": [
+          "error",
+          {}
+        ],
+        "unicorn/consistent-boolean-name": [
+          "error",
+          {
+            "ignore": [
+              "isGitIgnored",
+              "isGitIgnoredSync",
+              "isIgnoredByIgnoreFiles",
+              "isIgnoredByIgnoreFilesSync"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "files": [
+        "tests/*.js"
+      ],
+      "rules": {
+        "node-test/no-conditional-assertion": "off",
+        "node-test/no-skip-test": "off",
+        "node-test/prefer-test-context-assert": "off",
+        "node-test/require-assertion": "off",
+        "unicorn/no-array-sort": "off",
+        "unicorn/require-array-sort-compare": "off"
+      }
+    },
+    {
+      "files": [
+        "package.json"
+      ],
+      "rules": {
+        "package-json/dependency-version-range": [
+          "error",
+          {
+            "exceptions": [
+              "ignore"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "globby",
+    "originalVersion": "17.0.0",
+    "processedAt": "2026-12-12T16:07:28.139Z",
+    "smokeTest": "passed"
+  }
+}
