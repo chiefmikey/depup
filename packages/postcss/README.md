@@ -12,14 +12,13 @@ npm install @depup/postcss
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 8.5.34 | **DepUp version**: 8.5.34-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 8.5.35 | **DepUp version**: 8.5.35-depup.0 | **Updated**: 12/12/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | nanoid | `^3.3.20` | `^6.0.2` |
-| source-map-js | `^1.2.4` | `^1.3.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/postcss&labels=bug).

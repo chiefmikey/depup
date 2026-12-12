@@ -1,6 +1,6 @@
 {
   "name": "@depup/conf",
-  "version": "16.0.0-depup.15",
+  "version": "16.0.0-depup.20",
   "description": "Simple config handling for your app or module (with updated dependencies)",
   "license": "MIT",
   "repository": "sindresorhus/conf",
@@ -56,7 +56,7 @@
     "dot-prop": "^10.2.0",
     "env-paths": "^4.0.0",
     "json-schema-typed": "^9.0.0",
-    "semver": "^7.8.5",
+    "semver": "^7.8.6",
     "uint8array-extras": "^1.6.0"
   },
   "devDependencies": {
@@ -89,15 +89,19 @@
         "from": "^8.0.2",
         "to": "^9.0.0"
       },
+      "semver": {
+        "from": "^7.8.5",
+        "to": "^7.8.6"
+      },
       "uint8array-extras": {
         "from": "^1.5.0",
         "to": "^1.6.0"
       }
     },
-    "depsUpdated": 3,
+    "depsUpdated": 4,
     "originalPackage": "conf",
     "originalVersion": "16.0.0",
-    "processedAt": "2026-10-19T00:33:11.379Z",
+    "processedAt": "2026-12-12T08:10:24.854Z",
     "smokeTest": "passed"
   }
 }

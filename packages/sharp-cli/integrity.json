@@ -140,5 +140,28 @@
       "timestamp": "2026-12-11T02:04:16.965Z",
       "version": "6.1.0-depup.2"
     }
+  },
+  "6.1.1": {
+    "0": {
+      "changes": {
+        "glob": {
+          "from": "13.0.x",
+          "to": "^15.0.3"
+        },
+        "sharp": {
+          "from": "0.35.5",
+          "to": "^0.35.6"
+        },
+        "yargs": {
+          "from": "17.7.x",
+          "to": "^18.2.1"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-12T08:09:52.237Z",
+      "version": "6.1.1-depup.0"
+    }
   }
 }

@@ -12,7 +12,7 @@ npm install @depup/cronstrue
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.67.0 | **DepUp version**: 3.67.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 3.68.0 | **DepUp version**: 3.68.0-depup.0 | **Updated**: 12/12/2026 | **Import test**: passed
 
 ## What changed
 

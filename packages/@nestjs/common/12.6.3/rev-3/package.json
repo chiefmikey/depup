@@ -1,0 +1,72 @@
+{
+  "name": "@depup/nestjs__common",
+  "version": "12.6.3-depup.3",
+  "description": "Decorators, pipes, exceptions and utilities for NestJS applications: @Controller(), @Injectable(), @Body(), ValidationPipe, HttpException and more. (with updated dependencies)",
+  "keywords": [
+    "@nestjs/common",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "nestjs",
+    "nest",
+    "framework",
+    "typescript",
+    "decorators",
+    "validation",
+    "backend"
+  ],
+  "author": "Kamil Mysliwiec",
+  "homepage": "https://nestjs.com",
+  "funding": {
+    "type": "opencollective",
+    "url": "https://opencollective.com/nest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nestjs/nest.git",
+    "directory": "packages/common"
+  },
+  "license": "MIT",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./internal": "./internal.js",
+    "./*.js": "./*.js",
+    "./*": "./*.js"
+  },
+  "dependencies": {
+    "@standard-schema/spec": "1.1.0",
+    "file-type": "22.3.0",
+    "iterare": "1.2.1",
+    "load-esm": "1.0.3",
+    "tslib": "2.9.1",
+    "uid": "2.0.2"
+  },
+  "peerDependencies": {
+    "class-transformer": ">=0.4.1",
+    "class-validator": ">=0.13.2",
+    "reflect-metadata": "^0.1.12 || ^0.2.0",
+    "rxjs": "^7.1.0"
+  },
+  "peerDependenciesMeta": {
+    "class-validator": {
+      "optional": true
+    },
+    "class-transformer": {
+      "optional": true
+    }
+  },
+  "gitHead": "b05385b100593e55a5a40c26803675eb701e0b7c",
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "@nestjs/common",
+    "originalVersion": "12.6.3",
+    "processedAt": "2026-12-12T08:10:16.712Z",
+    "smokeTest": "passed"
+  }
+}
