@@ -431,6 +431,19 @@
       "status": "failed",
       "timestamp": "2026-12-12T00:26:24.665Z",
       "version": "11.27.0-depup.1"
+    },
+    "2": {
+      "changes": {
+        "@opentelemetry/api": {
+          "from": "^1.9.1",
+          "to": "^1.10.0"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-12T08:09:50.546Z",
+      "version": "11.27.0-depup.2"
     }
   }
 }

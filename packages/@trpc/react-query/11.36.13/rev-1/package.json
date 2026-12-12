@@ -1,0 +1,130 @@
+{
+  "name": "@depup/trpc__react-query",
+  "type": "module",
+  "version": "11.36.13-depup.1",
+  "description": "The tRPC React library (with updated dependencies)",
+  "deprecated": "@trpc/react-query only gets bug fixes and will be removed in the next major version of tRPC. Use @trpc/tanstack-react-query instead: https://trpc.io/docs/client/tanstack-react-query/migrating",
+  "author": "KATT",
+  "license": "MIT",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.cts",
+  "homepage": "https://trpc.io",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/trpc/trpc.git",
+    "directory": "packages/react"
+  },
+  "exports": {
+    "./package.json": "./package.json",
+    ".": {
+      "import": {
+        "types": "./dist/index.d.mts",
+        "default": "./dist/index.mjs"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./rsc": {
+      "import": {
+        "types": "./dist/rsc.d.mts",
+        "default": "./dist/rsc.mjs"
+      },
+      "require": {
+        "types": "./dist/rsc.d.cts",
+        "default": "./dist/rsc.cjs"
+      }
+    },
+    "./server": {
+      "import": {
+        "types": "./dist/server/index.d.mts",
+        "default": "./dist/server/index.mjs"
+      },
+      "require": {
+        "types": "./dist/server/index.d.cts",
+        "default": "./dist/server/index.cjs"
+      }
+    },
+    "./shared": {
+      "import": {
+        "types": "./dist/shared/index.d.mts",
+        "default": "./dist/shared/index.mjs"
+      },
+      "require": {
+        "types": "./dist/shared/index.d.cts",
+        "default": "./dist/shared/index.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "package.json",
+    "rsc",
+    "server",
+    "shared",
+    "!**/*.test.*",
+    "!**/__tests__",
+    "changes.json"
+  ],
+  "peerDependencies": {
+    "@tanstack/react-query": "^5.80.3",
+    "@trpc/client": "11.36.13",
+    "@trpc/server": "11.36.13",
+    "react": ">=18.2.0",
+    "typescript": ">=5.7.2"
+  },
+  "devDependencies": {
+    "@tanstack/query-sync-storage-persister": "^5.107.1",
+    "@tanstack/react-query": "^5.107.1",
+    "@tanstack/react-query-persist-client": "^5.107.1",
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/jest-dom": "^7.0.1",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.8",
+    "@trpc/client": "11.36.13",
+    "@trpc/server": "11.36.13",
+    "@types/express": "^5.0.6",
+    "@types/node": "^24.19.2",
+    "@types/react": "^19.3.0",
+    "express": "^5.3.0",
+    "next": "^16.4.5",
+    "oxlint": "^1.92.0",
+    "oxlint-tsgolint": "^7.0.2006",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tsdown": "0.23.7",
+    "tslib": "^2.9.1",
+    "typescript": "7.1.0-beta",
+    "zod": "npm:zod@^3.0.0",
+    "zod-form-data": "npm:zod-form-data@^2.0.1"
+  },
+  "funding": [
+    "https://trpc.io/sponsor"
+  ],
+  "scripts": {
+    "build": "tsdown",
+    "dev": "tsdown --watch",
+    "lint": "oxlint src",
+    "typecheck": "tsc --noEmit --preserveWatchOutput --pretty"
+  },
+  "keywords": [
+    "@trpc/react-query",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "@trpc/react-query",
+    "originalVersion": "11.36.13",
+    "processedAt": "2026-12-12T08:10:06.255Z",
+    "smokeTest": "failed"
+  }
+}
