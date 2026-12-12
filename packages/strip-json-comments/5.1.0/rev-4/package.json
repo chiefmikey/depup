@@ -1,0 +1,76 @@
+{
+  "name": "@depup/strip-json-comments",
+  "version": "5.1.0-depup.4",
+  "description": "Strip comments from JSON. Lets you use comments in your JSON files! (with updated dependencies)",
+  "license": "MIT",
+  "repository": "sindresorhus/strip-json-comments",
+  "funding": "https://github.com/sponsors/sindresorhus",
+  "author": "Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)",
+  "type": "module",
+  "exports": {
+    "types": "./index.d.ts",
+    "default": "./index.js"
+  },
+  "sideEffects": false,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "xo && node --test",
+    "bench": "node benchmark.js"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "changes.json",
+    "README.md"
+  ],
+  "keywords": [
+    "strip-json-comments",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "json",
+    "strip",
+    "comments",
+    "remove",
+    "delete",
+    "trim",
+    "multiline",
+    "parse",
+    "config",
+    "configuration",
+    "settings",
+    "util",
+    "env",
+    "environment",
+    "jsonc"
+  ],
+  "devDependencies": {
+    "xo": "^5.0.1"
+  },
+  "xo": [
+    {
+      "ignores": [
+        "sample.json",
+        "sample-big.json"
+      ]
+    },
+    {
+      "rules": {
+        "complexity": "off",
+        "node-test/no-conditional-assertion": "off"
+      }
+    }
+  ],
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "strip-json-comments",
+    "originalVersion": "5.1.0",
+    "processedAt": "2026-12-12T16:09:33.880Z",
+    "smokeTest": "passed"
+  }
+}

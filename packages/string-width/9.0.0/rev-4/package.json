@@ -1,0 +1,75 @@
+{
+  "name": "@depup/string-width",
+  "version": "9.0.0-depup.4",
+  "description": "Get the visual width of a string - the number of columns required to display it (with updated dependencies)",
+  "license": "MIT",
+  "repository": "sindresorhus/string-width",
+  "funding": "https://github.com/sponsors/sindresorhus",
+  "author": "Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)",
+  "type": "module",
+  "exports": {
+    "types": "./index.d.ts",
+    "default": "./index.js"
+  },
+  "sideEffects": false,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "xo && node --test"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "changes.json",
+    "README.md"
+  ],
+  "keywords": [
+    "string-width",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "string",
+    "character",
+    "unicode",
+    "width",
+    "visual",
+    "column",
+    "columns",
+    "fullwidth",
+    "full-width",
+    "wcwidth",
+    "wcswidth",
+    "full",
+    "ansi",
+    "escape",
+    "codes",
+    "cli",
+    "command-line",
+    "terminal",
+    "console",
+    "cjk",
+    "chinese",
+    "japanese",
+    "korean",
+    "fixed-width",
+    "east-asian-width"
+  ],
+  "dependencies": {
+    "get-east-asian-width": "^1.7.0",
+    "strip-ansi": "^7.2.0"
+  },
+  "devDependencies": {
+    "xo": "^5.0.1"
+  },
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "string-width",
+    "originalVersion": "9.0.0",
+    "processedAt": "2026-12-12T16:09:33.851Z",
+    "smokeTest": "passed"
+  }
+}

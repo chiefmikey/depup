@@ -836,6 +836,23 @@
       "status": "failed",
       "timestamp": "2026-12-12T08:09:53.612Z",
       "version": "6.44.0-depup.0"
+    },
+    "1": {
+      "changes": {
+        "postal-mime": {
+          "from": "2.7.6",
+          "to": "^4.2.1"
+        },
+        "standardwebhooks": {
+          "from": "1.1.1",
+          "to": "^1.4.2"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "failed",
+      "timestamp": "2026-12-12T16:09:35.898Z",
+      "version": "6.44.0-depup.1"
     }
   }
 }

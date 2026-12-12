@@ -548,6 +548,14 @@
       "status": "failed",
       "timestamp": "2026-12-12T00:29:10.547Z",
       "version": "3.0.261211-rc-depup.1"
+    },
+    "2": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-12T16:08:15.480Z",
+      "version": "3.0.261211-rc-depup.2"
     }
   }
 }

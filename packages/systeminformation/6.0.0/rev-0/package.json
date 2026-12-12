@@ -1,0 +1,198 @@
+{
+  "name": "@depup/systeminformation",
+  "version": "6.0.0-depup.0",
+  "description": "Lightweight system and OS information library for Node.js, Bun and Deno: 70+ functions, zero dependencies, TypeScript (with updated dependencies)",
+  "license": "MIT",
+  "author": "Sebastian Hildebrandt <hildebrandt@plus-innovations.com> (https://plus-innovations.com)",
+  "homepage": "https://systeminformation.io",
+  "main": "./dist/index.js",
+  "bin": {
+    "systeminformation": "dist/cli.js"
+  },
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./linux": {
+      "types": "./dist/linux/index.d.ts",
+      "default": "./dist/linux/index.js"
+    },
+    "./darwin": {
+      "types": "./dist/darwin/index.d.ts",
+      "default": "./dist/darwin/index.js"
+    },
+    "./windows": {
+      "types": "./dist/windows/index.d.ts",
+      "default": "./dist/windows/index.js"
+    },
+    "./bsd": {
+      "types": "./dist/bsd/index.d.ts",
+      "default": "./dist/bsd/index.js"
+    },
+    "./sun": {
+      "types": "./dist/sun/index.d.ts",
+      "default": "./dist/sun/index.js"
+    },
+    "./package.json": "./package.json",
+    "./*": {
+      "types": "./dist/*.d.ts",
+      "default": "./dist/*.js"
+    }
+  },
+  "scripts": {
+    "test": "node ./test/test.cjs",
+    "testDeno": "SI_RUNNER='deno run -A ./test/si.ts' node ./test/test.cjs",
+    "testBun": "SI_RUNNER='bun ./test/si.ts' node ./test/test.cjs",
+    "ci": "node ./test/ci.cjs",
+    "ciDeno": "deno run -A ./test/ci.ts",
+    "ciBun": "bun ./test/ci.ts",
+    "smoke": "bash ./test/smoke.sh",
+    "dev": "tsup src",
+    "proto": "tsup ./src/prototest.ts",
+    "buildMin": "tsup src/index.ts --dts",
+    "build": "tsc",
+    "watch": "tsup src --watch src",
+    "info": "node ./test/info.js",
+    "format": "npx @biomejs/biome format --write ./src"
+  },
+  "tsup": {
+    "splitting": false,
+    "sourcemap": false,
+    "clean": true
+  },
+  "files": [
+    "dist",
+    "changes.json",
+    "README.md"
+  ],
+  "keywords": [
+    "systeminformation",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "system information",
+    "sysinfo",
+    "monitor",
+    "monitoring",
+    "os",
+    "linux",
+    "macos",
+    "windows",
+    "freebsd",
+    "openbsd",
+    "netbsd",
+    "cpu",
+    "cpu load",
+    "physical cores",
+    "logical cores",
+    "processor",
+    "cores",
+    "threads",
+    "memory",
+    "file system",
+    "block devices",
+    "network",
+    "network interfaces",
+    "network connections",
+    "network stats",
+    "printer",
+    "processes",
+    "users",
+    "internet",
+    "battery",
+    "docker",
+    "docker stats",
+    "docker processes",
+    "graphics",
+    "graphics card",
+    "gpu",
+    "display",
+    "smart status",
+    "disk layout",
+    "usb",
+    "audio",
+    "bluetooth",
+    "wifi",
+    "virtualbox",
+    "vm",
+    "backend",
+    "hardware",
+    "bios",
+    "chassis",
+    "keyboard",
+    "mouse",
+    "pci",
+    "thunderbolt",
+    "software",
+    "installed software",
+    "machine id",
+    "unique platform id",
+    "uuid",
+    "disk health",
+    "typescript",
+    "types",
+    "zero dependencies",
+    "no dependencies",
+    "bun",
+    "deno",
+    "esm",
+    "sunos",
+    "android",
+    "temperature",
+    "cpu temperature",
+    "sensors",
+    "fans",
+    "npu",
+    "camera",
+    "serial ports",
+    "disk speed",
+    "speed test",
+    "public ip",
+    "routing table",
+    "system metrics",
+    "hardware info",
+    "diagnostics"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sebhildebrandt/systeminformation.git"
+  },
+  "funding": {
+    "type": "Buy me a coffee",
+    "url": "https://www.buymeacoffee.com/systeminfo"
+  },
+  "os": [
+    "darwin",
+    "linux",
+    "win32",
+    "freebsd",
+    "openbsd",
+    "netbsd",
+    "sunos",
+    "android"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "overrides": {
+    "esbuild": "^0.28.1"
+  },
+  "devDependencies": {
+    "@swc/core": "^1.16.1",
+    "@types/node": "^25.9.5",
+    "tsup": "^8.5.1",
+    "typescript": "^6.0.3"
+  },
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "systeminformation",
+    "originalVersion": "6.0.0",
+    "processedAt": "2026-12-12T16:09:48.904Z",
+    "smokeTest": "passed"
+  }
+}
