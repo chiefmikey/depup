@@ -637,6 +637,27 @@
       "status": "failed",
       "timestamp": "2026-12-11T16:10:21.087Z",
       "version": "3.5.47-depup.1"
+    },
+    "2": {
+      "changes": {
+        "@babel/parser": {
+          "from": "^7.29.12",
+          "to": "^8.1.7"
+        },
+        "entities": {
+          "from": "^7.0.1",
+          "to": "^9.0.0"
+        },
+        "estree-walker": {
+          "from": "^2.0.2",
+          "to": "^3.0.3"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-12T00:27:23.244Z",
+      "version": "3.5.47-depup.2"
     }
   }
 }

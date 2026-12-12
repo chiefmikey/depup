@@ -353,6 +353,14 @@
       "status": "failed",
       "timestamp": "2026-12-11T16:10:34.268Z",
       "version": "5.67.0-depup.0"
+    },
+    "1": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-12T00:27:55.299Z",
+      "version": "5.67.0-depup.1"
     }
   }
 }

@@ -297,6 +297,23 @@
       "status": "published",
       "timestamp": "2026-12-11T02:07:52.928Z",
       "version": "3.3.0-depup.0"
+    },
+    "1": {
+      "changes": {
+        "b4a": {
+          "from": "^1.9.0",
+          "to": "^1.9.1"
+        },
+        "bare-fs": {
+          "from": "^4.8.2",
+          "to": "^4.10.0"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-12T00:24:40.763Z",
+      "version": "3.3.0-depup.1"
     }
   }
 }

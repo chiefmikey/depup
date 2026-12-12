@@ -1,0 +1,1212 @@
+{
+  "duration_ms": 247,
+  "findings": [
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: .jsii",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: .jsii.gz",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: .jsii.tabl.json.gz",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: .warnings.jsii.js",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: alexa-ask/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: assertions/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: assets/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-accessanalyzer/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-accountaccess/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-acmpca/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-agentregistry/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-aiops/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-amazonmq/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-amplify/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-amplifygen3/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-amplifyuibuilder/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-apigateway/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-apigatewayv2/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-apigatewayv2-authorizers/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-apigatewayv2-integrations/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-apiportal/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-appconfig/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-appfabric/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-appflow/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-appintegrations/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-applicationautoscaling/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-applicationinsights/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-applicationsignals/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-appmesh/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-apprunner/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-appstream/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-appsync/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-apptest/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-aps/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-arcregionswitch/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-arczonalshift/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-assurance/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-athena/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-auditmanager/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-autoscaling/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-autoscaling-common/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-autoscaling-hooktargets/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-autoscalingplans/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-awsexternalanthropic/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-b2bi/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-backup/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-backupgateway/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-batch/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-bcm/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-bcmdataexports/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-bcmpricingcalculator/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-bedrock/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-bedrockagentcore/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-bedrockmantle/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-billing/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-billingconductor/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-braket/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-budgets/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-cases/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-cassandra/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-ce/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-certificatemanager/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-chatbot/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-chime/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-cleanrooms/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-cleanroomsml/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-cloud9/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-cloudextensions/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-cloudformation/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-cloudfront/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-cloudfront-origins/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-cloudhsm/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-cloudtrail/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-cloudwatch/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-cloudwatch-actions/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-codeartifact/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-codebuild/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-codecommit/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-codeconnections/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-codedeploy/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-codeguruprofiler/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-codegurureviewer/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-codepipeline/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-codepipeline-actions/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-codestar/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-codestarconnections/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-codestarnotifications/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-cognito/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-cognito-identitypool/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-comprehend/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-computeoptimizer/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-config/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-connect/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-connectcampaigns/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-connectcampaignsv2/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-controltower/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-credentialbroker/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-cur/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-customerprofiles/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-databrew/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-dataexchange/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-datapipeline/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-datasync/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-datazone/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-dax/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-deadline/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-detective/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-devicefarm/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-devopsagent/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-devopsguru/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-directconnect/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-directoryservice/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-dlm/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-dms/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-docdb/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-docdbelastic/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-drs/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-dsql/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-dynamodb/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-ec2/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-ecr/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-ecr/lib/mixins/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-ecr-assets/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-ecs/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-ecs/lib/mixins/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-ecs-patterns/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-efs/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-eks/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-eks-v2/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-elasticache/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-elasticbeanstalk/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-elasticloadbalancing/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-elasticloadbalancingproxy/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-elasticloadbalancingv2/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-elasticloadbalancingv2-actions/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-elasticloadbalancingv2-targets/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-elasticsearch/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-elementalinference/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-emr/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-emrcontainers/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-emrserverless/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-entityresolution/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-events/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-events-targets/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-eventschemas/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-eventsv2/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-evidently/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-evs/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-finspace/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-fis/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-fms/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-forecast/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-frauddetector/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-fsx/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-gamelift/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-gameliftstreams/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-globalaccelerator/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-globalaccelerator-endpoints/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-glue/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-grafana/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-greengrass/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-greengrassv2/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-groundstation/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-guardduty/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-healthagent/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-healthimaging/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-healthlake/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-iam/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-identitystore/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-imagebuilder/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-inspector/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-inspectorv2/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-interconnect/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-internetmonitor/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-invoicing/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-iot/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-iotanalytics/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-iotcoredeviceadvisor/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-iotevents/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-iotfleethub/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-iotfleetwise/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-iotsecuretunneling/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-iotsitewise/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-iotthingsgraph/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-iottwinmaker/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-iotwireless/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-ivs/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-ivschat/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-kafkaconnect/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-kendra/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-kendraranking/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-kinesis/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-kinesisanalytics/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-kinesisanalyticsv2/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-kinesisfirehose/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-kinesisvideo/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-kms/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-lakeformation/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-lambda/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: aws-lambda/lib/mixins/.jsiirc.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    }
+  ],
+  "passed": true,
+  "scanned_at": "2026-12-12T00:28:07.705Z",
+  "scans": {
+    "malware_scan": "skipped (clamav unavailable)",
+    "pattern_scan": "passed",
+    "vulnerability_scan": "skipped (no lockfile)"
+  }
+}

@@ -13630,6 +13630,59 @@
       "status": "failed",
       "timestamp": "2026-12-11T08:19:29.688Z",
       "version": "7.0.0-depup.1"
+    },
+    "2": {
+      "changes": {
+        "@portabletext/plugin-markdown-shortcuts": {
+          "from": "^9.0.32",
+          "to": "^9.0.35"
+        },
+        "@portabletext/sanity-bridge": {
+          "from": "^5.0.2",
+          "to": "^5.0.4"
+        },
+        "@sanity/cli": {
+          "from": "^8.39.1",
+          "to": "^8.41.0"
+        },
+        "@sanity/migrate": {
+          "from": "^8.0.5",
+          "to": "^8.0.6"
+        },
+        "@sanity/sdk": {
+          "from": "^3.19.0",
+          "to": "^3.21.0"
+        },
+        "@sanity/sdk-react": {
+          "from": "^3.19.0",
+          "to": "^3.21.0"
+        },
+        "@sentry/react": {
+          "from": "^11.23.0",
+          "to": "^11.27.0"
+        },
+        "@tanstack/react-virtual": {
+          "from": "^3.14.32",
+          "to": "^3.14.34"
+        },
+        "i18next": {
+          "from": "^27.2.11",
+          "to": "^27.2.12"
+        },
+        "motion": {
+          "from": "^15.0.1",
+          "to": "^15.0.2"
+        },
+        "xstate": {
+          "from": "^5.33.4",
+          "to": "^5.33.5"
+        }
+      },
+      "depsUpdated": 11,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-12T00:24:30.768Z",
+      "version": "7.0.0-depup.2"
     }
   }
 }

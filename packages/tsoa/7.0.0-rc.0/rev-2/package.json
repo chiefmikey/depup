@@ -1,0 +1,71 @@
+{
+  "name": "@depup/tsoa",
+  "description": "Build swagger-compliant REST APIs using TypeScript and Node (with updated dependencies)",
+  "version": "7.0.0-rc.0-depup.2",
+  "main": "./dist/index.js",
+  "typings": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "changes.json",
+    "README.md"
+  ],
+  "keywords": [
+    "tsoa",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "typescript",
+    "openapi",
+    "swagger",
+    "server",
+    "node",
+    "node.js",
+    "codegen",
+    "generation",
+    "express",
+    "hapi.js",
+    "koa",
+    "fastify"
+  ],
+  "scripts": {
+    "build": "yarn tsc",
+    "tsc": "tsc -b",
+    "watch": "tsc -b -w"
+  },
+  "author": "Luke Autry <lukeautry@gmail.com> (http://www.lukeautry.com)",
+  "license": "MIT",
+  "dependencies": {
+    "@tsoa/cli": "^7.0.0-rc.0",
+    "@tsoa/runtime": "^7.0.0-rc.0"
+  },
+  "devDependencies": {
+    "@types/node": "^18.0.0",
+    "typescript": "^5.7.2 || ^6.0.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lukeautry/tsoa.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lukeautry/tsoa/issues"
+  },
+  "bin": {
+    "tsoa": "dist/cli.js"
+  },
+  "engines": {
+    "yarn": ">=1.9.4",
+    "node": "^22.12.0 || ^24.0.0 || ^26.0.0"
+  },
+  "engineStrict": true,
+  "gitHead": "49b4def1cc9cce39d3f65d0e3b49da85cf308e54",
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "tsoa",
+    "originalVersion": "7.0.0-rc.0",
+    "processedAt": "2026-12-12T00:24:36.980Z",
+    "smokeTest": "passed"
+  }
+}

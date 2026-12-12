@@ -12,7 +12,7 @@ npm install @depup/tsoa
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 7.0.0-rc.0 | **DepUp version**: 7.0.0-rc.0-depup.1 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 7.0.0-rc.0 | **DepUp version**: 7.0.0-rc.0-depup.2 | **Updated**: 12/12/2026 | **Import test**: passed
 
 ## What changed
 

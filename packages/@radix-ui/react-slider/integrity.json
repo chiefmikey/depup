@@ -308,6 +308,14 @@
       "status": "failed",
       "timestamp": "2026-12-11T16:09:35.610Z",
       "version": "1.6.4-depup.1"
+    },
+    "2": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-12T00:26:42.438Z",
+      "version": "1.6.4-depup.2"
     }
   }
 }

@@ -2003,6 +2003,19 @@
       "status": "failed",
       "timestamp": "2026-12-11T16:10:18.088Z",
       "version": "11.0.5-depup.0"
+    },
+    "1": {
+      "changes": {
+        "webpack": {
+          "from": "5",
+          "to": "^5.113.0"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-12T00:27:20.434Z",
+      "version": "11.0.5-depup.1"
     }
   }
 }

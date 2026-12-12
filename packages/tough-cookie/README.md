@@ -12,13 +12,13 @@ npm install @depup/tough-cookie
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 6.1.0 | **DepUp version**: 6.1.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 6.1.1 | **DepUp version**: 6.1.1-depup.0 | **Updated**: 12/12/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| tldts | `^7.0.5` | `^7.6.6` |
+| tldts | `^7.0.5` | `^7.6.7` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/tough-cookie&labels=bug).

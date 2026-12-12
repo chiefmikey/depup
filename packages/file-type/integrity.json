@@ -327,6 +327,27 @@
       "status": "failed",
       "timestamp": "2026-12-11T16:11:39.743Z",
       "version": "22.3.0-depup.2"
+    },
+    "3": {
+      "changes": {
+        "@tokenizer/inflate": {
+          "from": "^0.6.0",
+          "to": "^0.6.1"
+        },
+        "strtok3": {
+          "from": "^10.6.3",
+          "to": "^10.8.0"
+        },
+        "token-types": {
+          "from": "^6.1.2",
+          "to": "^6.2.0"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "passed",
+      "status": "failed",
+      "timestamp": "2026-12-12T00:29:09.794Z",
+      "version": "22.3.0-depup.3"
     }
   }
 }

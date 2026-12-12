@@ -203,6 +203,23 @@
       "status": "failed",
       "timestamp": "2026-12-11T08:18:46.920Z",
       "version": "6.7.0-depup.1"
+    },
+    "2": {
+      "changes": {
+        "csstype": {
+          "from": "3.2.3",
+          "to": "^3.2.4"
+        },
+        "stylis": {
+          "from": "4.3.6",
+          "to": "^4.4.0"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-12T00:23:46.197Z",
+      "version": "6.7.0-depup.2"
     }
   }
 }
