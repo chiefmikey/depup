@@ -83,6 +83,27 @@
       "status": "published",
       "timestamp": "2026-12-11T02:04:02.659Z",
       "version": "1.4.4-depup.3"
+    },
+    "4": {
+      "changes": {
+        "prosemirror-model": {
+          "from": "^1.0.0",
+          "to": "^1.25.13"
+        },
+        "prosemirror-transform": {
+          "from": "^1.0.0",
+          "to": "^1.13.0"
+        },
+        "prosemirror-view": {
+          "from": "^1.27.0",
+          "to": "^1.44.3"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-13T00:47:58.560Z",
+      "version": "1.4.4-depup.4"
     }
   }
 }
