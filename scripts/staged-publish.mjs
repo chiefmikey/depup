@@ -23,6 +23,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { parseArgs, promisify } from 'node:util';
 
+import { tokenPublishAllowed } from './publish-policy.mjs';
 import {
   listStagedDirectories,
   validateStagedPackage,
@@ -51,6 +52,16 @@ const ALREADY_PUBLISHED_MARKERS = [
   'cannot publish over the previously published',
 ];
 const LOG_LIMIT = 500;
+// The two variables GitHub Actions sets for a job with `id-token: write`;
+// together they are what npm needs to exchange an OIDC token for a publish
+// credential (npm Trusted Publishing).
+const OIDC_URL_VARIABLE = 'ACTIONS_ID_TOKEN_REQUEST_URL';
+const OIDC_TOKEN_VARIABLE = 'ACTIONS_ID_TOKEN_REQUEST_TOKEN';
+// One-line switch: published manifests keep the original package's
+// repository.url, which npm's provenance check would reject against this
+// repository, so the OIDC attempt turns provenance off. Set
+// DEPUP_PROVENANCE=auto to leave npm's default (provenance on for OIDC).
+const OIDC_PROVENANCE_ARGUMENT = '--provenance=false';
 
 /**
  * `latest` for depup revisions, `beta` for any other prerelease -- the rule
@@ -85,7 +96,9 @@ export function normalizeRegistry(registry) {
  * Write the only npm config this job uses: an explicit registry and a token
  * read from NODE_AUTH_TOKEN at publish time (never written to disk). A
  * package-controlled .npmrc can therefore neither redirect the publish nor
- * collect the token. Returns the config file paths.
+ * collect the token. A second user config, `oidcUserconfig`, is the same
+ * without any `_authToken` line (even an empty one would stop npm from using
+ * its OIDC credential). Returns the config file paths.
  */
 export async function writeNpmConfig(directory, registry) {
   const url = normalizeRegistry(registry);
@@ -93,34 +106,48 @@ export async function writeNpmConfig(directory, registry) {
     ? url.pathname
     : `${url.pathname}/`;
   const userconfig = path.join(directory, 'npmrc');
+  const oidcUserconfig = path.join(directory, 'npmrc-oidc');
   const globalconfig = path.join(directory, 'npmrc-global');
+  const settings = [
+    'ignore-scripts=true',
+    'audit=false',
+    'fund=false',
+    'update-notifier=false',
+    '',
+  ];
   await fs.writeFile(
     userconfig,
     [
       `registry=${url.href}`,
       `//${url.host}${pathname}:_authToken=\${NODE_AUTH_TOKEN}`,
-      'ignore-scripts=true',
-      'audit=false',
-      'fund=false',
-      'update-notifier=false',
-      '',
+      ...settings,
     ].join('\n'),
     { mode: 0o600 },
   );
+  await fs.writeFile(
+    oidcUserconfig,
+    [`registry=${url.href}`, ...settings].join('\n'),
+    { mode: 0o600 },
+  );
   await fs.writeFile(globalconfig, '', { mode: 0o600 });
-  return { globalconfig, registry: url.href, userconfig };
+  return { globalconfig, oidcUserconfig, registry: url.href, userconfig };
 }
 
 /**
  * Arguments for `npm publish` of one staged tarball. Always --ignore-scripts,
- * always an explicit registry and config files.
+ * always an explicit registry and config files. `mode: 'oidc'` uses the user
+ * config without a token line and, unless `provenance` is true, turns
+ * provenance off.
  */
 export function buildPublishArguments({
   config,
   dryRun = false,
+  mode = 'token',
+  provenance = false,
   tarballPath,
   version,
 }) {
+  const oidc = mode === 'oidc';
   return [
     'publish',
     path.resolve(tarballPath),
@@ -132,9 +159,10 @@ export function buildPublishArguments({
     '--registry',
     config.registry,
     '--userconfig',
-    config.userconfig,
+    oidc ? config.oidcUserconfig : config.userconfig,
     '--globalconfig',
     config.globalconfig,
+    ...(oidc && !provenance ? [OIDC_PROVENANCE_ARGUMENT] : []),
     ...(dryRun ? ['--dry-run'] : []),
   ];
 }
@@ -154,6 +182,32 @@ export function buildPublishEnvironment(environment, token) {
   };
 }
 
+/**
+ * Environment for the OIDC `npm publish`: the sanitized parent environment
+ * plus exactly the two variables npm exchanges for its publish credential. No
+ * NODE_AUTH_TOKEN, no other credential.
+ */
+export function buildOidcPublishEnvironment(environment) {
+  return {
+    ...buildSanitizedEnvironment(environment),
+    ACTIONS_ID_TOKEN_REQUEST_TOKEN: environment[OIDC_TOKEN_VARIABLE],
+    ACTIONS_ID_TOKEN_REQUEST_URL: environment[OIDC_URL_VARIABLE],
+    npm_config_audit: 'false',
+    npm_config_fund: 'false',
+    npm_config_ignore_scripts: 'true',
+    npm_config_update_notifier: 'false',
+  };
+}
+
+/**
+ * True when the job can mint an OIDC token (it has `id-token: write`).
+ */
+export function oidcAvailable(environment) {
+  return Boolean(
+    environment[OIDC_URL_VARIABLE] && environment[OIDC_TOKEN_VARIABLE],
+  );
+}
+
 // Walk an error's cause chain for npm's "already published" signature.
 export function isAlreadyPublished(error) {
   let current = error;
@@ -167,9 +221,12 @@ export function isAlreadyPublished(error) {
   return false;
 }
 
-// One log-safe line: control characters collapsed, token masked, capped.
-function logLine(text, token) {
-  const masked = token ? String(text).split(token).join('***') : String(text);
+// One log-safe line: control characters collapsed, secrets masked, capped.
+function logLine(text, ...secrets) {
+  let masked = String(text);
+  for (const secret of secrets.filter(Boolean)) {
+    masked = masked.split(secret).join('***');
+  }
   const flat = masked.replaceAll(/\s+/gu, ' ').trim();
   return flat.length > LOG_LIMIT ? `${flat.slice(0, LOG_LIMIT)}...` : flat;
 }
@@ -219,46 +276,72 @@ async function publishOne(directory, context) {
     });
   } catch (error) {
     return {
-      error: logLine(error.message, context.token),
+      error: logLine(error.message, ...context.secrets),
       outcome: 'rejected',
       stagedDirectory,
     };
   }
   const fields = identityFields(staged);
-  try {
-    await context.runNpm({
-      args: buildPublishArguments({
-        config: context.config,
-        dryRun: context.dryRun,
-        tarballPath: staged.tarballPath,
-        version: staged.identity.version,
-      }),
-      cwd: context.cwd,
-      env: context.env,
-      timeout: PUBLISH_TIMEOUT_MS,
-    });
-    return { ...fields, outcome: context.dryRun ? 'dry-run' : 'published' };
-  } catch (error) {
-    if (isAlreadyPublished(error)) {
-      return { ...fields, outcome: 'already-published' };
+  // One `npm publish`: { result } when it is settled (published, dry run or
+  // already published), { error } when it failed.
+  const attempt = async (mode) => {
+    try {
+      await context.runNpm({
+        args: buildPublishArguments({
+          config: context.config,
+          dryRun: context.dryRun,
+          mode,
+          provenance: context.provenance,
+          tarballPath: staged.tarballPath,
+          version: staged.identity.version,
+        }),
+        cwd: context.cwd,
+        env: mode === 'oidc' ? context.oidcEnv : context.env,
+        timeout: PUBLISH_TIMEOUT_MS,
+      });
+      return {
+        result: context.dryRun
+          ? { ...fields, outcome: 'dry-run' }
+          : { ...fields, auth: mode, outcome: 'published' },
+      };
+    } catch (error) {
+      return isAlreadyPublished(error)
+        ? { result: { ...fields, outcome: 'already-published' } }
+        : { error };
     }
-    return {
-      ...fields,
-      error: logLine(error.message, context.token),
-      outcome: 'failed',
-    };
+  };
+  const failure = (error, auth) => ({
+    ...fields,
+    auth,
+    error: logLine(error.message, ...context.secrets),
+    outcome: 'failed',
+  });
+  if (context.oidc) {
+    const first = await attempt('oidc');
+    if (first.result) {
+      return first.result;
+    }
+    if (!context.token || !tokenPublishAllowed(context.now(), context.policy)) {
+      return failure(first.error, 'oidc');
+    }
+    context.log(
+      `::warning::OIDC publish failed for ${fields.scopedName}@${fields.version}, retrying with the npm token: ${logLine(first.error.message, ...context.secrets)}`,
+    );
   }
+  const second = await attempt('token');
+  return second.result ?? failure(second.error, 'token');
 }
 
 // The publish token (NODE_AUTH_TOKEN first, then NPM_TOKEN). A dry run needs
 // none, but npm still expands the variable named in its config, so it gets a
-// placeholder.
-function resolveToken(environment, dryRun) {
+// placeholder. With OIDC available a missing token is fine (OIDC-only): the
+// result is '' and the token path is never taken.
+function resolveToken(environment, { dryRun, oidc }) {
   const token = environment.NODE_AUTH_TOKEN || environment.NPM_TOKEN || '';
-  if (token === '' && !dryRun) {
+  if (token === '' && !dryRun && !oidc) {
     throw new Error('NPM_TOKEN (or NODE_AUTH_TOKEN) is required to publish');
   }
-  return token || 'dry-run-placeholder';
+  return token || (oidc ? '' : 'dry-run-placeholder');
 }
 
 /**
@@ -272,7 +355,12 @@ function resolveToken(environment, dryRun) {
  * @param {string} [options.registry] https registry (default npmjs)
  * @param {boolean} [options.dryRun] `npm publish --dry-run`, no token needed
  * @param {number} [options.concurrency] simultaneous publishes
- * @param {object} [options.environment] defaults to process.env
+ * @param {object} [options.environment] defaults to process.env; with
+ *   ACTIONS_ID_TOKEN_REQUEST_URL/_TOKEN set (a job with `id-token: write`) each
+ *   package is first published via OIDC Trusted Publishing, and the token is
+ *   only a fallback while tokenPublishAllowed()
+ * @param {Function} [options.log] receives workflow-command warnings
+ * @param {Function} [options.now] clock for the token cutoff, injectable
  * @param {Function} [options.onResult] awaited with each result as it is known
  * @param {Function} [options.runNpm] injectable for tests
  */
@@ -281,12 +369,16 @@ export async function publishStagedPackages({
   dryRun = false,
   environment = process.env,
   expectedPackages,
+  log = console.log,
+  now = () => new Date(),
   onResult,
   registry = DEFAULT_REGISTRY,
   runNpm = defaultRunNpm,
   stageDirectory,
 }) {
-  const token = resolveToken(environment, dryRun);
+  // A dry run publishes nothing, so it never uses OIDC.
+  const oidc = !dryRun && oidcAvailable(environment);
+  const token = resolveToken(environment, { dryRun, oidc });
   const notify = onResult ?? (() => {});
   const { directories, unexpected } =
     await listStagedDirectories(stageDirectory);
@@ -302,7 +394,14 @@ export async function publishStagedPackages({
       dryRun,
       env: buildPublishEnvironment(environment, token),
       expectedPackages,
+      log,
+      now,
+      oidc,
+      oidcEnv: oidc ? buildOidcPublishEnvironment(environment) : undefined,
+      policy: environment,
+      provenance: environment.DEPUP_PROVENANCE === 'auto',
       runNpm,
+      secrets: [token, environment[OIDC_TOKEN_VARIABLE]].filter(Boolean),
       token,
     };
     const refused = unexpected.map((name) => ({
@@ -331,12 +430,19 @@ export async function publishStagedPackages({
 const count = (results, ...outcomes) =>
   results.filter((result) => outcomes.includes(result.outcome)).length;
 
+const countPublished = (results, auth) =>
+  results.filter(
+    (result) => result.outcome === 'published' && result.auth === auth,
+  ).length;
+
 export function summarizeResults(results) {
   return (
     `DEPUP_PUBLISH_SUMMARY published=${count(results, 'published')} ` +
     `alreadypublished=${count(results, 'already-published')} ` +
     `dryrun=${count(results, 'dry-run')} failed=${count(results, 'failed')} ` +
-    `rejected=${count(results, 'rejected')}`
+    `rejected=${count(results, 'rejected')} ` +
+    `oidc=${countPublished(results, 'oidc')} ` +
+    `token=${countPublished(results, 'token')}`
   );
 }
 
@@ -587,7 +693,7 @@ export async function main(argv, environment = process.env) {
     return await COMMANDS[command](values, positionals, environment);
   } catch (error) {
     console.error(
-      `::error::${command} failed: ${logLine(error.message, environment.NODE_AUTH_TOKEN || environment.NPM_TOKEN)}`,
+      `::error::${command} failed: ${logLine(error.message, environment.NODE_AUTH_TOKEN, environment.NPM_TOKEN, environment[OIDC_TOKEN_VARIABLE])}`,
     );
     return 2;
   }

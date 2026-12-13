@@ -53,7 +53,14 @@ const stepsOf = (document_) =>
 
 const jobOf = (name) => requestDocument.jobs[name];
 const stepNamed = (job, name) => job.steps.find((step) => step.name === name);
-const runsOf = (job) => job.steps.map((step) => step.run).filter(Boolean);
+// The publish jobs may upgrade npm itself (trusted publishing needs 11.5.1+):
+// that one global self-upgrade is not package content.
+const NPM_SELF_UPGRADE = /^.*\bnpm install -g 'npm@\^11\.15\.0'.*$/gmu;
+const withoutNpmSelfUpgrade = (run) => run.replaceAll(NPM_SELF_UPGRADE, '');
+const runsOf = (job) =>
+  job.steps
+    .map((step) => step.run && withoutNpmSelfUpgrade(step.run))
+    .filter(Boolean);
 
 // Every distinct `secrets.NAME` a parsed job refers to, sorted.
 const secretsOf = (job) =>
@@ -756,11 +763,14 @@ describe('process-package-request.yml', () => {
       ).toBeUndefined();
     });
 
-    it('publish job holds NPM_TOKEN and nothing else, and runs no package code', () => {
+    it('publish job holds NPM_TOKEN and an OIDC id-token and nothing else, and runs no package code', () => {
       const publishJob = jobOf('publish');
 
       expect(secretsOf(publishJob)).toStrictEqual(['NPM_TOKEN']);
-      expect(publishJob.permissions).toStrictEqual({ contents: 'read' });
+      expect(publishJob.permissions).toStrictEqual({
+        contents: 'read',
+        'id-token': 'write',
+      });
       expect(
         stepNamed(publishJob, 'Checkout Publisher').with['persist-credentials'],
       ).toBe(false);

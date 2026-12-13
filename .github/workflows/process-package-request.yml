@@ -13,7 +13,8 @@ on:
 #              key, no npm token. depup.mjs --stage-only refuses to run if a
 #              publish credential is in its environment. A package that reads
 #              /proc/<parent>/environ finds nothing to steal.
-#   publish -- holds NPM_TOKEN and nothing else. It runs NO package code: it
+#   publish -- holds NPM_TOKEN and an OIDC id-token (npm trusted publishing)
+#              and nothing else. It runs NO package code: it
 #              re-validates the staged tarball as data (regular files only, size
 #              caps, name/version agreement, no .npmrc, no lifecycle scripts) and
 #              runs `npm publish --ignore-scripts` on it.
@@ -566,11 +567,15 @@ jobs:
     if: needs.process.result == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 15
-    # Holds NPM_TOKEN and nothing else. Runs no package code: the staged
-    # tarball is parsed as data by scripts/staged-publish.mjs (Node built-ins
-    # only, so there is no dependency install here either).
+    # Holds NPM_TOKEN (first publishes of new names, and the fallback for a
+    # package without a trust config until the cutoff in
+    # scripts/publish-policy.mjs) and an OIDC id-token (npm trusted
+    # publishing, no token). Runs no package code: the staged tarball is parsed
+    # as data by scripts/staged-publish.mjs (Node built-ins only, so there is no
+    # dependency install here either).
     permissions:
       contents: read
+      id-token: write
     outputs:
       publish_outcome: ${{ steps.publish.outcome }}
 
@@ -585,7 +590,27 @@ jobs:
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           node-version: '24'
-          registry-url: 'https://registry.npmjs.org'
+
+      # Trusted publishing (OIDC) needs npm 11.5.1 or newer. Node 24 from
+      # setup-node ships it; upgrading is only a safety net.
+      - name: Ensure npm supports trusted publishing
+        run: |
+          min=11.5.1
+          at_least_min() {
+            [ "$(printf '%s\n%s\n' "$min" "$1" | sort -V | head -n 1)" = "$min" ]
+          }
+          current=$(npm --version)
+          echo "npm $current"
+          if ! at_least_min "$current"; then
+            echo "::warning::npm $current is older than $min (needed for trusted publishing); upgrading"
+            npm install -g 'npm@^11.15.0'
+            current=$(npm --version)
+            echo "npm $current"
+          fi
+          if ! at_least_min "$current"; then
+            echo "::error::npm $current is older than $min; npm trusted publishing (OIDC) needs npm $min or newer."
+            exit 1
+          fi
 
       # The name travels as job output data; re-check it before it is trusted.
       - name: Re-validate Package Name
@@ -606,11 +631,15 @@ jobs:
             exit 1
           fi
 
+      # No registry-url on purpose: setup-node would export a placeholder token
+      # that conflicts with OIDC. The token is read from the environment by a
+      # throwaway user config, so nothing secret is written to disk.
       - name: Verify npm auth (fail fast on dead NPM_TOKEN)
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
         run: |
-          if ! npm whoami; then
+          printf '%s\n' '//registry.npmjs.org/:_authToken=${NODE_AUTH_TOKEN}' > "$RUNNER_TEMP/npmrc-whoami"
+          if ! npm whoami --registry https://registry.npmjs.org/ --userconfig "$RUNNER_TEMP/npmrc-whoami"; then
             echo "::error::NPM_TOKEN is invalid or expired (npm whoami failed). Rotate the npm automation token at npmjs.com and update the NPM_TOKEN repo secret. Aborting before the publish step."
             exit 1
           fi

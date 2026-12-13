@@ -259,6 +259,7 @@ describe('publishing staged packages', () => {
 
     expect(results).toEqual([
       {
+        auth: 'token',
         baseVersion: '1.2.3',
         originalName: 'lodash',
         outcome: 'published',
@@ -591,7 +592,22 @@ describe('summary and exit status', () => {
         ),
       ),
     ).toBe(
-      'DEPUP_PUBLISH_SUMMARY published=2 alreadypublished=1 dryrun=1 failed=1 rejected=1',
+      'DEPUP_PUBLISH_SUMMARY published=2 alreadypublished=1 dryrun=1 failed=1 rejected=1 oidc=0 token=0',
+    );
+  });
+
+  it('appends how many publishes used OIDC and how many the token', () => {
+    expect(
+      summarizeResults([
+        { auth: 'oidc', outcome: 'published' },
+        { auth: 'oidc', outcome: 'published' },
+        { auth: 'token', outcome: 'published' },
+        { auth: 'oidc', outcome: 'failed' },
+        { auth: 'token', outcome: 'failed' },
+        { outcome: 'already-published' },
+      ]),
+    ).toBe(
+      'DEPUP_PUBLISH_SUMMARY published=3 alreadypublished=1 dryrun=0 failed=2 rejected=0 oidc=2 token=1',
     );
   });
 
@@ -690,7 +706,7 @@ describe('command line', () => {
 
     expect(code).toBe(0);
     expect(logged).toContain(
-      'DEPUP_PUBLISH_SUMMARY published=0 alreadypublished=0 dryrun=1 failed=0 rejected=0',
+      'DEPUP_PUBLISH_SUMMARY published=0 alreadypublished=0 dryrun=1 failed=0 rejected=0 oidc=0 token=0',
     );
     expect(JSON.parse(readFileSync(resultsFile, 'utf8'))).toMatchObject({
       results: [{ originalName: 'lodash', outcome: 'dry-run' }],
