@@ -1,7 +1,7 @@
 {
   "name": "@depup/simple-git",
   "description": "Simple GIT interface for node.js (with updated dependencies)",
-  "version": "4.3.0-depup.0",
+  "version": "4.3.0-depup.5",
   "author": "Steve King <steve@mydev.co>",
   "contributors": [
     {
@@ -62,7 +62,7 @@
     "depsUpdated": 1,
     "originalPackage": "simple-git",
     "originalVersion": "4.3.0",
-    "processedAt": "2026-12-11T02:04:23.460Z",
+    "processedAt": "2026-12-13T00:47:50.743Z",
     "smokeTest": "passed"
   }
 }

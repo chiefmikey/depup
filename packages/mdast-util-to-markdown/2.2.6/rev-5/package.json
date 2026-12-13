@@ -92,7 +92,7 @@
     "strict": true
   },
   "type": "module",
-  "version": "2.2.6-depup.0",
+  "version": "2.2.6-depup.5",
   "depup": {
     "changes": {
       "@types/mdast": {
@@ -139,7 +139,7 @@
     "depsUpdated": 10,
     "originalPackage": "mdast-util-to-markdown",
     "originalVersion": "2.2.6",
-    "processedAt": "2026-12-11T01:55:31.042Z",
+    "processedAt": "2026-12-13T00:47:59.272Z",
     "smokeTest": "passed"
   }
 }

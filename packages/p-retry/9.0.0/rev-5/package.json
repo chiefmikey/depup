@@ -1,6 +1,6 @@
 {
   "name": "@depup/p-retry",
-  "version": "9.0.0-depup.0",
+  "version": "9.0.0-depup.5",
   "description": "Retry a promise-returning or async function (with updated dependencies)",
   "license": "MIT",
   "repository": "sindresorhus/p-retry",
@@ -72,7 +72,7 @@
     "depsUpdated": 0,
     "originalPackage": "p-retry",
     "originalVersion": "9.0.0",
-    "processedAt": "2026-12-11T01:58:28.621Z",
+    "processedAt": "2026-12-13T00:47:57.303Z",
     "smokeTest": "passed"
   }
 }

@@ -1,6 +1,6 @@
 {
   "name": "@depup/strip-json-comments",
-  "version": "5.1.0-depup.0",
+  "version": "5.1.0-depup.5",
   "description": "Strip comments from JSON. Lets you use comments in your JSON files! (with updated dependencies)",
   "license": "MIT",
   "repository": "sindresorhus/strip-json-comments",
@@ -70,7 +70,7 @@
     "depsUpdated": 0,
     "originalPackage": "strip-json-comments",
     "originalVersion": "5.1.0",
-    "processedAt": "2026-12-11T02:05:31.792Z",
+    "processedAt": "2026-12-13T00:48:58.521Z",
     "smokeTest": "passed"
   }
 }

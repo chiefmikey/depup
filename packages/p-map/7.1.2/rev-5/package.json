@@ -1,6 +1,6 @@
 {
   "name": "@depup/p-map",
-  "version": "7.1.2-depup.0",
+  "version": "7.1.2-depup.5",
   "description": "Map over promises concurrently (with updated dependencies)",
   "license": "MIT",
   "repository": "sindresorhus/p-map",
@@ -68,7 +68,7 @@
     "depsUpdated": 0,
     "originalPackage": "p-map",
     "originalVersion": "7.1.2",
-    "processedAt": "2026-12-11T01:58:26.977Z",
+    "processedAt": "2026-12-13T00:47:57.882Z",
     "smokeTest": "passed"
   }
 }
