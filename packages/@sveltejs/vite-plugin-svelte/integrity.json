@@ -12,6 +12,19 @@
       "status": "failed",
       "timestamp": "2026-12-13T00:40:57.820Z",
       "version": "7.3.3-depup.0"
+    },
+    "1": {
+      "changes": {
+        "vitefu": {
+          "from": "^1.1.2",
+          "to": "^1.1.4"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-13T08:08:55.913Z",
+      "version": "7.3.3-depup.1"
     }
   }
 }
