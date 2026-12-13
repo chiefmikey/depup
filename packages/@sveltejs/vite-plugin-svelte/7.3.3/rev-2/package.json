@@ -1,0 +1,75 @@
+{
+  "name": "@depup/sveltejs__vite-plugin-svelte",
+  "version": "7.3.3-depup.2",
+  "license": "MIT",
+  "files": [
+    "src",
+    "types",
+    "changes.json",
+    "README.md"
+  ],
+  "type": "module",
+  "types": "types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "engines": {
+    "node": "^20.19 || ^22.12 || >=24"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sveltejs/vite-plugin-svelte.git",
+    "directory": "packages/vite-plugin-svelte"
+  },
+  "keywords": [
+    "@sveltejs/vite-plugin-svelte",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "vite-plugin",
+    "vite plugin",
+    "vite",
+    "svelte"
+  ],
+  "bugs": {
+    "url": "https://github.com/sveltejs/vite-plugin-svelte/issues"
+  },
+  "homepage": "https://github.com/sveltejs/vite-plugin-svelte#readme",
+  "dependencies": {
+    "obug": "^3.0.0",
+    "vitefu": "^1.1.4"
+  },
+  "peerDependencies": {
+    "svelte": "^5.46.4",
+    "vite": "^8.0.0-beta.7 || ^8.0.0"
+  },
+  "devDependencies": {
+    "sass": "^1.94.2",
+    "svelte": "^5.45.4",
+    "vite": "^8.0.12"
+  },
+  "scripts": {
+    "check:publint": "publint --strict",
+    "check:types": "tsc --noEmit",
+    "generate:types": "dts-buddy -m \"@sveltejs/vite-plugin-svelte:src/public.d.ts\""
+  },
+  "description": "@sveltejs/vite-plugin-svelte with all dependencies updated to latest",
+  "depup": {
+    "changes": {
+      "vitefu": {
+        "from": "^1.1.2",
+        "to": "^1.1.4"
+      }
+    },
+    "depsUpdated": 1,
+    "originalPackage": "@sveltejs/vite-plugin-svelte",
+    "originalVersion": "7.3.3",
+    "processedAt": "2026-12-13T16:08:13.430Z",
+    "smokeTest": "failed"
+  }
+}

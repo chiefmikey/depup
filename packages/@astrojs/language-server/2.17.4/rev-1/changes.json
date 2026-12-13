@@ -1,0 +1,50 @@
+{
+  "bumped": {
+    "@volar/kit": {
+      "from": "~2.4.31",
+      "to": "^2.4.33"
+    },
+    "@volar/language-core": {
+      "from": "~2.4.31",
+      "to": "^2.4.33"
+    },
+    "@volar/language-server": {
+      "from": "~2.4.31",
+      "to": "^2.4.33"
+    },
+    "@volar/language-service": {
+      "from": "~2.4.31",
+      "to": "^2.4.33"
+    },
+    "volar-service-css": {
+      "from": "0.0.71",
+      "to": "^0.0.72"
+    },
+    "volar-service-emmet": {
+      "from": "0.0.71",
+      "to": "^0.0.72"
+    },
+    "volar-service-html": {
+      "from": "0.0.71",
+      "to": "^0.0.72"
+    },
+    "volar-service-prettier": {
+      "from": "0.0.71",
+      "to": "^0.0.72"
+    },
+    "volar-service-typescript": {
+      "from": "0.0.71",
+      "to": "^0.0.72"
+    },
+    "volar-service-typescript-twoslash-queries": {
+      "from": "0.0.71",
+      "to": "^0.0.72"
+    },
+    "volar-service-yaml": {
+      "from": "0.0.71",
+      "to": "^0.0.72"
+    }
+  },
+  "timestamp": "2026-12-13T16:07:33.231Z",
+  "totalUpdated": 11
+}

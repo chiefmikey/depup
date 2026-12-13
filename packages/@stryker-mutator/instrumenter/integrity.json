@@ -113,6 +113,63 @@
       "status": "failed",
       "timestamp": "2026-12-13T08:08:56.509Z",
       "version": "10.1.1-depup.1"
+    },
+    "2": {
+      "changes": {
+        "@babel/core": {
+          "from": "~8.0.0",
+          "to": "^8.1.7"
+        },
+        "@babel/generator": {
+          "from": "~8.0.0",
+          "to": "^8.1.7"
+        },
+        "@babel/parser": {
+          "from": "~8.0.0",
+          "to": "^8.1.7"
+        },
+        "@babel/plugin-proposal-decorators": {
+          "from": "~8.0.0",
+          "to": "^8.1.7"
+        },
+        "@babel/plugin-transform-explicit-resource-management": {
+          "from": "^8.0.0",
+          "to": "^8.1.5"
+        },
+        "@babel/preset-react": {
+          "from": "~8.0.0",
+          "to": "^8.1.5"
+        },
+        "@babel/preset-typescript": {
+          "from": "~8.0.0",
+          "to": "^8.1.5"
+        },
+        "@babel/traverse": {
+          "from": "~8.0.4",
+          "to": "^8.1.7"
+        },
+        "angular-html-parser": {
+          "from": "~10.11.0",
+          "to": "^10.13.0"
+        },
+        "semver": {
+          "from": "~7.8.0",
+          "to": "^7.8.6"
+        },
+        "tslib": {
+          "from": "2.8.1",
+          "to": "^2.9.1"
+        },
+        "weapon-regex": {
+          "from": "~2.0.0",
+          "to": "^2.0.6"
+        }
+      },
+      "depsUpdated": 12,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-13T16:08:14.185Z",
+      "version": "10.1.1-depup.2"
     }
   }
 }

@@ -12,7 +12,7 @@ npm install @depup/nightwatch
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.16.0 | **DepUp version**: 3.16.0-depup.68 | **Updated**: 12/11/2026 | **Import test**: failed
+**Original version**: 3.16.0 | **DepUp version**: 3.16.0-depup.69 | **Updated**: 12/13/2026 | **Import test**: failed
 
 ## What changed
 
@@ -27,14 +27,14 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | chalk | `^4.1.2` | `^6.0.1` |
 | ci-info | `3.3.0` | `^4.5.0` |
 | cli-table3 | `^0.6.3` | `^0.6.5` |
-| devtools-protocol | `^0.0.1140464` | `^0.0.1768055` |
+| devtools-protocol | `^0.0.1140464` | `^0.0.1770789` |
 | dotenv | `16.3.1` | `^18.0.10` |
 | ejs | `^3.1.10` | `^7.0.2` |
 | envinfo | `7.11.0` | `^7.21.0` |
 | glob | `7.2.3` | `^15.0.3` |
-| jsdom | `^24.1.0` | `^31.2.0` |
+| jsdom | `^24.1.0` | `^31.3.0` |
 | lodash | `^4.17.21` | `^4.18.1` |
-| minimatch | `3.1.5` | `^11.0.12` |
+| minimatch | `3.1.5` | `^11.0.13` |
 | minimist | `1.2.6` | `^1.2.8` |
 | mocha | `10.8.2` | `^12.0.3` |
 | nightwatch-axe-verbose | `^2.3.0` | `^2.5.1` |

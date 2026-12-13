@@ -52,6 +52,59 @@
       "status": "failed",
       "timestamp": "2026-12-13T00:39:43.143Z",
       "version": "2.17.4-depup.0"
+    },
+    "1": {
+      "changes": {
+        "@volar/kit": {
+          "from": "~2.4.31",
+          "to": "^2.4.33"
+        },
+        "@volar/language-core": {
+          "from": "~2.4.31",
+          "to": "^2.4.33"
+        },
+        "@volar/language-server": {
+          "from": "~2.4.31",
+          "to": "^2.4.33"
+        },
+        "@volar/language-service": {
+          "from": "~2.4.31",
+          "to": "^2.4.33"
+        },
+        "volar-service-css": {
+          "from": "0.0.71",
+          "to": "^0.0.72"
+        },
+        "volar-service-emmet": {
+          "from": "0.0.71",
+          "to": "^0.0.72"
+        },
+        "volar-service-html": {
+          "from": "0.0.71",
+          "to": "^0.0.72"
+        },
+        "volar-service-prettier": {
+          "from": "0.0.71",
+          "to": "^0.0.72"
+        },
+        "volar-service-typescript": {
+          "from": "0.0.71",
+          "to": "^0.0.72"
+        },
+        "volar-service-typescript-twoslash-queries": {
+          "from": "0.0.71",
+          "to": "^0.0.72"
+        },
+        "volar-service-yaml": {
+          "from": "0.0.71",
+          "to": "^0.0.72"
+        }
+      },
+      "depsUpdated": 11,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-13T16:07:40.182Z",
+      "version": "2.17.4-depup.1"
     }
   }
 }
