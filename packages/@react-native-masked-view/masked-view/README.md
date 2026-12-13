@@ -12,7 +12,7 @@ npm install @depup/react-native-masked-view__masked-view
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 0.3.2 | **DepUp version**: 0.3.2-depup.1 | **Updated**: 12/13/2026 | **Import test**: failed
+**Original version**: 0.3.2 | **DepUp version**: 0.3.2-depup.2 | **Updated**: 12/13/2026 | **Import test**: failed
 
 ## What changed
 
