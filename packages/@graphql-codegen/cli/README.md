@@ -12,7 +12,7 @@ npm install @depup/graphql-codegen__cli
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 8.0.0 | **DepUp version**: 8.0.0-depup.2 | **Updated**: 12/12/2026 | **Import test**: passed
+**Original version**: 8.0.0 | **DepUp version**: 8.0.0-depup.3 | **Updated**: 12/13/2026 | **Import test**: passed
 
 ## What changed
 
@@ -32,7 +32,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @graphql-tools/merge | `^10.0.2` | `^10.0.10` |
 | @graphql-tools/url-loader | `^10.0.2` | `^10.0.10` |
 | @graphql-tools/utils | `^13.0.2` | `^13.2.3` |
-| @inquirer/prompts | `^8.3.2` | `^9.0.0` |
+| @inquirer/prompts | `^8.3.2` | `^10.0.0` |
 | @whatwg-node/fetch | `^0.10.0` | `^0.12.1` |
 | chalk | `^5.6.0` | `^6.0.1` |
 | cosmiconfig | `^9.0.0` | `^10.0.1` |

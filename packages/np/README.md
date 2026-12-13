@@ -12,7 +12,7 @@ npm install @depup/np
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 12.1.1 | **DepUp version**: 12.1.1-depup.5 | **Updated**: 12/11/2026 | **Import test**: failed
+**Original version**: 12.1.1 | **DepUp version**: 12.1.1-depup.6 | **Updated**: 12/13/2026 | **Import test**: failed
 
 ## What changed
 
@@ -26,7 +26,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | execa | `^9.6.1` | `^10.2.1` |
 | hosted-git-info | `^9.0.2` | `^10.1.1` |
 | ignore-walk | `^8.0.0` | `^9.0.1` |
-| inquirer | `^14.0.2` | `^15.0.0` |
+| inquirer | `^14.0.2` | `^16.0.0` |
 | is-installed-globally | `^1.0.0` | `^1.0.1` |
 | npm-name | `^8.1.0` | `^8.1.1` |
 | open | `^11.0.0` | `^11.0.4` |
