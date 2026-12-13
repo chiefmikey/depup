@@ -1,0 +1,33 @@
+{
+  "3.0.0": {
+    "0": {
+      "changes": {
+        "@babel/code-frame": {
+          "from": "^8.0.0",
+          "to": "^8.1.5"
+        },
+        "@babel/helper-module-imports": {
+          "from": "^8.0.0",
+          "to": "^8.1.5"
+        },
+        "@babel/helper-plugin-utils": {
+          "from": "^8.0.1",
+          "to": "^8.1.5"
+        },
+        "@babel/parser": {
+          "from": "^8.0.0",
+          "to": "^8.1.7"
+        },
+        "@vue/compiler-sfc": {
+          "from": "^3.5.38",
+          "to": "^3.5.47"
+        }
+      },
+      "depsUpdated": 5,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-13T00:41:32.670Z",
+      "version": "3.0.0-depup.0"
+    }
+  }
+}

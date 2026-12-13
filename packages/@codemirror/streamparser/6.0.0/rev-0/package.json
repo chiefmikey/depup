@@ -1,0 +1,44 @@
+{
+  "name": "@depup/codemirror__streamparser",
+  "version": "6.0.0-depup.0",
+  "description": "Types for CodeMirror-5-style stream parsers (with updated dependencies)",
+  "scripts": {},
+  "author": {
+    "name": "Marijn Haverbeke",
+    "email": "marijn@haverbeke.berlin",
+    "url": "http://marijnhaverbeke.nl"
+  },
+  "type": "module",
+  "main": "dist/index.cjs",
+  "exports": {
+    "import": "./dist/index.js",
+    "require": "./dist/index.cjs"
+  },
+  "types": "dist/index.d.ts",
+  "module": "dist/index.js",
+  "sideEffects": false,
+  "license": "MIT",
+  "devDependencies": {
+    "@codemirror/buildhelper": "^1.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://code.haverbeke.berlin/codemirror/streamparser.git"
+  },
+  "keywords": [
+    "@codemirror/streamparser",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "@codemirror/streamparser",
+    "originalVersion": "6.0.0",
+    "processedAt": "2026-12-13T00:39:50.832Z",
+    "smokeTest": "passed"
+  }
+}

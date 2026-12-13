@@ -1,0 +1,46 @@
+{
+  "name": "@depup/typescript-auto-import-cache",
+  "version": "0.3.6-depup.0",
+  "main": "out/index.js",
+  "license": "MIT",
+  "files": [
+    "out/**/*.js",
+    "out/**/*.d.ts",
+    "changes.json",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/volarjs/typescript-auto-import-cache.git"
+  },
+  "scripts": {},
+  "devDependencies": {
+    "@types/semver": "^7.3.13",
+    "typescript": "latest"
+  },
+  "dependencies": {
+    "semver": "^7.8.6"
+  },
+  "description": "typescript-auto-import-cache with all dependencies updated to latest",
+  "keywords": [
+    "typescript-auto-import-cache",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {
+      "semver": {
+        "from": "^7.3.8",
+        "to": "^7.8.6"
+      }
+    },
+    "depsUpdated": 1,
+    "originalPackage": "typescript-auto-import-cache",
+    "originalVersion": "0.3.6",
+    "processedAt": "2026-12-13T00:44:24.969Z",
+    "smokeTest": "passed"
+  }
+}

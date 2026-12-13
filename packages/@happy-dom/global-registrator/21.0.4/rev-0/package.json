@@ -1,0 +1,68 @@
+{
+  "name": "@depup/happy-dom__global-registrator",
+  "version": "21.0.4-depup.0",
+  "license": "MIT",
+  "homepage": "https://github.com/capricorn86/happy-dom/tree/master/packages/global-registrator",
+  "repository": "https://github.com/capricorn86/happy-dom",
+  "author": "David Ortner",
+  "description": "Use Happy DOM globally in a Node.js environment for testing. (with updated dependencies)",
+  "main": "lib/index.js",
+  "type": "module",
+  "keywords": [
+    "@happy-dom/global-registrator",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "jsdom",
+    "happy",
+    "dom",
+    "webcomponents",
+    "web",
+    "component",
+    "custom",
+    "elements",
+    "global",
+    "register",
+    "registrator"
+  ],
+  "scripts": {
+    "compile": "tsc",
+    "watch": "tsc -w --preserveWatchOutput",
+    "test": "npm run test:node && npm run test:bun",
+    "test:debug": "tsc --project ./test/node && cd ./tmp && ls | node --inspect-brk --test",
+    "test:node": "tsc --project ./test/node && cd ./tmp && ls | node --test",
+    "test:bun": "bun test ./test/bun/Bun.test.js"
+  },
+  "dependencies": {
+    "happy-dom": "^21.0.4",
+    "@types/node": "^26.6.12"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3",
+    "lit": "^3.3.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "@angular/common": "^22.0.0",
+    "@angular/compiler": "^22.0.0",
+    "@angular/core": "^22.0.0",
+    "@angular/platform-browser": "^22.0.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "depup": {
+    "changes": {
+      "@types/node": {
+        "from": ">=20.0.0",
+        "to": "^26.6.12"
+      }
+    },
+    "depsUpdated": 1,
+    "originalPackage": "@happy-dom/global-registrator",
+    "originalVersion": "21.0.4",
+    "processedAt": "2026-12-13T00:39:59.405Z",
+    "smokeTest": "passed"
+  }
+}

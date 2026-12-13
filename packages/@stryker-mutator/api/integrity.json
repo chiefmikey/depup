@@ -1,0 +1,25 @@
+{
+  "10.1.1": {
+    "0": {
+      "changes": {
+        "mutation-testing-metrics": {
+          "from": "3.8.4",
+          "to": "^3.9.0"
+        },
+        "mutation-testing-report-schema": {
+          "from": "3.8.4",
+          "to": "^3.9.0"
+        },
+        "tslib": {
+          "from": "~2.8.0",
+          "to": "^2.9.1"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-13T00:40:54.035Z",
+      "version": "10.1.1-depup.0"
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "name": "@depup/volar-service-typescript",
+  "version": "0.0.72-depup.0",
+  "description": "Integrate TypeScript into Volar (with updated dependencies)",
+  "homepage": "https://github.com/volarjs/services/tree/master/packages/typescript",
+  "bugs": "https://github.com/volarjs/services/issues",
+  "sideEffects": false,
+  "keywords": [
+    "volar-service-typescript",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "volar-service"
+  ],
+  "license": "MIT",
+  "files": [
+    "**/*.js",
+    "**/*.d.ts",
+    "changes.json",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/volarjs/services.git",
+    "directory": "packages/typescript"
+  },
+  "author": {
+    "name": "Johnson Chu",
+    "email": "johnsoncodehk@gmail.com",
+    "url": "https://github.com/johnsoncodehk"
+  },
+  "devDependencies": {
+    "@types/path-browserify": "latest",
+    "@types/semver": "latest",
+    "@volar/typescript": "~2.4.0"
+  },
+  "dependencies": {
+    "path-browserify": "^1.0.1",
+    "semver": "^7.8.6",
+    "typescript-auto-import-cache": "^0.3.6",
+    "vscode-languageserver-textdocument": "^1.0.16",
+    "vscode-nls": "^5.2.0",
+    "vscode-uri": "^3.2.0"
+  },
+  "peerDependencies": {
+    "@volar/language-service": "~2.4.0",
+    "typescript": "<7"
+  },
+  "peerDependenciesMeta": {
+    "@volar/language-service": {
+      "optional": true
+    },
+    "typescript": {
+      "optional": true
+    }
+  },
+  "gitHead": "0a632dee0d5255b809b0862b54132427fba2cc21",
+  "depup": {
+    "changes": {
+      "semver": {
+        "from": "^7.6.2",
+        "to": "^7.8.6"
+      },
+      "typescript-auto-import-cache": {
+        "from": "^0.3.5",
+        "to": "^0.3.6"
+      },
+      "vscode-languageserver-textdocument": {
+        "from": "^1.0.11",
+        "to": "^1.0.16"
+      },
+      "vscode-uri": {
+        "from": "^3.0.8",
+        "to": "^3.2.0"
+      }
+    },
+    "depsUpdated": 4,
+    "originalPackage": "volar-service-typescript",
+    "originalVersion": "0.0.72",
+    "processedAt": "2026-12-13T00:44:29.849Z",
+    "smokeTest": "passed"
+  }
+}

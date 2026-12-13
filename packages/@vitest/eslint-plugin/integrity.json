@@ -1,0 +1,21 @@
+{
+  "1.6.28": {
+    "0": {
+      "changes": {
+        "@typescript-eslint/scope-manager": {
+          "from": "^8.71.2",
+          "to": "^8.75.0"
+        },
+        "@typescript-eslint/utils": {
+          "from": "^8.71.2",
+          "to": "^8.75.0"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-13T00:41:29.747Z",
+      "version": "1.6.28-depup.0"
+    }
+  }
+}

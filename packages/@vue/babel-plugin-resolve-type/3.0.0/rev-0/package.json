@@ -1,0 +1,82 @@
+{
+  "name": "@depup/vue__babel-plugin-resolve-type",
+  "type": "module",
+  "version": "3.0.0-depup.0",
+  "description": "Babel plugin for resolving Vue types. (with updated dependencies)",
+  "author": "Kevin Deng <sxzz@sxzz.moe>",
+  "license": "MIT",
+  "funding": "https://github.com/sponsors/sxzz",
+  "homepage": "https://github.com/vuejs/babel-plugin-jsx/tree/dev/packages/babel-plugin-resolve-type#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vuejs/babel-plugin-jsx.git",
+    "directory": "packages/babel-plugin-resolve-type"
+  },
+  "bugs": {
+    "url": "https://github.com/vuejs/babel-plugin-jsx/issues"
+  },
+  "exports": {
+    ".": "./dist/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "changes.json",
+    "README.md"
+  ],
+  "engines": {
+    "node": "^22.18.0 || >=24.11.0"
+  },
+  "peerDependencies": {
+    "@babel/core": "^8.0.0"
+  },
+  "dependencies": {
+    "@babel/code-frame": "^8.1.5",
+    "@babel/helper-module-imports": "^8.1.5",
+    "@babel/helper-plugin-utils": "^8.1.5",
+    "@babel/parser": "^8.1.7",
+    "@vue/compiler-sfc": "^3.5.47"
+  },
+  "devDependencies": {
+    "@babel/core": "^8.0.1",
+    "@babel/plugin-syntax-jsx": "^8.0.1",
+    "vue": "^3.5.38"
+  },
+  "keywords": [
+    "@vue/babel-plugin-resolve-type",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {
+      "@babel/code-frame": {
+        "from": "^8.0.0",
+        "to": "^8.1.5"
+      },
+      "@babel/helper-module-imports": {
+        "from": "^8.0.0",
+        "to": "^8.1.5"
+      },
+      "@babel/helper-plugin-utils": {
+        "from": "^8.0.1",
+        "to": "^8.1.5"
+      },
+      "@babel/parser": {
+        "from": "^8.0.0",
+        "to": "^8.1.7"
+      },
+      "@vue/compiler-sfc": {
+        "from": "^3.5.38",
+        "to": "^3.5.47"
+      }
+    },
+    "depsUpdated": 5,
+    "originalPackage": "@vue/babel-plugin-resolve-type",
+    "originalVersion": "3.0.0",
+    "processedAt": "2026-12-13T00:41:32.020Z",
+    "smokeTest": "passed"
+  }
+}

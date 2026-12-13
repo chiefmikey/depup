@@ -1,0 +1,95 @@
+{
+  "name": "@depup/stryker-mutator__api",
+  "version": "10.1.1-depup.0",
+  "description": "The api for the extendable JavaScript mutation testing framework Stryker (with updated dependencies)",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/stryker-mutator/stryker-js.git",
+    "directory": "packages/api"
+  },
+  "files": [
+    "dist/schema",
+    "dist/src-generated",
+    "dist/src",
+    "core.d.ts",
+    "src-generated",
+    "src",
+    "changes.json",
+    "README.md"
+  ],
+  "exports": {
+    "./check": "./dist/src/check/index.js",
+    "./core": "./dist/src/core/index.js",
+    "./ignore": "./dist/src/ignore/index.js",
+    "./logging": "./dist/src/logging/index.js",
+    "./plugin": "./dist/src/plugin/index.js",
+    "./report": "./dist/src/report/index.js",
+    "./test-runner": "./dist/src/test-runner/index.js"
+  },
+  "scripts": {
+    "stryker": "node ../core/bin/stryker.js run",
+    "test": "c8 npm run test:unit",
+    "test:unit": "mocha \"dist/test/unit/**/*.js\""
+  },
+  "keywords": [
+    "@stryker-mutator/api",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "mutation testing",
+    "mutation",
+    "testing",
+    "test",
+    "js",
+    "stryker"
+  ],
+  "contributors": [
+    "nicojs <jansennico@gmail.com>",
+    "Alex van Assem <avassem@gmail.com>",
+    "Jeremy Nagel <jeremy.nagel@learnosity.com>",
+    "Philipp Weissenbacher <philipp.weissenbacher@gmail.com>",
+    "Simon de Lang <simondelang@gmail.com>"
+  ],
+  "license": "Apache-2.0",
+  "bugs": {
+    "url": "https://github.com/stryker-mutator/stryker-js/issues"
+  },
+  "homepage": "https://stryker-mutator.io/",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {
+    "mutation-testing-metrics": "^3.9.0",
+    "mutation-testing-report-schema": "^3.9.0",
+    "tslib": "^2.9.1",
+    "typed-inject": "~5.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "24.13.3"
+  },
+  "gitHead": "959127763e5bbe2eb65f5341a8161780d6d8a476",
+  "depup": {
+    "changes": {
+      "mutation-testing-metrics": {
+        "from": "3.8.4",
+        "to": "^3.9.0"
+      },
+      "mutation-testing-report-schema": {
+        "from": "3.8.4",
+        "to": "^3.9.0"
+      },
+      "tslib": {
+        "from": "~2.8.0",
+        "to": "^2.9.1"
+      }
+    },
+    "depsUpdated": 3,
+    "originalPackage": "@stryker-mutator/api",
+    "originalVersion": "10.1.1",
+    "processedAt": "2026-12-13T00:40:54.020Z",
+    "smokeTest": "failed"
+  }
+}

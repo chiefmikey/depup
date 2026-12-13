@@ -1,0 +1,57 @@
+{
+  "name": "@depup/stryker-mutator__util",
+  "version": "10.1.1-depup.0",
+  "description": "Contains utilities for Stryker, the mutation testing framework for JavaScript and friends (with updated dependencies)",
+  "files": [
+    "dist/src",
+    "src",
+    "changes.json",
+    "README.md"
+  ],
+  "exports": {
+    ".": "./dist/src/index.js",
+    "./package.json": "./package.json"
+  },
+  "type": "module",
+  "scripts": {
+    "test": "c8 npm run test:all",
+    "test:all": "npm run test:unit && npm run test:integration",
+    "test:unit": "mocha \"dist/test/unit/**/*.js\"",
+    "test:integration": "mocha \"dist/test/integration/**/*.js\"",
+    "stryker": "node ../core/bin/stryker.js run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/stryker-mutator/stryker-js.git",
+    "directory": "packages/util"
+  },
+  "keywords": [
+    "@stryker-mutator/util",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "stryker",
+    "utils"
+  ],
+  "author": "Nico Jansen <jansennico@gmail.com>",
+  "license": "Apache-2.0",
+  "bugs": {
+    "url": "https://github.com/stryker-mutator/stryker-js/issues"
+  },
+  "homepage": "https://github.com/stryker-mutator/stryker-js/tree/master/packages/util#readme",
+  "devDependencies": {
+    "@stryker-mutator/test-helpers": "10.1.1",
+    "@types/node": "24.13.3"
+  },
+  "gitHead": "959127763e5bbe2eb65f5341a8161780d6d8a476",
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "@stryker-mutator/util",
+    "originalVersion": "10.1.1",
+    "processedAt": "2026-12-13T00:40:54.463Z",
+    "smokeTest": "passed"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "4.0.0": {
+    "0": {
+      "changes": {
+        "ejs": {
+          "from": "^7.0.1",
+          "to": "^7.0.2"
+        },
+        "magic-string": {
+          "from": "^0.30.21",
+          "to": "^1.4.5"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-13T00:41:01.899Z",
+      "version": "4.0.0-depup.0"
+    }
+  }
+}
