@@ -24,6 +24,14 @@ on:
 #              staged-publish.mjs from the trusted checkout and github-script.
 #              Data handed over by the process and publish jobs is untrusted
 #              input and is validated before use.
+#   queued  -- not a job: after the token cutoff in scripts/publish-policy.mjs a
+#              brand-new package name cannot be published (only names already
+#              published as @depup can, through trusted publishing). The process
+#              job decides that from trusted code before any untrusted code runs
+#              (output `queued`) and then stages nothing; publish is skipped and
+#              the commit job only labels and comments (issues: write, which it
+#              already has). The request waits on the open issue; there is no
+#              separate queue to store.
 # The BOT_PAT secret is expired/unused; comments now post as github-actions[bot];
 # the secret can be deleted.
 # The workflow default is read-only. commit pushes with the repo write deploy
@@ -243,6 +251,7 @@ jobs:
       npm_outcome: ${{ steps.npm-info.outcome }}
       package_name: ${{ steps.parse.outputs.package_name }}
       parse_outcome: ${{ steps.parse.outcome }}
+      queued: ${{ steps.queue-decision.outputs.queued }}
       test_failed: ${{ steps.stage.outputs.test_failed }}
       validate_outcome: ${{ steps.validate-package-name.outcome }}
 
@@ -483,7 +492,30 @@ jobs:
             exit 1
           fi
 
+      # A request only reaches this point for a name that is in no list and has
+      # no packages/ directory (Check if Package Already Exists fails otherwise),
+      # i.e. one never published as @depup. After the token cutoff such a name
+      # cannot be first-published, so it is queued instead of processed: every
+      # later step that runs package code or publishes is skipped. Trusted code
+      # from the checkout decides (exit 0: token publishing still allowed, exit
+      # 3: cutoff passed, anything else: fail closed), before untrusted code runs.
+      - name: Decide If Request Is Queued
+        id: queue-decision
+        run: |
+          rc=0
+          node --input-type=module -e "import { tokenPublishAllowed } from './scripts/publish-policy.mjs'; process.exit(tokenPublishAllowed() ? 0 : 3)" || rc=$?
+          if [ "$rc" -eq 0 ]; then
+            echo "queued=false" >> "$GITHUB_OUTPUT"
+          elif [ "$rc" -eq 3 ]; then
+            echo "Token publishing has ended: a new package name cannot be published now; the request is queued"
+            echo "queued=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::error::Could not evaluate the publish policy (exit $rc); failing closed"
+            exit 1
+          fi
+
       - name: Test Package Processing (Dry Run)
+        if: success() && steps.queue-decision.outputs.queued != 'true'
         env:
           PACKAGE_NAME: ${{ steps.parse.outputs.package_name }}
         run: |
@@ -504,7 +536,7 @@ jobs:
       # publishing it, and needs (and gets) no npm credential.
       - name: Process and Stage Package
         id: stage
-        if: success()
+        if: success() && steps.queue-decision.outputs.queued != 'true'
         env:
           PACKAGE_NAME: ${{ steps.parse.outputs.package_name }}
         run: |
@@ -563,8 +595,9 @@ jobs:
   publish:
     name: Publish Staged Package
     needs: [gate, process]
-    # Only a package that was processed, passed the gate and was staged.
-    if: needs.process.result == 'success'
+    # Only a package that was processed, passed the gate and was staged (a
+    # queued request stages nothing).
+    if: needs.process.result == 'success' && needs.process.outputs.queued != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     # Holds NPM_TOKEN (first publishes of new names, and the fallback for a
@@ -634,14 +667,16 @@ jobs:
       # No registry-url on purpose: setup-node would export a placeholder token
       # that conflicts with OIDC. The token is read from the environment by a
       # throwaway user config, so nothing secret is written to disk.
-      - name: Verify npm auth (fail fast on dead NPM_TOKEN)
+      # A warning, not a blocker: existing packages publish through trusted
+      # publishing (OIDC) with a dead token. Only first publishes of new names
+      # need it.
+      - name: Verify npm auth (warn on dead NPM_TOKEN)
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
         run: |
           printf '%s\n' '//registry.npmjs.org/:_authToken=${NODE_AUTH_TOKEN}' > "$RUNNER_TEMP/npmrc-whoami"
           if ! npm whoami --registry https://registry.npmjs.org/ --userconfig "$RUNNER_TEMP/npmrc-whoami"; then
-            echo "::error::NPM_TOKEN is invalid or expired (npm whoami failed). Rotate the npm automation token at npmjs.com and update the NPM_TOKEN repo secret. Aborting before the publish step."
-            exit 1
+            echo "::warning::NPM_TOKEN is invalid or expired (npm whoami failed). Existing packages still publish through npm trusted publishing (OIDC), but new package names cannot be first-published until the token is rotated: rotate the npm automation token at npmjs.com and update the NPM_TOKEN repo secret."
           fi
 
       - name: Download Staged Package
@@ -728,6 +763,66 @@ jobs:
           fi
           echo "valid=true" >> "$GITHUB_OUTPUT"
 
+      # A request queued after the token cutoff is not processed: it only gets a
+      # label and one comment, with the workflow token (issues: write). Nothing
+      # from the process job is used except the validated name and the decision.
+      - name: Label and Comment Queued Request
+        if: needs.process.result == 'success' && needs.process.outputs.queued == 'true' && steps.verify-name.outputs.valid == 'true'
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
+        env:
+          PACKAGE_NAME: ${{ needs.process.outputs.package_name }}
+        with:
+          script: |
+            const MARKER = '<!-- depup-queued -->';
+            const issueNumber = context.issue.number;
+            const packageName = process.env.PACKAGE_NAME;
+            const { owner, repo } = context.repo;
+
+            try {
+              await github.rest.issues.addLabels({
+                issue_number: issueNumber,
+                labels: ['queued'],
+                owner,
+                repo
+              });
+            } catch (error) {
+              core.warning('Could not add the queued label: ' + error.message);
+            }
+
+            // One comment per issue: a re-run or re-label must not repeat it.
+            // Only the workflow's own earlier comment counts as the marker.
+            try {
+              const comments = await github.paginate(github.rest.issues.listComments, {
+                issue_number: issueNumber,
+                owner,
+                per_page: 100,
+                repo
+              });
+              const already = comments.some((comment) =>
+                comment.user && comment.user.type === 'Bot' &&
+                typeof comment.body === 'string' && comment.body.includes(MARKER)
+              );
+              if (already) {
+                console.log('Queued comment already present; not commenting again');
+                return;
+              }
+
+              let comment = '## Package Request Queued\n\n';
+              comment += '**Package:** `' + packageName + '`\n\n';
+              comment += 'New package names cannot be published right now: npm is retiring token publishing for brand-new package names, and the replacement (trusted publishing) is not yet available for a whole namespace such as `@depup`.\n\n';
+              comment += 'This request is queued. It will be processed automatically when npm supports namespace-wide trusted publishing. No action is needed from you; this issue stays open for tracking.\n\n';
+              comment += '---\n*This is an automated response*\n' + MARKER;
+
+              await github.rest.issues.createComment({
+                body: comment,
+                issue_number: issueNumber,
+                owner,
+                repo
+              });
+            } catch (error) {
+              core.warning('Could not create the queued comment: ' + error.message);
+            }
+
       # if: always() is required: the failure-path Queue step also signs its commit.
       - name: Import GPG Key
         if: always()
@@ -741,7 +836,7 @@ jobs:
           printf '%s\n' "$GPG_PRIVATE_KEY" | gpg --batch --import
 
       - name: Download Package Data
-        if: needs.process.result == 'success' && steps.verify-name.outputs.valid == 'true'
+        if: needs.process.result == 'success' && needs.process.outputs.queued != 'true' && steps.verify-name.outputs.valid == 'true'
         uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: package-data-${{ github.run_id }}
@@ -752,7 +847,7 @@ jobs:
       # executed; it is only copied under packages/<validated-name>/.
       - name: Validate Package Data
         id: validate-data
-        if: needs.process.result == 'success' && steps.verify-name.outputs.valid == 'true'
+        if: needs.process.result == 'success' && needs.process.outputs.queued != 'true' && steps.verify-name.outputs.valid == 'true'
         run: |
           set -euo pipefail
           incoming="$RUNNER_TEMP/incoming"
@@ -880,6 +975,7 @@ jobs:
           steps.verify-name.outputs.valid == 'true' &&
           needs.process.outputs.npm_outcome == 'success' &&
           needs.process.outputs.exists == 'false' &&
+          needs.process.outputs.queued != 'true' &&
           needs.process.outputs.test_failed != 'true' &&
           needs.process.outputs.gate_blocked != 'true' &&
           (needs.process.result == 'failure' || needs.publish.result == 'failure' || failure())
@@ -937,7 +1033,7 @@ jobs:
           done
 
       - name: Comment on Issue
-        if: always()
+        if: always() && needs.process.outputs.queued != 'true'
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         env:
           CHECK_EXISTS: ${{ needs.process.outputs.exists }}

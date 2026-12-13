@@ -69,6 +69,18 @@ export default [
     },
   },
   {
+    // cron-discover.mjs: the post-cutoff queue (skip never-published names, the
+    // token-cutoff gate on the NPM_TOKEN abort and the queued summary extra) adds
+    // a few dozen necessary lines to a file dominated by the fallback name list.
+    files: ['scripts/cron-discover.mjs'],
+    rules: {
+      'max-lines': [
+        'error',
+        { max: 930, skipBlankLines: true, skipComments: true },
+      ],
+    },
+  },
+  {
     // Core pipeline has batch-processing orchestrator with validated early-exit guards
     // and input validation adding necessary lines to processPackageCore. The
     // install-method arrays were extracted into testable getters and the
