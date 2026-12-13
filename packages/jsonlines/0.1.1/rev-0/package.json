@@ -1,0 +1,36 @@
+{
+  "name": "@depup/jsonlines",
+  "version": "0.1.1-depup.0",
+  "license": "MIT",
+  "author": "Linus Unnebäck <linus@folkdatorn.se>",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "http://github.com/LinusU/node-jsonlines.git"
+  },
+  "scripts": {
+    "test": "standard && mocha"
+  },
+  "devDependencies": {
+    "concat-stream": "^1.5.0",
+    "mocha": "^2.2.5",
+    "standard": "^5.0.2"
+  },
+  "description": "jsonlines with all dependencies updated to latest",
+  "keywords": [
+    "jsonlines",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "jsonlines",
+    "originalVersion": "0.1.1",
+    "processedAt": "2026-12-13T00:42:14.081Z",
+    "smokeTest": "passed"
+  }
+}

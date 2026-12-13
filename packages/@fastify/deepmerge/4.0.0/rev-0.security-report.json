@@ -1,0 +1,18 @@
+{
+  "duration_ms": 316,
+  "findings": [
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: .taprc",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    }
+  ],
+  "passed": true,
+  "scanned_at": "2026-12-13T00:39:50.337Z",
+  "scans": {
+    "malware_scan": "skipped (clamav unavailable)",
+    "pattern_scan": "passed",
+    "vulnerability_scan": "passed"
+  }
+}

@@ -12,7 +12,7 @@ npm install @depup/argon2
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 0.45.2 | **DepUp version**: 0.45.2-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 0.45.3 | **DepUp version**: 0.45.3-depup.0 | **Updated**: 12/13/2026 | **Import test**: passed
 
 ## What changed
 

@@ -1,0 +1,49 @@
+{
+  "name": "@depup/sveltejs__load-config",
+  "version": "0.2.4-depup.0",
+  "description": "Load Svelte config via vite.config or svelte.config (with updated dependencies)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sveltejs/language-tools.git"
+  },
+  "main": "dist/src/index.js",
+  "typings": "dist/src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "default": "./dist/src/index.js"
+    }
+  },
+  "files": [
+    "dist/src",
+    "changes.json",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">= 18.0.0"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^18.0.0",
+    "typescript": "^6.0.3"
+  },
+  "scripts": {
+    "build": "tsc"
+  },
+  "keywords": [
+    "@sveltejs/load-config",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "@sveltejs/load-config",
+    "originalVersion": "0.2.4",
+    "processedAt": "2026-12-13T00:40:37.715Z",
+    "smokeTest": "passed"
+  }
+}

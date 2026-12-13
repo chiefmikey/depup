@@ -1,0 +1,68 @@
+{
+  "name": "@depup/volar-service-prettier",
+  "version": "0.0.72-depup.0",
+  "description": "Integrate Prettier into Volar (with updated dependencies)",
+  "homepage": "https://github.com/volarjs/services/tree/master/packages/prettier",
+  "bugs": "https://github.com/volarjs/services/issues",
+  "sideEffects": false,
+  "keywords": [
+    "volar-service-prettier",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "volar-service"
+  ],
+  "types": "out/index.d.ts",
+  "license": "MIT",
+  "files": [
+    "**/*.js",
+    "**/*.d.ts",
+    "changes.json",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/volarjs/services.git",
+    "directory": "packages/prettier"
+  },
+  "author": {
+    "name": "Pacharapol Withayasakpunt",
+    "email": "polv@polv.cc",
+    "url": "https://www.polv.cc"
+  },
+  "dependencies": {
+    "vscode-uri": "^3.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "prettier": "^3.3.2"
+  },
+  "peerDependencies": {
+    "@volar/language-service": "~2.4.0",
+    "prettier": "^2.2 || ^3.0"
+  },
+  "peerDependenciesMeta": {
+    "prettier": {
+      "optional": true
+    },
+    "@volar/language-service": {
+      "optional": true
+    }
+  },
+  "gitHead": "0a632dee0d5255b809b0862b54132427fba2cc21",
+  "depup": {
+    "changes": {
+      "vscode-uri": {
+        "from": "^3.0.8",
+        "to": "^3.2.0"
+      }
+    },
+    "depsUpdated": 1,
+    "originalPackage": "volar-service-prettier",
+    "originalVersion": "0.0.72",
+    "processedAt": "2026-12-13T00:43:38.818Z",
+    "smokeTest": "passed"
+  }
+}

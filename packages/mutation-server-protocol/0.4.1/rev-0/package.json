@@ -1,0 +1,65 @@
+{
+  "name": "@depup/mutation-server-protocol",
+  "version": "0.4.1-depup.0",
+  "type": "module",
+  "description": "Schema validation for the mutation server protocol (MSP). (with updated dependencies)",
+  "main": "dist/schema.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc --build",
+    "test": "mocha dist/**/*.spec.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/stryker-mutator/editor-plugins.git",
+    "directory": "packages/mutation-server-protocol"
+  },
+  "files": [
+    "dist/",
+    "!dist/**/*.spec.+(js|d.ts)?(.map)",
+    "src/",
+    "!src/**/*.spec.ts",
+    "changes.json",
+    "README.md"
+  ],
+  "keywords": [
+    "mutation-server-protocol",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "msp",
+    "mutation-testing-protocol",
+    "mutation-testing",
+    "stryker",
+    "stryker-net",
+    "stryker-js",
+    "stryker4s"
+  ],
+  "author": "Jasper van der Veen",
+  "license": "Apache-2.0",
+  "bugs": {
+    "url": "https://github.com/stryker-mutator/editor-plugins/issues"
+  },
+  "homepage": "https://github.com/stryker-mutator/editor-plugins/tree/main/packages/mutation-server-protocol#readme",
+  "dependencies": {
+    "zod": "^4.6.7"
+  },
+  "gitHead": "47c1ee72b6238620474ec23082369491473d03dd",
+  "depup": {
+    "changes": {
+      "zod": {
+        "from": "^4.1.12",
+        "to": "^4.6.7"
+      }
+    },
+    "depsUpdated": 1,
+    "originalPackage": "mutation-server-protocol",
+    "originalVersion": "0.4.1",
+    "processedAt": "2026-12-13T00:42:30.161Z",
+    "smokeTest": "passed"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "name": "@depup/fastify__deepmerge",
+  "version": "4.0.0-depup.0",
+  "description": "Merges the enumerable properties of two or more objects deeply. (with updated dependencies)",
+  "main": "index.js",
+  "type": "commonjs",
+  "types": "types/index.d.ts",
+  "scripts": {
+    "lint": "eslint",
+    "lint:fix": "eslint --fix",
+    "test": "npm run test:unit && npm run test:typescript",
+    "test:typescript": "tstyche",
+    "test:unit": "c8 --all --include index.js --check-coverage --100 tape test/*.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fastify/deepmerge.git"
+  },
+  "keywords": [
+    "@fastify/deepmerge",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "merge",
+    "deep",
+    "recursive",
+    "object",
+    "immutable"
+  ],
+  "author": "Aras Abbasi <aras.abbasi@gmail.com>",
+  "contributors": [
+    {
+      "name": "Matteo Collina",
+      "email": "hello@matteocollina.com"
+    },
+    {
+      "name": "Manuel Spigolon",
+      "email": "behemoth89@gmail.com"
+    },
+    {
+      "name": "James Sumners",
+      "url": "https://james.sumners.info"
+    },
+    {
+      "name": "Frazer Smith",
+      "email": "frazer.dev@icloud.com",
+      "url": "https://github.com/fdawgs"
+    }
+  ],
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/fastify/deepmerge/issues"
+  },
+  "homepage": "https://github.com/fastify/deepmerge#readme",
+  "funding": [
+    {
+      "type": "github",
+      "url": "https://github.com/sponsors/fastify"
+    },
+    {
+      "type": "opencollective",
+      "url": "https://opencollective.com/fastify"
+    }
+  ],
+  "devDependencies": {
+    "c8": "^12.0.0",
+    "eslint": "^9.17.0",
+    "neostandard": "^0.13.0",
+    "tape": "^5.7.5",
+    "tstyche": "^7.0.0"
+  },
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "@fastify/deepmerge",
+    "originalVersion": "4.0.0",
+    "processedAt": "2026-12-13T00:39:50.336Z",
+    "smokeTest": "passed"
+  }
+}

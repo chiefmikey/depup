@@ -1,0 +1,80 @@
+{
+  "name": "@depup/hey-api__codegen-core",
+  "version": "0.9.1-depup.0",
+  "description": "🧱 TypeScript framework for generating files. (with updated dependencies)",
+  "keywords": [
+    "@hey-api/codegen-core",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "codegen",
+    "generator",
+    "javascript",
+    "node",
+    "typescript"
+  ],
+  "homepage": "https://heyapi.dev/",
+  "bugs": {
+    "url": "https://github.com/hey-api/hey-api/issues"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "Hey API",
+    "email": "lubos@heyapi.dev",
+    "url": "https://heyapi.dev"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hey-api/hey-api.git"
+  },
+  "funding": "https://github.com/sponsors/hey-api",
+  "files": [
+    "dist",
+    "LICENSE.md",
+    "README.md",
+    "changes.json"
+  ],
+  "type": "module",
+  "main": "./dist/index.mjs",
+  "types": "./dist/index.d.mts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.mts",
+      "import": "./dist/index.mjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "dependencies": {
+    "ansi-colors": "4.1.3",
+    "c12": "^4.0.0-rc.4",
+    "color-support": "1.1.3",
+    "@hey-api/types": "0.1.4"
+  },
+  "devDependencies": {
+    "eslint": "9.39.4",
+    "typescript": "6.0.3"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "build": "tsdown",
+    "dev": "tsdown --watch",
+    "typecheck": "tsgo --noEmit"
+  },
+  "depup": {
+    "changes": {
+      "c12": {
+        "from": "3.3.4",
+        "to": "^4.0.0-rc.4"
+      }
+    },
+    "depsUpdated": 1,
+    "originalPackage": "@hey-api/codegen-core",
+    "originalVersion": "0.9.1",
+    "processedAt": "2026-12-13T00:40:15.860Z",
+    "smokeTest": "passed"
+  }
+}

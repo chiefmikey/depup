@@ -1,0 +1,43 @@
+{
+  "name": "@depup/react-compiler-runtime",
+  "version": "1.0.0-depup.0",
+  "description": "Runtime for React Compiler (with updated dependencies)",
+  "license": "MIT",
+  "main": "dist/index.js",
+  "typings": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "src",
+    "changes.json",
+    "README.md"
+  ],
+  "peerDependencies": {
+    "react": "^17.0.0 || ^18.0.0 || ^19.0.0 || ^0.0.0-experimental"
+  },
+  "scripts": {
+    "build": "rimraf dist && tsup",
+    "test": "echo 'no tests'",
+    "watch": "yarn build --watch"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/facebook/react.git",
+    "directory": "compiler/packages/react-compiler-runtime"
+  },
+  "keywords": [
+    "react-compiler-runtime",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "react-compiler-runtime",
+    "originalVersion": "1.0.0",
+    "processedAt": "2026-12-13T00:42:47.200Z",
+    "smokeTest": "passed"
+  }
+}

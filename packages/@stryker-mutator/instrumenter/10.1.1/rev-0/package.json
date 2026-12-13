@@ -1,0 +1,128 @@
+{
+  "name": "@depup/stryker-mutator__instrumenter",
+  "version": "10.1.1-depup.0",
+  "description": "The code instrumenter used in Stryker, the JavaScript mutation testing framework (with updated dependencies)",
+  "main": "dist/src/index.js",
+  "type": "module",
+  "files": [
+    "dist/src",
+    "src",
+    "changes.json",
+    "README.md"
+  ],
+  "exports": {
+    ".": "./dist/src/index.js",
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "test": "c8 npm run mocha",
+    "mocha": "mocha",
+    "stryker": "node ../core/bin/stryker.js run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/stryker-mutator/stryker-js.git",
+    "directory": "packages/instrumenter"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "author": "Nico Jansen <jansennico@gmail.com>",
+  "contributors": [
+    "Simon de Lang <simondelang@gmail.com>",
+    "Nico Jansen <jansennico@gmail.com>"
+  ],
+  "license": "Apache-2.0",
+  "bugs": {
+    "url": "https://github.com/stryker-mutator/stryker-js/issues"
+  },
+  "homepage": "https://stryker-mutator.io",
+  "dependencies": {
+    "@babel/core": "^8.1.7",
+    "@babel/generator": "^8.1.7",
+    "@babel/parser": "^8.1.7",
+    "@babel/plugin-proposal-decorators": "^8.1.7",
+    "@babel/plugin-transform-explicit-resource-management": "^8.1.5",
+    "@babel/preset-react": "^8.1.5",
+    "@babel/preset-typescript": "^8.1.5",
+    "@babel/traverse": "^8.1.7",
+    "@stryker-mutator/api": "10.1.1",
+    "@stryker-mutator/util": "10.1.1",
+    "angular-html-parser": "^10.13.0",
+    "semver": "^7.8.6",
+    "tslib": "^2.9.1",
+    "weapon-regex": "^2.0.6"
+  },
+  "devDependencies": {
+    "@stryker-mutator/test-helpers": "10.1.1",
+    "@types/estree": "1.0.9",
+    "@types/semver": "7.8.0",
+    "svelte": "5.56.10"
+  },
+  "gitHead": "959127763e5bbe2eb65f5341a8161780d6d8a476",
+  "keywords": [
+    "@stryker-mutator/instrumenter",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {
+      "@babel/core": {
+        "from": "~8.0.0",
+        "to": "^8.1.7"
+      },
+      "@babel/generator": {
+        "from": "~8.0.0",
+        "to": "^8.1.7"
+      },
+      "@babel/parser": {
+        "from": "~8.0.0",
+        "to": "^8.1.7"
+      },
+      "@babel/plugin-proposal-decorators": {
+        "from": "~8.0.0",
+        "to": "^8.1.7"
+      },
+      "@babel/plugin-transform-explicit-resource-management": {
+        "from": "^8.0.0",
+        "to": "^8.1.5"
+      },
+      "@babel/preset-react": {
+        "from": "~8.0.0",
+        "to": "^8.1.5"
+      },
+      "@babel/preset-typescript": {
+        "from": "~8.0.0",
+        "to": "^8.1.5"
+      },
+      "@babel/traverse": {
+        "from": "~8.0.4",
+        "to": "^8.1.7"
+      },
+      "angular-html-parser": {
+        "from": "~10.11.0",
+        "to": "^10.13.0"
+      },
+      "semver": {
+        "from": "~7.8.0",
+        "to": "^7.8.6"
+      },
+      "tslib": {
+        "from": "2.8.1",
+        "to": "^2.9.1"
+      },
+      "weapon-regex": {
+        "from": "~2.0.0",
+        "to": "^2.0.6"
+      }
+    },
+    "depsUpdated": 12,
+    "originalPackage": "@stryker-mutator/instrumenter",
+    "originalVersion": "10.1.1",
+    "processedAt": "2026-12-13T00:40:36.447Z",
+    "smokeTest": "failed"
+  }
+}

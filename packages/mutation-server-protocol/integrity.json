@@ -1,0 +1,17 @@
+{
+  "0.4.1": {
+    "0": {
+      "changes": {
+        "zod": {
+          "from": "^4.1.12",
+          "to": "^4.6.7"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-13T00:42:30.731Z",
+      "version": "0.4.1-depup.0"
+    }
+  }
+}

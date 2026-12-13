@@ -1,0 +1,21 @@
+{
+  "0.0.72": {
+    "0": {
+      "changes": {
+        "vscode-uri": {
+          "from": "^3.0.8",
+          "to": "^3.2.0"
+        },
+        "yaml-language-server": {
+          "from": "~1.24.0",
+          "to": "^2.0.0"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-13T00:43:39.927Z",
+      "version": "0.0.72-depup.0"
+    }
+  }
+}

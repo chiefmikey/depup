@@ -1,0 +1,31 @@
+{
+  "name": "@depup/babel-plugin-react-native-web",
+  "version": "0.21.4-depup.0",
+  "description": "Babel plugin for React Native for Web (with updated dependencies)",
+  "main": "index.js",
+  "devDependencies": {
+    "babel-plugin-tester": "^10.1.0"
+  },
+  "author": "Nicolas Gallagher",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/necolas/react-native-web.git"
+  },
+  "keywords": [
+    "babel-plugin-react-native-web",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "babel-plugin-react-native-web",
+    "originalVersion": "0.21.4",
+    "processedAt": "2026-12-13T00:41:25.408Z",
+    "smokeTest": "passed"
+  }
+}
