@@ -12,7 +12,7 @@ npm install @depup/ghost
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 6.83.0 | **DepUp version**: 6.83.0-depup.2 | **Updated**: 12/11/2026 | **Import test**: failed
+**Original version**: 6.83.0 | **DepUp version**: 6.83.0-depup.3 | **Updated**: 12/13/2026 | **Import test**: failed
 
 ## What changed
 
@@ -30,25 +30,25 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | file-type | `21.3.4` | `^22.3.0` |
 | form-data | `4.0.6` | `^4.0.7` |
 | glob | `14.0.8` | `^15.0.3` |
-| got | `16.2.0` | `^16.3.1` |
-| hono | `4.13.23` | `^5.0.1` |
+| got | `16.2.0` | `^16.3.2` |
+| hono | `4.13.23` | `^5.0.2` |
 | html5parser | `2.0.2` | `^3.0.0` |
 | intl-messageformat | `5.4.3` | `^12.2.1` |
 | jose | `6.3.0` | `^6.3.1` |
 | js-yaml | `4.3.3` | `^5.6.0` |
-| jsdom | `30.1.3` | `^31.2.0` |
+| jsdom | `30.1.3` | `^31.3.0` |
 | juice | `11.1.1` | `^12.2.8` |
 | lru-cache | `11.5.4` | `^11.6.0` |
 | mailgun.js | `10.4.0` | `^14.1.2` |
 | mime-types | `2.1.35` | `^3.0.2` |
 | mingo | `2.5.3` | `^7.2.8` |
-| mppx | `0.17.4` | `^0.22.11` |
+| mppx | `0.17.4` | `^0.22.14` |
 | mysql2 | `3.26.4` | `^3.26.6` |
 | nodemailer | `10.6.4` | `^10.6.6` |
 | otplib | `12.0.1` | `^13.6.0` |
 | stripe | `8.222.0` | `^23.3.0` |
 | temporal-polyfill | `0.3.2` | `^1.0.9` |
-| tldts | `^7.4.4` | `^7.6.7` |
+| tldts | `^7.4.4` | `^7.6.8` |
 | type-fest | `5.10.0` | `^6.0.3` |
 | ua-parser-js | `1.0.42` | `^2.0.11` |
 
