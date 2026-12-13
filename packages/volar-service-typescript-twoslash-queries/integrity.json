@@ -1,0 +1,17 @@
+{
+  "0.0.72": {
+    "0": {
+      "changes": {
+        "vscode-uri": {
+          "from": "^3.0.8",
+          "to": "^3.2.0"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-13T00:43:40.540Z",
+      "version": "0.0.72-depup.0"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "3.1.4": {
+    "0": {
+      "changes": {
+        "@vue/compiler-sfc": {
+          "from": "^3.5.22",
+          "to": "^3.5.47"
+        },
+        "ast-kit": {
+          "from": "^2.1.2",
+          "to": "^3.0.1"
+        },
+        "local-pkg": {
+          "from": "^1.1.2",
+          "to": "^2.0.0"
+        },
+        "magic-string-ast": {
+          "from": "^1.0.2",
+          "to": "^2.1.1"
+        },
+        "unplugin-utils": {
+          "from": "^0.3.0",
+          "to": "^0.3.2"
+        }
+      },
+      "depsUpdated": 5,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-13T00:40:57.251Z",
+      "version": "3.1.4-depup.0"
+    }
+  }
+}

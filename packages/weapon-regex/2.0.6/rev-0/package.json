@@ -1,0 +1,42 @@
+{
+  "name": "@depup/weapon-regex",
+  "type": "module",
+  "version": "2.0.6-depup.0",
+  "description": "Weapon regeX mutates regular expressions for use in mutation testing. (with updated dependencies)",
+  "main": "./main.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./main.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/stryker-mutator/weapon-regex.git"
+  },
+  "keywords": [
+    "weapon-regex",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "regex",
+    "regexp",
+    "regular expression",
+    "mutate",
+    "mutation",
+    "mutator"
+  ],
+  "license": "Apache-2.0",
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "weapon-regex",
+    "originalVersion": "2.0.6",
+    "processedAt": "2026-12-13T00:43:41.555Z",
+    "smokeTest": "passed"
+  }
+}

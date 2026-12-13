@@ -1,0 +1,50 @@
+{
+  "name": "@depup/argue-cli",
+  "type": "module",
+  "version": "3.2.1-depup.0",
+  "description": "A thin and strongly typed CLI arguments parser for Node.js. (with updated dependencies)",
+  "author": "dangreen",
+  "license": "MIT",
+  "funding": "https://ko-fi.com/dangreen",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TrigenSoftware/Argue.git"
+  },
+  "bugs": {
+    "url": "https://github.com/TrigenSoftware/Argue/issues"
+  },
+  "keywords": [
+    "argue-cli",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "cli",
+    "arguments",
+    "parser",
+    "console",
+    "terminal"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "types": "./dist/index.d.ts",
+  "exports": {
+    "types": "./dist/index.d.ts",
+    "import": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "changes.json",
+    "README.md"
+  ],
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "argue-cli",
+    "originalVersion": "3.2.1",
+    "processedAt": "2026-12-13T00:40:59.744Z",
+    "smokeTest": "passed"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "3.6.0": {
+    "0": {
+      "changes": {
+        "eciesjs": {
+          "from": "^0.5.1",
+          "to": "^0.5.2"
+        },
+        "jose": {
+          "from": "^6.2.19",
+          "to": "^6.3.1"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-13T00:43:19.547Z",
+      "version": "3.6.0-depup.0"
+    }
+  }
+}

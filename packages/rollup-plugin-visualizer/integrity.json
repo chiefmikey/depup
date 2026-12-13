@@ -1,0 +1,25 @@
+{
+  "7.3.0": {
+    "0": {
+      "changes": {
+        "open": {
+          "from": "^11.0.0",
+          "to": "^11.0.4"
+        },
+        "picomatch": {
+          "from": "^4.0.5",
+          "to": "^4.0.7"
+        },
+        "yargs": {
+          "from": "^18.1.0",
+          "to": "^18.2.1"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-13T00:43:04.717Z",
+      "version": "7.3.0-depup.0"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "name": "@depup/emmetio__stream-reader",
+  "version": "2.2.0-depup.0",
+  "description": "Reads text as stream (with updated dependencies)",
+  "main": "dist/stream-reader.cjs.js",
+  "module": "dist/stream-reader.es.js",
+  "scripts": {
+    "test": "mocha",
+    "build": "rollup -c"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/emmetio/stream-reader.git"
+  },
+  "keywords": [
+    "@emmetio/stream-reader",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "emmet",
+    "stream",
+    "reader"
+  ],
+  "author": "Sergey Chikuyonok <serge.che@gmail.com>",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/emmetio/stream-reader/issues"
+  },
+  "homepage": "https://github.com/emmetio/stream-reader#readme",
+  "devDependencies": {
+    "babel-plugin-transform-es2015-modules-commonjs": "^6.18.0",
+    "babel-register": "^6.18.0",
+    "mocha": "^3.2.0",
+    "rollup": "^0.41.1"
+  },
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "@emmetio/stream-reader",
+    "originalVersion": "2.2.0",
+    "processedAt": "2026-12-13T00:39:51.195Z",
+    "smokeTest": "passed"
+  }
+}

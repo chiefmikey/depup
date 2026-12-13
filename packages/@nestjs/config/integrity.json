@@ -1,0 +1,25 @@
+{
+  "12.1.1": {
+    "0": {
+      "changes": {
+        "dotenv": {
+          "from": "18.0.3",
+          "to": "^18.0.10"
+        },
+        "dotenv-expand": {
+          "from": "13.0.0",
+          "to": "^1000.0.0"
+        },
+        "es-toolkit": {
+          "from": "1.53.1",
+          "to": "^1.54.0"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-13T00:40:11.221Z",
+      "version": "12.1.1-depup.0"
+    }
+  }
+}
