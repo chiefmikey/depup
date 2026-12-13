@@ -12,7 +12,7 @@ npm install @depup/oclif
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 6.0.19 | **DepUp version**: 6.0.19-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 6.0.19 | **DepUp version**: 6.0.19-depup.1 | **Updated**: 12/13/2026 | **Import test**: passed
 
 ## What changed
 
@@ -20,11 +20,11 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 |------------|----------|--------|
 | @aws-sdk/client-cloudfront | `^3.1155.0` | `^3.1189.0` |
 | @aws-sdk/client-s3 | `^3.1154.0` | `^3.1189.0` |
-| @inquirer/confirm | `^3.1.22` | `^7.0.0` |
-| @inquirer/input | `^2.2.4` | `^6.0.0` |
-| @inquirer/select | `^2.5.0` | `^6.0.0` |
+| @inquirer/confirm | `^3.1.22` | `^8.0.0` |
+| @inquirer/input | `^2.2.4` | `^7.0.0` |
+| @inquirer/select | `^2.5.0` | `^7.0.0` |
 | @oclif/core | `^5.0.0` | `^5.1.17` |
-| @oclif/plugin-help | `^7.0.4` | `^7.0.12` |
+| @oclif/plugin-help | `^7.0.4` | `^7.0.13` |
 | @oclif/plugin-warn-if-update-available | `^4.0.4` | `^4.0.5` |
 | ansis | `^3.16.0` | `^4.5.0` |
 | change-case | `^4` | `^5.4.4` |
@@ -32,7 +32,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | debug | `^4.4.0` | `^4.4.3` |
 | ejs | `^3.1.10` | `^7.0.2` |
 | fs-extra | `^8.1` | `^11.4.1` |
-| got | `^13` | `^16.3.1` |
+| got | `^13` | `^16.3.2` |
 | normalize-package-data | `^6` | `^9.0.0` |
 | semver | `^7.8.5` | `^7.8.6` |
 | validate-npm-package-name | `^5.0.1` | `^8.0.0` |
