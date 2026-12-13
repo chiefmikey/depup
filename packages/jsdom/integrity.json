@@ -895,5 +895,15 @@
       "timestamp": "2026-12-11T01:55:02.608Z",
       "version": "31.2.0-depup.0"
     }
+  },
+  "31.3.0": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-13T16:08:35.115Z",
+      "version": "31.3.0-depup.0"
+    }
   }
 }
