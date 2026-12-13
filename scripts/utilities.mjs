@@ -166,6 +166,63 @@ export async function hasUnpublishedFailedRevision(
 }
 
 /**
+ * True when integrity.json data ({ [version]: { [revision]: { status } } })
+ * records at least one revision that reached npm. 'skipped' (nothing to bump)
+ * and 'failed' revisions never did.
+ */
+export function hasPublishedRevision(integrityData) {
+  if (
+    integrityData === null ||
+    typeof integrityData !== 'object' ||
+    Array.isArray(integrityData)
+  ) {
+    return false;
+  }
+  return Object.values(integrityData).some(
+    (versionEntry) =>
+      versionEntry !== null &&
+      typeof versionEntry === 'object' &&
+      !Array.isArray(versionEntry) &&
+      Object.values(versionEntry).some(
+        (rev) =>
+          rev !== null && typeof rev === 'object' && rev.status === 'published',
+      ),
+  );
+}
+
+/**
+ * False only when packages/<name>/integrity.json under `root` proves the name
+ * was never published as @depup (absent, or no revision with status
+ * 'published'). Anything unreadable, corrupt or odd counts as published, so
+ * the normal processing path reports it instead of the name being silently
+ * queued.
+ */
+export async function hasBeenPublished(name, root) {
+  if (typeof name !== 'string' || name === '' || name.includes('..')) {
+    return true;
+  }
+  try {
+    const data = await fs.readFile(
+      path.join(root, 'packages', name, 'integrity.json'),
+    );
+    return hasPublishedRevision(JSON.parse(data));
+  } catch (error) {
+    return !(error.code === 'ENOENT' || error.code === 'ENOTDIR');
+  }
+}
+
+/**
+ * The packages ({ name }) that were published as @depup before, in order.
+ * Used after the token cutoff to leave brand-new names out of a run.
+ */
+export async function excludeNeverPublished(packages, root) {
+  const published = await Promise.all(
+    packages.map(async (package_) => hasBeenPublished(package_?.name, root)),
+  );
+  return packages.filter((_package, index) => published[index]);
+}
+
+/**
  * Parse shard configuration from SHARD_INDEX / SHARD_TOTAL env vars.
  * Used by cron-discover and cron-sync for parallel runner support.
  */

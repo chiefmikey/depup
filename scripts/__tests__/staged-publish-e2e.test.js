@@ -279,6 +279,7 @@ describe('secretless stage -> publish-only -> commit, against a fake registry', 
       expect(
         Object.keys(canary.env).filter((name) => credentialLooking.test(name)),
       ).toEqual([]);
+
       for (const secret of SECRET_VALUES) {
         expect(JSON.stringify(canary.env)).not.toContain(secret);
       }
@@ -496,6 +497,7 @@ describe('secretless stage -> publish-only -> commit, against a fake registry', 
     it('wrote results the commit job can use', () => {
       expect(JSON.parse(readFileSync(resultsFile, 'utf8')).results).toEqual([
         {
+          auth: 'token',
           baseVersion: '1.0.0',
           originalName: 'canary-pkg',
           outcome: 'published',
@@ -590,7 +592,7 @@ describe('secretless stage -> publish-only -> commit, against a fake registry', 
         'package.tgz',
       );
       const bytes = readFileSync(tarball);
-      bytes[bytes.length - 10] ^= 0xFF;
+      bytes[bytes.length - 10] ^= 0xff;
       writeFileSync(tarball, bytes);
       const publishedBefore = registry.published.size;
       const requestsBefore = registry.requests.length;

@@ -24,10 +24,11 @@ on:
 # ONLY in the discover and sync jobs, which reference no secret at all and stage
 # their results as artifacts. The npm token and the signing key live in jobs
 # that run no package code:
-#   preflight          NPM_TOKEN + GPG key, only to fail fast (npm whoami,
+#   preflight          NPM_TOKEN + GPG key, only to check them (npm whoami warns,
 #                      gpg --show-keys); no checkout, no package data.
-#   <chain>-publish    NPM_TOKEN only. Validates the staged tarballs as data
-#                      and runs `npm publish --ignore-scripts` on them.
+#   <chain>-publish    NPM_TOKEN and an OIDC id-token (npm trusted publishing)
+#                      only. Validates the staged tarballs as data and runs
+#                      `npm publish --ignore-scripts` on them.
 #   <chain>-commit     GPG key + push credential (the deploy key). Validates the
 #                      package data artifact, records confirmed publishes, signs
 #                      and pushes.
@@ -56,13 +57,15 @@ jobs:
           node-version: '24'
           registry-url: 'https://registry.npmjs.org'
 
-      - name: Verify npm auth (fail fast on dead NPM_TOKEN)
+      # A warning, not a blocker: existing packages publish through trusted
+      # publishing (OIDC) with a dead token. Only first publishes of new names
+      # need it.
+      - name: Verify npm auth (warn on dead NPM_TOKEN)
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
         run: |
           if ! npm whoami; then
-            echo "::error::NPM_TOKEN is invalid or expired (npm whoami failed). Rotate the npm automation token at npmjs.com and update the NPM_TOKEN repo secret. Aborting early to avoid wasting CI minutes."
-            exit 1
+            echo "::warning::NPM_TOKEN is invalid or expired (npm whoami failed). Existing packages still publish through npm trusted publishing (OIDC), but new package names cannot be first-published until the token is rotated: rotate the npm automation token at npmjs.com and update the NPM_TOKEN repo secret."
           fi
 
       # The key itself is imported only in the commit jobs; this check only fails
@@ -202,9 +205,13 @@ jobs:
     if: ${{ !cancelled() && needs.discover.result != 'skipped' }}
     runs-on: ubuntu-latest
     timeout-minutes: 45
-    # Holds NPM_TOKEN and nothing else; runs no package code.
+    # Holds NPM_TOKEN (first publishes of new names, and the fallback for a
+    # package without a trust config until the cutoff in
+    # scripts/publish-policy.mjs) and an OIDC id-token (npm trusted
+    # publishing, no token); runs no package code.
     permissions:
       contents: read
+      id-token: write
     strategy:
       fail-fast: false
       matrix:
@@ -221,6 +228,27 @@ jobs:
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           node-version: '24'
+
+      # Trusted publishing (OIDC) needs npm 11.5.1 or newer. Node 24 from
+      # setup-node ships it; upgrading is only a safety net.
+      - name: Ensure npm supports trusted publishing
+        run: |
+          min=11.5.1
+          at_least_min() {
+            [ "$(printf '%s\n%s\n' "$min" "$1" | sort -V | head -n 1)" = "$min" ]
+          }
+          current=$(npm --version)
+          echo "npm $current"
+          if ! at_least_min "$current"; then
+            echo "::warning::npm $current is older than $min (needed for trusted publishing); upgrading"
+            npm install -g 'npm@^11.15.0'
+            current=$(npm --version)
+            echo "npm $current"
+          fi
+          if ! at_least_min "$current"; then
+            echo "::error::npm $current is older than $min; npm trusted publishing (OIDC) needs npm $min or newer."
+            exit 1
+          fi
 
       # No artifact means this shard staged nothing.
       - name: Download Staged Packages
@@ -563,9 +591,13 @@ jobs:
     if: ${{ !cancelled() && needs.sync.result != 'skipped' }}
     runs-on: ubuntu-latest
     timeout-minutes: 45
-    # Holds NPM_TOKEN and nothing else; runs no package code.
+    # Holds NPM_TOKEN (first publishes of new names, and the fallback for a
+    # package without a trust config until the cutoff in
+    # scripts/publish-policy.mjs) and an OIDC id-token (npm trusted
+    # publishing, no token); runs no package code.
     permissions:
       contents: read
+      id-token: write
     strategy:
       fail-fast: false
       matrix:
@@ -582,6 +614,27 @@ jobs:
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           node-version: '24'
+
+      # Trusted publishing (OIDC) needs npm 11.5.1 or newer. Node 24 from
+      # setup-node ships it; upgrading is only a safety net.
+      - name: Ensure npm supports trusted publishing
+        run: |
+          min=11.5.1
+          at_least_min() {
+            [ "$(printf '%s\n%s\n' "$min" "$1" | sort -V | head -n 1)" = "$min" ]
+          }
+          current=$(npm --version)
+          echo "npm $current"
+          if ! at_least_min "$current"; then
+            echo "::warning::npm $current is older than $min (needed for trusted publishing); upgrading"
+            npm install -g 'npm@^11.15.0'
+            current=$(npm --version)
+            echo "npm $current"
+          fi
+          if ! at_least_min "$current"; then
+            echo "::error::npm $current is older than $min; npm trusted publishing (OIDC) needs npm $min or newer."
+            exit 1
+          fi
 
       # No artifact means this shard staged nothing (everything up to date).
       - name: Download Staged Packages

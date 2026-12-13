@@ -53,7 +53,14 @@ const stepsOf = (document_) =>
 
 const jobOf = (name) => requestDocument.jobs[name];
 const stepNamed = (job, name) => job.steps.find((step) => step.name === name);
-const runsOf = (job) => job.steps.map((step) => step.run).filter(Boolean);
+// The publish jobs may upgrade npm itself (trusted publishing needs 11.5.1+):
+// that one global self-upgrade is not package content.
+const NPM_SELF_UPGRADE = /^.*\bnpm install -g 'npm@\^11\.15\.0'.*$/gmu;
+const withoutNpmSelfUpgrade = (run) => run.replaceAll(NPM_SELF_UPGRADE, '');
+const runsOf = (job) =>
+  job.steps
+    .map((step) => step.run && withoutNpmSelfUpgrade(step.run))
+    .filter(Boolean);
 
 // Every distinct `secrets.NAME` a parsed job refers to, sorted.
 const secretsOf = (job) =>
@@ -150,7 +157,7 @@ describe('process-package-request.yml', () => {
       expect(block).toContain('[ -z "$GPG_PRIVATE_KEY" ]');
     });
 
-    it('verifies NPM_TOKEN before the publish step', () => {
+    it('checks NPM_TOKEN before the publish step and only warns when it is dead', () => {
       const whoami = requestText.indexOf('- name: Verify npm auth');
       const publish = requestText.indexOf('- name: Publish Staged Package');
 
@@ -161,7 +168,11 @@ describe('process-package-request.yml', () => {
 
       expect(block).toContain(`NODE_AUTH_TOKEN: ${expr('secrets.NPM_TOKEN')}`);
       expect(block).toContain('npm whoami');
-      expect(block).toContain('::error::');
+      // A dead token must not block publishing existing packages (OIDC).
+      expect(block).toContain('::warning::');
+      expect(block).toContain('trusted publishing');
+      expect(block).not.toContain('::error::');
+      expect(block).not.toContain('exit 1');
     });
   });
 
@@ -472,7 +483,11 @@ describe('process-package-request.yml', () => {
       // publish only runs after a successful process job, which itself only
       // runs when the gate allowed the request.
       expect(jobOf('publish').needs).toStrictEqual(['gate', 'process']);
-      expect(jobOf('publish').if).toBe("needs.process.result == 'success'");
+      // (and not for a request queued after the token cutoff, which stages
+      // nothing).
+      expect(jobOf('publish').if).toBe(
+        "needs.process.result == 'success' && needs.process.outputs.queued != 'true'",
+      );
       expect(jobOf('commit').needs).toStrictEqual([
         'gate',
         'process',
@@ -756,11 +771,14 @@ describe('process-package-request.yml', () => {
       ).toBeUndefined();
     });
 
-    it('publish job holds NPM_TOKEN and nothing else, and runs no package code', () => {
+    it('publish job holds NPM_TOKEN and an OIDC id-token and nothing else, and runs no package code', () => {
       const publishJob = jobOf('publish');
 
       expect(secretsOf(publishJob)).toStrictEqual(['NPM_TOKEN']);
-      expect(publishJob.permissions).toStrictEqual({ contents: 'read' });
+      expect(publishJob.permissions).toStrictEqual({
+        contents: 'read',
+        'id-token': 'write',
+      });
       expect(
         stepNamed(publishJob, 'Checkout Publisher').with['persist-credentials'],
       ).toBe(false);
@@ -898,6 +916,7 @@ describe('process-package-request.yml', () => {
         npm_outcome: expr('steps.npm-info.outcome'),
         package_name: expr('steps.parse.outputs.package_name'),
         parse_outcome: expr('steps.parse.outcome'),
+        queued: expr('steps.queue-decision.outputs.queued'),
         test_failed: expr('steps.stage.outputs.test_failed'),
         validate_outcome: expr('steps.validate-package-name.outcome'),
       });

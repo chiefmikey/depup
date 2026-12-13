@@ -22,6 +22,9 @@ const workflowsDirectory = path.resolve(
 const loadWorkflow = (name) =>
   yaml.load(readFileSync(path.join(workflowsDirectory, name), 'utf8'));
 
+// The publish job may upgrade npm itself (trusted publishing needs 11.5.1+).
+const NPM_SELF_UPGRADE = /^.*\bnpm install -g 'npm@\^11\.15\.0'.*$/gmu;
+
 const PACKAGE_CODE_PATTERN =
   /cron:discover|cron:sync|scripts\/depup\.mjs|npm run depup|docker "\$\{DOCKER_ARGS/u;
 
@@ -74,8 +77,10 @@ describe.each([
 
   it('the publish job runs no package code', () => {
     for (const step of publish.steps) {
-      expect(step.run ?? '').not.toMatch(PACKAGE_CODE_PATTERN);
-      expect(step.run ?? '').not.toMatch(/\bnpm (?:ci|install|i|run|test)\b/u);
+      const run = (step.run ?? '').replaceAll(NPM_SELF_UPGRADE, '');
+
+      expect(run).not.toMatch(PACKAGE_CODE_PATTERN);
+      expect(run).not.toMatch(/\bnpm (?:ci|install|i|run|test)\b/u);
     }
   });
 });

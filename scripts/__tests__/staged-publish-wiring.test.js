@@ -274,7 +274,7 @@ describe('static guards on the staged modules', () => {
 
     for (const specifier of specifiers) {
       expect(specifier).toMatch(
-        /^(?:node:[\w/]+|\.\/(?:staged-[\w-]+|utilities)\.mjs)$/u,
+        /^(?:node:[\w/]+|\.\/(?:staged-[\w-]+|utilities|publish-policy)\.mjs)$/u,
       );
     }
   });

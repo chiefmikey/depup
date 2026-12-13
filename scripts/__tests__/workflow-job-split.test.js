@@ -56,7 +56,12 @@ const SECRET_NAMES = [
 ];
 
 const stepsOf = (job) => job.steps ?? [];
-const runsOf = (job) => stepsOf(job).map((step) => step.run ?? '');
+// The publish jobs may upgrade npm itself (trusted publishing needs 11.5.1+):
+// that one global self-upgrade is not package content.
+const NPM_SELF_UPGRADE = /^.*\bnpm install -g 'npm@\^11\.15\.0'.*$/gmu;
+const withoutNpmSelfUpgrade = (run) => run.replaceAll(NPM_SELF_UPGRADE, '');
+const runsOf = (job) =>
+  stepsOf(job).map((step) => withoutNpmSelfUpgrade(step.run ?? ''));
 const text = (job) => JSON.stringify(job);
 const holdsSecret = (job) =>
   SECRET_NAMES.some((name) => text(job).includes(`secrets.${name}`));
@@ -281,15 +286,18 @@ describe.each(CHAINS)(
     });
 
     describe('publish job', () => {
-      it('holds NPM_TOKEN and nothing else', () => {
+      it('holds NPM_TOKEN (plus an OIDC id-token, see permissions) and nothing else', () => {
         expect(secretsOf(publish)).toStrictEqual(['NPM_TOKEN']);
         expect(JSON.stringify(publish.env ?? {})).not.toContain('NPM_TOKEN');
       });
 
-      it('is read-only and checks out only the scripts, without a credential', () => {
+      it('is read-only apart from the OIDC id-token, and checks out only the scripts, without a credential', () => {
         const checkout = checkoutOf(publish);
 
-        expect(publish.permissions).toStrictEqual({ contents: 'read' });
+        expect(publish.permissions).toStrictEqual({
+          contents: 'read',
+          'id-token': 'write',
+        });
         expect(checkout.with['persist-credentials']).toBe(false);
         expect(checkout.with['sparse-checkout']).toContain('scripts');
       });

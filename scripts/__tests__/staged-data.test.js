@@ -540,6 +540,15 @@ describe('recording publish results', () => {
   });
   const resultsText = (results) => JSON.stringify({ results, schema: 1 });
 
+  it('accepts the auth field (oidc or token) the publish job records', () => {
+    for (const auth of ['oidc', 'token']) {
+      expect(parseResults(resultsText([entry({ auth })]))).toHaveLength(1);
+      expect(
+        parseResults(resultsText([entry({ auth, outcome: 'failed' })])),
+      ).toHaveLength(1);
+    }
+  });
+
   it('parses a valid results file and refuses inconsistent ones', () => {
     expect(parseResults(resultsText([entry()]))).toHaveLength(1);
     expect(

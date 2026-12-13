@@ -7,7 +7,13 @@ import chalk from 'chalk';
 import ora from 'ora';
 
 import { isDeprecated } from './deprecation.mjs';
-import { getShardConfig, logFailureBreakdown, sleep } from './utilities.mjs';
+import { tokenPublishAllowed } from './publish-policy.mjs';
+import {
+  excludeNeverPublished,
+  getShardConfig,
+  logFailureBreakdown,
+  sleep,
+} from './utilities.mjs';
 
 const require = createRequire(import.meta.url);
 const npmregfetch = require('npm-registry-fetch');
@@ -123,7 +129,13 @@ class PackageDiscoverer {
     // Fail fast if NPM_TOKEN is missing (prevents wasting CI minutes on
     // packages that would all fail at the publish step). A staged run
     // (DEPUP_STAGE_DIR) deliberately has no token: a publish-only job holds it.
-    if (!process.env.NPM_TOKEN && !process.env.DEPUP_STAGE_DIR) {
+    // After the token cutoff existing packages publish through trusted
+    // publishing (OIDC), so a missing token no longer blocks discovery.
+    if (
+      !process.env.NPM_TOKEN &&
+      !process.env.DEPUP_STAGE_DIR &&
+      this.tokenPublishAllowedNow()
+    ) {
       console.error(
         chalk.red('NPM_TOKEN is required for publishing. Aborting discovery.'),
       );
@@ -139,7 +151,14 @@ class PackageDiscoverer {
       spinner.succeed(`Found ${topPackages.length} top packages`);
       this.assertPackageListUsable(topPackages);
 
-      const packagesToProcess = topPackages.slice(0, this.maxPackages);
+      // After the token cutoff a brand-new name cannot be first-published
+      // (only existing names publish through OIDC): skip it instead of
+      // staging it. The queue is the package lists; nothing is stored.
+      const runnable = this.tokenPublishAllowedNow()
+        ? topPackages
+        : await excludeNeverPublished(topPackages, process.cwd());
+      this.queuedCount = topPackages.length - runnable.length;
+      const packagesToProcess = runnable.slice(0, this.maxPackages);
       const { failedPackages, processedPackages } =
         await this.processBatches(packagesToProcess);
 
@@ -153,6 +172,10 @@ class PackageDiscoverer {
       console.error(chalk.red('Error:'), error.message);
       process.exit(1);
     }
+  }
+
+  tokenPublishAllowedNow() {
+    return tokenPublishAllowed(this.now(), process.env);
   }
 
   // An empty list is never a successful discovery: it means every list was
@@ -195,9 +218,18 @@ class PackageDiscoverer {
 
     // Machine-readable summary for GitHub step summary. Keys processed/failed/
     // skipped keep their order; extra keys are only appended when non-zero.
-    const extra = this.versionFetchFailures
+    // Queued names are neither failed nor skipped, and are outside the
+    // systemic-failure rate below.
+    if (this.queuedCount > 0) {
+      console.log(
+        `${this.queuedCount} new package(s) queued: awaiting npm namespace-wide trusted publishing`,
+      );
+    }
+    const fetchExtra = this.versionFetchFailures
       ? ` fetchfailed=${this.versionFetchFailures}`
       : '';
+    const queuedExtra = this.queuedCount ? ` queued=${this.queuedCount}` : '';
+    const extra = `${fetchExtra}${queuedExtra}`;
     console.log(
       `DEPUP_SUMMARY processed=${processedPackages.length} failed=${failedPackages.length} skipped=${skipped}${extra}`,
     );
@@ -985,6 +1017,9 @@ class PackageDiscoverer {
     'zustand',
   ];
   maxPackages = 600;
+  // Injectable clock: tests pin the token cutoff without touching the date.
+  now = () => new Date();
+  queuedCount = 0;
   rateLimitDelay = 100;
   registry = 'https://registry.npmjs.org';
   versionFetchAttempts = 0;
