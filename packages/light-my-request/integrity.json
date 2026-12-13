@@ -138,6 +138,23 @@
       "status": "published",
       "timestamp": "2026-12-11T16:12:49.004Z",
       "version": "7.0.3-depup.0"
+    },
+    "1": {
+      "changes": {
+        "cookie": {
+          "from": "^2.0.0",
+          "to": "^2.0.2"
+        },
+        "set-cookie-parser": {
+          "from": "^4.0.0",
+          "to": "^4.1.0"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-13T08:09:57.251Z",
+      "version": "7.0.3-depup.1"
     }
   }
 }

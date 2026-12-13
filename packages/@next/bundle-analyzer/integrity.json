@@ -607,19 +607,6 @@
     }
   },
   "16.5.1": {
-    "1": {
-      "changes": {
-        "webpack-bundle-analyzer": {
-          "from": "4.10.1",
-          "to": "^5.4.3"
-        }
-      },
-      "depsUpdated": 1,
-      "smokeTest": "passed",
-      "status": "failed",
-      "timestamp": "2026-12-11T16:08:12.172Z",
-      "version": "16.5.1-depup.1"
-    },
     "2": {
       "changes": {
         "webpack-bundle-analyzer": {
@@ -671,6 +658,19 @@
       "status": "failed",
       "timestamp": "2026-12-13T00:40:13.017Z",
       "version": "16.5.1-depup.5"
+    },
+    "6": {
+      "changes": {
+        "webpack-bundle-analyzer": {
+          "from": "4.10.1",
+          "to": "^5.4.3"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "passed",
+      "status": "failed",
+      "timestamp": "2026-12-13T08:10:16.603Z",
+      "version": "16.5.1-depup.6"
     }
   }
 }
