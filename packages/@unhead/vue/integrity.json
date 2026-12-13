@@ -12,6 +12,19 @@
       "status": "failed",
       "timestamp": "2026-12-13T00:41:21.496Z",
       "version": "3.5.5-depup.0"
+    },
+    "1": {
+      "changes": {
+        "unplugin": {
+          "from": "^3.3.0",
+          "to": "^3.7.0"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-13T08:09:37.667Z",
+      "version": "3.5.5-depup.1"
     }
   }
 }
