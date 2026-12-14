@@ -537,5 +537,24 @@
       "timestamp": "2026-12-13T00:47:44.254Z",
       "version": "1.44.3-depup.1"
     }
+  },
+  "1.44.4": {
+    "0": {
+      "changes": {
+        "prosemirror-model": {
+          "from": "^1.25.12",
+          "to": "^1.25.13"
+        },
+        "prosemirror-state": {
+          "from": "^1.0.0",
+          "to": "^1.4.4"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-14T16:08:58.886Z",
+      "version": "1.44.4-depup.0"
+    }
   }
 }
