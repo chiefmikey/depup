@@ -12,12 +12,13 @@ npm install @depup/rolldown
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 1.5.0 | **DepUp version**: 1.5.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 1.5.0 | **DepUp version**: 1.5.0-depup.1 | **Updated**: 12/14/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
+| @oxc-project/types | `=0.162.0` | `^0.163.0` |
 | @rolldown/pluginutils | `^1.0.0` | `^1.1.2` |
 
 
