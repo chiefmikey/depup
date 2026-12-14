@@ -33,6 +33,23 @@
       "status": "failed",
       "timestamp": "2026-12-13T08:10:06.581Z",
       "version": "3.6.0-depup.1"
+    },
+    "2": {
+      "changes": {
+        "eciesjs": {
+          "from": "^0.5.1",
+          "to": "^0.5.2"
+        },
+        "jose": {
+          "from": "^6.2.19",
+          "to": "^6.3.1"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-14T00:26:11.450Z",
+      "version": "3.6.0-depup.2"
     }
   }
 }

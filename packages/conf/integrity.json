@@ -169,31 +169,6 @@
     }
   },
   "16.0.0": {
-    "20": {
-      "changes": {
-        "debounce-fn": {
-          "from": "^6.0.0",
-          "to": "^7.0.0"
-        },
-        "json-schema-typed": {
-          "from": "^8.0.2",
-          "to": "^9.0.0"
-        },
-        "semver": {
-          "from": "^7.8.5",
-          "to": "^7.8.6"
-        },
-        "uint8array-extras": {
-          "from": "^1.5.0",
-          "to": "^1.6.0"
-        }
-      },
-      "depsUpdated": 4,
-      "smokeTest": "passed",
-      "status": "failed",
-      "timestamp": "2026-12-12T08:10:25.754Z",
-      "version": "16.0.0-depup.20"
-    },
     "21": {
       "changes": {
         "debounce-fn": {
@@ -293,6 +268,31 @@
       "status": "failed",
       "timestamp": "2026-12-13T21:52:53.338Z",
       "version": "16.0.0-depup.24"
+    },
+    "25": {
+      "changes": {
+        "debounce-fn": {
+          "from": "^6.0.0",
+          "to": "^7.0.0"
+        },
+        "json-schema-typed": {
+          "from": "^8.0.2",
+          "to": "^9.0.0"
+        },
+        "semver": {
+          "from": "^7.8.5",
+          "to": "^7.8.6"
+        },
+        "uint8array-extras": {
+          "from": "^1.5.0",
+          "to": "^1.6.0"
+        }
+      },
+      "depsUpdated": 4,
+      "smokeTest": "passed",
+      "status": "failed",
+      "timestamp": "2026-12-14T00:26:31.430Z",
+      "version": "16.0.0-depup.25"
     }
   }
 }
