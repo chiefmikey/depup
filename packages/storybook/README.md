@@ -12,7 +12,7 @@ npm install @depup/storybook
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 11.0.5 | **DepUp version**: 11.0.5-depup.2 | **Updated**: 12/12/2026 | **Import test**: failed
+**Original version**: 11.0.5 | **DepUp version**: 11.0.5-depup.3 | **Updated**: 12/14/2026 | **Import test**: failed
 
 ## What changed
 
@@ -20,7 +20,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 |------------|----------|--------|
 | @storybook/icons | `^2.0.2` | `^2.2.0` |
 | esbuild | `^0.18.0 || ^0.19.0 || ^0.20.0 || ^0.21.0 || ^0.22.0 || ^0.23.0 || ^0.24.0 || ^0.25.0 || ^0.26.0 || ^0.27.0 || ^0.28.0` | `^0.28.2` |
-| oxc-parser | `^0.155.0` | `^0.162.0` |
+| oxc-parser | `^0.155.0` | `^0.163.0` |
 | oxc-resolver | `11.21.2` | `^11.25.0` |
 
 

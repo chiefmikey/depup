@@ -12,7 +12,7 @@ npm install @depup/netlify-cli
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 27.29.0 | **DepUp version**: 27.29.0-depup.3 | **Updated**: 12/13/2026 | **Import test**: failed
+**Original version**: 27.29.0 | **DepUp version**: 27.29.0-depup.4 | **Updated**: 12/14/2026 | **Import test**: failed
 
 ## What changed
 
@@ -22,10 +22,10 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @inquirer/prompts | `^8.7.2` | `^10.0.0` |
 | @netlify/ai | `^1.0.2` | `^1.0.4` |
 | @netlify/blobs | `^11.1.9` | `^11.1.13` |
-| @netlify/dev | `^5.2.6` | `^5.2.8` |
+| @netlify/dev | `^5.2.6` | `^5.2.9` |
 | @netlify/dev-utils | `^6.1.1` | `^6.1.2` |
 | @netlify/edge-functions | `^4.0.3` | `^5.0.0` |
-| @netlify/edge-functions-bootstrap | `^3.2.0` | `^4.0.0` |
+| @netlify/edge-functions-bootstrap | `^3.2.0` | `^4.1.0` |
 | @netlify/images | `^2.0.5` | `^2.0.9` |
 | @netlify/local-functions-proxy | `^2.0.3` | `^2.0.4` |
 | @netlify/redirect-matcher | `^0.7.0` | `^0.10.0` |
