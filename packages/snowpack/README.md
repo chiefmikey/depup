@@ -12,7 +12,7 @@ npm install @depup/snowpack
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.8.8 | **DepUp version**: 3.8.8-depup.64 | **Updated**: 12/11/2026 | **Import test**: failed
+**Original version**: 3.8.8 | **DepUp version**: 3.8.8-depup.65 | **Updated**: 12/14/2026 | **Import test**: failed
 
 ## What changed
 
@@ -52,11 +52,11 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | pacote | `^11.3.4` | `^22.0.2` |
 | periscopic | `^2.0.3` | `^4.0.3` |
 | picomatch | `^2.3.0` | `^4.0.7` |
-| postcss | `^8.3.5` | `^8.5.34` |
+| postcss | `^8.3.5` | `^8.5.35` |
 | postcss-modules | `^4.0.0` | `^9.1.4` |
 | resolve | `^1.20.0` | `^1.22.14` |
-| rimraf | `^3.0.0` | `^6.1.4` |
-| rollup | `~2.37.1` | `^4.70.2` |
+| rimraf | `^3.0.0` | `^6.1.5` |
+| rollup | `~2.37.1` | `^4.71.0` |
 | signal-exit | `^3.0.3` | `^4.1.0` |
 | slash | `~3.0.0` | `^5.1.0` |
 | source-map | `^0.7.3` | `^0.8.0` |
