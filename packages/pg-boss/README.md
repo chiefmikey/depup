@@ -12,14 +12,11 @@ npm install @depup/pg-boss
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 12.41.0 | **DepUp version**: 12.41.0-depup.2 | **Updated**: 12/11/2026 | **Import test**: failed
+**Original version**: 12.42.0 | **DepUp version**: 12.42.0-depup.0 | **Updated**: 12/14/2026 | **Import test**: failed
 
 ## What changed
 
-| Dependency | Original | Updated |
-|------------|----------|--------|
-| rrule-temporal | `^2.3.0` | `^2.3.1` |
-
+No dependencies were updated (all already at latest).
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/pg-boss&labels=bug).
 
