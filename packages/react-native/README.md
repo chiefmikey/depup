@@ -12,7 +12,7 @@ npm install @depup/react-native
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 0.89.0 | **DepUp version**: 0.89.0-depup.3 | **Updated**: 12/15/2026 | **Import test**: failed
+**Original version**: 0.89.1 | **DepUp version**: 0.89.1-depup.0 | **Updated**: 12/15/2026 | **Import test**: failed
 
 ## What changed
 
@@ -25,7 +25,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | metro-runtime | `^0.88.0` | `^0.88.2` |
 | metro-source-map | `^0.88.0` | `^0.88.2` |
 | pretty-format | `^29.7.0` | `^30.5.1` |
-| react-devtools-core | `^6.1.5` | `^8.0.1` |
+| react-devtools-core | `^8.0.0` | `^8.0.1` |
 | react-refresh | `^0.14.0` | `^0.19.0` |
 | regenerator-runtime | `^0.13.2` | `^0.14.1` |
 | semver | `^7.1.3` | `^7.8.6` |

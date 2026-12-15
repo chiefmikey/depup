@@ -807,5 +807,15 @@
       "timestamp": "2026-12-15T00:26:49.593Z",
       "version": "8.4.3-depup.1"
     }
+  },
+  "8.4.4": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-15T16:09:17.504Z",
+      "version": "8.4.4-depup.0"
+    }
   }
 }

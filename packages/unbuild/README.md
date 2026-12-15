@@ -12,14 +12,14 @@ npm install @depup/unbuild
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.6.1 | **DepUp version**: 3.6.1-depup.8 | **Updated**: 12/13/2026 | **Import test**: passed
+**Original version**: 3.6.1 | **DepUp version**: 3.6.1-depup.9 | **Updated**: 12/15/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | @rollup/plugin-alias | `^5.1.1` | `^6.1.0` |
-| @rollup/plugin-commonjs | `^28.0.6` | `^29.1.1` |
+| @rollup/plugin-commonjs | `^28.0.6` | `^29.1.2` |
 | @rollup/plugin-json | `^6.1.0` | `^6.2.0` |
 | @rollup/plugin-node-resolve | `^16.0.1` | `^16.1.0` |
 | @rollup/plugin-replace | `^6.0.2` | `^6.1.0` |
@@ -29,12 +29,12 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | esbuild | `^0.25.9` | `^0.28.2` |
 | hookable | `^5.5.3` | `^6.1.2` |
 | jiti | `^2.5.1` | `^2.7.0` |
-| magic-string | `^0.30.17` | `^1.4.5` |
+| magic-string | `^0.30.17` | `^1.5.0` |
 | mkdist | `^2.3.0` | `^2.4.1` |
 | mlly | `^1.7.4` | `^1.8.2` |
 | pkg-types | `^2.2.0` | `^2.4.0` |
 | pretty-bytes | `^7.0.1` | `^7.2.0` |
-| rollup | `^4.46.2` | `^4.71.0` |
+| rollup | `^4.46.2` | `^4.71.1` |
 | rollup-plugin-dts | `^6.2.1` | `^6.5.1` |
 | tinyglobby | `^0.2.14` | `^0.2.17` |
 
