@@ -523,6 +523,47 @@
       "status": "failed",
       "timestamp": "2026-12-15T08:10:26.720Z",
       "version": "4.10.4-depup.1"
+    },
+    "2": {
+      "changes": {
+        "@azure/abort-controller": {
+          "from": "^2.1.2",
+          "to": "^2.2.0"
+        },
+        "@azure/core-auth": {
+          "from": "^1.9.0",
+          "to": "^1.11.0"
+        },
+        "@azure/core-rest-pipeline": {
+          "from": "^1.19.1",
+          "to": "^1.25.1"
+        },
+        "@azure/core-tracing": {
+          "from": "^1.2.0",
+          "to": "^1.4.0"
+        },
+        "@azure/core-util": {
+          "from": "^1.11.0",
+          "to": "^1.14.0"
+        },
+        "@azure/keyvault-keys": {
+          "from": "^4.9.0",
+          "to": "^4.11.0"
+        },
+        "@azure/logger": {
+          "from": "^1.1.4",
+          "to": "^1.4.0"
+        },
+        "tslib": {
+          "from": "^2.8.1",
+          "to": "^2.9.1"
+        }
+      },
+      "depsUpdated": 8,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-15T16:11:38.425Z",
+      "version": "4.10.4-depup.2"
     }
   }
 }

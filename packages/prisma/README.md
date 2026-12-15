@@ -12,19 +12,19 @@ npm install @depup/prisma
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 8.0.0-rc.43 | **DepUp version**: 8.0.0-rc.43-depup.2 | **Updated**: 12/12/2026 | **Import test**: failed
+**Original version**: 8.0.0-rc.43 | **DepUp version**: 8.0.0-rc.43-depup.3 | **Updated**: 12/15/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @prisma/management-api-sdk | `1.110.0` | `^1.116.0` |
+| @prisma/management-api-sdk | `1.110.0` | `^1.119.0` |
 | @vercel/detect-agent | `^1.2.3` | `^2.0.0` |
 | better-result | `^2.9.2` | `^3.0.1` |
 | cross-spawn | `^7.0.6` | `^8.0.0` |
 | dotenv | `^17.4.2` | `^18.0.10` |
 | execa | `^9.6.1` | `^10.2.1` |
-| mysql2 | `3.26.1` | `^3.26.6` |
+| mysql2 | `3.26.1` | `^3.27.0` |
 | open | `^11.0.0` | `^11.0.4` |
 | postgres | `3.4.8` | `^4.3.0` |
 

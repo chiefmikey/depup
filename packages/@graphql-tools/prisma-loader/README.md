@@ -12,13 +12,13 @@ npm install @depup/graphql-tools__prisma-loader
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 9.0.1 | **DepUp version**: 9.0.1-depup.17 | **Updated**: 12/11/2026 | **Import test**: failed
+**Original version**: 9.0.1 | **DepUp version**: 9.0.1-depup.18 | **Updated**: 12/15/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @graphql-tools/url-loader | `^9.0.0` | `^10.0.10` |
+| @graphql-tools/url-loader | `^9.0.0` | `^10.1.0` |
 | @graphql-tools/utils | `^10.5.6` | `^13.2.3` |
 | @types/js-yaml | `^4.0.0` | `^4.0.9` |
 | @whatwg-node/fetch | `^0.10.0` | `^0.12.1` |
