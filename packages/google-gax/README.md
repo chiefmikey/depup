@@ -12,7 +12,7 @@ npm install @depup/google-gax
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 6.18.0 | **DepUp version**: 6.18.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 6.18.1 | **DepUp version**: 6.18.1-depup.0 | **Updated**: 12/15/2026 | **Import test**: passed
 
 ## What changed
 
@@ -21,7 +21,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @grpc/grpc-js | `^1.12.6` | `^1.14.7` |
 | @grpc/proto-loader | `^0.8.0` | `^0.8.1` |
 | @opentelemetry/api | `^1.9.0` | `^1.10.0` |
-| google-auth-library | `^11.3.1` | `^11.4.0` |
+| google-auth-library | `^11.3.1` | `^11.4.1` |
 | google-logging-utils | `^2.3.0` | `^2.4.0` |
 | proto3-json-serializer | `^4.1.0` | `^4.2.0` |
 | protobufjs | `^7.5.4` | `^8.8.1` |

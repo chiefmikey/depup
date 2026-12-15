@@ -12,7 +12,7 @@ npm install @depup/headlessui__react
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 2.2.10 | **DepUp version**: 2.2.10-depup.3 | **Updated**: 9/10/2026 | **Import test**: passed
+**Original version**: 2.2.10 | **DepUp version**: 2.2.10-depup.4 | **Updated**: 12/15/2026 | **Import test**: passed
 
 ## What changed
 
@@ -21,7 +21,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @floating-ui/react | `^0.26.16` | `^0.27.20` |
 | @react-aria/focus | `^3.20.2` | `^3.22.1` |
 | @react-aria/interactions | `^3.25.0` | `^3.28.1` |
-| @tanstack/react-virtual | `^3.13.9` | `^3.14.11` |
+| @tanstack/react-virtual | `^3.13.9` | `^3.15.0` |
 | use-sync-external-store | `^1.5.0` | `^1.7.0` |
 
 

@@ -12,13 +12,13 @@ npm install @depup/prosemirror-markdown
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 1.14.2 | **DepUp version**: 1.14.2-depup.0 | **Updated**: 12/14/2026 | **Import test**: passed
+**Original version**: 1.14.2 | **DepUp version**: 1.14.2-depup.1 | **Updated**: 12/15/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| markdown-it | `>=14 <=15` | `^15.0.3` |
+| markdown-it | `>=14 <=15` | `^15.1.0` |
 | prosemirror-model | `^1.25.0` | `^1.25.13` |
 
 

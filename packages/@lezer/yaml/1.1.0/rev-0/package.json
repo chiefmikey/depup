@@ -1,0 +1,65 @@
+{
+  "name": "@depup/lezer__yaml",
+  "version": "1.1.0-depup.0",
+  "description": "Lezer-based YAML grammar (with updated dependencies)",
+  "main": "dist/index.cjs",
+  "type": "module",
+  "exports": {
+    "import": "./dist/index.js",
+    "require": "./dist/index.cjs"
+  },
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "author": "Marijn Haverbeke <marijnh@gmail.com>",
+  "license": "MIT",
+  "devDependencies": {
+    "@lezer/generator": "^1.0.0",
+    "mocha": "^9.0.1",
+    "rollup": "^2.52.2",
+    "@rollup/plugin-node-resolve": "^9.0.0"
+  },
+  "dependencies": {
+    "@lezer/highlight": "^1.2.5",
+    "@lezer/lr": "^1.4.14",
+    "@lezer/common": "^1.5.7"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://code.haverbeke.berlin/lezer/yaml.git"
+  },
+  "scripts": {
+    "build": "lezer-generator src/yaml.grammar -o src/parser && rollup -c",
+    "build-debug": "lezer-generator src/yaml.grammar --names -o src/parser && rollup -c",
+    "test": "mocha test/test-yaml.js",
+    "check": "npm run build-debug && npm run test"
+  },
+  "keywords": [
+    "@lezer/yaml",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {
+      "@lezer/highlight": {
+        "from": "^1.0.0",
+        "to": "^1.2.5"
+      },
+      "@lezer/lr": {
+        "from": "^1.4.0",
+        "to": "^1.4.14"
+      },
+      "@lezer/common": {
+        "from": "^1.2.0",
+        "to": "^1.5.7"
+      }
+    },
+    "depsUpdated": 3,
+    "originalPackage": "@lezer/yaml",
+    "originalVersion": "1.1.0",
+    "processedAt": "2026-12-15T00:24:11.423Z",
+    "smokeTest": "passed"
+  }
+}

@@ -12,15 +12,15 @@ npm install @depup/lezer__yaml
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 1.0.4 | **DepUp version**: 1.0.4-depup.0 | **Updated**: 9/6/2026 | **Import test**: passed
+**Original version**: 1.1.0 | **DepUp version**: 1.1.0-depup.0 | **Updated**: 12/15/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @lezer/highlight | `^1.0.0` | `^1.2.3` |
-| @lezer/lr | `^1.4.0` | `^1.4.10` |
-| @lezer/common | `^1.2.0` | `^1.5.2` |
+| @lezer/highlight | `^1.0.0` | `^1.2.5` |
+| @lezer/lr | `^1.4.0` | `^1.4.14` |
+| @lezer/common | `^1.2.0` | `^1.5.7` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/lezer__yaml&labels=bug).

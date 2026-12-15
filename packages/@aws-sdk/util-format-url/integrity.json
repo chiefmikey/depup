@@ -909,5 +909,20 @@
       "timestamp": "2026-12-11T02:05:01.571Z",
       "version": "3.972.64-depup.0"
     }
+  },
+  "3.972.65": {
+    "0": {
+      "changes": {
+        "tslib": {
+          "from": "^2.6.2",
+          "to": "^2.9.1"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-15T00:24:06.893Z",
+      "version": "3.972.65-depup.0"
+    }
   }
 }

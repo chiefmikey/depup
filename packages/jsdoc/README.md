@@ -12,20 +12,20 @@ npm install @depup/jsdoc
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 4.0.5 | **DepUp version**: 4.0.5-depup.9 | **Updated**: 12/11/2026 | **Import test**: failed
+**Original version**: 4.0.5 | **DepUp version**: 4.0.5-depup.10 | **Updated**: 12/15/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @babel/parser | `^7.20.15` | `^8.1.6` |
+| @babel/parser | `^7.20.15` | `^8.1.7` |
 | @jsdoc/salty | `^0.2.1` | `^0.2.12` |
 | @types/markdown-it | `^14.1.1` | `^14.2.0` |
 | catharsis | `^0.9.0` | `^0.11.0` |
 | escape-string-regexp | `^2.0.0` | `^5.0.0` |
 | js2xmlparser | `^4.0.2` | `^5.0.0` |
 | klaw | `^3.0.0` | `^4.1.0` |
-| markdown-it | `^14.1.0` | `^15.0.3` |
+| markdown-it | `^14.1.0` | `^15.1.0` |
 | markdown-it-anchor | `^8.6.7` | `^10.1.0` |
 | marked | `^4.0.10` | `^18.4.1` |
 | mkdirp | `^1.0.4` | `^3.0.1` |

@@ -12,7 +12,7 @@ npm install @depup/gatsby
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 5.16.1 | **DepUp version**: 5.16.1-depup.138 | **Updated**: 12/12/2026 | **Import test**: failed
+**Original version**: 5.16.1 | **DepUp version**: 5.16.1-depup.139 | **Updated**: 12/15/2026 | **Import test**: failed
 
 ## What changed
 
@@ -41,8 +41,8 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @parcel/core | `2.8.3` | `^2.16.4` |
 | @pmmmwh/react-refresh-webpack-plugin | `0.5` | `^0.6.3` |
 | @types/http-proxy | `^1.17.11` | `^1.17.17` |
-| @typescript-eslint/eslint-plugin | `^5.60.1` | `^8.75.0` |
-| @typescript-eslint/parser | `^5.60.1` | `^8.75.0` |
+| @typescript-eslint/eslint-plugin | `^5.60.1` | `^8.76.0` |
+| @typescript-eslint/parser | `^5.60.1` | `^8.76.0` |
 | @vercel/webpack-asset-relocator-loader | `1.7.3` | `^1.11.0` |
 | acorn-loose | `^8.3.0` | `^8.5.2` |
 | acorn-walk | `^8.2.0` | `^8.3.5` |
@@ -79,12 +79,12 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | execa | `^5.1.1` | `^10.2.1` |
 | express | `^4.18.2` | `^5.3.0` |
 | express-http-proxy | `^1.6.3` | `^2.1.2` |
-| fastq | `^1.15.0` | `^1.20.3` |
+| fastq | `^1.15.0` | `^1.20.5` |
 | find-cache-dir | `^3.3.2` | `^6.0.0` |
 | fs-extra | `^11.2.0` | `^11.4.1` |
-| glob | `^7.2.3` | `^15.0.3` |
+| glob | `^7.2.3` | `^15.0.5` |
 | globby | `^11.1.0` | `^17.0.0` |
-| got | `^11.8.6` | `^16.3.1` |
+| got | `^11.8.6` | `^16.3.2` |
 | graphql | `^16.7.1` | `^17.1.0` |
 | graphql-compose | `^9.0.10` | `^9.3.1` |
 | graphql-http | `^1.19.0` | `^1.23.1` |
@@ -104,7 +104,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | moment | `^2.29.4` | `^2.31.0` |
 | multer | `^2.0.1` | `^2.5.0` |
 | node-fetch | `^2.6.11` | `^3.3.2` |
-| node-html-parser | `^5.4.2` | `^9.0.18` |
+| node-html-parser | `^5.4.2` | `^9.0.22` |
 | p-defer | `^3.0.0` | `^4.0.1` |
 | path-to-regexp | `0.1.12` | `^9.0.1` |
 | postcss | `^8.4.24` | `^8.5.35` |
