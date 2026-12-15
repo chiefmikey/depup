@@ -234,19 +234,6 @@
     }
   },
   "8.7.6": {
-    "6": {
-      "changes": {
-        "ip-address": {
-          "from": "^10.2.0",
-          "to": "^10.7.7"
-        }
-      },
-      "depsUpdated": 1,
-      "smokeTest": "passed",
-      "status": "failed",
-      "timestamp": "2026-12-13T08:09:48.681Z",
-      "version": "8.7.6-depup.6"
-    },
     "7": {
       "changes": {
         "ip-address": {
@@ -298,6 +285,19 @@
       "status": "failed",
       "timestamp": "2026-12-14T08:10:16.400Z",
       "version": "8.7.6-depup.10"
+    },
+    "11": {
+      "changes": {
+        "ip-address": {
+          "from": "^10.2.0",
+          "to": "^10.7.7"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "passed",
+      "status": "failed",
+      "timestamp": "2026-12-15T00:25:56.839Z",
+      "version": "8.7.6-depup.11"
     }
   }
 }

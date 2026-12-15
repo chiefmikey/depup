@@ -459,6 +459,23 @@
       "status": "published",
       "timestamp": "2026-12-13T22:03:33.434Z",
       "version": "13.5.1-depup.0"
+    },
+    "1": {
+      "changes": {
+        "strtok3": {
+          "from": "^10.9.0",
+          "to": "^10.10.0"
+        },
+        "token-types": {
+          "from": "^6.1.2",
+          "to": "^6.2.0"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-15T00:26:07.319Z",
+      "version": "13.5.1-depup.1"
     }
   }
 }
