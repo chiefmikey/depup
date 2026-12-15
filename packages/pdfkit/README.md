@@ -12,7 +12,7 @@ npm install @depup/pdfkit
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 0.21.0 | **DepUp version**: 0.21.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 0.21.0 | **DepUp version**: 0.21.0-depup.1 | **Updated**: 12/15/2026 | **Import test**: passed
 
 ## What changed
 
@@ -21,6 +21,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @noble/ciphers | `^2.4.0` | `^2.5.0` |
 | @noble/hashes | `^2.4.0` | `^2.5.0` |
 | fflate | `^0.8.3` | `^0.8.4` |
+| fontkit | `^3.0.0` | `^3.1.1` |
 | linebreak | `^2.0.0` | `^2.2.0` |
 
 

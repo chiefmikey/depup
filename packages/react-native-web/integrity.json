@@ -258,6 +258,23 @@
       "status": "failed",
       "timestamp": "2026-12-15T08:09:47.834Z",
       "version": "0.22.0-depup.1"
+    },
+    "2": {
+      "changes": {
+        "@react-native/normalize-colors": {
+          "from": "^0.89.0",
+          "to": "^0.89.1"
+        },
+        "memoize-one": {
+          "from": "^6.0.0",
+          "to": "^7.0.0"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-15T16:11:05.582Z",
+      "version": "0.22.0-depup.2"
     }
   }
 }

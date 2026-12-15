@@ -12,17 +12,17 @@ npm install @depup/keystone
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 4.2.1 | **DepUp version**: 4.2.1-depup.92 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 4.2.1 | **DepUp version**: 4.2.1-depup.93 | **Updated**: 12/15/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @babel/core | `^7.4.4` | `^8.1.5` |
+| @babel/core | `^7.4.4` | `^8.1.8` |
 | @babel/plugin-proposal-class-properties | `^7.4.4` | `^7.18.6` |
-| @babel/plugin-proposal-decorators | `^7.4.4` | `^8.1.5` |
+| @babel/plugin-proposal-decorators | `^7.4.4` | `^8.1.7` |
 | @babel/plugin-proposal-export-namespace-from | `^7.2.0` | `^7.18.9` |
-| @babel/plugin-proposal-function-sent | `^7.2.0` | `^8.1.5` |
+| @babel/plugin-proposal-function-sent | `^7.2.0` | `^8.1.8` |
 | @babel/plugin-proposal-json-strings | `^7.2.0` | `^7.18.6` |
 | @babel/plugin-proposal-numeric-separator | `^7.2.0` | `^7.18.6` |
 | @babel/plugin-proposal-throw-expressions | `^7.2.0` | `^8.1.5` |
@@ -38,7 +38,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | browserify-shim | `^3.8.14` | `^3.8.16` |
 | chalk | `^2.4.2` | `^6.0.1` |
 | classnames | `^2.2.6` | `^2.5.1` |
-| cloudinary | `^1.14.0` | `^2.11.0` |
+| cloudinary | `^1.14.0` | `^2.12.0` |
 | compression | `^1.7.4` | `^1.8.2` |
 | cookie-parser | `^1.4.4` | `^1.4.7` |
 | debug | `^4.1.1` | `^4.4.3` |
@@ -52,17 +52,17 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | greenlock-express | `^2.7.8` | `^4.0.3` |
 | i | `^0.3.6` | `^0.3.7` |
 | lodash | `^4.17.11` | `^4.18.1` |
-| marked | `^0.6.2` | `^18.4.1` |
+| marked | `^0.6.2` | `^18.4.2` |
 | mime-types | `^2.1.24` | `^3.0.2` |
 | moment | `^2.24.0` | `^2.31.0` |
-| mongoose | `^4.13.14` | `^9.13.4` |
+| mongoose | `^4.13.14` | `^9.13.5` |
 | morgan | `^1.9.1` | `^1.12.1` |
 | multer | `^1.4.1` | `^2.5.0` |
 | qs | `^6.7.0` | `^6.17.2` |
 | range_check | `^1.4.0` | `^4.1.0` |
 | react | `^15.4.2` | `^19.3.1` |
 | react-color | `^2.14.1` | `^2.19.3` |
-| react-day-picker | `^2.5.0` | `^10.0.2` |
+| react-day-picker | `^2.5.0` | `^10.0.3` |
 | react-dnd | `^2.5.3` | `^16.0.1` |
 | react-dnd-html5-backend | `^2.5.3` | `^16.0.1` |
 | react-dom | `^15.4.2` | `^19.3.1` |

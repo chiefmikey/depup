@@ -12,13 +12,13 @@ npm install @depup/graphql-tools__github-loader
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 10.0.11 | **DepUp version**: 10.0.11-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 10.0.12 | **DepUp version**: 10.0.12-depup.0 | **Updated**: 12/15/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @graphql-tools/executor-http | `^4.0.0` | `^4.1.0` |
+| @graphql-tools/executor-http | `^4.1.0` | `^4.1.1` |
 | @whatwg-node/fetch | `^0.12.0` | `^0.12.1` |
 | tslib | `^2.4.0` | `^2.9.1` |
 

@@ -12,7 +12,7 @@ npm install @depup/unplugin-icons
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 24.0.1 | **DepUp version**: 24.0.1-depup.0 | **Updated**: 12/12/2026 | **Import test**: passed
+**Original version**: 24.0.1 | **DepUp version**: 24.0.1-depup.1 | **Updated**: 12/15/2026 | **Import test**: passed
 
 ## What changed
 
@@ -22,7 +22,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @iconify/utils | `^3.1.7` | `^3.1.8` |
 | local-pkg | `^1.2.1` | `^2.0.0` |
 | obug | `^2.2.1` | `^3.0.0` |
-| unplugin | `^3.3.0` | `^3.7.0` |
+| unplugin | `^3.3.0` | `^3.8.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/unplugin-icons&labels=bug).
