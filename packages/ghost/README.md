@@ -12,40 +12,39 @@ npm install @depup/ghost
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 6.83.0 | **DepUp version**: 6.83.0-depup.3 | **Updated**: 12/13/2026 | **Import test**: failed
+**Original version**: 6.84.0 | **DepUp version**: 6.84.0-depup.0 | **Updated**: 12/15/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @aws-sdk/client-s3 | `3.1185.0` | `^3.1189.0` |
+| @aws-sdk/client-s3 | `3.1189.0` | `^3.1190.0` |
 | @sentry/node | `7.120.4` | `^11.27.0` |
+| @tryghost/mg-clean-html | `0.13.9` | `^0.13.10` |
 | @x402/core | `2.29.0` | `^2.34.0` |
 | @x402/evm | `2.29.0` | `^2.34.0` |
 | @x402/hono | `2.29.0` | `^2.34.0` |
 | cache-manager | `4.1.0` | `^7.2.9` |
 | entities | `4.5.0` | `^9.0.0` |
 | express | `4.22.3` | `^5.3.0` |
-| fastq | `^1.20.1` | `^1.20.3` |
+| fastq | `^1.20.1` | `^1.20.5` |
 | file-type | `21.3.4` | `^22.3.0` |
-| form-data | `4.0.6` | `^4.0.7` |
-| glob | `14.0.8` | `^15.0.3` |
-| got | `16.2.0` | `^16.3.2` |
-| hono | `4.13.23` | `^5.0.2` |
+| glob | `15.0.3` | `^15.0.5` |
+| got | `16.3.1` | `^16.3.2` |
+| hono | `4.13.23` | `^5.0.3` |
 | html5parser | `2.0.2` | `^3.0.0` |
 | intl-messageformat | `5.4.3` | `^12.2.1` |
-| jose | `6.3.0` | `^6.3.1` |
 | js-yaml | `4.3.3` | `^5.6.0` |
 | jsdom | `30.1.3` | `^31.3.0` |
 | juice | `11.1.1` | `^12.2.8` |
-| lru-cache | `11.5.4` | `^11.6.0` |
 | mailgun.js | `10.4.0` | `^14.1.2` |
 | mime-types | `2.1.35` | `^3.0.2` |
 | mingo | `2.5.3` | `^7.2.8` |
-| mppx | `0.17.4` | `^0.22.14` |
-| mysql2 | `3.26.4` | `^3.26.6` |
-| nodemailer | `10.6.4` | `^10.6.6` |
+| mppx | `0.17.4` | `^0.22.18` |
+| mysql2 | `3.26.6` | `^3.26.7` |
+| nodemailer | `10.6.6` | `^10.6.7` |
 | otplib | `12.0.1` | `^13.6.0` |
+| papaparse | `5.7.1` | `^5.7.2` |
 | stripe | `8.222.0` | `^23.3.0` |
 | temporal-polyfill | `0.3.2` | `^1.0.9` |
 | tldts | `^7.4.4` | `^7.6.8` |

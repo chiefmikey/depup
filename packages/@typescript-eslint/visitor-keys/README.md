@@ -12,7 +12,7 @@ npm install @depup/typescript-eslint__visitor-keys
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 8.75.0 | **DepUp version**: 8.75.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 8.76.0 | **DepUp version**: 8.76.0-depup.0 | **Updated**: 12/15/2026 | **Import test**: passed
 
 ## What changed
 

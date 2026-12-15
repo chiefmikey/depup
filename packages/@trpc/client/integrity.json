@@ -212,6 +212,14 @@
       "status": "failed",
       "timestamp": "2026-12-14T16:09:13.459Z",
       "version": "11.36.15-depup.1"
+    },
+    "2": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-15T00:24:29.582Z",
+      "version": "11.36.15-depup.2"
     }
   }
 }

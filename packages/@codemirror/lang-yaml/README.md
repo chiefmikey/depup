@@ -12,19 +12,18 @@ npm install @depup/codemirror__lang-yaml
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 6.1.3 | **DepUp version**: 6.1.3-depup.1 | **Updated**: 10/7/2026 | **Import test**: passed
+**Original version**: 6.1.4 | **DepUp version**: 6.1.4-depup.0 | **Updated**: 12/15/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @codemirror/autocomplete | `^6.0.0` | `^6.20.3` |
+| @codemirror/autocomplete | `^6.0.0` | `^6.20.4` |
 | @codemirror/language | `^6.0.0` | `^6.13.1` |
 | @codemirror/state | `^6.0.0` | `^6.7.6` |
-| @lezer/common | `^1.2.0` | `^1.5.3` |
+| @lezer/common | `^1.2.0` | `^1.5.7` |
 | @lezer/highlight | `^1.2.0` | `^1.2.5` |
-| @lezer/lr | `^1.0.0` | `^1.4.11` |
-| @lezer/yaml | `^1.0.0` | `^1.0.4` |
+| @lezer/lr | `^1.0.0` | `^1.4.14` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/codemirror__lang-yaml&labels=bug).

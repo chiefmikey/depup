@@ -900,6 +900,19 @@
       "status": "failed",
       "timestamp": "2026-12-14T16:11:14.278Z",
       "version": "12.42.0-depup.1"
+    },
+    "2": {
+      "changes": {
+        "rrule-temporal": {
+          "from": "^2.3.1",
+          "to": "^2.3.2"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-15T00:26:50.185Z",
+      "version": "12.42.0-depup.2"
     }
   }
 }
