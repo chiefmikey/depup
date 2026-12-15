@@ -12,7 +12,7 @@ npm install @depup/sveltejs__kit
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.5.3 | **DepUp version**: 3.5.3-depup.0 | **Updated**: 12/15/2026 | **Import test**: passed
+**Original version**: 3.5.3 | **DepUp version**: 3.5.3-depup.1 | **Updated**: 12/15/2026 | **Import test**: passed
 
 ## What changed
 
@@ -20,7 +20,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 |------------|----------|--------|
 | @rolldown/pluginutils | `^1.0.1` | `^1.1.2` |
 | cookie | `^2.0.1` | `^2.0.2` |
-| magic-string | `^1.2.3` | `^1.4.5` |
+| magic-string | `^1.2.3` | `^1.5.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/sveltejs__kit&labels=bug).

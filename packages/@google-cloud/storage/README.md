@@ -12,7 +12,7 @@ npm install @depup/google-cloud__storage
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 9.0.0 | **DepUp version**: 9.0.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 9.1.0 | **DepUp version**: 9.1.0-depup.0 | **Updated**: 12/15/2026 | **Import test**: passed
 
 ## What changed
 
@@ -20,9 +20,8 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 |------------|----------|--------|
 | @google-cloud/paginator | `^7.2.0` | `^7.3.0` |
 | @google-cloud/promisify | `^6.2.0` | `^6.3.0` |
-| fast-xml-parser | `^5.3.4` | `^5.12.1` |
 | gaxios | `^8.3.1` | `^8.4.0` |
-| google-auth-library | `^11.3.1` | `^11.4.0` |
+| google-auth-library | `^11.3.1` | `^11.4.1` |
 | mime | `^3.0.0` | `^4.1.2` |
 | p-limit | `^3.0.1` | `^7.3.3` |
 

@@ -1,0 +1,30 @@
+{
+  "bumped": {
+    "@google-cloud/paginator": {
+      "from": "^7.2.0",
+      "to": "^7.3.0"
+    },
+    "@google-cloud/promisify": {
+      "from": "^6.2.0",
+      "to": "^6.3.0"
+    },
+    "gaxios": {
+      "from": "^8.3.1",
+      "to": "^8.4.0"
+    },
+    "google-auth-library": {
+      "from": "^11.3.1",
+      "to": "^11.4.1"
+    },
+    "mime": {
+      "from": "^3.0.0",
+      "to": "^4.1.2"
+    },
+    "p-limit": {
+      "from": "^3.0.1",
+      "to": "^7.3.3"
+    }
+  },
+  "timestamp": "2026-12-15T08:09:45.932Z",
+  "totalUpdated": 6
+}

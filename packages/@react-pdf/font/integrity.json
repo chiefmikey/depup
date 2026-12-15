@@ -169,6 +169,23 @@
       "status": "published",
       "timestamp": "2026-12-11T02:14:19.958Z",
       "version": "4.2.0-depup.0"
+    },
+    "1": {
+      "changes": {
+        "@types/fontkit": {
+          "from": "^2.0.7",
+          "to": "^2.0.9"
+        },
+        "fontkit": {
+          "from": "^3.0.0",
+          "to": "^3.1.1"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-15T08:10:31.418Z",
+      "version": "4.2.0-depup.1"
     }
   }
 }

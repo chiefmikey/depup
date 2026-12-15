@@ -12,13 +12,13 @@ npm install @depup/smithy__hash-stream-node
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 4.5.2 | **DepUp version**: 4.5.2-depup.4 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 4.5.2 | **DepUp version**: 4.5.2-depup.5 | **Updated**: 12/15/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @smithy/core | `^3.33.2` | `^3.42.0` |
+| @smithy/core | `^3.33.2` | `^3.43.0` |
 | tslib | `^2.6.2` | `^2.9.1` |
 
 

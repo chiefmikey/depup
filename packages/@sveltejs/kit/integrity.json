@@ -2016,6 +2016,27 @@
       "status": "published",
       "timestamp": "2026-12-15T00:24:26.461Z",
       "version": "3.5.3-depup.0"
+    },
+    "1": {
+      "changes": {
+        "@rolldown/pluginutils": {
+          "from": "^1.0.1",
+          "to": "^1.1.2"
+        },
+        "cookie": {
+          "from": "^2.0.1",
+          "to": "^2.0.2"
+        },
+        "magic-string": {
+          "from": "^1.2.3",
+          "to": "^1.5.0"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-15T08:10:44.485Z",
+      "version": "3.5.3-depup.1"
     }
   }
 }

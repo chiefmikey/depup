@@ -2187,5 +2187,28 @@
       "timestamp": "2026-12-12T00:24:07.438Z",
       "version": "3.981.4-depup.2"
     }
+  },
+  "3.982.0": {
+    "0": {
+      "changes": {
+        "@smithy/core": {
+          "from": "^3.42.0",
+          "to": "^3.43.0"
+        },
+        "bowser": {
+          "from": "^2.11.0",
+          "to": "^2.15.1"
+        },
+        "tslib": {
+          "from": "^2.6.2",
+          "to": "^2.9.1"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-15T08:09:35.018Z",
+      "version": "3.982.0-depup.0"
+    }
   }
 }
