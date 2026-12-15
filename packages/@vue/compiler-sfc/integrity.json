@@ -716,6 +716,31 @@
       "status": "failed",
       "timestamp": "2026-12-12T00:26:51.391Z",
       "version": "3.5.47-depup.2"
+    },
+    "3": {
+      "changes": {
+        "@babel/parser": {
+          "from": "^7.29.12",
+          "to": "^8.1.7"
+        },
+        "estree-walker": {
+          "from": "^2.0.2",
+          "to": "^3.0.3"
+        },
+        "magic-string": {
+          "from": "^0.30.21",
+          "to": "^1.5.0"
+        },
+        "postcss": {
+          "from": "^8.5.32",
+          "to": "^8.5.35"
+        }
+      },
+      "depsUpdated": 4,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-15T08:10:40.696Z",
+      "version": "3.5.47-depup.3"
     }
   }
 }

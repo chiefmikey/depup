@@ -12,7 +12,7 @@ npm install @depup/rollup__plugin-commonjs
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 29.1.2 | **DepUp version**: 29.1.2-depup.1 | **Updated**: 12/15/2026 | **Import test**: failed
+**Original version**: 29.1.2 | **DepUp version**: 29.1.2-depup.2 | **Updated**: 12/15/2026 | **Import test**: failed
 
 ## What changed
 
@@ -22,7 +22,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | estree-walker | `^2.0.2` | `^3.0.3` |
 | fdir | `^6.2.0` | `^6.5.0` |
 | is-reference | `1.2.1` | `^3.0.3` |
-| magic-string | `^0.30.3` | `^1.4.5` |
+| magic-string | `^0.30.3` | `^1.5.0` |
 | picomatch | `^4.0.4` | `^4.0.7` |
 
 

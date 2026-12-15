@@ -12,7 +12,7 @@ npm install @depup/snowpack
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.8.8 | **DepUp version**: 3.8.8-depup.65 | **Updated**: 12/14/2026 | **Import test**: failed
+**Original version**: 3.8.8 | **DepUp version**: 3.8.8-depup.66 | **Updated**: 12/15/2026 | **Import test**: failed
 
 ## What changed
 
@@ -29,7 +29,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | deepmerge | `^4.2.2` | `^4.3.1` |
 | default-browser-id | `^2.0.0` | `^5.0.1` |
 | detect-port | `^1.3.0` | `^2.1.0` |
-| es-module-lexer | `^0.3.24` | `^3.0.5` |
+| es-module-lexer | `^0.3.24` | `^3.0.6` |
 | esbuild | `~0.9.0` | `^0.28.2` |
 | estree-walker | `^2.0.2` | `^3.0.3` |
 | etag | `^1.8.1` | `^2.0.0` |
@@ -37,14 +37,14 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | fdir | `^5.0.0` | `^6.5.0` |
 | find-cache-dir | `^3.3.1` | `^6.0.0` |
 | find-up | `^5.0.0` | `^8.0.0` |
-| glob | `^7.1.7` | `^15.0.3` |
+| glob | `^7.1.7` | `^15.0.5` |
 | is-plain-object | `^5.0.0` | `^5.1.0` |
 | is-reference | `^1.2.1` | `^3.0.3` |
 | isbinaryfile | `^4.0.6` | `^6.0.0` |
 | jsonschema | `~1.2.5` | `^1.5.0` |
 | kleur | `^4.1.1` | `^4.1.5` |
-| magic-string | `^0.25.7` | `^1.4.5` |
-| meriyah | `^3.1.6` | `^7.4.5` |
+| magic-string | `^0.25.7` | `^1.5.0` |
+| meriyah | `^3.1.6` | `^7.4.6` |
 | mime-types | `^2.1.26` | `^3.0.2` |
 | mkdirp | `^1.0.3` | `^3.0.1` |
 | npm-run-path | `^4.0.1` | `^6.0.0` |

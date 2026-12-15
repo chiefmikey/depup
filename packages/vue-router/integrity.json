@@ -413,6 +413,23 @@
       "status": "failed",
       "timestamp": "2026-12-12T16:09:56.323Z",
       "version": "5.7.1-depup.2"
+    },
+    "3": {
+      "changes": {
+        "chokidar": {
+          "from": "^6.0.0",
+          "to": "^6.0.1"
+        },
+        "magic-string": {
+          "from": "^1.4.5",
+          "to": "^1.5.0"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-15T08:09:56.161Z",
+      "version": "5.7.1-depup.3"
     }
   }
 }
