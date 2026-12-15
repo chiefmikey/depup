@@ -749,5 +749,24 @@
       "timestamp": "2026-12-11T02:05:46.310Z",
       "version": "12.2.2-depup.0"
     }
+  },
+  "12.2.3": {
+    "0": {
+      "changes": {
+        "get-port": {
+          "from": "^5.1.1",
+          "to": "^7.2.0"
+        },
+        "tar-stream": {
+          "from": "^3.2.2",
+          "to": "^3.3.0"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-15T08:09:44.949Z",
+      "version": "12.2.3-depup.0"
+    }
   }
 }

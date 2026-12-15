@@ -12,17 +12,17 @@ npm install @depup/react-pdf__pdfkit
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 6.0.1 | **DepUp version**: 6.0.1-depup.2 | **Updated**: 12/11/2026 | **Import test**: failed
+**Original version**: 6.0.1 | **DepUp version**: 6.0.1-depup.3 | **Updated**: 12/15/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @babel/runtime | `^7.20.13` | `^8.1.5` |
+| @babel/runtime | `^7.20.13` | `^8.1.7` |
 | @noble/ciphers | `^1.0.0` | `^2.5.0` |
 | @noble/hashes | `^1.6.0` | `^2.5.0` |
 | fflate | `^0.8.2` | `^0.8.4` |
-| fontkit | `^2.0.2` | `^3.0.0` |
+| fontkit | `^2.0.2` | `^3.1.1` |
 | js-md5 | `^0.8.3` | `^0.11.0` |
 | linebreak | `^1.1.0` | `^2.2.0` |
 | png-js | `^2.0.0` | `^3.0.0` |

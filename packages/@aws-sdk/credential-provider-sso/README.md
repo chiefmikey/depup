@@ -12,13 +12,13 @@ npm install @depup/aws-sdk__credential-provider-sso
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.973.32 | **DepUp version**: 3.973.32-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 3.974.0 | **DepUp version**: 3.974.0-depup.0 | **Updated**: 12/15/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @aws-sdk/token-providers | `3.1188.0` | `^3.1189.0` |
+| @smithy/core | `^3.42.0` | `^3.43.0` |
 | tslib | `^2.6.2` | `^2.9.1` |
 
 

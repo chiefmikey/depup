@@ -12,24 +12,24 @@ npm install @depup/documentation
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 14.0.3 | **DepUp version**: 14.0.3-depup.14 | **Updated**: 12/11/2026 | **Import test**: failed
+**Original version**: 14.0.3 | **DepUp version**: 14.0.3-depup.15 | **Updated**: 12/15/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @babel/core | `^7.18.10` | `^8.1.5` |
-| @babel/generator | `^7.18.10` | `^8.1.5` |
-| @babel/parser | `^7.18.11` | `^8.1.6` |
-| @babel/traverse | `^7.18.11` | `^8.1.6` |
+| @babel/core | `^7.18.10` | `^8.1.7` |
+| @babel/generator | `^7.18.10` | `^8.1.7` |
+| @babel/parser | `^7.18.11` | `^8.1.7` |
+| @babel/traverse | `^7.18.11` | `^8.1.7` |
 | @babel/types | `^7.18.10` | `^8.1.6` |
 | chalk | `^5.0.1` | `^6.0.1` |
 | chokidar | `^3.5.3` | `^6.0.1` |
 | diff | `^5.1.0` | `^9.0.0` |
 | git-url-parse | `^13.1.0` | `^17.0.0` |
 | github-slugger | `1.4.0` | `^2.0.0` |
-| glob | `^8.0.3` | `^15.0.3` |
-| highlight.js | `^11.6.0` | `^11.12.0` |
+| glob | `^8.0.3` | `^15.0.5` |
+| highlight.js | `^11.6.0` | `^11.13.0` |
 | ini | `^3.0.0` | `^7.0.0` |
 | js-yaml | `^4.1.0` | `^5.6.0` |
 | lodash | `^4.17.21` | `^4.18.1` |

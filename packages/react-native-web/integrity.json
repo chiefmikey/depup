@@ -245,6 +245,19 @@
       "status": "failed",
       "timestamp": "2026-12-14T16:09:50.168Z",
       "version": "0.22.0-depup.0"
+    },
+    "1": {
+      "changes": {
+        "memoize-one": {
+          "from": "^6.0.0",
+          "to": "^7.0.0"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-15T08:09:47.834Z",
+      "version": "0.22.0-depup.1"
     }
   }
 }

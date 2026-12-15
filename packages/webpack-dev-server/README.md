@@ -12,16 +12,14 @@ npm install @depup/webpack-dev-server
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 6.2.1 | **DepUp version**: 6.2.1-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 6.3.0 | **DepUp version**: 6.3.0-depup.0 | **Updated**: 12/15/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | @types/express-serve-static-core | `^5.1.3` | `^5.1.4` |
-| chokidar | `^5.0.0` | `^6.0.1` |
 | schema-utils | `^4.8.6` | `^4.8.7` |
-| webpack-dev-middleware | `^8.7.3` | `^8.8.0` |
 | ws | `^8.23.1` | `^8.23.2` |
 
 

@@ -247,27 +247,6 @@
     }
   },
   "9.8.2": {
-    "18": {
-      "changes": {
-        "@babel/runtime": {
-          "from": "^7.17.8",
-          "to": "^8.1.7"
-        },
-        "use-sync-external-store": {
-          "from": "^1.4.0",
-          "to": "^1.7.0"
-        },
-        "zustand": {
-          "from": "^5.0.3",
-          "to": "^5.1.0"
-        }
-      },
-      "depsUpdated": 3,
-      "smokeTest": "passed",
-      "status": "failed",
-      "timestamp": "2026-12-13T16:07:53.569Z",
-      "version": "9.8.2-depup.18"
-    },
     "19": {
       "changes": {
         "@babel/runtime": {
@@ -351,6 +330,27 @@
       "status": "failed",
       "timestamp": "2026-12-15T00:24:26.757Z",
       "version": "9.8.2-depup.22"
+    },
+    "23": {
+      "changes": {
+        "@babel/runtime": {
+          "from": "^7.17.8",
+          "to": "^8.1.7"
+        },
+        "use-sync-external-store": {
+          "from": "^1.4.0",
+          "to": "^1.7.0"
+        },
+        "zustand": {
+          "from": "^5.0.3",
+          "to": "^5.1.0"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "passed",
+      "status": "failed",
+      "timestamp": "2026-12-15T08:11:15.113Z",
+      "version": "9.8.2-depup.23"
     }
   }
 }
