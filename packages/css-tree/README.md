@@ -12,13 +12,13 @@ npm install @depup/css-tree
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.2.1 | **DepUp version**: 3.2.1-depup.11 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 3.2.1 | **DepUp version**: 3.2.1-depup.12 | **Updated**: 12/16/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| mdn-data | `2.27.1` | `^2.38.1` |
+| mdn-data | `2.27.1` | `^2.39.0` |
 | source-map-js | `^1.2.1` | `^1.3.0` |
 
 

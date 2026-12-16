@@ -12,7 +12,7 @@ npm install @depup/cypress
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 16.5.1 | **DepUp version**: 16.5.1-depup.4 | **Updated**: 12/13/2026 | **Import test**: failed
+**Original version**: 16.6.0 | **DepUp version**: 16.6.0-depup.0 | **Updated**: 12/16/2026 | **Import test**: failed
 
 ## What changed
 
@@ -40,7 +40,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | pretty-bytes | `^5.6.0` | `^7.2.0` |
 | proxy-from-env | `1.0.0` | `^2.1.0` |
 | supports-color | `^8.1.1` | `^11.0.0` |
-| systeminformation | `^5.33.16` | `^6.0.1` |
+| systeminformation | `^5.33.16` | `^6.0.2` |
 | tmp | `~0.2.4` | `^0.2.7` |
 | untildify | `^4.0.0` | `^6.0.0` |
 | yauzl | `^3.3.1` | `^3.4.0` |

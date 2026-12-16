@@ -1188,5 +1188,15 @@
       "timestamp": "2026-12-13T00:39:37.929Z",
       "version": "4.0.120-depup.2"
     }
+  },
+  "4.0.121": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-16T00:24:02.032Z",
+      "version": "4.0.121-depup.0"
+    }
   }
 }

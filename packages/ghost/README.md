@@ -12,13 +12,13 @@ npm install @depup/ghost
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 6.84.0 | **DepUp version**: 6.84.0-depup.1 | **Updated**: 12/15/2026 | **Import test**: failed
+**Original version**: 6.84.0 | **DepUp version**: 6.84.0-depup.2 | **Updated**: 12/16/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @aws-sdk/client-s3 | `3.1189.0` | `^3.1190.0` |
+| @aws-sdk/client-s3 | `3.1189.0` | `^3.1191.0` |
 | @sentry/node | `7.120.4` | `^11.27.0` |
 | @tryghost/mg-clean-html | `0.13.9` | `^0.13.10` |
 | @x402/core | `2.29.0` | `^2.34.0` |
@@ -40,14 +40,15 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | mailgun.js | `10.4.0` | `^14.1.2` |
 | mime-types | `2.1.35` | `^3.0.2` |
 | mingo | `2.5.3` | `^7.2.8` |
-| mppx | `0.17.4` | `^0.22.23` |
-| mysql2 | `3.26.6` | `^3.26.7` |
+| mppx | `0.17.4` | `^0.23.2` |
+| mysql2 | `3.26.6` | `^3.27.0` |
 | nodemailer | `10.6.6` | `^10.6.7` |
 | otplib | `12.0.1` | `^13.6.0` |
 | papaparse | `5.7.1` | `^5.7.2` |
+| rate-limiter-flexible | `11.7.1` | `^11.8.0` |
 | stripe | `8.222.0` | `^23.3.0` |
 | temporal-polyfill | `0.3.2` | `^1.0.9` |
-| tldts | `^7.4.4` | `^7.6.8` |
+| tldts | `^7.4.4` | `^7.6.9` |
 | type-fest | `5.10.0` | `^6.0.3` |
 | ua-parser-js | `1.0.42` | `^2.0.11` |
 

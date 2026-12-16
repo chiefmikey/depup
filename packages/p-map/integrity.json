@@ -92,14 +92,6 @@
     }
   },
   "7.1.2": {
-    "8": {
-      "changes": {},
-      "depsUpdated": 0,
-      "smokeTest": "passed",
-      "status": "failed",
-      "timestamp": "2026-12-13T22:05:15.489Z",
-      "version": "7.1.2-depup.8"
-    },
     "9": {
       "changes": {},
       "depsUpdated": 0,
@@ -131,6 +123,14 @@
       "status": "failed",
       "timestamp": "2026-12-15T16:10:22.634Z",
       "version": "7.1.2-depup.12"
+    },
+    "13": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "passed",
+      "status": "failed",
+      "timestamp": "2026-12-16T00:23:40.493Z",
+      "version": "7.1.2-depup.13"
     }
   }
 }

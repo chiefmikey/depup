@@ -12,14 +12,14 @@ npm install @depup/express-mysql-session
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.0.3 | **DepUp version**: 3.0.3-depup.5 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 3.0.3 | **DepUp version**: 3.0.3-depup.6 | **Updated**: 12/16/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | debug | `4.3.4` | `^4.4.3` |
-| mysql2 | `3.10.2` | `^3.26.6` |
+| mysql2 | `3.10.2` | `^3.27.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/express-mysql-session&labels=bug).
