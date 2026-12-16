@@ -943,5 +943,32 @@
       "timestamp": "2026-12-11T01:54:47.462Z",
       "version": "3.4.0-depup.3"
     }
+  },
+  "3.4.1": {
+    "0": {
+      "changes": {
+        "cookie": {
+          "from": "^0.7.2",
+          "to": "^2.0.2"
+        },
+        "debug": {
+          "from": "^4.4.1",
+          "to": "^4.4.3"
+        },
+        "openid-client": {
+          "from": "^6.7.0",
+          "to": "^6.9.1"
+        },
+        "url-join": {
+          "from": "^4.0.1",
+          "to": "^6.0.1"
+        }
+      },
+      "depsUpdated": 4,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-16T08:10:40.500Z",
+      "version": "3.4.1-depup.0"
+    }
   }
 }

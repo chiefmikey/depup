@@ -12,7 +12,7 @@ npm install @depup/express-openid-connect
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.4.0 | **DepUp version**: 3.4.0-depup.3 | **Updated**: 12/11/2026 | **Import test**: failed
+**Original version**: 3.4.1 | **DepUp version**: 3.4.1-depup.0 | **Updated**: 12/16/2026 | **Import test**: failed
 
 ## What changed
 
@@ -20,11 +20,8 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 |------------|----------|--------|
 | cookie | `^0.7.2` | `^2.0.2` |
 | debug | `^4.4.1` | `^4.4.3` |
-| http-errors | `^1.8.1` | `^2.0.1` |
-| joi | `^17.13.3` | `^18.3.2` |
-| jose | `^6.1.3` | `^6.3.1` |
-| openid-client | `^6.1.3` | `^6.9.1` |
-| url-join | `^4.0.1` | `^6.0.0` |
+| openid-client | `^6.7.0` | `^6.9.1` |
+| url-join | `^4.0.1` | `^6.0.1` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/express-openid-connect&labels=bug).

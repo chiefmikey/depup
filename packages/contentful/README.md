@@ -12,7 +12,7 @@ npm install @depup/contentful
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 11.12.10 | **DepUp version**: 11.12.10-depup.2 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 11.12.11 | **DepUp version**: 11.12.11-depup.0 | **Updated**: 12/16/2026 | **Import test**: passed
 
 ## What changed
 
@@ -20,7 +20,6 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 |------------|----------|--------|
 | @contentful/content-source-maps | `^0.12.0` | `^0.12.3` |
 | @contentful/rich-text-types | `^17.2.7` | `^17.3.0` |
-| axios | `^1.15.0` | `^1.22.0` |
 | contentful-resolve-response | `^2.0.0` | `^2.0.1` |
 | tslib | `^2.8.1` | `^2.9.1` |
 | type-fest | `^4.0.0` | `^6.0.3` |
