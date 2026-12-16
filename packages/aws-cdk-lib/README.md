@@ -12,16 +12,17 @@ npm install @depup/aws-cdk-lib
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 2.279.0 | **DepUp version**: 2.279.0-depup.0 | **Updated**: 12/12/2026 | **Import test**: passed
+**Original version**: 2.279.0 | **DepUp version**: 2.279.0-depup.1 | **Updated**: 12/16/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | @aws-cdk/cloud-assembly-api | `^2.5.0` | `^3.1.1` |
-| @aws-cdk/cloud-assembly-schema | `^55.7.0` | `^56.0.0` |
-| ignore | `^5.3.2` | `^7.0.17` |
+| @aws-cdk/cloud-assembly-schema | `^55.7.0` | `^56.1.0` |
+| ignore | `^5.3.2` | `^7.0.18` |
 | mime-types | `^2.1.35` | `^3.0.2` |
+| minimatch | `^11.0.12` | `^11.0.13` |
 | yaml | `1.10.3` | `^2.9.1` |
 
 

@@ -12,20 +12,20 @@ npm install @depup/pkg
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 5.8.1 | **DepUp version**: 5.8.1-depup.6 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 5.8.1 | **DepUp version**: 5.8.1-depup.7 | **Updated**: 12/16/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @babel/generator | `7.18.2` | `^8.1.5` |
-| @babel/parser | `7.18.4` | `^8.1.6` |
-| @babel/types | `7.19.0` | `^8.1.6` |
+| @babel/generator | `7.18.2` | `^8.1.8` |
+| @babel/parser | `7.18.4` | `^8.1.8` |
+| @babel/types | `7.19.0` | `^8.1.8` |
 | chalk | `^4.1.2` | `^6.0.1` |
 | fs-extra | `^9.1.0` | `^11.4.1` |
 | globby | `^11.1.0` | `^17.0.0` |
 | into-stream | `^6.0.0` | `^9.1.0` |
-| is-core-module | `2.9.0` | `^2.18.0` |
+| is-core-module | `2.9.0` | `^2.19.0` |
 | minimist | `^1.2.6` | `^1.2.8` |
 | pkg-fetch | `3.4.2` | `^3.5.2` |
 | prebuild-install | `7.1.1` | `^7.1.3` |

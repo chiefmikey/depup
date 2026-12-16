@@ -12,7 +12,7 @@ npm install @depup/eslint-plugin-import
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 2.32.0 | **DepUp version**: 2.32.0-depup.29 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 2.32.0 | **DepUp version**: 2.32.0-depup.30 | **Updated**: 12/16/2026 | **Import test**: passed
 
 ## What changed
 
@@ -24,8 +24,8 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | eslint-import-resolver-node | `^0.3.9` | `^0.4.0` |
 | eslint-module-utils | `^2.12.1` | `^2.14.0` |
 | hasown | `^2.0.2` | `^2.0.4` |
-| is-core-module | `^2.16.1` | `^2.18.0` |
-| minimatch | `^3.1.2` | `^11.0.12` |
+| is-core-module | `^2.16.1` | `^2.19.0` |
+| minimatch | `^3.1.2` | `^11.0.13` |
 | semver | `^6.3.1` | `^7.8.6` |
 | string.prototype.trimend | `^1.0.9` | `^1.0.10` |
 | tsconfig-paths | `^3.15.0` | `^4.2.0` |
