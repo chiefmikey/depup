@@ -12,29 +12,29 @@ npm install @depup/artillery
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 2.0.34 | **DepUp version**: 2.0.34-depup.58 | **Updated**: 12/15/2026 | **Import test**: passed
+**Original version**: 2.0.34 | **DepUp version**: 2.0.34-depup.59 | **Updated**: 12/16/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @aws-sdk/client-cloudwatch | `^3.1101.0` | `^3.1190.0` |
-| @aws-sdk/client-cloudwatch-logs | `^3.1101.0` | `^3.1190.0` |
-| @aws-sdk/client-ec2 | `^3.1101.0` | `^3.1190.0` |
-| @aws-sdk/client-ecs | `^3.1101.0` | `^3.1190.0` |
-| @aws-sdk/client-iam | `^3.1101.0` | `^3.1190.0` |
-| @aws-sdk/client-lambda | `^3.1101.0` | `^3.1190.0` |
-| @aws-sdk/client-s3 | `^3.1101.0` | `^3.1190.0` |
-| @aws-sdk/client-sqs | `^3.1101.0` | `^3.1190.0` |
-| @aws-sdk/client-ssm | `^3.1101.0` | `^3.1190.0` |
-| @aws-sdk/client-sts | `^3.1101.0` | `^3.1190.0` |
-| @aws-sdk/credential-providers | `^3.1101.0` | `^3.1190.0` |
+| @aws-sdk/client-cloudwatch | `^3.1101.0` | `^3.1191.0` |
+| @aws-sdk/client-cloudwatch-logs | `^3.1101.0` | `^3.1191.0` |
+| @aws-sdk/client-ec2 | `^3.1101.0` | `^3.1191.0` |
+| @aws-sdk/client-ecs | `^3.1101.0` | `^3.1191.0` |
+| @aws-sdk/client-iam | `^3.1101.0` | `^3.1191.0` |
+| @aws-sdk/client-lambda | `^3.1101.0` | `^3.1191.0` |
+| @aws-sdk/client-s3 | `^3.1101.0` | `^3.1191.0` |
+| @aws-sdk/client-sqs | `^3.1101.0` | `^3.1191.0` |
+| @aws-sdk/client-ssm | `^3.1101.0` | `^3.1191.0` |
+| @aws-sdk/client-sts | `^3.1101.0` | `^3.1191.0` |
+| @aws-sdk/credential-providers | `^3.1101.0` | `^3.1191.0` |
 | @azure/arm-containerinstance | `^9.1.0` | `^11.0.0` |
 | @azure/identity | `^4.13.1` | `^4.14.1` |
 | @azure/storage-blob | `^12.30.0` | `^12.34.0` |
 | @azure/storage-queue | `^12.29.0` | `^12.32.0` |
 | @faker-js/faker | `10.5.0` | `^10.6.0` |
-| @oclif/core | `^4.8.0` | `^5.1.17` |
+| @oclif/core | `^4.8.0` | `^5.1.18` |
 | @oclif/plugin-help | `^6.2.36` | `^7.0.13` |
 | @oclif/plugin-not-found | `^3.2.73` | `^4.0.7` |
 | @opentelemetry/api | `^1.9.0` | `^1.10.0` |
@@ -52,7 +52,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @opentelemetry/semantic-conventions | `^1.43.0` | `^1.45.0` |
 | @playwright/browser-chromium | `1.62.1` | `^1.66.0` |
 | @playwright/test | `1.62.1` | `^1.66.0` |
-| @smithy/core | `^3.31.1` | `^3.43.0` |
+| @smithy/core | `^3.31.1` | `^3.43.1` |
 | @upstash/redis | `^1.36.1` | `^1.41.1` |
 | async | `^2.6.4` | `^3.2.6` |
 | chalk | `^4.1.2` | `^6.0.1` |

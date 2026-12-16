@@ -12,17 +12,17 @@ npm install @depup/firebase-admin
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 14.6.0 | **DepUp version**: 14.6.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 14.7.0 | **DepUp version**: 14.7.0-depup.0 | **Updated**: 12/16/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | @fastify/busboy | `^3.0.0` | `^3.2.7` |
-| @firebase/database-compat | `^2.1.4` | `^2.1.9` |
+| @firebase/database-compat | `^2.1.4` | `^2.1.10` |
 | @firebase/database-types | `^1.0.20` | `^1.0.23` |
 | fast-deep-equal | `^3.1.1` | `^3.1.3` |
-| google-auth-library | `^11.1.0` | `^11.4.0` |
+| google-auth-library | `^11.1.0` | `^11.4.1` |
 | jsonwebtoken | `^9.0.0` | `^9.0.3` |
 | jwks-rsa | `^4.0.1` | `^4.1.0` |
 

@@ -389,6 +389,23 @@
       "status": "published",
       "timestamp": "2026-12-11T02:08:24.117Z",
       "version": "1.1.4-depup.0"
+    },
+    "1": {
+      "changes": {
+        "ansis": {
+          "from": "^4.5.0",
+          "to": "^4.6.0"
+        },
+        "yargs": {
+          "from": "^18.2.0",
+          "to": "^18.2.1"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-16T00:26:18.136Z",
+      "version": "1.1.4-depup.1"
     }
   }
 }

@@ -7032,6 +7032,14 @@
       "status": "failed",
       "timestamp": "2026-12-15T16:12:06.195Z",
       "version": "69.2.0-depup.1"
+    },
+    "2": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-16T00:26:18.499Z",
+      "version": "69.2.0-depup.2"
     }
   }
 }

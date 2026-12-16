@@ -12,12 +12,13 @@ npm install @depup/nuxt
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 4.7.1 | **DepUp version**: 4.7.1-depup.2 | **Updated**: 12/15/2026 | **Import test**: passed
+**Original version**: 4.7.1 | **DepUp version**: 4.7.1-depup.3 | **Updated**: 12/16/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
+| @nuxt/cli | `^4.1.1` | `^4.2.0` |
 | @nuxt/devtools-onboard | `^4.2.2` | `^4.3.0` |
 | @unhead/vue | `^3.5.4` | `^3.5.5` |
 | @vue/shared | `^3.5.46` | `^3.5.47` |

@@ -1,0 +1,57 @@
+{
+  "name": "@depup/aws-crypto__supports-web-crypto",
+  "version": "6.0.1-depup.0",
+  "description": "Provides functions for detecting if the host environment supports the WebCrypto API (with updated dependencies)",
+  "scripts": {
+    "build": "tsc -p tsconfig.json && tsc -p tsconfig.module.json",
+    "pretest": "tsc -p tsconfig.test.json",
+    "test": "mocha --require ts-node/register test/**/*test.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git@github.com:aws/aws-sdk-js-crypto-helpers.git"
+  },
+  "author": {
+    "name": "AWS Crypto Tools Team",
+    "email": "aws-cryptools@amazon.com",
+    "url": "https://docs.aws.amazon.com/aws-crypto-tools/index.html?id=docs_gateway#lang/en_us"
+  },
+  "homepage": "https://github.com/aws/aws-sdk-js-crypto-helpers/tree/master/packages/supports-web-crypto",
+  "license": "Apache-2.0",
+  "main": "./build/main/index.js",
+  "module": "./build/module/index.js",
+  "exports": {
+    ".": {
+      "types": "./build/main/index.d.ts",
+      "module": "./build/module/index.js",
+      "default": "./build/main/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "types": "./build/main/index.d.ts",
+  "dependencies": {
+    "tslib": "^2.9.1"
+  },
+  "gitHead": "7eacdee03ce9a7e697243e756e4db60e77d885bd",
+  "keywords": [
+    "@aws-crypto/supports-web-crypto",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {
+      "tslib": {
+        "from": "~2.6.2",
+        "to": "^2.9.1"
+      }
+    },
+    "depsUpdated": 1,
+    "originalPackage": "@aws-crypto/supports-web-crypto",
+    "originalVersion": "6.0.1",
+    "processedAt": "2026-12-16T00:27:36.789Z",
+    "smokeTest": "passed"
+  }
+}

@@ -12,17 +12,17 @@ npm install @depup/miniflare
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 5.20261208.1 | **DepUp version**: 5.20261208.1-depup.5 | **Updated**: 12/15/2026 | **Import test**: failed
+**Original version**: 5.20261210.0 | **DepUp version**: 5.20261210.0-depup.0 | **Updated**: 12/16/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @cloudflare/workers-types | `5.20261208.1` | `^5.20261214.1` |
+| @cloudflare/workers-types | `5.20261210.1` | `^5.20261214.1` |
 | @types/ws | `8.5.10` | `^8.18.2` |
 | sharp | `0.35.5` | `^0.35.6` |
 | undici | `8.13.1` | `^8.14.1` |
-| workerd | `1.20261208.1` | `^1.20261214.1` |
+| workerd | `1.20261210.1` | `^1.20261214.1` |
 | ws | `8.23.1` | `^8.23.2` |
 | youch | `4.1.0-beta.10` | `^4.1.1` |
 | zod | `4.6.6` | `^4.6.7` |

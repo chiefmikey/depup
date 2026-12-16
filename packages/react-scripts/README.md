@@ -12,13 +12,13 @@ npm install @depup/react-scripts
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 5.0.1 | **DepUp version**: 5.0.1-depup.22 | **Updated**: 12/15/2026 | **Import test**: failed
+**Original version**: 5.0.1 | **DepUp version**: 5.0.1-depup.23 | **Updated**: 12/16/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @babel/core | `^7.16.0` | `^8.1.7` |
+| @babel/core | `^7.16.0` | `^8.1.8` |
 | @pmmmwh/react-refresh-webpack-plugin | `^0.5.3` | `^0.6.3` |
 | @svgr/webpack | `^5.5.0` | `^8.1.0` |
 | babel-jest | `^27.4.2` | `^30.5.2` |
@@ -53,7 +53,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | tailwindcss | `^3.0.2` | `^4.3.5` |
 | terser-webpack-plugin | `^5.2.5` | `^5.6.1` |
 | webpack | `^5.64.4` | `^5.113.0` |
-| webpack-dev-server | `^4.6.0` | `^6.3.0` |
+| webpack-dev-server | `^4.6.0` | `^6.4.0` |
 | webpack-manifest-plugin | `^4.0.2` | `^6.0.1` |
 | workbox-webpack-plugin | `^6.4.1` | `^7.4.1` |
 

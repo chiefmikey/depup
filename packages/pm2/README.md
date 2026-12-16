@@ -12,13 +12,13 @@ npm install @depup/pm2
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 7.1.4 | **DepUp version**: 7.1.4-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 7.1.4 | **DepUp version**: 7.1.4-depup.1 | **Updated**: 12/16/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| ansis | `4.0.0-node10` | `^4.5.0` |
+| ansis | `4.0.0-node10` | `^4.6.0` |
 | commander | `2.15.1` | `^15.1.0` |
 | croner | `4.1.97` | `^11.1.0` |
 | dayjs | `1.11.15` | `^1.11.23` |
@@ -26,6 +26,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | glob-parent | `5.1.2` | `^7.0.0` |
 | is-binary-path | `2.1.0` | `^3.0.0` |
 | js-yaml | `4.3.2` | `^5.6.0` |
+| pidusage | `4.1.0` | `^4.1.1` |
 | readdirp | `3.6.0` | `^5.1.1` |
 | semver | `7.7.2` | `^7.8.6` |
 | ws | `8.23.1` | `^8.23.2` |
