@@ -12,11 +12,14 @@ npm install @depup/graphql-request
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 7.4.0 | **DepUp version**: 7.4.0-depup.65 | **Updated**: 10/4/2026 | **Import test**: failed
+**Original version**: 7.4.0 | **DepUp version**: 7.4.0-depup.66 | **Updated**: 12/16/2026 | **Import test**: failed
 
 ## What changed
 
-No dependencies were updated (all already at latest).
+| Dependency | Original | Updated |
+|------------|----------|--------|
+| @graphql-typed-document-node/core | `^3.2.0` | `^3.3.0` |
+
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/graphql-request&labels=bug).
 

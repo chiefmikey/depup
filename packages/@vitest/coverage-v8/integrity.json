@@ -767,6 +767,31 @@
       "status": "published",
       "timestamp": "2026-12-11T16:10:33.438Z",
       "version": "5.1.2-depup.1"
+    },
+    "2": {
+      "changes": {
+        "@vitest/istanbul-lib-coverage": {
+          "from": "^2.1.1",
+          "to": "^2.2.0"
+        },
+        "@vitest/istanbul-lib-report": {
+          "from": "^2.1.1",
+          "to": "^2.2.0"
+        },
+        "ast-v8-to-istanbul": {
+          "from": "^1.0.8",
+          "to": "^1.1.1"
+        },
+        "tinyrainbow": {
+          "from": "^3.2.0",
+          "to": "^3.2.1"
+        }
+      },
+      "depsUpdated": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-16T16:07:33.140Z",
+      "version": "5.1.2-depup.2"
     }
   }
 }

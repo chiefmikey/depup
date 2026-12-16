@@ -12,7 +12,7 @@ npm install @depup/mssql
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 12.8.4 | **DepUp version**: 12.8.4-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 12.8.5 | **DepUp version**: 12.8.5-depup.0 | **Updated**: 12/16/2026 | **Import test**: passed
 
 ## What changed
 
@@ -22,7 +22,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | commander | `^11.0.0` | `^15.1.0` |
 | debug | `^4.3.3` | `^4.4.3` |
 | tarn | `^3.0.2` | `^3.1.2` |
-| tedious | `^19.2.2 || ^20.0.0` | `^20.4.4` |
+| tedious | `^19.2.2 || ^20.0.0` | `^20.6.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/mssql&labels=bug).

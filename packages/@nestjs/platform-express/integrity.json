@@ -518,5 +518,20 @@
       "timestamp": "2026-12-16T00:23:16.905Z",
       "version": "12.7.0-depup.1"
     }
+  },
+  "12.7.2": {
+    "0": {
+      "changes": {
+        "path-to-regexp": {
+          "from": "8.4.2",
+          "to": "^9.0.1"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-16T16:06:49.357Z",
+      "version": "12.7.2-depup.0"
+    }
   }
 }
