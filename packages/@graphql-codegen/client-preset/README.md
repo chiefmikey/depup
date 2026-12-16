@@ -12,7 +12,7 @@ npm install @depup/graphql-codegen__client-preset
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 7.0.1 | **DepUp version**: 7.0.1-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 7.0.1 | **DepUp version**: 7.0.1-depup.1 | **Updated**: 12/16/2026 | **Import test**: passed
 
 ## What changed
 
@@ -20,9 +20,11 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 |------------|----------|--------|
 | @babel/helper-plugin-utils | `^7.20.2` | `^8.1.5` |
 | @babel/template | `^7.20.7` | `^8.1.5` |
-| @graphql-codegen/typescript-operations | `^7.0.3` | `^7.0.4` |
-| @graphql-codegen/visitor-plugin-common | `^8.0.3` | `^8.0.4` |
+| @graphql-codegen/typescript | `^7.0.1` | `^7.0.2` |
+| @graphql-codegen/typescript-operations | `^7.0.3` | `^7.0.5` |
+| @graphql-codegen/visitor-plugin-common | `^8.0.3` | `^8.0.5` |
 | @graphql-tools/utils | `^13.0.2` | `^13.2.3` |
+| @graphql-typed-document-node/core | `3.2.0` | `^3.3.0` |
 | tslib | `^2.8.0` | `^2.9.1` |
 
 

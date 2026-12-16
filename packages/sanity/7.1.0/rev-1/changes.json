@@ -1,0 +1,22 @@
+{
+  "bumped": {
+    "@sentry/react": {
+      "from": "^11.23.0",
+      "to": "^11.27.0"
+    },
+    "@tanstack/react-virtual": {
+      "from": "^3.14.32",
+      "to": "^3.15.1"
+    },
+    "i18next": {
+      "from": "^27.2.11",
+      "to": "^27.2.13"
+    },
+    "motion": {
+      "from": "^15.0.2",
+      "to": "^15.0.3"
+    }
+  },
+  "timestamp": "2026-12-16T16:06:11.145Z",
+  "totalUpdated": 4
+}

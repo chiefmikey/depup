@@ -970,6 +970,47 @@
       "status": "published",
       "timestamp": "2026-12-11T02:11:34.152Z",
       "version": "7.0.1-depup.0"
+    },
+    "1": {
+      "changes": {
+        "@babel/helper-plugin-utils": {
+          "from": "^7.20.2",
+          "to": "^8.1.5"
+        },
+        "@babel/template": {
+          "from": "^7.20.7",
+          "to": "^8.1.5"
+        },
+        "@graphql-codegen/typescript": {
+          "from": "^7.0.1",
+          "to": "^7.0.2"
+        },
+        "@graphql-codegen/typescript-operations": {
+          "from": "^7.0.3",
+          "to": "^7.0.5"
+        },
+        "@graphql-codegen/visitor-plugin-common": {
+          "from": "^8.0.3",
+          "to": "^8.0.5"
+        },
+        "@graphql-tools/utils": {
+          "from": "^13.0.2",
+          "to": "^13.2.3"
+        },
+        "@graphql-typed-document-node/core": {
+          "from": "3.2.0",
+          "to": "^3.3.0"
+        },
+        "tslib": {
+          "from": "^2.8.0",
+          "to": "^2.9.1"
+        }
+      },
+      "depsUpdated": 8,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-16T16:07:38.416Z",
+      "version": "7.0.1-depup.1"
     }
   }
 }
