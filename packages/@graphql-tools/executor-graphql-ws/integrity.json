@@ -235,5 +235,20 @@
       "timestamp": "2026-12-11T02:06:21.637Z",
       "version": "4.0.3-depup.0"
     }
+  },
+  "4.0.4": {
+    "0": {
+      "changes": {
+        "graphql-ws": {
+          "from": "^6.4.3",
+          "to": "^6.5.0"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-16T16:06:46.137Z",
+      "version": "4.0.4-depup.0"
+    }
   }
 }

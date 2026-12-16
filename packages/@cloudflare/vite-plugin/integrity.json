@@ -2847,5 +2847,20 @@
       "timestamp": "2026-12-16T00:24:25.125Z",
       "version": "2.0.3-depup.3"
     }
+  },
+  "2.1.0": {
+    "0": {
+      "changes": {
+        "ws": {
+          "from": "8.23.1",
+          "to": "^8.23.3"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-16T16:06:35.533Z",
+      "version": "2.1.0-depup.0"
+    }
   }
 }
