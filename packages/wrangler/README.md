@@ -12,7 +12,7 @@ npm install @depup/wrangler
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 4.173.1 | **DepUp version**: 4.173.1-depup.4 | **Updated**: 12/15/2026 | **Import test**: failed
+**Original version**: 4.173.1 | **DepUp version**: 4.173.1-depup.5 | **Updated**: 12/16/2026 | **Import test**: failed
 
 ## What changed
 
@@ -25,6 +25,8 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | path-to-regexp | `6.3.0` | `^9.0.1` |
 | undici | `8.13.1` | `^8.14.1` |
 | workerd | `1.20261208.1` | `^1.20261214.1` |
+| @cloudflare/workers-utils | `0.64.0` | `^0.65.0` |
+| miniflare | `5.20261208.1` | `^5.20261210.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/wrangler&labels=bug).

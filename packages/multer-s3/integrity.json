@@ -1,26 +1,5 @@
 {
   "3.0.1": {
-    "163": {
-      "changes": {
-        "@aws-sdk/lib-storage": {
-          "from": "^3.46.0",
-          "to": "^3.1150.0"
-        },
-        "file-type": {
-          "from": "^3.3.0",
-          "to": "^22.1.1"
-        },
-        "run-parallel": {
-          "from": "^1.1.6",
-          "to": "^1.2.0"
-        }
-      },
-      "depsUpdated": 3,
-      "smokeTest": "passed",
-      "status": "published",
-      "timestamp": "2026-10-13T00:37:34.544Z",
-      "version": "3.0.1-depup.163"
-    },
     "164": {
       "changes": {
         "@aws-sdk/lib-storage": {
@@ -104,6 +83,27 @@
       "status": "published",
       "timestamp": "2026-12-15T00:26:12.289Z",
       "version": "3.0.1-depup.167"
+    },
+    "168": {
+      "changes": {
+        "@aws-sdk/lib-storage": {
+          "from": "^3.46.0",
+          "to": "^3.1191.0"
+        },
+        "file-type": {
+          "from": "^3.3.0",
+          "to": "^22.3.0"
+        },
+        "run-parallel": {
+          "from": "^1.1.6",
+          "to": "^1.2.0"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-16T00:21:55.686Z",
+      "version": "3.0.1-depup.168"
     }
   }
 }

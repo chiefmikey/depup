@@ -12,14 +12,14 @@ npm install @depup/puppeteer-core
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 26.1.0 | **DepUp version**: 26.1.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 26.2.0 | **DepUp version**: 26.2.0-depup.0 | **Updated**: 12/16/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| chromium-bidi | `157.0.8090-0` | `^161.0.8213-0` |
-| devtools-protocol | `0.0.1734725` | `^0.0.1768055` |
+| chromium-bidi | `157.0.8090-0` | `^160.0.8195-46` |
+| devtools-protocol | `0.0.1756183` | `^0.0.1772697` |
 | ws | `^8.23.1` | `^8.23.2` |
 
 

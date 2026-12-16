@@ -1,18 +1,5 @@
 {
   "2.4.57": {
-    "82": {
-      "changes": {
-        "@clerk/shared": {
-          "from": "^3.47.2",
-          "to": "^4.37.0"
-        }
-      },
-      "depsUpdated": 1,
-      "smokeTest": "passed",
-      "status": "published",
-      "timestamp": "2026-09-30T00:35:57.453Z",
-      "version": "2.4.57-depup.82"
-    },
     "83": {
       "changes": {
         "@clerk/shared": {
@@ -68,6 +55,23 @@
       "status": "published",
       "timestamp": "2026-12-11T02:10:37.242Z",
       "version": "2.4.57-depup.86"
+    },
+    "87": {
+      "changes": {
+        "tslib": {
+          "from": "2.8.1",
+          "to": "^2.9.1"
+        },
+        "@clerk/shared": {
+          "from": "^3.47.2",
+          "to": "^4.54.0"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-16T00:23:12.315Z",
+      "version": "2.4.57-depup.87"
     }
   }
 }

@@ -2230,6 +2230,27 @@
       "status": "failed",
       "timestamp": "2026-12-15T16:09:41.419Z",
       "version": "3.982.0-depup.1"
+    },
+    "2": {
+      "changes": {
+        "@smithy/core": {
+          "from": "^3.42.0",
+          "to": "^3.43.1"
+        },
+        "bowser": {
+          "from": "^2.11.0",
+          "to": "^2.15.1"
+        },
+        "tslib": {
+          "from": "^2.6.2",
+          "to": "^2.9.1"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-16T00:23:10.621Z",
+      "version": "3.982.0-depup.2"
     }
   }
 }

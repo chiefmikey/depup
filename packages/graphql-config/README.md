@@ -12,7 +12,7 @@ npm install @depup/graphql-config
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 6.0.0 | **DepUp version**: 6.0.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 6.0.0 | **DepUp version**: 6.0.0-depup.1 | **Updated**: 12/16/2026 | **Import test**: passed
 
 ## What changed
 
@@ -22,11 +22,11 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @graphql-tools/json-file-loader | `^9.0.6` | `^9.0.10` |
 | @graphql-tools/load | `^9.0.6` | `^9.1.4` |
 | @graphql-tools/merge | `^10.0.6` | `^10.0.10` |
-| @graphql-tools/url-loader | `^10.0.6` | `^10.0.10` |
+| @graphql-tools/url-loader | `^10.0.6` | `^10.1.0` |
 | @graphql-tools/utils | `^13.1.3` | `^13.2.3` |
 | cosmiconfig | `^8.1.0` | `^10.0.1` |
 | jiti | `^2.0.0` | `^2.7.0` |
-| minimatch | `^10.0.0` | `^11.0.12` |
+| minimatch | `^10.0.0` | `^11.0.13` |
 | tslib | `^2.4.0` | `^2.9.1` |
 
 

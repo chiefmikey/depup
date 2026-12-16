@@ -12,21 +12,21 @@ npm install @depup/oclif
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 6.0.20 | **DepUp version**: 6.0.20-depup.1 | **Updated**: 12/15/2026 | **Import test**: passed
+**Original version**: 6.0.20 | **DepUp version**: 6.0.20-depup.2 | **Updated**: 12/16/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @aws-sdk/client-cloudfront | `^3.1155.0` | `^3.1190.0` |
-| @aws-sdk/client-s3 | `^3.1154.0` | `^3.1190.0` |
+| @aws-sdk/client-cloudfront | `^3.1155.0` | `^3.1191.0` |
+| @aws-sdk/client-s3 | `^3.1154.0` | `^3.1191.0` |
 | @inquirer/confirm | `^3.1.22` | `^8.0.0` |
 | @inquirer/input | `^2.2.4` | `^7.0.0` |
 | @inquirer/select | `^2.5.0` | `^7.0.0` |
-| @oclif/core | `^5.0.0` | `^5.1.17` |
+| @oclif/core | `^5.0.0` | `^5.1.18` |
 | @oclif/plugin-help | `^7.0.4` | `^7.0.13` |
 | @oclif/plugin-warn-if-update-available | `^4.0.4` | `^4.0.5` |
-| ansis | `^3.16.0` | `^4.5.1` |
+| ansis | `^3.16.0` | `^4.6.0` |
 | change-case | `^4` | `^5.4.4` |
 | cross-spawn | `^7.0.6` | `^8.0.0` |
 | debug | `^4.4.0` | `^4.4.3` |

@@ -12,7 +12,7 @@ npm install @depup/lovable.dev__vite-plugin-hmr-gate
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 1.8.3 | **DepUp version**: 1.8.3-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 1.8.4 | **DepUp version**: 1.8.4-depup.0 | **Updated**: 12/16/2026 | **Import test**: passed
 
 ## What changed
 
