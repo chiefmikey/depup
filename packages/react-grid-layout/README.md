@@ -12,15 +12,15 @@ npm install @depup/react-grid-layout
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 2.4.0 | **DepUp version**: 2.4.0-depup.2 | **Updated**: 12/11/2026 | **Import test**: failed
+**Original version**: 2.4.0 | **DepUp version**: 2.4.0-depup.3 | **Updated**: 12/16/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | fast-equals | `^4.0.3` | `^6.4.4` |
-| react-draggable | `^4.4.6` | `^4.7.2` |
-| react-resizable | `^3.2.0` | `^4.0.2` |
+| react-draggable | `^4.4.6` | `^5.0.0` |
+| react-resizable | `^3.2.0` | `^5.0.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/react-grid-layout&labels=bug).

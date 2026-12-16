@@ -2303,6 +2303,14 @@
       "status": "failed",
       "timestamp": "2026-12-16T00:22:16.283Z",
       "version": "7.1.7-depup.0"
+    },
+    "1": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-16T08:10:42.874Z",
+      "version": "7.1.7-depup.1"
     }
   }
 }

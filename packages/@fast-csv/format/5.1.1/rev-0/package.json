@@ -1,0 +1,55 @@
+{
+  "name": "@depup/fast-csv__format",
+  "version": "5.1.1-depup.0",
+  "description": "fast-csv formatting module (with updated dependencies)",
+  "keywords": [
+    "@fast-csv/format",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "csv",
+    "format",
+    "write"
+  ],
+  "author": "doug-martin <doug@dougamartin.com>",
+  "homepage": "https://c2fo.github.io/fast-csv/docs/formatting/getting-started/",
+  "license": "MIT",
+  "main": "build/src/index.js",
+  "types": "build/src/index.d.ts",
+  "directories": {
+    "lib": "src",
+    "test": "__tests__"
+  },
+  "files": [
+    "build/src/**",
+    "changes.json",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/C2FO/fast-csv.git",
+    "directory": "packages/format"
+  },
+  "scripts": {
+    "build": "pnpm run clean && pnpm run compile",
+    "clean": "rm -rf ./build && rm -rf tsconfig.tsbuildinfo",
+    "compile": "tsc"
+  },
+  "bugs": {
+    "url": "https://github.com/C2FO/fast-csv/issues"
+  },
+  "devDependencies": {
+    "@types/node": "24.12.3"
+  },
+  "gitHead": "e5fde3579a0f52732f507c66f94bd369777fbdd7",
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "@fast-csv/format",
+    "originalVersion": "5.1.1",
+    "processedAt": "2026-12-16T08:09:43.041Z",
+    "smokeTest": "passed"
+  }
+}
