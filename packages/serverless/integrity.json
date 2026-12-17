@@ -706,5 +706,20 @@
       "timestamp": "2026-12-12T00:23:33.312Z",
       "version": "4.49.0-depup.2"
     }
+  },
+  "4.50.0": {
+    "0": {
+      "changes": {
+        "undici": {
+          "from": "6.29.2",
+          "to": "^8.14.1"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-17T00:18:50.100Z",
+      "version": "4.50.0-depup.0"
+    }
   }
 }

@@ -485,5 +485,28 @@
       "timestamp": "2026-12-11T01:57:10.613Z",
       "version": "7.10.0-depup.0"
     }
+  },
+  "7.10.1": {
+    "0": {
+      "changes": {
+        "@mongodb-js/saslprep": {
+          "from": "^1.5.0",
+          "to": "^1.6.5"
+        },
+        "bson": {
+          "from": "^7.3.4",
+          "to": "^7.4.0"
+        },
+        "mongodb-connection-string-url": {
+          "from": "^7.0.2",
+          "to": "^7.0.3"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-17T00:18:32.990Z",
+      "version": "7.10.1-depup.0"
+    }
   }
 }

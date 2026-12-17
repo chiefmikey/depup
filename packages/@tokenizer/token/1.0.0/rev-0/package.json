@@ -1,0 +1,49 @@
+{
+  "name": "@depup/tokenizer__token",
+  "version": "1.0.0-depup.0",
+  "description": "TypeScript definition for strtok3 token (with updated dependencies)",
+  "types": "index.d.ts",
+  "files": [
+    "index.d.ts",
+    "changes.json",
+    "README.md"
+  ],
+  "keywords": [
+    "@tokenizer/token",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "token",
+    "interface",
+    "tokenizer",
+    "TypeScript"
+  ],
+  "author": {
+    "name": "Borewit",
+    "url": "https://github.com/Borewit"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Borewit/tokenizer-token.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Borewit/tokenizer-token/issues"
+  },
+  "scripts": {
+    "test": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  },
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "@tokenizer/token",
+    "originalVersion": "1.0.0",
+    "processedAt": "2026-12-17T00:21:26.402Z",
+    "smokeTest": "failed"
+  }
+}

@@ -12,7 +12,7 @@ npm install @depup/sitemap
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 10.0.0 | **DepUp version**: 10.0.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 10.0.0 | **DepUp version**: 10.0.0-depup.1 | **Updated**: 12/17/2026 | **Import test**: passed
 
 ## What changed
 
@@ -20,7 +20,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 |------------|----------|--------|
 | @types/node | `^22.0.0 || ^24.0.0 || ^26.0.0` | `^26.6.12` |
 | @types/sax | `^1.2.1` | `^1.2.7` |
-| sax | `^1.4.1` | `^1.6.1` |
+| sax | `^1.4.1` | `^1.8.1` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/sitemap&labels=bug).

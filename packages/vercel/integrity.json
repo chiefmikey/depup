@@ -7041,5 +7041,15 @@
       "timestamp": "2026-12-16T00:26:18.499Z",
       "version": "69.2.0-depup.2"
     }
+  },
+  "69.4.0": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-17T00:20:00.596Z",
+      "version": "69.4.0-depup.0"
+    }
   }
 }

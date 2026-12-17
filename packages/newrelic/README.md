@@ -12,15 +12,18 @@ npm install @depup/newrelic
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 14.15.0 | **DepUp version**: 14.15.0-depup.0 | **Updated**: 12/15/2026 | **Import test**: passed
+**Original version**: 14.15.0 | **DepUp version**: 14.15.0-depup.1 | **Updated**: 12/17/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | @grpc/grpc-js | `^1.13.2` | `^1.14.7` |
-| @opentelemetry/resources | `^3.0.0` | `^3.1.2` |
-| @opentelemetry/sdk-metrics | `^3.0.0` | `^3.1.2` |
+| @opentelemetry/exporter-metrics-otlp-http | `^0.302.0` | `^0.303.0` |
+| @opentelemetry/otlp-exporter-base | `^0.302.0` | `^0.303.0` |
+| @opentelemetry/otlp-transformer | `^0.302.0` | `^0.303.0` |
+| @opentelemetry/resources | `^3.0.0` | `^3.2.0` |
+| @opentelemetry/sdk-metrics | `^3.0.0` | `^3.2.0` |
 | @tyriar/fibonacci-heap | `^2.0.7` | `^2.0.9` |
 | ajv | `^8.17.1` | `^8.20.0` |
 | https-proxy-agent | `^9.0.0` | `^9.1.0` |

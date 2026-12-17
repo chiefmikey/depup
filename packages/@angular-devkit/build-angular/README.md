@@ -12,7 +12,7 @@ npm install @depup/angular-devkit__build-angular
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 22.3.1 | **DepUp version**: 22.3.1-depup.2 | **Updated**: 12/16/2026 | **Import test**: passed
+**Original version**: 22.3.2 | **DepUp version**: 22.3.2-depup.0 | **Updated**: 12/17/2026 | **Import test**: passed
 
 ## What changed
 

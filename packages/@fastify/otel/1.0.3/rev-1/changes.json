@@ -1,0 +1,22 @@
+{
+  "bumped": {
+    "@opentelemetry/core": {
+      "from": "^3.0.0",
+      "to": "^3.2.0"
+    },
+    "@opentelemetry/instrumentation": {
+      "from": "^0.301.0",
+      "to": "^0.303.0"
+    },
+    "@opentelemetry/semantic-conventions": {
+      "from": "^1.28.0",
+      "to": "^1.45.0"
+    },
+    "minimatch": {
+      "from": "^11.0.1",
+      "to": "^11.0.13"
+    }
+  },
+  "timestamp": "2026-12-17T00:20:47.695Z",
+  "totalUpdated": 4
+}

@@ -12,13 +12,13 @@ npm install @depup/react-mosaic-component
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 7.2.1 | **DepUp version**: 7.2.1-depup.0 | **Updated**: 10/4/2026 | **Import test**: passed
+**Original version**: 7.3.0 | **DepUp version**: 7.3.0-depup.0 | **Updated**: 12/17/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| uuid | `^11.1.1` | `^14.0.2` |
+| uuid | `^11.1.1` | `^14.0.3` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/react-mosaic-component&labels=bug).

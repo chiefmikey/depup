@@ -12,14 +12,14 @@ npm install @depup/sanity
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 7.1.0 | **DepUp version**: 7.1.0-depup.1 | **Updated**: 12/16/2026 | **Import test**: failed
+**Original version**: 7.1.0 | **DepUp version**: 7.1.0-depup.2 | **Updated**: 12/17/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | @sentry/react | `^11.23.0` | `^11.27.0` |
-| @tanstack/react-virtual | `^3.14.32` | `^3.15.1` |
+| @tanstack/react-virtual | `^3.14.32` | `^3.15.2` |
 | i18next | `^27.2.11` | `^27.2.13` |
 | motion | `^15.0.2` | `^15.0.3` |
 

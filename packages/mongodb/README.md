@@ -12,13 +12,14 @@ npm install @depup/mongodb
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 7.10.0 | **DepUp version**: 7.10.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 7.10.1 | **DepUp version**: 7.10.1-depup.0 | **Updated**: 12/17/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | @mongodb-js/saslprep | `^1.5.0` | `^1.6.5` |
+| bson | `^7.3.4` | `^7.4.0` |
 | mongodb-connection-string-url | `^7.0.2` | `^7.0.3` |
 
 

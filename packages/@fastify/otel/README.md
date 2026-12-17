@@ -12,16 +12,16 @@ npm install @depup/fastify__otel
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 1.0.3 | **DepUp version**: 1.0.3-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 1.0.3 | **DepUp version**: 1.0.3-depup.1 | **Updated**: 12/17/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @opentelemetry/core | `^3.0.0` | `^3.1.2` |
-| @opentelemetry/instrumentation | `^0.301.0` | `^0.302.0` |
+| @opentelemetry/core | `^3.0.0` | `^3.2.0` |
+| @opentelemetry/instrumentation | `^0.301.0` | `^0.303.0` |
 | @opentelemetry/semantic-conventions | `^1.28.0` | `^1.45.0` |
-| minimatch | `^11.0.1` | `^11.0.12` |
+| minimatch | `^11.0.1` | `^11.0.13` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/fastify__otel&labels=bug).

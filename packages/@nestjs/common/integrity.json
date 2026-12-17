@@ -583,6 +583,14 @@
       "status": "failed",
       "timestamp": "2026-12-16T16:07:45.309Z",
       "version": "12.7.2-depup.0"
+    },
+    "1": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "passed",
+      "status": "failed",
+      "timestamp": "2026-12-17T00:20:52.741Z",
+      "version": "12.7.2-depup.1"
     }
   }
 }
