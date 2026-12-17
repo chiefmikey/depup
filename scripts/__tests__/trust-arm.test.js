@@ -27,6 +27,8 @@ import {
   publishedName,
   publishedSince,
   readLedger,
+  STUCK_FAILED_REVISIONS,
+  stuckNames,
   writeLedger,
 } from '../trust-arm.mjs';
 
@@ -149,6 +151,66 @@ describe('publishedSince', () => {
   });
 });
 
+describe('stuckNames', () => {
+  const failed = (count) =>
+    Object.fromEntries(
+      Array.from({ length: count }, (_, index) => [
+        `rev-${index}`,
+        { status: 'failed' },
+      ]),
+    );
+
+  it('flags a latest version with enough failed revisions and none published', () => {
+    const stuck = stuckNames([
+      { integrityData: { '1.0.0': failed(1) }, name: 'ok' },
+      {
+        integrityData: {
+          '1.0.0': { 'rev-0': { status: 'published' } },
+          '1.1.0': failed(STUCK_FAILED_REVISIONS),
+        },
+        name: 'commander',
+      },
+    ]);
+
+    expect([...stuck]).toStrictEqual(['@depup/commander']);
+  });
+
+  it('does not flag a version with a published revision or too few failures', () => {
+    const stuck = stuckNames([
+      {
+        integrityData: {
+          '2.0.0': {
+            ...failed(STUCK_FAILED_REVISIONS),
+            'rev-9': { status: 'published' },
+          },
+        },
+        name: 'published',
+      },
+      {
+        integrityData: { '2.0.0': failed(STUCK_FAILED_REVISIONS - 1) },
+        name: 'few',
+      },
+      { integrityData: undefined, name: 'none' },
+    ]);
+
+    expect(stuck.size).toBe(0);
+  });
+
+  it('judges only the latest version, not an older stuck one', () => {
+    const stuck = stuckNames([
+      {
+        integrityData: {
+          '1.0.0': failed(STUCK_FAILED_REVISIONS),
+          '2.0.0': failed(1),
+        },
+        name: 'moved-on',
+      },
+    ]);
+
+    expect(stuck.size).toBe(0);
+  });
+});
+
 describe('chooseToArm', () => {
   const choose = (parts) =>
     chooseToArm({
@@ -169,6 +231,15 @@ describe('chooseToArm', () => {
       outstanding: 1,
       toArm: ['@depup/a', '@depup/b'],
     });
+  });
+
+  it('never arms a stuck package', () => {
+    const result = choose({
+      needs: ['@depup/n', '@depup/s'],
+      stuck: new Set(['@depup/s']),
+    });
+
+    expect(result.toArm).toStrictEqual(['@depup/n']);
   });
 
   it('skips validated and missing packages', () => {
