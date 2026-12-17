@@ -351,3 +351,21 @@ export function logFailureBreakdown(messages) {
     .join('\n');
   console.error(`Failure breakdown:\n${breakdown}`);
 }
+
+/**
+ * Remove every case variant of README.md (Readme.md, readme.md) from a
+ * directory. The staged artifact refuses two entries whose names differ only
+ * by case, so a package shipping its own Readme.md would clash with the
+ * generated README.md and never be staged.
+ * @param {string} directory
+ */
+export async function removeReadmeCaseVariants(directory) {
+  const entries = await fs.readdir(directory);
+  await Promise.all(
+    entries
+      .filter(
+        (name) => name !== 'README.md' && name.toLowerCase() === 'readme.md',
+      )
+      .map((name) => fs.rm(path.join(directory, name), { force: true })),
+  );
+}
