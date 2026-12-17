@@ -18,6 +18,7 @@ import {
   isNonSemverSpecifier,
   isRegistryName,
   pruneIntegrityEntries,
+  removeReadmeCaseVariants,
   toScopedName,
 } from './utilities.mjs';
 
@@ -1508,6 +1509,7 @@ try {
       'License inherited from the original package.',
     );
 
+    await removeReadmeCaseVariants(targetDirectory);
     await fs.writeFile(
       path.join(targetDirectory, 'README.md'),
       lines.join('\n'),

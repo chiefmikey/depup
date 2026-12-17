@@ -88,13 +88,14 @@ export default [
     // before untrusted installs run -- both add a handful of necessary lines.
     // Registry name/spec whitelist validation, .npmrc removal and subprocess
     // failure diagnostics add a few dozen more. The verification-failure gate
-    // (typed error, exit code, status recording) adds a few dozen again.
+    // (typed error, exit code, status recording) adds a few dozen again. The
+    // README case-variant cleanup call and its import add two more.
     files: ['scripts/depup.mjs'],
     rules: {
       complexity: ['error', { max: 15 }],
       'max-lines': [
         'error',
-        { max: 1320, skipBlankLines: true, skipComments: true },
+        { max: 1322, skipBlankLines: true, skipComments: true },
       ],
       'max-lines-per-function': [
         'error',

@@ -14748,6 +14748,29 @@ describe('depup.mjs -- coverage gap fill', () => {
       expect(content).toContain('Installation');
     });
 
+    it('replaces a differently cased readme the package shipped', async () => {
+      const targetDir = path.join(tmpDir, 'rev-case');
+      await fs.mkdir(targetDir, { recursive: true });
+      await fs.writeFile(path.join(targetDir, 'Readme.md'), '# original');
+      await fs.writeFile(path.join(targetDir, 'readme.md'), '# original');
+      await fs.writeFile(path.join(targetDir, 'README.txt'), '# keep');
+
+      await depup.generatePublishReadme({
+        baseVersion: '1.0.0',
+        changesData: { bumped: {}, totalUpdated: 0 },
+        packageName: 'testpkg',
+        targetDirectory: targetDir,
+        testResult: 'passed',
+      });
+
+      const names = (await fs.readdir(targetDir)).toSorted();
+      const clashing = names.filter(
+        (name) => name.toLowerCase() === 'readme.md',
+      );
+      expect(clashing).toEqual(['README.md']);
+      expect(names).toContain('README.txt');
+    });
+
     it('writes README without dependency changes when none', async () => {
       const targetDir = path.join(tmpDir, 'rev-1');
       await fs.mkdir(targetDir, { recursive: true });
