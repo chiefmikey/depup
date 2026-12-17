@@ -186,11 +186,25 @@ async function npmTrust({ args, environment, otp }) {
     );
     return { kind: 'ok', stdout };
   } catch (error) {
-    return {
-      kind: classifyFailure(`${error.stderr ?? ''} ${error.message}`),
-      stdout: '',
-    };
+    const kind = classifyFailure(`${error.stderr ?? ''} ${error.message}`);
+    if (kind !== 'missing' && kind !== 'exists') {
+      console.error(
+        `npm trust ${args[0]} ${args[1]} ${kind}: ${errorLine(error)}`,
+      );
+    }
+    return { kind, stdout: '' };
   }
+}
+
+// First "npm error" line of a failed call, without URLs or any 6-digit code,
+// so the log says why a package failed without leaking the one-time code.
+export function errorLine(error) {
+  const line = String(error.stderr ?? '')
+    .split('\n')
+    .find((text) => text.startsWith('npm error') && !text.includes('http'));
+  return (line ?? 'no npm error line')
+    .replaceAll(/\d{6}/gu, '***')
+    .slice(0, 200);
 }
 
 // The current one-time code. refresh() reads a new one, but never more often
