@@ -1,22 +1,5 @@
 {
   "0.12.1": {
-    "27": {
-      "changes": {
-        "@datadog/datadog-api-client": {
-          "from": "^1.17.0",
-          "to": "^1.61.0"
-        },
-        "debug": {
-          "from": "^4.1.0",
-          "to": "^4.4.3"
-        }
-      },
-      "depsUpdated": 2,
-      "smokeTest": "passed",
-      "status": "published",
-      "timestamp": "2026-08-07T08:25:58.169Z",
-      "version": "0.12.1-depup.27"
-    },
     "28": {
       "changes": {
         "@datadog/datadog-api-client": {
@@ -84,6 +67,23 @@
       "status": "published",
       "timestamp": "2026-12-11T08:11:39.864Z",
       "version": "0.12.1-depup.31"
+    },
+    "32": {
+      "changes": {
+        "@datadog/datadog-api-client": {
+          "from": "^1.17.0",
+          "to": "^1.66.0"
+        },
+        "debug": {
+          "from": "^4.1.0",
+          "to": "^4.4.3"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-17T16:07:55.403Z",
+      "version": "0.12.1-depup.32"
     }
   }
 }

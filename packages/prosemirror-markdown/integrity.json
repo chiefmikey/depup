@@ -292,5 +292,24 @@
       "timestamp": "2026-12-15T00:27:05.071Z",
       "version": "1.14.2-depup.1"
     }
+  },
+  "1.14.3": {
+    "0": {
+      "changes": {
+        "markdown-it": {
+          "from": ">=14 <=15",
+          "to": "^15.1.0"
+        },
+        "prosemirror-model": {
+          "from": "^1.25.0",
+          "to": "^1.25.13"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-17T16:09:46.042Z",
+      "version": "1.14.3-depup.0"
+    }
   }
 }

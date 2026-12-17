@@ -12,27 +12,27 @@ npm install @depup/gatsby
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 5.16.1 | **DepUp version**: 5.16.1-depup.139 | **Updated**: 12/15/2026 | **Import test**: failed
+**Original version**: 5.16.1 | **DepUp version**: 5.16.1-depup.140 | **Updated**: 12/17/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @babel/code-frame | `^7.18.6` | `^8.1.5` |
-| @babel/core | `^7.20.12` | `^8.1.7` |
-| @babel/eslint-parser | `^7.19.1` | `^8.1.7` |
+| @babel/code-frame | `^7.18.6` | `^8.1.8` |
+| @babel/core | `^7.20.12` | `^8.1.8` |
+| @babel/eslint-parser | `^7.19.1` | `^8.1.8` |
 | @babel/helper-plugin-utils | `^7.20.2` | `^8.1.5` |
-| @babel/parser | `^7.20.13` | `^8.1.7` |
-| @babel/runtime | `^7.20.13` | `^8.1.7` |
-| @babel/traverse | `^7.20.13` | `^8.1.7` |
-| @babel/types | `^7.20.7` | `^8.1.6` |
+| @babel/parser | `^7.20.13` | `^8.1.8` |
+| @babel/runtime | `^7.20.13` | `^8.1.8` |
+| @babel/traverse | `^7.20.13` | `^8.1.8` |
+| @babel/types | `^7.20.7` | `^8.1.8` |
 | @builder.io/partytown | `^0.7.5` | `^0.10.3` |
 | @expo/devcert | `^1.2.0` | `^1.2.2` |
 | @graphql-codegen/add | `^3.2.3` | `^8.0.0` |
 | @graphql-codegen/core | `^2.6.8` | `^7.0.0` |
 | @graphql-codegen/plugin-helpers | `^2.7.2` | `^8.0.0` |
-| @graphql-codegen/typescript | `^2.8.8` | `^7.0.1` |
-| @graphql-codegen/typescript-operations | `^2.5.13` | `^7.0.4` |
+| @graphql-codegen/typescript | `^2.8.8` | `^7.0.2` |
+| @graphql-codegen/typescript-operations | `^2.5.13` | `^7.0.5` |
 | @graphql-tools/code-file-loader | `^7.3.23` | `^9.1.3` |
 | @graphql-tools/load | `^7.8.14` | `^9.1.4` |
 | @jridgewell/trace-mapping | `^0.3.18` | `^0.3.31` |
@@ -67,7 +67,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | debug | `^4.3.4` | `^4.4.3` |
 | detect-port | `^1.5.1` | `^2.1.0` |
 | dotenv | `^8.6.0` | `^18.0.10` |
-| enhanced-resolve | `^5.15.0` | `^5.27.2` |
+| enhanced-resolve | `^5.15.0` | `^5.27.3` |
 | eslint | `^7.32.0` | `^10.17.0` |
 | eslint-config-react-app | `^6.0.0` | `^7.0.1` |
 | eslint-plugin-flowtype | `^5.10.0` | `^8.0.3` |
@@ -87,7 +87,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | got | `^11.8.6` | `^16.3.2` |
 | graphql | `^16.7.1` | `^17.1.0` |
 | graphql-compose | `^9.0.10` | `^9.3.1` |
-| graphql-http | `^1.19.0` | `^1.23.1` |
+| graphql-http | `^1.19.0` | `^1.23.3` |
 | graphql-tag | `^2.12.6` | `^2.13.0` |
 | hasha | `^5.2.2` | `^7.0.0` |
 | is-relative-url | `^3.0.0` | `^4.1.1` |
@@ -121,14 +121,14 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | socket.io-client | `^4.8.1` | `^4.8.4` |
 | stack-trace | `^0.0.10` | `^1.0.0` |
 | string-similarity | `^1.2.2` | `^4.0.4` |
-| strip-ansi | `^6.0.1` | `^7.2.0` |
+| strip-ansi | `^6.0.1` | `^8.0.0` |
 | style-loader | `^2.0.0` | `^4.0.0` |
 | style-to-object | `^0.4.1` | `^2.0.2` |
 | terser-webpack-plugin | `^5.3.9` | `^5.6.1` |
 | tmp | `^0.2.1` | `^0.2.7` |
 | uuid | `^8.3.2` | `^14.0.3` |
 | webpack | `~5.98.0` | `^5.113.0` |
-| webpack-dev-middleware | `^5.3.4` | `^8.8.0` |
+| webpack-dev-middleware | `^5.3.4` | `^8.9.0` |
 | webpack-merge | `^5.9.0` | `^6.0.1` |
 | xstate | `^4.38.0` | `^5.33.5` |
 | yaml-loader | `^0.8.0` | `^0.9.0` |
