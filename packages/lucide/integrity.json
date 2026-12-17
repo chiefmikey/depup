@@ -742,5 +742,15 @@
       "timestamp": "2026-12-16T08:12:23.997Z",
       "version": "1.93.0-depup.0"
     }
+  },
+  "1.94.0": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-17T08:08:53.652Z",
+      "version": "1.94.0-depup.0"
+    }
   }
 }

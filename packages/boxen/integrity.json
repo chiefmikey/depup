@@ -232,6 +232,35 @@
       "status": "failed",
       "timestamp": "2026-12-11T08:09:26.725Z",
       "version": "9.0.0-depup.2"
+    },
+    "3": {
+      "changes": {
+        "chalk": {
+          "from": "^6.0.0",
+          "to": "^6.0.1"
+        },
+        "slice-ansi": {
+          "from": "^9.0.1",
+          "to": "^10.0.1"
+        },
+        "string-width": {
+          "from": "^8.2.2",
+          "to": "^9.0.0"
+        },
+        "type-fest": {
+          "from": "^5.10.0",
+          "to": "^6.0.3"
+        },
+        "wrap-ansi": {
+          "from": "^10.0.2",
+          "to": "^11.0.0"
+        }
+      },
+      "depsUpdated": 5,
+      "smokeTest": "passed",
+      "status": "failed",
+      "timestamp": "2026-12-17T08:08:31.331Z",
+      "version": "9.0.0-depup.3"
     }
   }
 }

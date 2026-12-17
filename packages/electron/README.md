@@ -12,14 +12,14 @@ npm install @depup/electron
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 45.7.0 | **DepUp version**: 45.7.0-depup.2 | **Updated**: 12/12/2026 | **Import test**: failed
+**Original version**: 45.8.1 | **DepUp version**: 45.8.1-depup.0 | **Updated**: 12/17/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | @electron-internal/extract-zip | `^1.0.1` | `^1.0.11` |
-| @electron/get | `^5.0.0` | `^5.1.0` |
+| @electron/get | `^5.0.0` | `^5.1.1` |
 | @types/node | `^24.9.0` | `^26.6.12` |
 
 

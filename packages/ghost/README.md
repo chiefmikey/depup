@@ -12,15 +12,15 @@ npm install @depup/ghost
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 6.84.0 | **DepUp version**: 6.84.0-depup.3 | **Updated**: 12/16/2026 | **Import test**: failed
+**Original version**: 6.84.1 | **DepUp version**: 6.84.1-depup.0 | **Updated**: 12/17/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @aws-sdk/client-s3 | `3.1189.0` | `^3.1191.0` |
+| @aws-sdk/client-s3 | `3.1189.0` | `^3.1192.0` |
 | @sentry/node | `7.120.4` | `^11.27.0` |
-| @tryghost/mg-clean-html | `0.13.9` | `^0.13.11` |
+| @tryghost/mg-clean-html | `0.13.10` | `^0.13.11` |
 | @x402/core | `2.29.0` | `^2.34.0` |
 | @x402/evm | `2.29.0` | `^2.34.0` |
 | @x402/hono | `2.29.0` | `^2.34.0` |
@@ -47,6 +47,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | otplib | `12.0.1` | `^13.6.0` |
 | papaparse | `5.7.1` | `^5.7.2` |
 | rate-limiter-flexible | `11.7.1` | `^11.8.0` |
+| sanitize-html | `2.18.2` | `^2.19.0` |
 | stripe | `8.222.0` | `^23.3.0` |
 | temporal-polyfill | `0.3.2` | `^1.0.9` |
 | tldts | `^7.4.4` | `^7.6.9` |

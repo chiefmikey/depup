@@ -12,7 +12,7 @@ npm install @depup/snowpack
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.8.8 | **DepUp version**: 3.8.8-depup.66 | **Updated**: 12/15/2026 | **Import test**: failed
+**Original version**: 3.8.8 | **DepUp version**: 3.8.8-depup.67 | **Updated**: 12/17/2026 | **Import test**: failed
 
 ## What changed
 
@@ -43,8 +43,8 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | isbinaryfile | `^4.0.6` | `^6.0.0` |
 | jsonschema | `~1.2.5` | `^1.5.0` |
 | kleur | `^4.1.1` | `^4.1.5` |
-| magic-string | `^0.25.7` | `^1.5.0` |
-| meriyah | `^3.1.6` | `^7.4.6` |
+| magic-string | `^0.25.7` | `^1.5.1` |
+| meriyah | `^3.1.6` | `^7.4.7` |
 | mime-types | `^2.1.26` | `^3.0.2` |
 | mkdirp | `^1.0.3` | `^3.0.1` |
 | npm-run-path | `^4.0.1` | `^6.0.0` |
@@ -56,14 +56,14 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | postcss-modules | `^4.0.0` | `^9.1.4` |
 | resolve | `^1.20.0` | `^1.22.14` |
 | rimraf | `^3.0.0` | `^6.1.5` |
-| rollup | `~2.37.1` | `^4.71.0` |
+| rollup | `~2.37.1` | `^5.0.0` |
 | signal-exit | `^3.0.3` | `^4.1.0` |
 | slash | `~3.0.0` | `^5.1.0` |
 | source-map | `^0.7.3` | `^0.8.0` |
 | strip-ansi | `^6.0.0` | `^7.2.0` |
 | utf-8-validate | `^5.0.3` | `^6.1.0` |
-| ws | `^7.3.0` | `^8.23.2` |
-| yargs-parser | `^20.0.0` | `^22.0.0` |
+| ws | `^7.3.0` | `^8.23.3` |
+| yargs-parser | `^20.0.0` | `^22.0.1` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/snowpack&labels=bug).

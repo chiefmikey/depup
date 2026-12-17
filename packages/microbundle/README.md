@@ -12,24 +12,24 @@ npm install @depup/microbundle
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 0.15.1 | **DepUp version**: 0.15.1-depup.75 | **Updated**: 12/13/2026 | **Import test**: failed
+**Original version**: 0.15.1 | **DepUp version**: 0.15.1-depup.76 | **Updated**: 12/17/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @babel/core | `^7.12.10` | `^8.1.7` |
+| @babel/core | `^7.12.10` | `^8.1.8` |
 | @babel/plugin-proposal-class-properties | `7.12.1` | `^7.18.6` |
 | @babel/plugin-syntax-jsx | `^7.12.1` | `^8.1.5` |
 | @babel/plugin-transform-flow-strip-types | `^7.12.10` | `^8.1.5` |
 | @babel/plugin-transform-react-jsx | `^7.12.11` | `^8.1.5` |
-| @babel/plugin-transform-regenerator | `^7.12.1` | `^8.1.7` |
+| @babel/plugin-transform-regenerator | `^7.12.1` | `^8.1.8` |
 | @babel/preset-env | `^7.12.11` | `^8.1.5` |
 | @babel/preset-flow | `^7.12.1` | `^8.1.7` |
 | @babel/preset-react | `^7.12.10` | `^8.1.5` |
 | @rollup/plugin-alias | `^3.1.1` | `^6.1.0` |
 | @rollup/plugin-babel | `^5.2.2` | `^7.2.1` |
-| @rollup/plugin-commonjs | `^17.0.0` | `^29.1.1` |
+| @rollup/plugin-commonjs | `^17.0.0` | `^29.1.2` |
 | @rollup/plugin-json | `^4.1.0` | `^6.2.0` |
 | @rollup/plugin-node-resolve | `^11.0.1` | `^16.1.0` |
 | @surma/rollup-plugin-off-main-thread | `^2.2.2` | `^2.2.3` |
@@ -43,7 +43,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | kleur | `^4.1.3` | `^4.1.5` |
 | postcss | `^8.2.1` | `^8.5.35` |
 | pretty-bytes | `^5.4.1` | `^7.2.0` |
-| rollup | `^2.35.1` | `^4.71.0` |
+| rollup | `^2.35.1` | `^5.0.0` |
 | rollup-plugin-postcss | `^4.0.0` | `^4.0.2` |
 | rollup-plugin-typescript2 | `^0.32.0` | `^0.37.0` |
 | rollup-plugin-visualizer | `^5.6.0` | `^7.3.0` |

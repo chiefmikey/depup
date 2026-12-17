@@ -1,0 +1,78 @@
+{
+  "name": "@depup/wrap-ansi",
+  "version": "11.0.0-depup.1",
+  "description": "Wordwrap a string with ANSI escape codes (with updated dependencies)",
+  "license": "MIT",
+  "repository": "chalk/wrap-ansi",
+  "funding": "https://github.com/chalk/wrap-ansi?sponsor=1",
+  "author": "Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)",
+  "type": "module",
+  "exports": {
+    "types": "./index.d.ts",
+    "default": "./index.js"
+  },
+  "sideEffects": false,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "xo && node --test"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "changes.json",
+    "README.md"
+  ],
+  "keywords": [
+    "wrap-ansi",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "wrap",
+    "break",
+    "wordwrap",
+    "wordbreak",
+    "linewrap",
+    "ansi",
+    "styles",
+    "color",
+    "colour",
+    "colors",
+    "terminal",
+    "console",
+    "cli",
+    "string",
+    "tty",
+    "escape",
+    "formatting",
+    "rgb",
+    "256",
+    "shell",
+    "xterm",
+    "log",
+    "logging",
+    "command-line",
+    "text"
+  ],
+  "dependencies": {
+    "ansi-styles": "^7.0.0",
+    "string-width": "^9.0.0"
+  },
+  "devDependencies": {
+    "chalk": "^6.0.1",
+    "has-ansi": "^6.0.2",
+    "strip-ansi": "^7.2.0",
+    "xo": "^5.0.1"
+  },
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "wrap-ansi",
+    "originalVersion": "11.0.0",
+    "processedAt": "2026-12-17T08:11:33.737Z",
+    "smokeTest": "passed"
+  }
+}
