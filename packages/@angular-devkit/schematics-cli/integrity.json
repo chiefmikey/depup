@@ -949,6 +949,19 @@
       "status": "failed",
       "timestamp": "2026-12-17T08:09:26.259Z",
       "version": "22.3.2-depup.1"
+    },
+    "2": {
+      "changes": {
+        "@inquirer/prompts": {
+          "from": "8.8.0",
+          "to": "^10.0.1"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-17T16:09:30.294Z",
+      "version": "22.3.2-depup.2"
     }
   }
 }

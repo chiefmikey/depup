@@ -324,5 +324,15 @@
       "timestamp": "2026-12-16T08:11:16.946Z",
       "version": "3.4.2-depup.0"
     }
+  },
+  "3.4.3": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-17T16:09:05.333Z",
+      "version": "3.4.3-depup.0"
+    }
   }
 }

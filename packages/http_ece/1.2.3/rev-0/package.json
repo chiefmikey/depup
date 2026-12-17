@@ -1,0 +1,60 @@
+{
+  "name": "@depup/http_ece",
+  "version": "1.2.3-depup.0",
+  "description": "Encrypted Content-Encoding for HTTP (with updated dependencies)",
+  "homepage": "https://github.com/martinthomson/encrypted-content-encoding",
+  "bugs": "https://github.com/martinthomson/encrypted-content-encoding/issues",
+  "author": {
+    "name": "Martin Thomson",
+    "email": "martin.thomson@gmail.com"
+  },
+  "contributors": [
+    {
+      "name": "Marco Castelluccio",
+      "email": "mcastelluccio@mozilla.com"
+    }
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/martinthomson/encrypted-content-encoding.git"
+  },
+  "license": "MIT",
+  "main": "./ece.js",
+  "types": "./types/ece.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/ece.d.ts",
+      "default": "./ece.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "node ./test.js",
+    "test:verbose": "node ./test.js dump verbose"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "typescript": "^7.0.2"
+  },
+  "keywords": [
+    "http_ece",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "http_ece",
+    "originalVersion": "1.2.3",
+    "processedAt": "2026-12-17T16:07:41.528Z",
+    "smokeTest": "passed"
+  }
+}
