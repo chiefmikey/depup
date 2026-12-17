@@ -12,11 +12,14 @@ npm install @depup/listr2
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 12.1.0 | **DepUp version**: 12.1.0-depup.0 | **Updated**: 12/12/2026 | **Import test**: passed
+**Original version**: 12.1.0 | **DepUp version**: 12.1.0-depup.1 | **Updated**: 12/17/2026 | **Import test**: passed
 
 ## What changed
 
-No dependencies were updated (all already at latest).
+| Dependency | Original | Updated |
+|------------|----------|--------|
+| wrap-ansi | `^10.0.2` | `^11.0.0` |
+
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/listr2&labels=bug).
 

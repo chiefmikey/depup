@@ -12,7 +12,7 @@ npm install @depup/next__swc-linux-x64-gnu
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 16.5.2 | **DepUp version**: 16.5.2-depup.0 | **Updated**: 12/16/2026 | **Import test**: passed
+**Original version**: 16.5.3 | **DepUp version**: 16.5.3-depup.0 | **Updated**: 12/17/2026 | **Import test**: passed
 
 ## What changed
 
