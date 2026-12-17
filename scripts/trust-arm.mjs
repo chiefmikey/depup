@@ -30,6 +30,8 @@ import { promises as fs } from 'node:fs';
 import { setTimeout as sleep } from 'node:timers/promises';
 import { parseArgs, promisify } from 'node:util';
 
+import semver from 'semver';
+
 import { flattenPackageName } from './utilities.mjs';
 
 const execFileAsync = promisify(execFile);
@@ -42,6 +44,10 @@ export const DEFAULT_CAP = 150;
 export const EXPIRY_MS = 44 * 3_600_000;
 const MIN_CODE_REFRESH_MS = 20_000;
 const MAX_CONSECUTIVE_UNKNOWN = 8;
+// A package whose latest upstream version already failed staging or publishing
+// this many times with nothing published is stuck: arming it only burns a
+// registration that expires unused.
+export const STUCK_FAILED_REVISIONS = 3;
 const BACKOFF_MS = 30_000;
 const MAX_ATTEMPTS = 4;
 
@@ -113,11 +119,40 @@ export function publishedSince(integrityData, since) {
 }
 
 /**
+ * Published names whose latest version has failed STUCK_FAILED_REVISIONS or
+ * more revisions with none published, so the factory cannot publish them now.
+ */
+export function stuckNames(existing) {
+  const stuck = new Set();
+  for (const entry of existing) {
+    const data = entry.integrityData ?? {};
+    const latest = Object.keys(data)
+      .filter((version) => semver.valid(version))
+      .toSorted(semver.rcompare)[0];
+    const revisions = Object.values(data[latest] ?? {});
+    if (
+      !revisions.some((revision) => revision?.status === 'published') &&
+      revisions.filter((revision) => revision?.status === 'failed').length >=
+        STUCK_FAILED_REVISIONS
+    ) {
+      stuck.add(publishedName(entry.name));
+    }
+  }
+  return stuck;
+}
+
+/**
  * Pick what to arm now. `needs` are published names that need an update;
  * armed registrations younger than the expiry count against the cap, and
- * an expired, never-validated one is re-armed.
+ * an expired, never-validated one is re-armed. `stuck` names are never armed.
  */
-export function chooseToArm({ cap, ledger, needs, now = Date.now() }) {
+export function chooseToArm({
+  cap,
+  ledger,
+  needs,
+  now = Date.now(),
+  stuck = new Set(),
+}) {
   const age = (name) => now - Date.parse(ledger.armed[name].at);
   const outstanding = Object.keys(ledger.armed).filter(
     (name) => age(name) < EXPIRY_MS,
@@ -125,6 +160,7 @@ export function chooseToArm({ cap, ledger, needs, now = Date.now() }) {
   const candidates = needs.filter(
     (name) =>
       !ledger.validated[name] &&
+      !stuck.has(name) &&
       !ledger.missing.includes(name) &&
       (!ledger.armed[name] || age(name) >= EXPIRY_MS),
   );
@@ -320,7 +356,13 @@ export async function arm({
 }) {
   const ledger = await readLedger(ledgerFile, file);
   const validated = validateArmed({ existing, ledger, now });
-  const { outstanding, toArm } = chooseToArm({ cap, ledger, needs, now });
+  const { outstanding, toArm } = chooseToArm({
+    cap,
+    ledger,
+    needs,
+    now,
+    stuck: stuckNames(existing),
+  });
   const counts = { ...emptyCounts(), outstanding, validated };
   if (dryRun) {
     for (const name of toArm) {
