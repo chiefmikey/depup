@@ -12,15 +12,15 @@ npm install @depup/elastic-apm-node
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 4.19.0 | **DepUp version**: 4.19.0-depup.2 | **Updated**: 12/12/2026 | **Import test**: failed
+**Original version**: 4.19.0 | **DepUp version**: 4.19.0-depup.3 | **Updated**: 12/17/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | @opentelemetry/api | `^1.4.1` | `^1.10.0` |
-| @opentelemetry/core | `^2.8.0` | `^3.1.2` |
-| @opentelemetry/sdk-metrics | `^2.8.0` | `^3.1.2` |
+| @opentelemetry/core | `^2.8.0` | `^3.2.0` |
+| @opentelemetry/sdk-metrics | `^2.8.0` | `^3.2.0` |
 | agentkeepalive | `^4.2.1` | `^4.6.0` |
 | basic-auth | `^2.0.1` | `^3.1.0` |
 | cookie | `^0.7.1` | `^2.0.2` |

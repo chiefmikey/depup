@@ -155,5 +155,20 @@
       "timestamp": "2026-12-14T16:10:42.433Z",
       "version": "2.8.0-depup.0"
     }
+  },
+  "2.8.1": {
+    "0": {
+      "changes": {
+        "graceful-fs": {
+          "from": "^4.1.2",
+          "to": "^4.2.12"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-17T08:09:37.201Z",
+      "version": "2.8.1-depup.0"
+    }
   }
 }

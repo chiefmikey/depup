@@ -720,6 +720,19 @@
       "status": "failed",
       "timestamp": "2026-12-17T00:18:50.100Z",
       "version": "4.50.0-depup.0"
+    },
+    "1": {
+      "changes": {
+        "undici": {
+          "from": "6.29.2",
+          "to": "^8.14.1"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-17T08:09:17.530Z",
+      "version": "4.50.0-depup.1"
     }
   }
 }

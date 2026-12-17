@@ -452,6 +452,23 @@
       "status": "published",
       "timestamp": "2026-12-11T08:10:59.858Z",
       "version": "10.1.1-depup.0"
+    },
+    "1": {
+      "changes": {
+        "@colordx/core": {
+          "from": "^7.5.0",
+          "to": "^7.6.0"
+        },
+        "caniuse-lite": {
+          "from": "^1.0.30001832",
+          "to": "^1.0.30001835"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-17T08:08:04.054Z",
+      "version": "10.1.1-depup.1"
     }
   }
 }

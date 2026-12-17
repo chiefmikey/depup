@@ -8795,5 +8795,36 @@
       "timestamp": "2026-12-17T00:18:47.224Z",
       "version": "1.464.2-depup.0"
     }
+  },
+  "1.465.1": {
+    "0": {
+      "changes": {
+        "core-js": {
+          "from": "^3.49.0",
+          "to": "^3.51.0"
+        },
+        "dompurify": {
+          "from": "^3.5.0",
+          "to": "^3.5.1"
+        },
+        "fflate": {
+          "from": "^0.4.8",
+          "to": "^0.8.4"
+        },
+        "preact": {
+          "from": "^10.29.3",
+          "to": "^11.3.0"
+        },
+        "web-vitals": {
+          "from": "^6.2.1",
+          "to": "^6.2.3"
+        }
+      },
+      "depsUpdated": 5,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-17T08:09:15.619Z",
+      "version": "1.465.1-depup.0"
+    }
   }
 }

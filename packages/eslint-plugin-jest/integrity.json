@@ -702,5 +702,20 @@
       "timestamp": "2026-12-15T00:25:31.076Z",
       "version": "29.17.5-depup.1"
     }
+  },
+  "29.18.1": {
+    "0": {
+      "changes": {
+        "@typescript-eslint/utils": {
+          "from": "^8.0.0",
+          "to": "^8.76.0"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-17T08:08:41.135Z",
+      "version": "29.18.1-depup.0"
+    }
   }
 }
