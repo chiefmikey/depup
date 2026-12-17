@@ -12,7 +12,7 @@ npm install @depup/wdio__logger
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 10.2.0 | **DepUp version**: 10.2.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 10.2.0 | **DepUp version**: 10.2.0-depup.1 | **Updated**: 12/17/2026 | **Import test**: passed
 
 ## What changed
 
@@ -20,7 +20,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 |------------|----------|--------|
 | loglevel | `^1.6.0` | `^1.9.2` |
 | safe-regex2 | `^5.0.0` | `^5.1.2` |
-| strip-ansi | `^7.1.0` | `^7.2.0` |
+| strip-ansi | `^7.1.0` | `^8.0.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/wdio__logger&labels=bug).

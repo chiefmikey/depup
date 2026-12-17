@@ -1204,6 +1204,23 @@
       "status": "failed",
       "timestamp": "2026-12-17T00:23:24.011Z",
       "version": "7.21.3-depup.0"
+    },
+    "1": {
+      "changes": {
+        "color": {
+          "from": "^4.2.3",
+          "to": "^5.0.3"
+        },
+        "sf-symbols-typescript": {
+          "from": "^2.1.0",
+          "to": "^2.2.0"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-17T14:50:31.234Z",
+      "version": "7.21.3-depup.1"
     }
   }
 }

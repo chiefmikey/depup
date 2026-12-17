@@ -12,7 +12,7 @@ npm install @depup/tanstack__devtools-vite
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 0.8.7 | **DepUp version**: 0.8.7-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 0.8.8 | **DepUp version**: 0.8.8-depup.0 | **Updated**: 12/17/2026 | **Import test**: passed
 
 ## What changed
 

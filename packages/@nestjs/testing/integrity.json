@@ -460,6 +460,14 @@
       "status": "failed",
       "timestamp": "2026-12-17T00:22:39.716Z",
       "version": "12.7.2-depup.1"
+    },
+    "2": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-17T14:49:32.934Z",
+      "version": "12.7.2-depup.2"
     }
   }
 }
