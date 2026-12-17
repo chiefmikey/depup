@@ -12,13 +12,13 @@ npm install @depup/nestjs__schedule
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 12.0.4 | **DepUp version**: 12.0.4-depup.2 | **Updated**: 12/13/2026 | **Import test**: failed
+**Original version**: 12.0.4 | **DepUp version**: 12.0.4-depup.3 | **Updated**: 12/17/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| cron | `4.4.0` | `^4.4.2` |
+| cron | `4.4.0` | `^5.0.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/nestjs__schedule&labels=bug).

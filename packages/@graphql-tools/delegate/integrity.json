@@ -751,5 +751,20 @@
       "timestamp": "2026-12-16T16:06:24.479Z",
       "version": "14.0.4-depup.0"
     }
+  },
+  "14.0.5": {
+    "0": {
+      "changes": {
+        "@graphql-tools/executor": {
+          "from": "^4.1.10",
+          "to": "^4.2.0"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-17T00:22:09.150Z",
+      "version": "14.0.5-depup.0"
+    }
   }
 }

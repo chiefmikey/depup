@@ -1,0 +1,66 @@
+{
+  "name": "@depup/nestjs__testing",
+  "version": "12.7.2-depup.1",
+  "description": "Testing for NestJS: build a test module, replace providers with mocks, and run end-to-end tests against a real application. (with updated dependencies)",
+  "keywords": [
+    "@nestjs/testing",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "nestjs",
+    "nest",
+    "testing",
+    "test",
+    "unit-testing",
+    "e2e",
+    "mocks"
+  ],
+  "author": "Kamil Mysliwiec",
+  "license": "MIT",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./*.js": "./*.js",
+    "./*": "./*.js"
+  },
+  "homepage": "https://nestjs.com",
+  "funding": {
+    "type": "opencollective",
+    "url": "https://opencollective.com/nest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nestjs/nest.git",
+    "directory": "packages/testing"
+  },
+  "dependencies": {
+    "tslib": "2.9.1"
+  },
+  "peerDependencies": {
+    "@nestjs/common": "^12.0.0",
+    "@nestjs/core": "^12.0.0",
+    "@nestjs/microservices": "^12.0.0",
+    "@nestjs/platform-express": "^12.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@nestjs/microservices": {
+      "optional": true
+    },
+    "@nestjs/platform-express": {
+      "optional": true
+    }
+  },
+  "gitHead": "4b4b1d5ff9a01666112a744227fc83e4c26d1ce4",
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "@nestjs/testing",
+    "originalVersion": "12.7.2",
+    "processedAt": "2026-12-17T00:22:38.570Z",
+    "smokeTest": "passed"
+  }
+}

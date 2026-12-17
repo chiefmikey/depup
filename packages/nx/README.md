@@ -12,7 +12,7 @@ npm install @depup/nx
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 24.1.1 | **DepUp version**: 24.1.1-depup.2 | **Updated**: 12/11/2026 | **Import test**: failed
+**Original version**: 24.1.1 | **DepUp version**: 24.1.1-depup.3 | **Updated**: 12/17/2026 | **Import test**: failed
 
 ## What changed
 
@@ -30,9 +30,9 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | ansi-regex | `5.0.1` | `^6.6.0` |
 | ansi-styles | `4.3.0` | `^7.0.0` |
 | argparse | `2.0.1` | `^3.0.4` |
-| balanced-match | `4.0.3` | `^5.0.0` |
-| bl | `4.1.0` | `^7.0.20` |
-| brace-expansion | `5.0.12` | `^5.1.4` |
+| balanced-match | `4.0.3` | `^5.0.1` |
+| bl | `4.1.0` | `^7.0.21` |
+| brace-expansion | `5.0.12` | `^5.1.5` |
 | buffer | `5.7.1` | `^6.0.3` |
 | chalk | `4.1.2` | `^6.0.1` |
 | cli-cursor | `3.1.0` | `^5.0.0` |
@@ -50,7 +50,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | fast-wrap-ansi | `0.2.0` | `^0.2.4` |
 | figures | `3.2.0` | `^6.1.0` |
 | has-flag | `4.0.0` | `^5.0.1` |
-| ignore | `7.0.12` | `^7.0.17` |
+| ignore | `7.0.12` | `^7.0.18` |
 | is-fullwidth-code-point | `3.0.0` | `^5.1.0` |
 | is-interactive | `1.0.0` | `^2.0.0` |
 | is-unicode-supported | `0.1.0` | `^2.1.0` |
@@ -58,7 +58,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | lines-and-columns | `2.0.3` | `^2.0.4` |
 | log-symbols | `4.1.0` | `^7.0.1` |
 | mimic-fn | `2.1.0` | `^5.0.0` |
-| minimatch | `11.0.8` | `^11.0.12` |
+| minimatch | `11.0.8` | `^11.0.13` |
 | npm-run-path | `4.0.1` | `^6.0.0` |
 | onetime | `5.1.2` | `^8.0.0` |
 | ora | `5.4.1` | `^10.0.0` |
@@ -77,10 +77,10 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | tar-stream | `2.2.0` | `^3.3.0` |
 | undici | `7.30.1` | `^8.14.1` |
 | which | `3.0.1` | `^7.0.0` |
-| wrap-ansi | `7.0.0` | `^10.0.2` |
+| wrap-ansi | `7.0.0` | `^11.0.0` |
 | yaml | `2.9.0` | `^2.9.1` |
 | yargs | `17.7.2` | `^18.2.1` |
-| yargs-parser | `21.1.1` | `^22.0.0` |
+| yargs-parser | `21.1.1` | `^22.0.1` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/nx&labels=bug).

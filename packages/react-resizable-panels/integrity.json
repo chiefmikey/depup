@@ -451,6 +451,14 @@
       "status": "failed",
       "timestamp": "2026-12-16T08:14:08.033Z",
       "version": "4.27.4-depup.1"
+    },
+    "2": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-17T00:19:54.093Z",
+      "version": "4.27.4-depup.2"
     }
   }
 }

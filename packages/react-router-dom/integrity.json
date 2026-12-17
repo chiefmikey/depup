@@ -312,5 +312,20 @@
       "timestamp": "2026-12-11T02:00:06.785Z",
       "version": "7.18.7-depup.0"
     }
+  },
+  "7.18.8": {
+    "0": {
+      "changes": {
+        "react-router": {
+          "from": "7.18.8",
+          "to": "^8.5.5"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-17T00:20:02.488Z",
+      "version": "7.18.8-depup.0"
+    }
   }
 }

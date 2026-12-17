@@ -12,14 +12,14 @@ npm install @depup/umami
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 2.10.0 | **DepUp version**: 2.10.0-depup.79 | **Updated**: 12/11/2026 | **Import test**: failed
+**Original version**: 2.10.0 | **DepUp version**: 2.10.0-depup.80 | **Updated**: 12/17/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | @clickhouse/client | `^0.2.2` | `^1.26.0` |
-| @fontsource/inter | `^4.5.15` | `^5.3.1` |
+| @fontsource/inter | `^4.5.15` | `^5.3.2` |
 | @prisma/client | `5.7.0` | `^7.10.1` |
 | @prisma/extension-read-replicas | `^0.3.0` | `^0.5.0` |
 | @react-spring/web | `^9.7.3` | `^10.1.2` |
@@ -40,28 +40,28 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | detect-browser | `^5.2.0` | `^5.3.0` |
 | dotenv | `^10.0.0` | `^18.0.10` |
 | fs-extra | `^10.0.1` | `^11.4.1` |
-| immer | `^9.0.12` | `^11.2.14` |
+| immer | `^9.0.12` | `^11.2.15` |
 | ipaddr.js | `^2.0.1` | `^2.5.0` |
 | is-ci | `^3.0.1` | `^4.1.0` |
 | is-docker | `^3.0.0` | `^4.0.0` |
 | is-localhost-ip | `^1.4.0` | `^3.0.1` |
-| isbot | `^3.4.5` | `^5.2.5` |
+| isbot | `^3.4.5` | `^5.2.6` |
 | kafkajs | `^2.1.0` | `^2.2.4` |
 | maxmind | `^4.3.6` | `^5.1.1` |
 | moment-timezone | `^0.5.35` | `^0.6.6` |
-| next | `14.0.4` | `^16.5.1` |
+| next | `14.0.4` | `^16.5.2` |
 | next-basics | `^0.39.0` | `^0.40.0` |
 | node-fetch | `^3.2.8` | `^3.3.2` |
-| prisma | `5.7.0` | `^8.0.0-rc.42` |
+| prisma | `5.7.0` | `^8.0.0-rc.43` |
 | react | `^18.2.0` | `^19.3.1` |
 | react-basics | `^0.122.0` | `^0.126.0` |
 | react-beautiful-dnd | `^13.1.0` | `^13.1.1` |
 | react-dom | `^18.2.0` | `^19.3.1` |
 | react-error-boundary | `^4.0.4` | `^6.1.7` |
 | react-intl | `^6.5.5` | `^12.2.3` |
-| react-simple-maps | `^2.3.0` | `^5.0.5` |
+| react-simple-maps | `^2.3.0` | `^5.1.0` |
 | react-use-measure | `^2.0.4` | `^2.1.7` |
-| react-window | `^1.8.6` | `^2.5.5` |
+| react-window | `^1.8.6` | `^2.5.6` |
 | semver | `^7.5.4` | `^7.8.6` |
 | thenby | `^1.3.4` | `^1.4.1` |
 | timezone-support | `^2.0.2` | `^3.1.0` |

@@ -543,5 +543,24 @@
       "timestamp": "2026-12-11T02:13:46.676Z",
       "version": "0.78.1-depup.0"
     }
+  },
+  "0.79.0": {
+    "0": {
+      "changes": {
+        "@opentelemetry/semantic-conventions": {
+          "from": "^1.27.0",
+          "to": "^1.45.0"
+        },
+        "@types/aws-lambda": {
+          "from": "^8.10.155",
+          "to": "^8.10.165"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-17T00:22:50.313Z",
+      "version": "0.79.0-depup.0"
+    }
   }
 }

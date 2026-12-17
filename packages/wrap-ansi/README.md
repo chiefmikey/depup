@@ -12,15 +12,11 @@ npm install @depup/wrap-ansi
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 10.0.2 | **DepUp version**: 10.0.2-depup.1 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 11.0.0 | **DepUp version**: 11.0.0-depup.0 | **Updated**: 12/17/2026 | **Import test**: passed
 
 ## What changed
 
-| Dependency | Original | Updated |
-|------------|----------|--------|
-| ansi-styles | `^6.2.3` | `^7.0.0` |
-| string-width | `^8.2.0` | `^9.0.0` |
-
+No dependencies were updated (all already at latest).
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/wrap-ansi&labels=bug).
 

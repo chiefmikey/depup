@@ -1961,5 +1961,24 @@
       "timestamp": "2026-12-15T08:10:10.686Z",
       "version": "3.974.0-depup.0"
     }
+  },
+  "3.974.1": {
+    "0": {
+      "changes": {
+        "@smithy/core": {
+          "from": "^3.43.1",
+          "to": "^3.43.2"
+        },
+        "tslib": {
+          "from": "^2.6.2",
+          "to": "^2.9.1"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-17T00:21:41.895Z",
+      "version": "3.974.1-depup.0"
+    }
   }
 }
