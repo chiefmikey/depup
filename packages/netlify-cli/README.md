@@ -12,16 +12,18 @@ npm install @depup/netlify-cli
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 27.29.0 | **DepUp version**: 27.29.0-depup.4 | **Updated**: 12/14/2026 | **Import test**: failed
+**Original version**: 27.30.1 | **DepUp version**: 27.30.1-depup.0 | **Updated**: 12/17/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | @fastify/static | `^10.0.0` | `^11.0.0` |
-| @inquirer/prompts | `^8.7.2` | `^10.0.0` |
+| @inquirer/prompts | `^8.7.2` | `^10.0.1` |
 | @netlify/ai | `^1.0.2` | `^1.0.4` |
 | @netlify/blobs | `^11.1.9` | `^11.1.13` |
+| @netlify/build | `^37.11.0` | `^37.11.1` |
+| @netlify/config | `^25.9.0` | `^25.9.1` |
 | @netlify/dev | `^5.2.6` | `^5.2.9` |
 | @netlify/dev-utils | `^6.1.1` | `^6.1.2` |
 | @netlify/edge-functions | `^4.0.3` | `^5.0.0` |
@@ -42,7 +44,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | etag | `^1.8.1` | `^2.0.0` |
 | execa | `^5.1.1` | `^10.2.1` |
 | express | `^5.2.1` | `^5.3.0` |
-| fastify | `^5.8.5` | `^5.12.9` |
+| fastify | `^5.8.5` | `^5.12.10` |
 | get-port | `^5.1.1` | `^7.2.0` |
 | http-proxy-middleware | `^3.0.5` | `^4.2.2` |
 | https-proxy-agent | `^8.0.0` | `^9.1.0` |
@@ -61,7 +63,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | toml | `^5.0.0` | `^5.0.1` |
 | ulid | `^3.0.1` | `^3.0.2` |
 | write-file-atomic | `^5.0.1` | `^8.0.0` |
-| ws | `^8.19.0` | `^8.23.2` |
+| ws | `^8.19.0` | `^8.23.3` |
 | yauzl | `^3.3.1` | `^3.4.0` |
 
 

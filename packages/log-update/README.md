@@ -12,7 +12,7 @@ npm install @depup/log-update
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 8.0.0 | **DepUp version**: 8.0.0-depup.3 | **Updated**: 12/17/2026 | **Import test**: passed
+**Original version**: 8.0.0 | **DepUp version**: 8.0.0-depup.4 | **Updated**: 12/17/2026 | **Import test**: passed
 
 ## What changed
 
@@ -20,6 +20,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 |------------|----------|--------|
 | slice-ansi | `^9.0.0` | `^10.0.1` |
 | string-width | `^8.2.0` | `^9.0.0` |
+| strip-ansi | `^7.2.0` | `^8.0.0` |
 | wrap-ansi | `^10.0.0` | `^11.0.0` |
 
 

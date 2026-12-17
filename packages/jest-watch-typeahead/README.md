@@ -12,19 +12,19 @@ npm install @depup/jest-watch-typeahead
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.0.1 | **DepUp version**: 3.0.1-depup.48 | **Updated**: 8/28/2026 | **Import test**: failed
+**Original version**: 3.0.1 | **DepUp version**: 3.0.1-depup.49 | **Updated**: 12/17/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | ansi-escapes | `^7.0.0` | `^7.3.0` |
-| chalk | `^5.2.0` | `^6.0.0` |
+| chalk | `^5.2.0` | `^6.0.1` |
 | jest-regex-util | `^30.0.0` | `^30.5.0` |
-| jest-watcher | `^30.0.0` | `^30.5.0` |
+| jest-watcher | `^30.0.0` | `^30.5.2` |
 | slash | `^5.0.0` | `^5.1.0` |
 | string-length | `^6.0.0` | `^7.0.1` |
-| strip-ansi | `^7.0.1` | `^7.2.0` |
+| strip-ansi | `^7.0.1` | `^8.0.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/jest-watch-typeahead&labels=bug).

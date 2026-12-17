@@ -12,7 +12,7 @@ npm install @depup/hexo
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 8.1.2 | **DepUp version**: 8.1.2-depup.64 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 8.1.2 | **DepUp version**: 8.1.2-depup.65 | **Updated**: 12/17/2026 | **Import test**: passed
 
 ## What changed
 
@@ -27,7 +27,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | moize | `^6.1.6` | `^6.1.7` |
 | moment | `^2.30.1` | `^2.31.0` |
 | moment-timezone | `^0.5.46` | `^0.6.6` |
-| strip-ansi | `^7.1.0` | `^7.2.0` |
+| strip-ansi | `^7.1.0` | `^8.0.0` |
 | tildify | `^2.0.0` | `^3.0.0` |
 | warehouse | `^6.0.0` | `^7.0.0` |
 

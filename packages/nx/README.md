@@ -12,7 +12,7 @@ npm install @depup/nx
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 24.1.1 | **DepUp version**: 24.1.1-depup.3 | **Updated**: 12/17/2026 | **Import test**: failed
+**Original version**: 24.1.1 | **DepUp version**: 24.1.1-depup.4 | **Updated**: 12/17/2026 | **Import test**: failed
 
 ## What changed
 
@@ -25,14 +25,14 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @emnapi/wasi-threads | `1.0.4` | `^2.3.0` |
 | @jest/diff-sequences | `30.3.0` | `^30.5.0` |
 | @napi-rs/wasm-runtime | `0.2.4` | `^1.3.0` |
-| @tybys/wasm-util | `0.9.0` | `^0.11.0` |
+| @tybys/wasm-util | `0.9.0` | `^0.11.2` |
 | @zkochan/js-yaml | `0.0.7` | `^0.0.11` |
 | ansi-regex | `5.0.1` | `^6.6.0` |
 | ansi-styles | `4.3.0` | `^7.0.0` |
 | argparse | `2.0.1` | `^3.0.4` |
-| balanced-match | `4.0.3` | `^5.0.1` |
+| balanced-match | `4.0.3` | `^5.0.2` |
 | bl | `4.1.0` | `^7.0.21` |
-| brace-expansion | `5.0.12` | `^5.1.5` |
+| brace-expansion | `5.0.12` | `^5.1.6` |
 | buffer | `5.7.1` | `^6.0.3` |
 | chalk | `4.1.2` | `^6.0.1` |
 | cli-cursor | `3.1.0` | `^5.0.0` |
@@ -71,7 +71,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | smol-toml | `1.9.0` | `^1.9.1` |
 | string-width | `4.2.3` | `^9.0.0` |
 | string_decoder | `1.3.0` | `^1.4.0` |
-| strip-ansi | `6.0.1` | `^7.2.0` |
+| strip-ansi | `6.0.1` | `^8.0.0` |
 | strip-bom | `3.0.0` | `^5.0.0` |
 | supports-color | `7.2.0` | `^11.0.0` |
 | tar-stream | `2.2.0` | `^3.3.0` |

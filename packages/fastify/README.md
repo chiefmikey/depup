@@ -12,7 +12,7 @@ npm install @depup/fastify
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 5.12.10 | **DepUp version**: 5.12.10-depup.0 | **Updated**: 12/16/2026 | **Import test**: passed
+**Original version**: 5.12.10 | **DepUp version**: 5.12.10-depup.1 | **Updated**: 12/17/2026 | **Import test**: passed
 
 ## What changed
 
@@ -20,7 +20,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 |------------|----------|--------|
 | @fastify/ajv-compiler | `^4.0.5` | `^5.0.0` |
 | @fastify/error | `^4.0.0` | `^5.0.0` |
-| @fastify/fast-json-stringify-compiler | `^5.0.0` | `^5.2.0` |
+| @fastify/fast-json-stringify-compiler | `^5.0.0` | `^6.0.0` |
 | @fastify/proxy-addr | `^5.0.0` | `^6.0.0` |
 | avvio | `^9.0.0` | `^10.0.0` |
 | fast-json-stringify | `^7.0.0` | `^8.0.0` |
