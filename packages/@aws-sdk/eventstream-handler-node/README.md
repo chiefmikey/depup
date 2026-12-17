@@ -12,13 +12,13 @@ npm install @depup/aws-sdk__eventstream-handler-node
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.972.44 | **DepUp version**: 3.972.44-depup.1 | **Updated**: 12/15/2026 | **Import test**: passed
+**Original version**: 3.972.45 | **DepUp version**: 3.972.45-depup.0 | **Updated**: 12/17/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @smithy/core | `^3.42.0` | `^3.43.0` |
+| @smithy/core | `^3.43.1` | `^3.43.2` |
 | tslib | `^2.6.2` | `^2.9.1` |
 
 

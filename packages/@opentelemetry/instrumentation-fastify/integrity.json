@@ -1,26 +1,5 @@
 {
   "0.57.0": {
-    "34": {
-      "changes": {
-        "@opentelemetry/core": {
-          "from": "^2.0.0",
-          "to": "^2.9.0"
-        },
-        "@opentelemetry/instrumentation": {
-          "from": "^0.213.0",
-          "to": "^0.220.0"
-        },
-        "@opentelemetry/semantic-conventions": {
-          "from": "^1.27.0",
-          "to": "^1.43.0"
-        }
-      },
-      "depsUpdated": 3,
-      "smokeTest": "passed",
-      "status": "published",
-      "timestamp": "2026-07-21T17:10:38.744Z",
-      "version": "0.57.0-depup.34"
-    },
     "35": {
       "changes": {
         "@opentelemetry/core": {
@@ -104,6 +83,27 @@
       "status": "failed",
       "timestamp": "2026-12-11T02:13:08.277Z",
       "version": "0.57.0-depup.38"
+    },
+    "39": {
+      "changes": {
+        "@opentelemetry/core": {
+          "from": "^2.0.0",
+          "to": "^3.2.0"
+        },
+        "@opentelemetry/instrumentation": {
+          "from": "^0.213.0",
+          "to": "^0.303.0"
+        },
+        "@opentelemetry/semantic-conventions": {
+          "from": "^1.27.0",
+          "to": "^1.45.0"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-17T00:18:31.298Z",
+      "version": "0.57.0-depup.39"
     }
   }
 }

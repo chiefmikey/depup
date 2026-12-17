@@ -12,7 +12,7 @@ npm install @depup/eslint-plugin-unicorn
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 81.0.2 | **DepUp version**: 81.0.2-depup.8 | **Updated**: 12/16/2026 | **Import test**: passed
+**Original version**: 81.0.2 | **DepUp version**: 81.0.2-depup.9 | **Updated**: 12/17/2026 | **Import test**: passed
 
 ## What changed
 
@@ -22,6 +22,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | browserslist | `^4.29.1` | `^4.29.6` |
 | ci-info | `^4.4.0` | `^4.5.0` |
 | core-js-compat | `^3.50.0` | `^3.51.0` |
+| detect-indent | `^7.0.2` | `^8.0.0` |
 | entities | `^8.1.0` | `^9.0.0` |
 | globals | `^17.12.0` | `^17.15.0` |
 | indent-string | `^5.0.0` | `^6.0.0` |

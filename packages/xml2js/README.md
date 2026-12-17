@@ -12,13 +12,13 @@ npm install @depup/xml2js
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 0.6.2 | **DepUp version**: 0.6.2-depup.0 | **Updated**: 3/17/2026 | **Import test**: unknown
+**Original version**: 0.6.2 | **DepUp version**: 0.6.2-depup.1 | **Updated**: 12/17/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| sax | `>=0.6.0` | `^1.6.0` |
+| sax | `>=0.6.0` | `^1.8.1` |
 | xmlbuilder | `~11.0.0` | `^15.1.1` |
 
 

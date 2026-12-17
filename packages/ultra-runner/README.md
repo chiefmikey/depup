@@ -12,7 +12,7 @@ npm install @depup/ultra-runner
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.10.5 | **DepUp version**: 3.10.5-depup.5 | **Updated**: 12/11/2026 | **Import test**: failed
+**Original version**: 3.10.5 | **DepUp version**: 3.10.5-depup.6 | **Updated**: 12/17/2026 | **Import test**: failed
 
 ## What changed
 
@@ -21,7 +21,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | chalk | `^4.1.0` | `^6.0.1` |
 | cross-spawn | `^7.0.3` | `^8.0.0` |
 | fast-glob | `^3.2.5` | `^3.3.3` |
-| ignore | `^5.1.8` | `^7.0.17` |
+| ignore | `^5.1.8` | `^7.0.18` |
 | json5 | `^2.2.0` | `^2.2.3` |
 | micro-memoize | `^4.0.9` | `^5.2.4` |
 | npm-run-path | `4.0.1` | `^6.0.0` |
@@ -30,7 +30,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | string-width | `^4.2.0` | `^9.0.0` |
 | tslib | `2.1.0` | `^2.9.1` |
 | type-fest | `^0.21.2` | `^6.0.3` |
-| wrap-ansi | `^7.0.0` | `^10.0.2` |
+| wrap-ansi | `^7.0.0` | `^11.0.0` |
 | yargs | `^16.2.0` | `^18.2.1` |
 
 

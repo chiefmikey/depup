@@ -1606,5 +1606,24 @@
       "timestamp": "2026-12-16T08:10:32.026Z",
       "version": "65.8.4-depup.0"
     }
+  },
+  "65.8.5": {
+    "0": {
+      "changes": {
+        "@typescript-eslint/utils": {
+          "from": "^8.74.0",
+          "to": "^8.76.0"
+        },
+        "are-docs-informative": {
+          "from": "^0.1.1",
+          "to": "^0.1.2"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-17T00:19:27.519Z",
+      "version": "65.8.5-depup.0"
+    }
   }
 }

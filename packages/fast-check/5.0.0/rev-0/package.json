@@ -1,0 +1,93 @@
+{
+  "name": "@depup/fast-check",
+  "version": "5.0.0-depup.0",
+  "description": "Property based testing framework for JavaScript (like QuickCheck) (with updated dependencies)",
+  "type": "module",
+  "exports": {
+    "./package.json": "./package.json",
+    ".": "./lib/fast-check.js"
+  },
+  "files": [
+    "lib",
+    "changes.json",
+    "README.md"
+  ],
+  "sideEffects": false,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dubzzz/fast-check.git",
+    "directory": "packages/fast-check"
+  },
+  "author": "Nicolas DUBIEN <github@dubien.org>",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/dubzzz/fast-check/issues"
+  },
+  "homepage": "https://fast-check.dev/",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "dependencies": {
+    "pure-rand": "^8.4.2"
+  },
+  "devDependencies": {
+    "@fast-check/poisoning": "0.3.2",
+    "@microsoft/api-extractor": "^7.61.0",
+    "@types/node": "^26.6.12",
+    "fast-check": "5.0.0",
+    "not-node-buffer": "npm:buffer@^6.0.3",
+    "regexp-tree": "^0.1.27",
+    "typescript": "~7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "keywords": [
+    "fast-check",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "property-based testing",
+    "end-to-end testing",
+    "unit testing",
+    "testing",
+    "quickcheck",
+    "faker",
+    "fuzzer",
+    "fuzz",
+    "jest",
+    "vitest",
+    "random"
+  ],
+  "funding": [
+    {
+      "type": "individual",
+      "url": "https://github.com/sponsors/dubzzz"
+    },
+    {
+      "type": "opencollective",
+      "url": "https://opencollective.com/fast-check"
+    }
+  ],
+  "scripts": {
+    "build": "rolldown -c",
+    "build-ci": "rolldown -c",
+    "typecheck": "tsc --noEmit",
+    "test-bundle": "for f in test-bundle/*.mjs test-bundle/*.cjs; do [ -f \"$f\" ] && echo \"Running ${f##*/}\" && node \"$f\" || exit 1; done",
+    "test-legacy-bundle": "nvs add 22.12.0 && for f in test-bundle/*.cjs; do [ -f \"$f\" ] && echo \"Running ${f##*/}\" && $(nvs which 22.12.0) \"$f\" || exit 1; done",
+    "api-extractor": "api-extractor run --local"
+  },
+  "depup": {
+    "changes": {
+      "pure-rand": {
+        "from": "^8.0.0",
+        "to": "^8.4.2"
+      }
+    },
+    "depsUpdated": 1,
+    "originalPackage": "fast-check",
+    "originalVersion": "5.0.0",
+    "processedAt": "2026-12-17T00:19:31.494Z",
+    "smokeTest": "passed"
+  }
+}
