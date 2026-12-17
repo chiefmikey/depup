@@ -23,6 +23,7 @@ import {
   chooseToArm,
   classifyFailure,
   emptyLedger,
+  errorLine,
   EXPIRY_MS,
   publishedName,
   publishedSince,
@@ -148,6 +149,19 @@ describe('publishedSince', () => {
     [{ '1.0.0': { 'rev-0': { status: 'published' } } }],
   ])('is false for malformed or empty data %j', (data) => {
     expect(publishedSince(data, since)).toBe(false);
+  });
+});
+
+describe('errorLine', () => {
+  it('returns the first npm error line without URLs or one-time codes', () => {
+    const stderr =
+      'npm notice hi\nnpm error Open https://x.example/auth\nnpm error code E403 otp 123456 rejected\n';
+
+    expect(errorLine({ stderr })).toBe('npm error code E403 otp *** rejected');
+  });
+
+  it('says so when there is no npm error line', () => {
+    expect(errorLine({})).toBe('no npm error line');
   });
 });
 
