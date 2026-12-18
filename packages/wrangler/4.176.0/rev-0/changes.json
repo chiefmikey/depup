@@ -1,0 +1,26 @@
+{
+  "bumped": {
+    "@types/yargs": {
+      "from": "17.0.24",
+      "to": "^17.0.35"
+    },
+    "cloudflare": {
+      "from": "5.2.0",
+      "to": "^7.5.0"
+    },
+    "devtools-protocol": {
+      "from": "0.0.1182435",
+      "to": "^0.0.1777173"
+    },
+    "path-to-regexp": {
+      "from": "6.3.0",
+      "to": "^9.0.1"
+    },
+    "undici": {
+      "from": "8.13.1",
+      "to": "^8.14.1"
+    }
+  },
+  "timestamp": "2026-12-18T08:07:31.279Z",
+  "totalUpdated": 5
+}

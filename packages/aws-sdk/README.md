@@ -12,7 +12,7 @@ npm install @depup/aws-sdk
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 2.1693.0 | **DepUp version**: 2.1693.0-depup.3 | **Updated**: 12/17/2026 | **Import test**: passed
+**Original version**: 2.1693.0 | **DepUp version**: 2.1693.0-depup.4 | **Updated**: 12/18/2026 | **Import test**: passed
 
 ## What changed
 
@@ -22,7 +22,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | events | `1.1.1` | `^3.3.0` |
 | ieee754 | `1.1.13` | `^1.2.1` |
 | querystring | `0.2.0` | `^0.2.1` |
-| sax | `1.2.1` | `^1.8.1` |
+| sax | `1.2.1` | `^2.0.0` |
 | url | `0.10.3` | `^0.11.4` |
 | util | `^0.12.4` | `^0.12.5` |
 | uuid | `8.0.0` | `^14.0.3` |
