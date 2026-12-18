@@ -141,6 +141,19 @@
       "status": "failed",
       "timestamp": "2026-12-18T08:08:46.966Z",
       "version": "2.6.0-depup.1"
+    },
+    "2": {
+      "changes": {
+        "zod": {
+          "from": "^4.2.0",
+          "to": "^4.6.7"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-18T16:07:34.648Z",
+      "version": "2.6.0-depup.2"
     }
   }
 }

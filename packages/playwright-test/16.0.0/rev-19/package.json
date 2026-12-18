@@ -1,7 +1,7 @@
 {
   "name": "@depup/playwright-test",
   "type": "module",
-  "version": "16.0.0-depup.14",
+  "version": "16.0.0-depup.19",
   "description": "Run mocha and node:test scripts inside real browsers with playwright. (with updated dependencies)",
   "author": "Hugo Dias <hugomrdias@gmail.com> (hugodias.me)",
   "license": "MIT",
@@ -74,7 +74,7 @@
     "exit-hook": "^5.1.0",
     "lilconfig": "^3.1.5",
     "path-browserify": "^1.0.1",
-    "playwright-core": "^1.66.0",
+    "playwright-core": "^1.66.1",
     "sade": "^1.8.1",
     "std-env": "^4.3.0",
     "tinyglobby": "^0.2.17"
@@ -136,13 +136,13 @@
       },
       "playwright-core": {
         "from": "1.65.1",
-        "to": "^1.66.0"
+        "to": "^1.66.1"
       }
     },
     "depsUpdated": 2,
     "originalPackage": "playwright-test",
     "originalVersion": "16.0.0",
-    "processedAt": "2026-12-16T08:10:57.003Z",
+    "processedAt": "2026-12-18T16:06:56.848Z",
     "smokeTest": "passed"
   }
 }

@@ -721,6 +721,23 @@
       "status": "failed",
       "timestamp": "2026-12-18T08:09:10.972Z",
       "version": "3.0.0-depup.0"
+    },
+    "1": {
+      "changes": {
+        "throttleit": {
+          "from": "^2.1.0",
+          "to": "^3.0.0"
+        },
+        "undici": {
+          "from": "^6.23.0",
+          "to": "^8.14.1"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-18T16:07:54.860Z",
+      "version": "3.0.0-depup.1"
     }
   }
 }

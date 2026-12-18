@@ -12,7 +12,7 @@ npm install @depup/payload
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.97.0 | **DepUp version**: 3.97.0-depup.2 | **Updated**: 12/18/2026 | **Import test**: failed
+**Original version**: 3.97.0 | **DepUp version**: 3.97.0-depup.3 | **Updated**: 12/18/2026 | **Import test**: failed
 
 ## What changed
 
@@ -25,7 +25,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | console-table-printer | `2.12.1` | `^2.16.1` |
 | croner | `10.0.1` | `^11.2.0` |
 | file-type | `21.3.4` | `^22.4.0` |
-| get-tsconfig | `4.8.1` | `^4.14.7` |
+| get-tsconfig | `4.8.1` | `^4.14.8` |
 | image-dimensions | `2.5.1` | `^2.6.0` |
 | ipaddr.js | `2.2.0` | `^2.5.0` |
 | jose | `5.10.0` | `^6.3.1` |
@@ -36,7 +36,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | qs-esm | `8.0.1` | `^8.0.2` |
 | range-parser | `1.2.1` | `^2.0.0` |
 | sanitize-filename | `1.6.3` | `^1.6.5` |
-| sax | `1.6.1` | `^1.8.1` |
+| sax | `1.6.1` | `^2.0.0` |
 | ts-essentials | `10.0.3` | `^10.2.1` |
 | tsx | `4.23.15` | `^4.23.16` |
 | undici | `7.30.1` | `^8.14.1` |

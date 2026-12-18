@@ -2335,6 +2335,23 @@
       "status": "failed",
       "timestamp": "2026-12-18T08:08:15.063Z",
       "version": "3.982.2-depup.0"
+    },
+    "1": {
+      "changes": {
+        "bowser": {
+          "from": "^2.11.0",
+          "to": "^2.15.1"
+        },
+        "tslib": {
+          "from": "^2.6.2",
+          "to": "^2.9.1"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-18T16:07:27.311Z",
+      "version": "3.982.2-depup.1"
     }
   }
 }

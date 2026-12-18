@@ -12,15 +12,13 @@ npm install @depup/ts-loader
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 9.6.2 | **DepUp version**: 9.6.2-depup.23 | **Updated**: 10/9/2026 | **Import test**: failed
+**Original version**: 10.0.0 | **DepUp version**: 10.0.0-depup.0 | **Updated**: 12/18/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| chalk | `^4.1.0` | `^6.0.1` |
 | picomatch | `^4.0.0` | `^4.0.7` |
-| source-map | `^0.7.4` | `^0.8.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/ts-loader&labels=bug).
