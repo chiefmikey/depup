@@ -470,5 +470,20 @@
       "timestamp": "2026-12-17T08:08:04.054Z",
       "version": "10.1.1-depup.1"
     }
+  },
+  "10.2.0": {
+    "0": {
+      "changes": {
+        "postcss-calc": {
+          "from": "^11.3.0",
+          "to": "^11.3.1"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-18T16:06:23.999Z",
+      "version": "10.2.0-depup.0"
+    }
   }
 }

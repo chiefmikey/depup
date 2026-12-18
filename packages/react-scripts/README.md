@@ -12,7 +12,7 @@ npm install @depup/react-scripts
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 5.0.1 | **DepUp version**: 5.0.1-depup.24 | **Updated**: 12/18/2026 | **Import test**: failed
+**Original version**: 5.0.1 | **DepUp version**: 5.0.1-depup.25 | **Updated**: 12/18/2026 | **Import test**: failed
 
 ## What changed
 
@@ -46,7 +46,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | react-refresh | `^0.11.0` | `^0.19.0` |
 | resolve | `^1.20.0` | `^1.22.14` |
 | resolve-url-loader | `^4.0.0` | `^5.0.0` |
-| sass-loader | `^12.3.0` | `^17.1.1` |
+| sass-loader | `^12.3.0` | `^17.2.0` |
 | semver | `^7.3.5` | `^7.8.6` |
 | source-map-loader | `^3.0.0` | `^5.0.0` |
 | style-loader | `^3.3.1` | `^4.0.0` |

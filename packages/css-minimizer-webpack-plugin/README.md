@@ -12,16 +12,16 @@ npm install @depup/css-minimizer-webpack-plugin
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 8.0.0 | **DepUp version**: 8.0.0-depup.19 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 8.0.0 | **DepUp version**: 8.0.0-depup.20 | **Updated**: 12/18/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | @jridgewell/trace-mapping | `^0.3.25` | `^0.3.31` |
-| cssnano | `^7.0.4` | `^10.1.1` |
+| cssnano | `^7.0.4` | `^10.2.0` |
 | jest-worker | `^30.0.5` | `^30.5.1` |
-| postcss | `^8.4.40` | `^8.5.34` |
+| postcss | `^8.4.40` | `^8.5.35` |
 | schema-utils | `^4.2.0` | `^4.8.7` |
 | serialize-javascript | `^7.0.3` | `^7.1.5` |
 

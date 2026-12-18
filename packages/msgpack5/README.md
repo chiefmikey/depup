@@ -12,13 +12,13 @@ npm install @depup/msgpack5
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 6.1.0 | **DepUp version**: 6.1.0-depup.1 | **Updated**: 10/8/2026 | **Import test**: failed
+**Original version**: 7.0.0 | **DepUp version**: 7.0.0-depup.0 | **Updated**: 12/18/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| bl | `^5.0.0` | `^7.0.12` |
+| @platformatic/dynamic-buffer | `^0.4.0` | `^0.6.0` |
 | inherits | `^2.0.3` | `^2.0.4` |
 | readable-stream | `^3.0.0` | `^4.8.0` |
 | safe-buffer | `^5.1.2` | `^5.2.1` |
