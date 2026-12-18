@@ -1243,6 +1243,14 @@
       "status": "failed",
       "timestamp": "2026-12-18T08:08:51.324Z",
       "version": "4.0.125-depup.1"
+    },
+    "2": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-18T16:08:27.104Z",
+      "version": "4.0.125-depup.2"
     }
   }
 }

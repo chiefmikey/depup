@@ -1,6 +1,6 @@
 {
   "name": "@depup/lost-pixel",
-  "version": "3.22.0-depup.94",
+  "version": "3.22.0-depup.99",
   "description": "GitHub Action for Lost Pixel integration (with updated dependencies)",
   "main": "dist/",
   "bin": "dist/bin.js",
@@ -68,25 +68,25 @@
   "dependencies": {
     "@types/xml2js": "^0.4.14",
     "async": "3.2.6",
-    "axios": "^1.20.0",
+    "axios": "^1.22.0",
     "bundle-require": "^5.1.0",
     "esbuild": "^0.28.2",
-    "execa": "^10.1.1",
-    "form-data": "^4.0.6",
+    "execa": "^10.2.1",
+    "form-data": "^4.0.7",
     "fs-extra": "^11.4.1",
     "get-port-please": "^3.2.0",
     "lodash.get": "4.4.2",
     "lodash.kebabcase": "4.1.1",
-    "odiff-bin": "^4.5.0",
+    "odiff-bin": "^4.5.1",
     "pixelmatch": "^8.0.0",
-    "playwright-core": "^1.64.0",
+    "playwright-core": "^1.66.1",
     "pngjs": "7.0.0",
-    "posthog-node": "^5.56.0",
-    "serve-handler": "^6.1.7",
+    "posthog-node": "^6.13.0",
+    "serve-handler": "^6.1.8",
     "shelljs": "^0.10.0",
     "ts-node": "10.9.2",
     "xml2js": "^0.6.2",
-    "yargs": "^18.2.0",
+    "yargs": "^18.2.1",
     "zod": "^4.6.7"
   },
   "devDependencies": {
@@ -146,7 +146,7 @@
     "changes": {
       "axios": {
         "from": "1.7.7",
-        "to": "^1.20.0"
+        "to": "^1.22.0"
       },
       "bundle-require": {
         "from": "4.0.2",
@@ -158,11 +158,11 @@
       },
       "execa": {
         "from": "5.1.1",
-        "to": "^10.1.1"
+        "to": "^10.2.1"
       },
       "form-data": {
         "from": "4.0.0",
-        "to": "^4.0.6"
+        "to": "^4.0.7"
       },
       "fs-extra": {
         "from": "11.2.0",
@@ -174,7 +174,7 @@
       },
       "odiff-bin": {
         "from": "2.6.1",
-        "to": "^4.5.0"
+        "to": "^4.5.1"
       },
       "pixelmatch": {
         "from": "5.3.0",
@@ -182,15 +182,15 @@
       },
       "playwright-core": {
         "from": "1.47.2",
-        "to": "^1.64.0"
+        "to": "^1.66.1"
       },
       "posthog-node": {
         "from": "3.5.0",
-        "to": "^5.56.0"
+        "to": "^6.13.0"
       },
       "serve-handler": {
         "from": "6.1.6",
-        "to": "^6.1.7"
+        "to": "^6.1.8"
       },
       "shelljs": {
         "from": "0.8.5",
@@ -198,7 +198,7 @@
       },
       "yargs": {
         "from": "17.7.2",
-        "to": "^18.2.0"
+        "to": "^18.2.1"
       },
       "zod": {
         "from": "3.23.8",
@@ -208,7 +208,7 @@
     "depsUpdated": 15,
     "originalPackage": "lost-pixel",
     "originalVersion": "3.22.0",
-    "processedAt": "2026-10-14T00:33:46.217Z",
+    "processedAt": "2026-12-18T16:07:02.279Z",
     "smokeTest": "failed"
   }
 }

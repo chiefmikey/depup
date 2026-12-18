@@ -12,7 +12,7 @@ npm install @depup/lost-pixel
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.22.0 | **DepUp version**: 3.22.0-depup.98 | **Updated**: 12/18/2026 | **Import test**: failed
+**Original version**: 3.22.0 | **DepUp version**: 3.22.0-depup.99 | **Updated**: 12/18/2026 | **Import test**: failed
 
 ## What changed
 
@@ -28,7 +28,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | odiff-bin | `2.6.1` | `^4.5.1` |
 | pixelmatch | `5.3.0` | `^8.0.0` |
 | playwright-core | `1.47.2` | `^1.66.1` |
-| posthog-node | `3.5.0` | `^6.11.0` |
+| posthog-node | `3.5.0` | `^6.13.0` |
 | serve-handler | `6.1.6` | `^6.1.8` |
 | shelljs | `0.8.5` | `^0.10.0` |
 | yargs | `17.7.2` | `^18.2.1` |
