@@ -322,5 +322,15 @@
       "timestamp": "2026-12-17T15:27:41.426Z",
       "version": "2.5.0-depup.2"
     }
+  },
+  "2.5.1": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-18T00:20:39.091Z",
+      "version": "2.5.1-depup.0"
+    }
   }
 }

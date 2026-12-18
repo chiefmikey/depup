@@ -107,5 +107,15 @@
       "timestamp": "2026-12-13T00:43:31.991Z",
       "version": "7.0.2-depup.15"
     }
+  },
+  "7.1.2": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-18T00:18:48.528Z",
+      "version": "7.1.2-depup.0"
+    }
   }
 }

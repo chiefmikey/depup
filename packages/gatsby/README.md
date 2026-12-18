@@ -12,7 +12,7 @@ npm install @depup/gatsby
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 5.16.1 | **DepUp version**: 5.16.1-depup.140 | **Updated**: 12/17/2026 | **Import test**: failed
+**Original version**: 5.16.1 | **DepUp version**: 5.16.1-depup.141 | **Updated**: 12/18/2026 | **Import test**: failed
 
 ## What changed
 
@@ -82,7 +82,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | fastq | `^1.15.0` | `^1.20.5` |
 | find-cache-dir | `^3.3.2` | `^6.0.0` |
 | fs-extra | `^11.2.0` | `^11.4.1` |
-| glob | `^7.2.3` | `^15.0.5` |
+| glob | `^7.2.3` | `^15.0.8` |
 | globby | `^11.1.0` | `^17.0.0` |
 | got | `^11.8.6` | `^16.3.2` |
 | graphql | `^16.7.1` | `^17.1.0` |
@@ -127,7 +127,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | terser-webpack-plugin | `^5.3.9` | `^5.6.1` |
 | tmp | `^0.2.1` | `^0.2.7` |
 | uuid | `^8.3.2` | `^14.0.3` |
-| webpack | `~5.98.0` | `^5.113.0` |
+| webpack | `~5.98.0` | `^5.114.0` |
 | webpack-dev-middleware | `^5.3.4` | `^8.9.0` |
 | webpack-merge | `^5.9.0` | `^6.0.1` |
 | xstate | `^4.38.0` | `^5.33.5` |

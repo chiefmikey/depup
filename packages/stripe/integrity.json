@@ -360,5 +360,15 @@
       "timestamp": "2026-12-11T02:07:21.019Z",
       "version": "23.3.0-depup.0"
     }
+  },
+  "23.4.0": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-18T00:18:58.527Z",
+      "version": "23.4.0-depup.0"
+    }
   }
 }

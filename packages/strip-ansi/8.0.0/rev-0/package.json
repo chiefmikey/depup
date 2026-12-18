@@ -1,0 +1,71 @@
+{
+  "name": "@depup/strip-ansi",
+  "version": "8.0.0-depup.0",
+  "description": "Strip ANSI escape codes from a string (with updated dependencies)",
+  "license": "MIT",
+  "repository": "chalk/strip-ansi",
+  "funding": "https://github.com/chalk/strip-ansi?sponsor=1",
+  "author": "Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)",
+  "type": "module",
+  "exports": {
+    "types": "./index.d.ts",
+    "default": "./index.js"
+  },
+  "sideEffects": false,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "xo && node --test"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "changes.json",
+    "README.md"
+  ],
+  "keywords": [
+    "strip-ansi",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "strip",
+    "trim",
+    "remove",
+    "ansi",
+    "styles",
+    "color",
+    "colour",
+    "colors",
+    "terminal",
+    "console",
+    "string",
+    "tty",
+    "escape",
+    "formatting",
+    "rgb",
+    "256",
+    "shell",
+    "xterm",
+    "log",
+    "logging",
+    "command-line",
+    "text"
+  ],
+  "dependencies": {
+    "ansi-regex": "^6.6.0"
+  },
+  "devDependencies": {
+    "xo": "^5.0.1"
+  },
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "strip-ansi",
+    "originalVersion": "8.0.0",
+    "processedAt": "2026-12-18T00:18:53.053Z",
+    "smokeTest": "passed"
+  }
+}

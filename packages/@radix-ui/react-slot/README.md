@@ -12,7 +12,7 @@ npm install @depup/radix-ui__react-slot
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 1.5.3 | **DepUp version**: 1.5.3-depup.2 | **Updated**: 12/12/2026 | **Import test**: failed
+**Original version**: 1.5.4 | **DepUp version**: 1.5.4-depup.0 | **Updated**: 12/18/2026 | **Import test**: failed
 
 ## What changed
 

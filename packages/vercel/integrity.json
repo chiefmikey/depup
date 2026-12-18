@@ -7058,6 +7058,14 @@
       "status": "failed",
       "timestamp": "2026-12-17T08:09:25.448Z",
       "version": "69.4.0-depup.1"
+    },
+    "2": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-18T00:19:23.320Z",
+      "version": "69.4.0-depup.2"
     }
   }
 }

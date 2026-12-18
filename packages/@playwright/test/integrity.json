@@ -211,5 +211,15 @@
       "timestamp": "2026-12-11T02:07:53.300Z",
       "version": "1.66.0-depup.0"
     }
+  },
+  "1.66.1": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-18T00:20:28.584Z",
+      "version": "1.66.1-depup.0"
+    }
   }
 }

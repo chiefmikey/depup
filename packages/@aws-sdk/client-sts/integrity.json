@@ -3920,5 +3920,20 @@
       "timestamp": "2026-12-17T00:20:31.650Z",
       "version": "3.1192.0-depup.0"
     }
+  },
+  "3.1193.0": {
+    "0": {
+      "changes": {
+        "tslib": {
+          "from": "^2.6.2",
+          "to": "^2.9.1"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-18T00:19:53.344Z",
+      "version": "3.1193.0-depup.0"
+    }
   }
 }

@@ -12,15 +12,11 @@ npm install @depup/supabase
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.6.0 | **DepUp version**: 3.6.0-depup.2 | **Updated**: 12/14/2026 | **Import test**: failed
+**Original version**: 3.7.0 | **DepUp version**: 3.7.0-depup.0 | **Updated**: 12/18/2026 | **Import test**: failed
 
 ## What changed
 
-| Dependency | Original | Updated |
-|------------|----------|--------|
-| eciesjs | `^0.5.1` | `^0.5.2` |
-| jose | `^6.2.19` | `^6.3.1` |
-
+No dependencies were updated (all already at latest).
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/supabase&labels=bug).
 

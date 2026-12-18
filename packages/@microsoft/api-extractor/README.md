@@ -12,7 +12,7 @@ npm install @depup/microsoft__api-extractor
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 7.61.1 | **DepUp version**: 7.61.1-depup.0 | **Updated**: 12/16/2026 | **Import test**: passed
+**Original version**: 7.61.1 | **DepUp version**: 7.61.1-depup.1 | **Updated**: 12/18/2026 | **Import test**: passed
 
 ## What changed
 
@@ -21,11 +21,11 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @microsoft/tsdoc-config | `~0.18.2` | `^0.18.3` |
 | @microsoft/tsdoc | `~0.17.0` | `^0.17.1` |
 | diff | `~8.0.2` | `^9.0.0` |
-| minimatch | `~11.0.9` | `^11.0.13` |
+| minimatch | `~11.0.9` | `^11.0.16` |
 | resolve | `~1.22.1` | `^1.22.14` |
 | semver | `~7.7.4` | `^7.8.6` |
 | source-map | `~0.6.1` | `^0.8.0` |
-| typescript | `6.0.3` | `^7.0.2` |
+| typescript | `6.0.3` | `^7.1.2` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/microsoft__api-extractor&labels=bug).
