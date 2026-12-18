@@ -899,6 +899,19 @@
       "status": "failed",
       "timestamp": "2026-12-18T00:19:33.393Z",
       "version": "22.3.4-depup.0"
+    },
+    "1": {
+      "changes": {
+        "tslib": {
+          "from": "^2.3.0",
+          "to": "^2.9.1"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-18T08:09:04.323Z",
+      "version": "22.3.4-depup.1"
     }
   }
 }

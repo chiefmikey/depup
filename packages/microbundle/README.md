@@ -12,7 +12,7 @@ npm install @depup/microbundle
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 0.15.1 | **DepUp version**: 0.15.1-depup.76 | **Updated**: 12/17/2026 | **Import test**: failed
+**Original version**: 0.15.1 | **DepUp version**: 0.15.1-depup.77 | **Updated**: 12/18/2026 | **Import test**: failed
 
 ## What changed
 
@@ -36,14 +36,14 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | autoprefixer | `^10.1.0` | `^10.7.1` |
 | babel-plugin-macros | `^3.0.1` | `^3.1.0` |
 | builtin-modules | `^3.1.0` | `^5.5.0` |
-| camelcase | `^6.2.0` | `^10.0.0` |
+| camelcase | `^6.2.0` | `^10.0.1` |
 | escape-string-regexp | `^4.0.0` | `^5.0.0` |
-| filesize | `^6.1.0` | `^11.0.36` |
+| filesize | `^6.1.0` | `^11.0.37` |
 | gzip-size | `^6.0.0` | `^7.0.0` |
 | kleur | `^4.1.3` | `^4.1.5` |
 | postcss | `^8.2.1` | `^8.5.35` |
 | pretty-bytes | `^5.4.1` | `^7.2.0` |
-| rollup | `^2.35.1` | `^5.0.0` |
+| rollup | `^2.35.1` | `^5.0.2` |
 | rollup-plugin-postcss | `^4.0.0` | `^4.0.2` |
 | rollup-plugin-typescript2 | `^0.32.0` | `^0.37.0` |
 | rollup-plugin-visualizer | `^5.6.0` | `^7.3.0` |
@@ -51,7 +51,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | terser | `^5.7.0` | `^5.51.4` |
 | tiny-glob | `^0.2.8` | `^0.2.9` |
 | tslib | `^2.0.3` | `^2.9.1` |
-| typescript | `^4.1.3` | `^7.0.2` |
+| typescript | `^4.1.3` | `^7.1.2` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/microbundle&labels=bug).

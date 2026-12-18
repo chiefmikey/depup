@@ -12,15 +12,15 @@ npm install @depup/langium
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 4.5.0 | **DepUp version**: 4.5.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 4.5.0 | **DepUp version**: 4.5.0-depup.1 | **Updated**: 12/18/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @chevrotain/regexp-to-ast | `~13.2.0` | `^13.3.0` |
-| chevrotain | `~13.2.0` | `^13.3.0` |
-| chevrotain-allstar | `~0.5.0` | `^0.5.1` |
+| @chevrotain/regexp-to-ast | `~13.2.0` | `^13.4.0` |
+| chevrotain | `~13.2.0` | `^13.4.0` |
+| chevrotain-allstar | `~0.5.0` | `^0.5.2` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/langium&labels=bug).

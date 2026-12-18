@@ -2904,6 +2904,19 @@
       "status": "failed",
       "timestamp": "2026-12-18T00:20:40.188Z",
       "version": "2.2.0-depup.0"
+    },
+    "1": {
+      "changes": {
+        "ws": {
+          "from": "8.23.1",
+          "to": "^8.23.3"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-18T08:09:10.562Z",
+      "version": "2.2.0-depup.1"
     }
   }
 }

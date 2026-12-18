@@ -12,7 +12,7 @@ npm install @depup/xlsx-populate
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 1.21.0 | **DepUp version**: 1.21.0-depup.2 | **Updated**: 12/17/2026 | **Import test**: passed
+**Original version**: 1.21.0 | **DepUp version**: 1.21.0-depup.3 | **Updated**: 12/18/2026 | **Import test**: passed
 
 ## What changed
 
@@ -21,7 +21,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | cfb | `^1.1.3` | `^1.2.2` |
 | jszip | `^3.2.2` | `^3.10.2` |
 | lodash | `^4.17.15` | `^4.18.1` |
-| sax | `^1.2.4` | `^1.8.1` |
+| sax | `^1.2.4` | `^2.0.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/xlsx-populate&labels=bug).

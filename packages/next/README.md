@@ -12,13 +12,13 @@ npm install @depup/next
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 16.5.3 | **DepUp version**: 16.5.3-depup.1 | **Updated**: 12/17/2026 | **Import test**: failed
+**Original version**: 16.5.3 | **DepUp version**: 16.5.3-depup.2 | **Updated**: 12/18/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| baseline-browser-mapping | `^2.9.19` | `^2.11.44` |
+| baseline-browser-mapping | `^2.9.19` | `^2.11.45` |
 | caniuse-lite | `^1.0.30001579` | `^1.0.30001835` |
 | postcss | `8.5.23` | `^8.5.35` |
 | styled-jsx | `5.1.6` | `^5.1.7` |
