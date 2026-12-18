@@ -12,7 +12,7 @@ npm install @depup/react-native__codegen
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 0.89.1 | **DepUp version**: 0.89.1-depup.2 | **Updated**: 12/16/2026 | **Import test**: failed
+**Original version**: 0.89.1 | **DepUp version**: 0.89.1-depup.3 | **Updated**: 12/18/2026 | **Import test**: failed
 
 ## What changed
 
@@ -20,7 +20,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 |------------|----------|--------|
 | @babel/core | `^7.25.2` | `^8.1.8` |
 | @babel/parser | `^7.29.9` | `^8.1.8` |
-| flow-parser | `0.336.0` | `^0.347.0` |
+| flow-parser | `0.336.0` | `^0.348.0` |
 | tinyglobby | `^0.2.15` | `^0.2.17` |
 | yargs | `^17.6.2` | `^18.2.1` |
 

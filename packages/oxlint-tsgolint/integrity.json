@@ -164,5 +164,15 @@
       "timestamp": "2026-12-11T16:13:08.253Z",
       "version": "7.0.2009-depup.2"
     }
+  },
+  "7.1.2000": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-18T00:20:09.692Z",
+      "version": "7.1.2000-depup.0"
+    }
   }
 }

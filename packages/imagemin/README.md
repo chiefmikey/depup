@@ -12,7 +12,7 @@ npm install @depup/imagemin
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 9.0.1 | **DepUp version**: 9.0.1-depup.7 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 9.0.1 | **DepUp version**: 9.0.1-depup.8 | **Updated**: 12/18/2026 | **Import test**: passed
 
 ## What changed
 
@@ -20,7 +20,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 |------------|----------|--------|
 | change-file-extension | `^0.1.1` | `^1.0.0` |
 | environment | `^1.0.0` | `^1.1.0` |
-| file-type | `^19.0.0` | `^22.3.0` |
+| file-type | `^19.0.0` | `^22.4.0` |
 | globby | `^14.0.1` | `^17.0.0` |
 | image-dimensions | `^2.3.0` | `^2.6.0` |
 | ow | `^2.0.0` | `^3.1.1` |

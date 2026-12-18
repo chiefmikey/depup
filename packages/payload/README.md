@@ -12,7 +12,7 @@ npm install @depup/payload
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.97.0 | **DepUp version**: 3.97.0-depup.1 | **Updated**: 12/17/2026 | **Import test**: failed
+**Original version**: 3.97.0 | **DepUp version**: 3.97.0-depup.2 | **Updated**: 12/18/2026 | **Import test**: failed
 
 ## What changed
 
@@ -23,8 +23,8 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | ajv | `8.18.0` | `^8.20.0` |
 | ci-info | `^4.1.0` | `^4.5.0` |
 | console-table-printer | `2.12.1` | `^2.16.1` |
-| croner | `10.0.1` | `^11.1.0` |
-| file-type | `21.3.4` | `^22.3.0` |
+| croner | `10.0.1` | `^11.2.0` |
+| file-type | `21.3.4` | `^22.4.0` |
 | get-tsconfig | `4.8.1` | `^4.14.7` |
 | image-dimensions | `2.5.1` | `^2.6.0` |
 | ipaddr.js | `2.2.0` | `^2.5.0` |

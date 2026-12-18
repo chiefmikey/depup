@@ -12,14 +12,14 @@ npm install @depup/playwright-test
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 16.0.0 | **DepUp version**: 16.0.0-depup.17 | **Updated**: 12/17/2026 | **Import test**: passed
+**Original version**: 16.0.0 | **DepUp version**: 16.0.0-depup.18 | **Updated**: 12/18/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | chokidar | `^6.0.0` | `^6.0.1` |
-| playwright-core | `1.65.1` | `^1.66.0` |
+| playwright-core | `1.65.1` | `^1.66.1` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/playwright-test&labels=bug).

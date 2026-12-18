@@ -1,0 +1,81 @@
+{
+  "author": "SonarSource",
+  "bugs": {
+    "url": "https://community.sonarsource.com/"
+  },
+  "description": "SonarJS rules for ESLint (with updated dependencies)",
+  "homepage": "https://github.com/SonarSource/SonarJS/blob/master/packages/analysis/src/jsts/rules/README.md",
+  "keywords": [
+    "eslint-plugin-sonarjs",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "sonarjs",
+    "eslint",
+    "eslintplugin"
+  ],
+  "license": "LGPL-3.0-only",
+  "main": "./cjs/plugin.js",
+  "peerDependencies": {
+    "eslint": "^8.0.0 || ^9.0.0 || ^10.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SonarSource/SonarJS.git"
+  },
+  "types": "./types/plugin.d.ts",
+  "name": "@depup/eslint-plugin-sonarjs",
+  "version": "4.2.3-depup.4",
+  "dependencies": {
+    "semver": "^7.8.6",
+    "typescript": "^7.1.2",
+    "jsx-ast-utils-x": "^0.1.0",
+    "@sonarsource/analyzer-commons-configurations": "^2.39.0-15870",
+    "lodash.merge": "^4.6.2",
+    "aria-query": "^5.3.2",
+    "functional-red-black-tree": "^1.0.1",
+    "@eslint-community/regexpp": "^4.12.4",
+    "minimatch": "^11.0.16",
+    "yaml": "^2.9.1",
+    "scslre": "^0.3.0",
+    "ts-api-utils": "^2.5.0",
+    "bytes": "^3.1.2",
+    "builtin-modules": "^5.5.0",
+    "globals": "^17.15.0"
+  },
+  "depup": {
+    "changes": {
+      "typescript": {
+        "from": ">=5 <6.1.0",
+        "to": "^7.1.2"
+      },
+      "@sonarsource/analyzer-commons-configurations": {
+        "from": "^2.31.0-5284",
+        "to": "^2.39.0-15870"
+      },
+      "@eslint-community/regexpp": {
+        "from": "^4.12.3",
+        "to": "^4.12.4"
+      },
+      "minimatch": {
+        "from": "^11.0.9",
+        "to": "^11.0.16"
+      },
+      "builtin-modules": {
+        "from": "^3.3.0",
+        "to": "^5.5.0"
+      },
+      "globals": {
+        "from": "^17.14.0",
+        "to": "^17.15.0"
+      }
+    },
+    "depsUpdated": 6,
+    "originalPackage": "eslint-plugin-sonarjs",
+    "originalVersion": "4.2.3",
+    "processedAt": "2026-12-18T00:19:42.145Z",
+    "smokeTest": "failed"
+  }
+}

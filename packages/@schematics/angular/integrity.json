@@ -866,6 +866,23 @@
       "status": "failed",
       "timestamp": "2026-12-17T14:50:53.464Z",
       "version": "22.3.2-depup.2"
+    },
+    "3": {
+      "changes": {
+        "oxc-parser": {
+          "from": "0.158.0",
+          "to": "^0.163.0"
+        },
+        "typescript": {
+          "from": "6.0.3",
+          "to": "^7.1.2"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-18T00:19:32.025Z",
+      "version": "22.3.2-depup.3"
     }
   }
 }
