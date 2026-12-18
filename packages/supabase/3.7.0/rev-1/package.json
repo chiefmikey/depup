@@ -1,0 +1,136 @@
+{
+  "name": "@depup/supabase",
+  "version": "3.7.0-depup.1",
+  "description": "Supabase CLI (with updated dependencies)",
+  "homepage": "https://github.com/supabase/cli#readme",
+  "bugs": {
+    "url": "https://github.com/supabase/cli/issues"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/supabase/cli.git",
+    "directory": "apps/cli"
+  },
+  "bin": {
+    "supabase": "dist/supabase.js"
+  },
+  "files": [
+    "dist/supabase.js",
+    "changes.json",
+    "README.md"
+  ],
+  "type": "module",
+  "devDependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.3.337",
+    "@anthropic-ai/sdk": "^1.18.0",
+    "@clack/prompts": "^1.9.0",
+    "@effect/platform-bun": "4.2.1",
+    "@effect/sql-pg": "4.2.1",
+    "@effect/vitest": "4.2.1",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@napi-rs/keyring": "^2.1.2",
+    "@supabase/api": "0.1.0",
+    "@supabase/config": "0.1.0",
+    "@supabase/pg-delta": "1.0.0-alpha.66",
+    "@supabase/pg-topo": "1.0.0-alpha.10",
+    "@supabase/stack": "0.1.0",
+    "@supabase/supabase-js": "^2.120.0",
+    "@supabase/typegen": "0.7.1",
+    "@tsconfig/bun": "^1.0.12",
+    "@types/bun": "^1.4.5",
+    "@types/pg": "^8.23.1",
+    "@types/pg-copy-streams": "^1.2.5",
+    "@vercel/detect-agent": "^1.2.7",
+    "@vitest/coverage-v8": "^5.1.2",
+    "dotenv": "^18.0.10",
+    "eciesjs": "^0.5.1",
+    "effect": "4.2.1",
+    "esbuild": "^0.28.2",
+    "jose": "^6.3.1",
+    "jsonc-parser": "^3.3.1",
+    "pg": "^8.23.1",
+    "pg-copy-streams": "^7.0.0",
+    "posthog-node": "^6.8.3",
+    "prettier": "3.10.2",
+    "semantic-release": "^26.0.2",
+    "smol-toml": "^1.9.1",
+    "tldts": "^7.6.6",
+    "tsrs": "7.1.0-beta.tsrs5",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2",
+    "yaml": "^2.9.1"
+  },
+  "optionalDependencies": {
+    "@supabase/cli-darwin-arm64": "3.7.0",
+    "@supabase/cli-darwin-x64": "3.7.0",
+    "@supabase/cli-linux-arm64": "3.7.0",
+    "@supabase/cli-linux-arm64-musl": "3.7.0",
+    "@supabase/cli-linux-x64": "3.7.0",
+    "@supabase/cli-linux-x64-musl": "3.7.0",
+    "@supabase/cli-windows-arm64": "3.7.0",
+    "@supabase/cli-windows-x64": "3.7.0"
+  },
+  "release": {
+    "branches": [
+      "main",
+      {
+        "name": "develop",
+        "prerelease": "beta",
+        "channel": "beta"
+      },
+      {
+        "name": "next",
+        "prerelease": "next",
+        "channel": "next"
+      },
+      {
+        "name": "v+([0-9]).x",
+        "range": "${name.slice(1)}",
+        "channel": "${name.replace('.x', '.stable')}"
+      }
+    ],
+    "plugins": [
+      "./scripts/analyze-commits-title.js",
+      "@semantic-release/release-notes-generator"
+    ]
+  },
+  "scripts": {
+    "api-commands:check": "bun scripts/generate-api-commands.ts --check",
+    "api-commands:generate": "bun scripts/generate-api-commands.ts",
+    "build": "pnpm build:binary && pnpm build:shim",
+    "build:binary": "bun scripts/build-binary.ts",
+    "build:shim": "bun build src/shared/cli/bin.ts --outfile dist/supabase.js --target node",
+    "docs:spec": "bun scripts/generate-docs-spec.ts",
+    "docs:sidebar": "bun scripts/generate-docs-sidebar.ts",
+    "schemas:generate": "bun scripts/generate-schemas.ts",
+    "dev": "bun src/main.ts",
+    "gen:feedback-types": "pnpm dev -- gen types typescript --project-id xguihxuzqibwxjnimxev --schema public > src/shared/feedback/database.types.ts",
+    "test": "pnpm run test:unit --coverage.enabled && pnpm run test:integration --coverage.enabled && pnpm run test:e2e",
+    "test:unit": "pnpm exec turbo run supabase#test:unit:run --",
+    "test:unit:run": "bun --bun vitest run --project unit --coverage.reportsDirectory=coverage/unit",
+    "test:integration": "pnpm exec turbo run supabase#test:integration:run --",
+    "test:integration:run": "bun --bun vitest run --project integration --coverage.reportsDirectory=coverage/integration",
+    "test:e2e": "pnpm exec turbo run supabase#build && pnpm exec turbo run supabase#test:e2e:run --only --",
+    "test:e2e:run": "bun --bun vitest run --project e2e --project e2e-exclusive",
+    "test:live": "bun --bun vitest run --project live",
+    "test:smoke": "bun run tests/smoke-test.ts",
+    "types:check": "tsrs --noEmit -p tsconfig.types.json"
+  },
+  "keywords": [
+    "supabase",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "supabase",
+    "originalVersion": "3.7.0",
+    "processedAt": "2026-12-18T08:08:28.571Z",
+    "smokeTest": "failed"
+  }
+}

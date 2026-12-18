@@ -1,0 +1,52 @@
+{
+  "name": "@depup/postgres-date",
+  "main": "index.js",
+  "version": "2.1.1-depup.0",
+  "description": "Postgres date column parser (with updated dependencies)",
+  "license": "MIT",
+  "repository": "bendrucker/postgres-date",
+  "author": {
+    "name": "Ben Drucker",
+    "email": "bvdrucker@gmail.com",
+    "url": "bendrucker.me"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "standard && tape test.js test-property.mjs && tsd"
+  },
+  "keywords": [
+    "postgres-date",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "postgres",
+    "date",
+    "parser"
+  ],
+  "dependencies": {},
+  "devDependencies": {
+    "@hegeldev/hegel": "^0.6.7",
+    "standard": "^17.0.0",
+    "tape": "^5.0.0",
+    "tsd": "^0.33.0"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "readme.md",
+    "changes.json",
+    "README.md"
+  ],
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "postgres-date",
+    "originalVersion": "2.1.1",
+    "processedAt": "2026-12-18T08:07:47.266Z",
+    "smokeTest": "passed"
+  }
+}

@@ -1380,6 +1380,27 @@
       "status": "failed",
       "timestamp": "2026-12-18T00:19:40.440Z",
       "version": "22.3.4-depup.0"
+    },
+    "1": {
+      "changes": {
+        "@standard-schema/spec": {
+          "from": "^1.0.0",
+          "to": "^1.1.0"
+        },
+        "tslib": {
+          "from": "^2.3.0",
+          "to": "^2.9.1"
+        },
+        "zod": {
+          "from": "^4.0.10",
+          "to": "^4.6.7"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-18T08:08:33.046Z",
+      "version": "22.3.4-depup.1"
     }
   }
 }
