@@ -12,14 +12,14 @@ npm install @depup/react-native__metro-babel-transformer
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 0.89.1 | **DepUp version**: 0.89.1-depup.0 | **Updated**: 12/15/2026 | **Import test**: passed
+**Original version**: 0.89.1 | **DepUp version**: 0.89.1-depup.1 | **Updated**: 12/18/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | @babel/core | `^7.25.2` | `^8.1.8` |
-| flow-parser | `0.336.0` | `^0.347.0` |
+| flow-parser | `0.336.0` | `^0.348.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/react-native__metro-babel-transformer&labels=bug).

@@ -12,19 +12,19 @@ npm install @depup/testcafe
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.7.9 | **DepUp version**: 3.7.9-depup.3 | **Updated**: 12/13/2026 | **Import test**: failed
+**Original version**: 3.7.9 | **DepUp version**: 3.7.9-depup.4 | **Updated**: 12/18/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @babel/core | `^7.23.2` | `^8.1.7` |
+| @babel/core | `^7.23.2` | `^8.1.8` |
 | @babel/plugin-proposal-decorators | `^7.23.2` | `^8.1.7` |
 | @babel/plugin-transform-async-generator-functions | `^7.25.4` | `^8.1.5` |
 | @babel/plugin-transform-async-to-generator | `^7.22.5` | `^8.1.5` |
 | @babel/plugin-transform-class-properties | `^7.25.4` | `^8.1.5` |
 | @babel/plugin-transform-class-static-block | `^7.24.7` | `^8.1.5` |
-| @babel/plugin-transform-exponentiation-operator | `^7.22.5` | `^8.1.5` |
+| @babel/plugin-transform-exponentiation-operator | `^7.22.5` | `^8.1.8` |
 | @babel/plugin-transform-for-of | `^7.22.15` | `^8.1.5` |
 | @babel/plugin-transform-object-rest-spread | `^7.24.7` | `^8.1.5` |
 | @babel/plugin-transform-private-methods | `^7.25.4` | `^8.1.5` |
@@ -32,7 +32,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @babel/preset-env | `^7.29.5` | `^8.1.5` |
 | @babel/preset-flow | `^7.22.15` | `^8.1.7` |
 | @babel/preset-react | `^7.22.15` | `^8.1.5` |
-| @babel/runtime | `^7.23.2` | `^8.1.7` |
+| @babel/runtime | `^7.23.2` | `^8.1.8` |
 | @types/node | `20.14.5` | `^26.6.12` |
 | address | `^2.0.2` | `^2.0.3` |
 | async-exit-hook | `^1.1.2` | `^2.0.1` |
@@ -47,7 +47,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | dedent | `^0.4.0` | `^1.7.2` |
 | del | `^3.0.0` | `^9.0.1` |
 | device-specs | `^1.0.0` | `^1.0.1` |
-| devtools-protocol | `0.0.1109433` | `^0.0.1770789` |
+| devtools-protocol | `0.0.1109433` | `^0.0.1775685` |
 | diff | `^8.0.3` | `^9.0.0` |
 | elegant-spinner | `^1.0.1` | `^3.0.0` |
 | emittery | `^0.4.1` | `^2.2.0` |
@@ -82,14 +82,15 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | resolve-from | `^4.0.0` | `^5.0.0` |
 | sanitize-filename | `^1.6.0` | `^1.6.5` |
 | semver | `^7.5.3` | `^7.8.6` |
-| set-cookie-parser | `^2.5.1` | `^4.1.0` |
+| set-cookie-parser | `^2.5.1` | `^4.1.1` |
 | source-map-support | `^0.5.16` | `^0.5.21` |
 | strip-bom | `^2.0.0` | `^5.0.0` |
+| testcafe-browser-tools | `2.0.26` | `^2.0.27` |
 | testcafe-legacy-api | `5.1.8` | `^5.1.9` |
 | testcafe-reporter-json | `^2.1.0` | `^2.2.0` |
 | testcafe-reporter-xunit | `^2.2.1` | `^2.2.3` |
 | time-limit-promise | `^1.0.2` | `^1.0.4` |
-| typescript | `4.9.5` | `^7.0.2` |
+| typescript | `4.9.5` | `^7.1.2` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/testcafe&labels=bug).

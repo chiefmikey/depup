@@ -12,7 +12,7 @@ npm install @depup/vue-router
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 5.7.2 | **DepUp version**: 5.7.2-depup.2 | **Updated**: 12/17/2026 | **Import test**: failed
+**Original version**: 5.7.5 | **DepUp version**: 5.7.5-depup.0 | **Updated**: 12/18/2026 | **Import test**: failed
 
 ## What changed
 

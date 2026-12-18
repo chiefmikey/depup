@@ -12,15 +12,14 @@ npm install @depup/ghost
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 6.84.1 | **DepUp version**: 6.84.1-depup.1 | **Updated**: 12/17/2026 | **Import test**: failed
+**Original version**: 6.84.2 | **DepUp version**: 6.84.2-depup.0 | **Updated**: 12/18/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @aws-sdk/client-s3 | `3.1189.0` | `^3.1192.0` |
+| @aws-sdk/client-s3 | `3.1189.0` | `^3.1193.0` |
 | @sentry/node | `7.120.4` | `^11.28.0` |
-| @tryghost/mg-clean-html | `0.13.10` | `^0.13.11` |
 | @x402/core | `2.29.0` | `^2.34.0` |
 | @x402/evm | `2.29.0` | `^2.34.0` |
 | @x402/hono | `2.29.0` | `^2.34.0` |
@@ -28,9 +27,8 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | entities | `4.5.0` | `^9.0.0` |
 | express | `4.22.3` | `^5.3.0` |
 | fastq | `^1.20.1` | `^1.20.5` |
-| file-type | `21.3.4` | `^22.3.0` |
-| glob | `15.0.3` | `^15.0.5` |
-| got | `16.3.1` | `^16.3.2` |
+| file-type | `21.3.4` | `^22.4.0` |
+| glob | `15.0.3` | `^15.0.8` |
 | hono | `4.13.23` | `^5.0.3` |
 | html5parser | `2.0.2` | `^3.0.0` |
 | image-size | `2.3.0` | `^2.4.0` |
@@ -43,12 +41,11 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | mingo | `2.5.3` | `^7.2.8` |
 | mppx | `0.17.4` | `^0.23.5` |
 | mysql2 | `3.26.6` | `^3.27.0` |
-| nodemailer | `10.6.6` | `^10.6.7` |
 | otplib | `12.0.1` | `^13.6.0` |
 | papaparse | `5.7.1` | `^5.7.2` |
 | rate-limiter-flexible | `11.7.1` | `^11.8.0` |
 | sanitize-html | `2.18.2` | `^2.19.0` |
-| stripe | `8.222.0` | `^23.3.0` |
+| stripe | `8.222.0` | `^23.4.0` |
 | temporal-polyfill | `0.3.2` | `^1.0.9` |
 | tldts | `^7.4.4` | `^7.6.9` |
 | type-fest | `5.10.0` | `^6.0.3` |

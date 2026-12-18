@@ -1,0 +1,57 @@
+{
+  "name": "@depup/typescript__typescript-linux-arm64",
+  "version": "7.1.2-depup.0",
+  "license": "Apache-2.0",
+  "author": "Microsoft Corp.",
+  "homepage": "https://www.typescriptlang.org/",
+  "description": "TypeScript is a language for application scale JavaScript development (with updated dependencies)",
+  "keywords": [
+    "@typescript/typescript-linux-arm64",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "TypeScript",
+    "Microsoft",
+    "compiler",
+    "language",
+    "javascript"
+  ],
+  "bugs": {
+    "url": "https://github.com/microsoft/TypeScript/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/microsoft/TypeScript.git"
+  },
+  "type": "module",
+  "preferUnplugged": true,
+  "engines": {
+    "node": ">=16.20.0"
+  },
+  "files": [
+    "lib",
+    "NOTICE.txt",
+    "changes.json",
+    "README.md"
+  ],
+  "exports": {
+    "./package.json": "./package.json"
+  },
+  "gitHead": "715a8bf8d11b6ffac48be74167ea8caefa09e7a7",
+  "os": [
+    "linux"
+  ],
+  "cpu": [
+    "arm64"
+  ],
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "@typescript/typescript-linux-arm64",
+    "originalVersion": "7.1.2",
+    "processedAt": "2026-12-18T00:21:14.657Z",
+    "smokeTest": "failed"
+  }
+}

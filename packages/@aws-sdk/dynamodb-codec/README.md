@@ -12,13 +12,12 @@ npm install @depup/aws-sdk__dynamodb-codec
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.973.66 | **DepUp version**: 3.973.66-depup.0 | **Updated**: 12/17/2026 | **Import test**: passed
+**Original version**: 3.973.67 | **DepUp version**: 3.973.67-depup.0 | **Updated**: 12/18/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @smithy/core | `^3.43.1` | `^3.43.2` |
 | tslib | `^2.6.2` | `^2.9.1` |
 
 
