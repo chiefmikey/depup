@@ -12,7 +12,7 @@ npm install @depup/netlify-cli
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 27.31.0 | **DepUp version**: 27.31.0-depup.1 | **Updated**: 12/18/2026 | **Import test**: failed
+**Original version**: 27.31.0 | **DepUp version**: 27.31.0-depup.2 | **Updated**: 12/19/2026 | **Import test**: failed
 
 ## What changed
 
@@ -21,17 +21,17 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @fastify/static | `^10.0.0` | `^11.0.0` |
 | @inquirer/prompts | `^8.7.2` | `^10.0.1` |
 | @netlify/ai | `^1.0.2` | `^1.0.4` |
-| @netlify/blobs | `^11.1.9` | `^11.1.14` |
+| @netlify/blobs | `^11.1.9` | `^11.1.15` |
 | @netlify/build | `^37.11.0` | `^37.11.1` |
 | @netlify/config | `^25.9.0` | `^25.9.1` |
-| @netlify/dev | `^5.2.6` | `^5.2.10` |
+| @netlify/dev | `^5.2.6` | `^5.3.0` |
 | @netlify/dev-utils | `^6.1.1` | `^6.1.3` |
-| @netlify/edge-functions | `^4.0.3` | `^5.1.0` |
-| @netlify/edge-functions-bootstrap | `^3.2.0` | `^4.1.0` |
+| @netlify/edge-functions | `^4.0.3` | `^5.1.1` |
+| @netlify/edge-functions-bootstrap | `^3.2.0` | `^4.2.0` |
 | @netlify/images | `^2.0.5` | `^2.0.10` |
 | @netlify/local-functions-proxy | `^2.0.3` | `^2.0.4` |
 | @netlify/redirect-matcher | `^0.7.0` | `^0.10.0` |
-| @netlify/server-dev | `^0.1.11` | `^0.1.13` |
+| @netlify/server-dev | `^0.1.11` | `^0.1.14` |
 | @netlify/zip-it-and-ship-it | `^16.7.0` | `^16.8.0` |
 | @opentelemetry/api | `~1.9.0` | `^1.10.0` |
 | chalk | `^6.0.0` | `^6.0.1` |
@@ -63,7 +63,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | toml | `^5.0.0` | `^5.0.1` |
 | ulid | `^3.0.1` | `^3.0.2` |
 | write-file-atomic | `^5.0.1` | `^8.0.0` |
-| ws | `^8.19.0` | `^8.23.3` |
+| ws | `^8.19.0` | `^8.23.4` |
 | yauzl | `^3.3.1` | `^3.4.0` |
 
 

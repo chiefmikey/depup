@@ -12,13 +12,13 @@ npm install @depup/vue__compiler-sfc
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.5.48 | **DepUp version**: 3.5.48-depup.0 | **Updated**: 12/18/2026 | **Import test**: failed
+**Original version**: 3.5.48 | **DepUp version**: 3.5.48-depup.1 | **Updated**: 12/19/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @babel/parser | `^7.29.12` | `^8.1.8` |
+| @babel/parser | `^7.29.12` | `^8.1.9` |
 | estree-walker | `^2.0.2` | `^3.0.3` |
 | magic-string | `^0.30.21` | `^1.5.1` |
 | postcss | `^8.5.32` | `^8.5.35` |

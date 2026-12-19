@@ -990,6 +990,14 @@
       "status": "failed",
       "timestamp": "2026-12-18T16:08:02.700Z",
       "version": "12.43.0-depup.1"
+    },
+    "2": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-19T00:19:32.848Z",
+      "version": "12.43.0-depup.2"
     }
   }
 }

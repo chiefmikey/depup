@@ -1,0 +1,186 @@
+{
+  "name": "@depup/stryker-mutator__core",
+  "version": "10.2.0-depup.0",
+  "description": "The extendable JavaScript mutation testing framework (with updated dependencies)",
+  "type": "module",
+  "files": [
+    "bin",
+    "dist/src",
+    "schema",
+    "src",
+    "changes.json",
+    "README.md"
+  ],
+  "exports": {
+    ".": "./dist/src/index.js",
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "start": "tsc -w",
+    "test": "c8 npm run test:all",
+    "test:all": "npm run test:unit && npm run test:integration",
+    "test:unit": "mocha \"dist/test/unit/**/*.js\"",
+    "test:integration": "mocha --timeout 60000 \"dist/test/integration/**/*.js\"",
+    "stryker": "node bin/stryker.js run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/stryker-mutator/stryker-js.git",
+    "directory": "packages/core"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "keywords": [
+    "@stryker-mutator/core",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "mutation testing",
+    "mutation",
+    "testing",
+    "test",
+    "js",
+    "stryker"
+  ],
+  "author": "Simon de Lang",
+  "contributors": [
+    "Simon de Lang <simondelang@gmail.com>",
+    "Nico Jansen <jansennico@gmail.com>",
+    "Sander Koenders <sanderkoenders@gmail.com>",
+    "Philipp Weissenbacher <philipp.weissenbacher@gmail.com>",
+    "Jasper Catthoor <jasper.catthoor@gmail.com>",
+    "Nico Stapelbroek <nstapelbroek@gmail.com>",
+    "Alex van Assem <avassem@gmail.com>",
+    "Jelle Peters <JellePetersHAN@users.noreply.github.com>",
+    "Jeremy Nagel <jeremy.nagel@learnosity.com>",
+    "MarktHart <git@markhart.nl>",
+    "Michael Williamson <mike@zwobble.org>",
+    "Willem Meints <willem@mein-design.nl>",
+    "Sharikov Vladislav <sharikov.vladislav@gmail.com>",
+    "Jonathan Presson <jonathan.presson@gmail.com>"
+  ],
+  "license": "Apache-2.0",
+  "bugs": {
+    "url": "https://github.com/stryker-mutator/stryker-js/issues"
+  },
+  "homepage": "https://stryker-mutator.io/",
+  "bin": {
+    "stryker": "./bin/stryker.js"
+  },
+  "dependencies": {
+    "@inquirer/prompts": "^10.0.1",
+    "@stryker-mutator/api": "10.2.0",
+    "@stryker-mutator/instrumenter": "10.2.0",
+    "@stryker-mutator/util": "10.2.0",
+    "ajv": "~8.20.0",
+    "chalk": "^6.0.1",
+    "commander": "^15.1.0",
+    "diff-match-patch": "1.0.5",
+    "emoji-regex": "^11.0.0",
+    "execa": "^10.2.1",
+    "json-rpc-2.0": "^1.8.1",
+    "jsonc-parser": "^3.3.1",
+    "lodash.groupby": "~4.6.0",
+    "minimatch": "^11.0.18",
+    "mutation-server-protocol": "^0.4.1",
+    "mutation-testing-elements": "^3.9.0",
+    "mutation-testing-metrics": "^3.9.0",
+    "mutation-testing-report-schema": "^3.9.0",
+    "npm-run-path": "~6.0.0",
+    "progress": "~2.0.3",
+    "rxjs": "^7.8.2",
+    "semver": "^7.8.6",
+    "source-map": "^0.8.0",
+    "tree-kill": "~1.2.2",
+    "tslib": "^2.9.1",
+    "typed-inject": "~5.0.0",
+    "typed-rest-client": "^3.1.3"
+  },
+  "devDependencies": {
+    "@stryker-mutator/test-helpers": "10.2.0",
+    "@types/diff-match-patch": "1.0.36",
+    "@types/json-schema": "7.0.15",
+    "@types/lodash.groupby": "4.6.9",
+    "@types/node": "24.13.3",
+    "@types/progress": "2.0.7",
+    "@types/semver": "7.8.0",
+    "glob": "13.0.6"
+  },
+  "gitHead": "1e0289ad6735bfdcc353e1ab4e89077b178eec0d",
+  "depup": {
+    "changes": {
+      "@inquirer/prompts": {
+        "from": "^8.0.0",
+        "to": "^10.0.1"
+      },
+      "chalk": {
+        "from": "~5.6.0",
+        "to": "^6.0.1"
+      },
+      "commander": {
+        "from": "~14.0.0",
+        "to": "^15.1.0"
+      },
+      "emoji-regex": {
+        "from": "~10.6.0",
+        "to": "^11.0.0"
+      },
+      "execa": {
+        "from": "~9.6.0",
+        "to": "^10.2.1"
+      },
+      "json-rpc-2.0": {
+        "from": "^1.7.0",
+        "to": "^1.8.1"
+      },
+      "minimatch": {
+        "from": "~10.2.4",
+        "to": "^11.0.18"
+      },
+      "mutation-server-protocol": {
+        "from": "~0.4.0",
+        "to": "^0.4.1"
+      },
+      "mutation-testing-elements": {
+        "from": "3.8.4",
+        "to": "^3.9.0"
+      },
+      "mutation-testing-metrics": {
+        "from": "3.8.4",
+        "to": "^3.9.0"
+      },
+      "mutation-testing-report-schema": {
+        "from": "3.8.4",
+        "to": "^3.9.0"
+      },
+      "rxjs": {
+        "from": "~7.8.1",
+        "to": "^7.8.2"
+      },
+      "semver": {
+        "from": "^7.6.3",
+        "to": "^7.8.6"
+      },
+      "source-map": {
+        "from": "~0.7.4",
+        "to": "^0.8.0"
+      },
+      "tslib": {
+        "from": "2.8.1",
+        "to": "^2.9.1"
+      },
+      "typed-rest-client": {
+        "from": "~2.3.0",
+        "to": "^3.1.3"
+      }
+    },
+    "depsUpdated": 16,
+    "originalPackage": "@stryker-mutator/core",
+    "originalVersion": "10.2.0",
+    "processedAt": "2026-12-19T00:18:16.768Z",
+    "smokeTest": "failed"
+  }
+}
