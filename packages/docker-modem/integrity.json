@@ -62,6 +62,27 @@
       "status": "published",
       "timestamp": "2026-10-08T16:12:00.983Z",
       "version": "5.0.7-depup.1"
+    },
+    "2": {
+      "changes": {
+        "debug": {
+          "from": "^4.1.1",
+          "to": "^4.4.3"
+        },
+        "readable-stream": {
+          "from": "^3.5.0",
+          "to": "^4.8.0"
+        },
+        "ssh2": {
+          "from": "^1.15.0",
+          "to": "^2.0.0"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-19T00:18:57.080Z",
+      "version": "5.0.7-depup.2"
     }
   }
 }

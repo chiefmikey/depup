@@ -12,14 +12,14 @@ npm install @depup/flat-cache
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 6.1.23 | **DepUp version**: 6.1.23-depup.18 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 6.1.25 | **DepUp version**: 6.1.25-depup.0 | **Updated**: 12/19/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| flatted | `^3.4.2` | `^3.6.1` |
-| hookified | `^1.15.0` | `^3.3.0` |
+| flatted | `^3.4.4` | `^3.6.1` |
+| hookified | `^3.0.4` | `^3.3.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/flat-cache&labels=bug).

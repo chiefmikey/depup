@@ -156,5 +156,24 @@
       "timestamp": "2026-12-11T08:13:00.062Z",
       "version": "6.1.23-depup.18"
     }
+  },
+  "6.1.25": {
+    "0": {
+      "changes": {
+        "flatted": {
+          "from": "^3.4.4",
+          "to": "^3.6.1"
+        },
+        "hookified": {
+          "from": "^3.0.4",
+          "to": "^3.3.0"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-19T00:19:11.993Z",
+      "version": "6.1.25-depup.0"
+    }
   }
 }

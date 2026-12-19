@@ -792,23 +792,6 @@
     }
   },
   "16.3.2": {
-    "6": {
-      "changes": {
-        "keyv": {
-          "from": "^5.6.0",
-          "to": "^6.2.0"
-        },
-        "type-fest": {
-          "from": "^5.10.0",
-          "to": "^6.0.3"
-        }
-      },
-      "depsUpdated": 2,
-      "smokeTest": "passed",
-      "status": "failed",
-      "timestamp": "2026-12-16T00:24:45.967Z",
-      "version": "16.3.2-depup.6"
-    },
     "7": {
       "changes": {
         "keyv": {
@@ -876,6 +859,27 @@
       "status": "published",
       "timestamp": "2026-12-17T16:08:14.501Z",
       "version": "16.3.2-depup.10"
+    },
+    "11": {
+      "changes": {
+        "cacheable-request": {
+          "from": "^13.0.19",
+          "to": "^14.0.0"
+        },
+        "keyv": {
+          "from": "^5.6.0",
+          "to": "^6.2.0"
+        },
+        "type-fest": {
+          "from": "^5.10.0",
+          "to": "^6.0.3"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-19T00:19:20.163Z",
+      "version": "16.3.2-depup.11"
     }
   }
 }

@@ -12,17 +12,17 @@ npm install @depup/gatsby
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 5.16.1 | **DepUp version**: 5.16.1-depup.141 | **Updated**: 12/18/2026 | **Import test**: failed
+**Original version**: 5.16.1 | **DepUp version**: 5.16.1-depup.142 | **Updated**: 12/19/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | @babel/code-frame | `^7.18.6` | `^8.1.8` |
-| @babel/core | `^7.20.12` | `^8.1.8` |
+| @babel/core | `^7.20.12` | `^8.1.9` |
 | @babel/eslint-parser | `^7.19.1` | `^8.1.8` |
 | @babel/helper-plugin-utils | `^7.20.2` | `^8.1.5` |
-| @babel/parser | `^7.20.13` | `^8.1.8` |
+| @babel/parser | `^7.20.13` | `^8.1.9` |
 | @babel/runtime | `^7.20.13` | `^8.1.8` |
 | @babel/traverse | `^7.20.13` | `^8.1.8` |
 | @babel/types | `^7.20.7` | `^8.1.8` |
@@ -54,12 +54,12 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | better-opn | `^2.1.1` | `^3.0.2` |
 | body-parser | `^2.2.2` | `^2.4.0` |
 | browserslist | `^4.21.9` | `^4.29.6` |
-| cache-manager | `^2.11.1` | `^7.2.9` |
+| cache-manager | `^2.11.1` | `^7.2.11` |
 | chalk | `^4.1.2` | `^6.0.1` |
 | chokidar | `^3.6.0` | `^6.0.1` |
 | compression | `^1.7.4` | `^1.8.2` |
 | cookie | `^0.5.0` | `^2.0.2` |
-| core-js | `^3.31.0` | `^3.51.0` |
+| core-js | `^3.31.0` | `^3.52.0` |
 | cors | `^2.8.5` | `^2.8.6` |
 | css-loader | `^5.2.7` | `^7.1.5` |
 | css-minimizer-webpack-plugin | `^2.0.0` | `^8.0.0` |
@@ -127,8 +127,8 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | terser-webpack-plugin | `^5.3.9` | `^5.6.1` |
 | tmp | `^0.2.1` | `^0.2.7` |
 | uuid | `^8.3.2` | `^14.0.3` |
-| webpack | `~5.98.0` | `^5.114.0` |
-| webpack-dev-middleware | `^5.3.4` | `^8.9.0` |
+| webpack | `~5.98.0` | `^5.114.1` |
+| webpack-dev-middleware | `^5.3.4` | `^8.9.1` |
 | webpack-merge | `^5.9.0` | `^6.0.1` |
 | xstate | `^4.38.0` | `^5.33.5` |
 | yaml-loader | `^0.8.0` | `^0.9.0` |

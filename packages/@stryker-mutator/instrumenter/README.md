@@ -12,20 +12,20 @@ npm install @depup/stryker-mutator__instrumenter
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 10.1.1 | **DepUp version**: 10.1.1-depup.2 | **Updated**: 12/13/2026 | **Import test**: failed
+**Original version**: 10.2.0 | **DepUp version**: 10.2.0-depup.0 | **Updated**: 12/19/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @babel/core | `~8.0.0` | `^8.1.7` |
-| @babel/generator | `~8.0.0` | `^8.1.7` |
-| @babel/parser | `~8.0.0` | `^8.1.7` |
+| @babel/core | `~8.0.0` | `^8.1.9` |
+| @babel/generator | `~8.0.0` | `^8.1.9` |
+| @babel/parser | `~8.0.0` | `^8.1.9` |
 | @babel/plugin-proposal-decorators | `~8.0.0` | `^8.1.7` |
 | @babel/plugin-transform-explicit-resource-management | `^8.0.0` | `^8.1.5` |
 | @babel/preset-react | `~8.0.0` | `^8.1.5` |
-| @babel/preset-typescript | `~8.0.0` | `^8.1.5` |
-| @babel/traverse | `~8.0.4` | `^8.1.7` |
+| @babel/preset-typescript | `~8.0.0` | `^8.1.8` |
+| @babel/traverse | `~8.0.4` | `^8.1.8` |
 | angular-html-parser | `~10.11.0` | `^10.13.0` |
 | semver | `~7.8.0` | `^7.8.6` |
 | tslib | `2.8.1` | `^2.9.1` |
