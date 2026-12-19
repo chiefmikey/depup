@@ -1984,5 +1984,15 @@
       "timestamp": "2026-12-19T00:18:44.035Z",
       "version": "6.7.16-depup.0"
     }
+  },
+  "6.9.0": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-19T16:07:36.485Z",
+      "version": "6.9.0-depup.0"
+    }
   }
 }

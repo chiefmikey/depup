@@ -255,6 +255,14 @@
       "status": "failed",
       "timestamp": "2026-12-19T08:08:03.093Z",
       "version": "1.7.31-depup.0"
+    },
+    "1": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-19T16:06:50.807Z",
+      "version": "1.7.31-depup.1"
     }
   }
 }

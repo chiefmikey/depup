@@ -12,7 +12,7 @@ npm install @depup/strapi
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.6.11 | **DepUp version**: 3.6.11-depup.64 | **Updated**: 12/14/2026 | **Import test**: passed
+**Original version**: 3.6.11 | **DepUp version**: 3.6.11-depup.65 | **Updated**: 12/19/2026 | **Import test**: passed
 
 ## What changed
 
@@ -32,11 +32,12 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | dotenv | `8.2.0` | `^18.0.10` |
 | execa | `^1.0.0` | `^10.2.1` |
 | fs-extra | `^9.1.0` | `^11.4.1` |
-| glob | `^7.1.2` | `^15.0.3` |
-| inquirer | `^6.2.1` | `^16.0.0` |
+| glob | `^7.1.2` | `^15.0.9` |
+| inquirer | `^6.2.1` | `^16.0.1` |
 | is-docker | `2.2.1` | `^4.0.0` |
-| koa | `^2.13.1` | `^3.3.0` |
+| koa | `^2.13.1` | `^3.3.1` |
 | koa-body | `^4.2.0` | `^8.0.1` |
+| koa-compose | `^4.1.0` | `^4.3.1` |
 | koa-compress | `^5.0.1` | `^5.3.0` |
 | koa-favicon | `^2.0.0` | `^2.1.0` |
 | koa-ip | `^2.0.0` | `^2.1.4` |
