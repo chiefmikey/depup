@@ -12,12 +12,13 @@ npm install @depup/aws-sdk__core
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.982.2 | **DepUp version**: 3.982.2-depup.1 | **Updated**: 12/18/2026 | **Import test**: failed
+**Original version**: 3.982.2 | **DepUp version**: 3.982.2-depup.2 | **Updated**: 12/19/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
+| @smithy/core | `^3.43.2` | `^3.43.3` |
 | bowser | `^2.11.0` | `^2.15.1` |
 | tslib | `^2.6.2` | `^2.9.1` |
 

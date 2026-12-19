@@ -560,6 +560,19 @@
       "status": "failed",
       "timestamp": "2026-12-18T16:06:56.735Z",
       "version": "10.0.0-depup.0"
+    },
+    "1": {
+      "changes": {
+        "picomatch": {
+          "from": "^4.0.0",
+          "to": "^4.0.7"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-19T00:19:58.122Z",
+      "version": "10.0.0-depup.1"
     }
   }
 }
