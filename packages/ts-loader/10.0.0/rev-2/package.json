@@ -1,0 +1,117 @@
+{
+  "name": "@depup/ts-loader",
+  "version": "10.0.0-depup.2",
+  "description": "TypeScript loader for webpack (with updated dependencies)",
+  "main": "index.js",
+  "types": "dist",
+  "files": [
+    "dist/**/*.js",
+    "dist/**/*.d.ts",
+    "index.js",
+    "changes.json",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc --version && tsc --project \"./src\"",
+    "check:benchmark-tests": "tsc --version && tsc --project \"./test/benchmark-tests\"",
+    "check:comparison-tests": "tsc --version && tsc --project \"./test/comparison-tests\"",
+    "check:execution-tests": "tsc --version && tsc --project \"./test/execution-tests\"",
+    "format": "prettier --write \"src/**/*.*\" \"*.md\"",
+    "format:check": "prettier --check \"src/**/*.*\" \"*.md\"",
+    "lint": "tsc --project \"./src\" --noEmit && oxlint src",
+    "comparison-tests": "node test/comparison-tests/link-test-lib.js && node test/comparison-tests/run-tests.js",
+    "execution-tests": "node test/execution-tests/run-tests.js",
+    "test": "node test/run-tests.js",
+    "benchmark": "node test/benchmark-tests/run-benchmark.mts",
+    "clean": "git clean -Xfd test/comparison-tests test/execution-tests",
+    "knip": "knip"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TypeStrong/ts-loader.git"
+  },
+  "keywords": [
+    "ts-loader",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "typescript-loader",
+    "webpack",
+    "loader",
+    "typescript",
+    "ts"
+  ],
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "author": "John Reilly <johnny_reilly@hotmail.com> (https://johnnyreilly.com)",
+  "contributors": [
+    "John Reilly <johnny_reilly@hotmail.com> (https://johnnyreilly.com)",
+    "James Brantly <james@jbrantly.com> (http://www.jbrantly.com/)"
+  ],
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/TypeStrong/ts-loader/issues"
+  },
+  "homepage": "https://github.com/TypeStrong/ts-loader",
+  "dependencies": {
+    "picocolors": "^1.1.1",
+    "picomatch": "^4.0.7",
+    "source-map": "^0.8.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.29.17",
+    "@babel/preset-env": "^7.29.17",
+    "@babel/preset-react": "^7.29.17",
+    "@types/jasmine": "^7.0.0",
+    "@types/node": "^26.6.11",
+    "@types/picomatch": "^4.0.0",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "babel-loader": "^8.4.1",
+    "jasmine": "^7.0.0",
+    "knip": "^6.52.0",
+    "loader-utils": "^1.4.2",
+    "oxlint": "^1.96.0",
+    "oxlint-tsgolint": "^7.0.2009",
+    "pnpm": "^12.26.0",
+    "prettier": "^3.10.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tslib": "^2.9.1",
+    "typescript": "^7.1.2",
+    "vue": "3.5.47",
+    "vue-loader": "^17.4.2",
+    "webpack": "^5.74.0"
+  },
+  "peerDependencies": {
+    "loader-utils": "*",
+    "typescript": ">=7.1.2 || >=7.2.0-0",
+    "webpack": "^4.0.0 || ^5.0.0"
+  },
+  "peerDependenciesMeta": {
+    "loader-utils": {
+      "optional": true
+    }
+  },
+  "overrides": {
+    "babel-loader": {
+      "webpack": "$webpack"
+    }
+  },
+  "depup": {
+    "changes": {
+      "picomatch": {
+        "from": "^4.0.0",
+        "to": "^4.0.7"
+      }
+    },
+    "depsUpdated": 1,
+    "originalPackage": "ts-loader",
+    "originalVersion": "10.0.0",
+    "processedAt": "2026-12-19T16:06:21.873Z",
+    "smokeTest": "failed"
+  }
+}
