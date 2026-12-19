@@ -12,13 +12,13 @@ npm install @depup/js-yaml
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 5.6.0 | **DepUp version**: 5.6.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 5.6.1 | **DepUp version**: 5.6.1-depup.0 | **Updated**: 12/19/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| argparse | `^3.0.3` | `^3.0.4` |
+| argparse | `^3.0.3` | `^3.0.5` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/js-yaml&labels=bug).

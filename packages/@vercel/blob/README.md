@@ -12,12 +12,13 @@ npm install @depup/vercel__blob
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.0.0 | **DepUp version**: 3.0.0-depup.1 | **Updated**: 12/18/2026 | **Import test**: failed
+**Original version**: 3.0.0 | **DepUp version**: 3.0.0-depup.2 | **Updated**: 12/19/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
+| @vercel/oidc | `^6.0.4` | `^6.0.5` |
 | throttleit | `^2.1.0` | `^3.0.0` |
 | undici | `^6.23.0` | `^8.14.1` |
 

@@ -99,39 +99,6 @@
     }
   },
   "0.6.3": {
-    "1": {
-      "changes": {
-        "anser": {
-          "from": "^2.1.1",
-          "to": "^2.3.5"
-        },
-        "core-js-pure": {
-          "from": "^3.23.3",
-          "to": "^3.50.0"
-        },
-        "error-stack-parser": {
-          "from": "^2.0.6",
-          "to": "^2.1.4"
-        },
-        "html-entities": {
-          "from": "^2.1.0",
-          "to": "^2.6.0"
-        },
-        "schema-utils": {
-          "from": "^4.2.0",
-          "to": "^4.4.0"
-        },
-        "source-map": {
-          "from": "^0.7.3",
-          "to": "^0.8.0"
-        }
-      },
-      "depsUpdated": 6,
-      "smokeTest": "failed",
-      "status": "published",
-      "timestamp": "2026-09-09T16:09:48.879Z",
-      "version": "0.6.3-depup.1"
-    },
     "2": {
       "changes": {
         "anser": {
@@ -263,6 +230,39 @@
       "status": "failed",
       "timestamp": "2026-12-11T02:13:39.717Z",
       "version": "0.6.3-depup.5"
+    },
+    "6": {
+      "changes": {
+        "anser": {
+          "from": "^2.1.1",
+          "to": "^2.4.0"
+        },
+        "core-js-pure": {
+          "from": "^3.23.3",
+          "to": "^3.52.0"
+        },
+        "error-stack-parser": {
+          "from": "^2.0.6",
+          "to": "^2.1.4"
+        },
+        "html-entities": {
+          "from": "^2.1.0",
+          "to": "^2.6.0"
+        },
+        "schema-utils": {
+          "from": "^4.2.0",
+          "to": "^4.8.7"
+        },
+        "source-map": {
+          "from": "^0.7.3",
+          "to": "^0.8.0"
+        }
+      },
+      "depsUpdated": 6,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-19T08:07:09.555Z",
+      "version": "0.6.3-depup.6"
     }
   }
 }

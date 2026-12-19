@@ -738,6 +738,27 @@
       "status": "failed",
       "timestamp": "2026-12-18T16:07:54.860Z",
       "version": "3.0.0-depup.1"
+    },
+    "2": {
+      "changes": {
+        "@vercel/oidc": {
+          "from": "^6.0.4",
+          "to": "^6.0.5"
+        },
+        "throttleit": {
+          "from": "^2.1.0",
+          "to": "^3.0.0"
+        },
+        "undici": {
+          "from": "^6.23.0",
+          "to": "^8.14.1"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-19T08:07:29.835Z",
+      "version": "3.0.0-depup.2"
     }
   }
 }
