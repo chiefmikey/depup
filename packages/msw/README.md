@@ -12,13 +12,14 @@ npm install @depup/msw
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.0.11 | **DepUp version**: 3.0.11-depup.0 | **Updated**: 12/15/2026 | **Import test**: passed
+**Original version**: 3.0.12 | **DepUp version**: 3.0.12-depup.0 | **Updated**: 12/19/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @inquirer/confirm | `^6.4.1` | `^8.0.0` |
+| @inquirer/confirm | `^6.4.1` | `^8.0.1` |
+| @mswjs/interceptors | `^0.45.15` | `^0.45.16` |
 | tough-cookie | `^6.1.0` | `^6.1.1` |
 | type-fest | `^5.5.0` | `^6.0.3` |
 | yargs | `^18.2.0` | `^18.2.1` |
