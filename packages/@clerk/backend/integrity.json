@@ -1175,5 +1175,20 @@
       "timestamp": "2026-12-18T00:20:29.878Z",
       "version": "3.40.0-depup.0"
     }
+  },
+  "3.41.0": {
+    "0": {
+      "changes": {
+        "standardwebhooks": {
+          "from": "^1.0.0",
+          "to": "^1.4.2"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-19T08:08:29.885Z",
+      "version": "3.41.0-depup.0"
+    }
   }
 }

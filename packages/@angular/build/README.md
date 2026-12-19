@@ -12,14 +12,14 @@ npm install @depup/angular__build
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 22.3.2 | **DepUp version**: 22.3.2-depup.1 | **Updated**: 12/17/2026 | **Import test**: passed
+**Original version**: 22.3.2 | **DepUp version**: 22.3.2-depup.2 | **Updated**: 12/19/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @babel/core | `8.1.0` | `^8.1.8` |
-| @inquirer/confirm | `6.4.0` | `^8.0.0` |
+| @babel/core | `8.1.0` | `^8.1.9` |
+| @inquirer/confirm | `6.4.0` | `^8.0.1` |
 | beasties | `0.5.5` | `^0.5.7` |
 | browserslist | `^4.26.0` | `^4.29.6` |
 | chokidar | `6.0.0` | `^6.0.1` |
@@ -28,9 +28,9 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | oxc-parser | `0.158.0` | `^0.163.0` |
 | piscina | `5.3.2` | `^5.4.0` |
 | rolldown | `1.3.1` | `^1.5.1` |
-| rolldown-plugin-dts | `0.30.1` | `^0.31.2` |
-| sass | `1.108.2` | `^2.1.0` |
-| sass-embedded | `1.108.2` | `^2.1.0` |
+| rolldown-plugin-dts | `0.30.1` | `^0.31.3` |
+| sass | `1.108.2` | `^2.2.0` |
+| sass-embedded | `1.108.2` | `^2.2.0` |
 | vite | `8.3.8` | `^8.4.4` |
 
 

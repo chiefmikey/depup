@@ -1,0 +1,85 @@
+{
+  "name": "@depup/floating-ui__vue",
+  "version": "2.0.2-depup.2",
+  "description": "Floating UI for Vue (with updated dependencies)",
+  "main": "./dist/floating-ui.vue.umd.js",
+  "module": "./dist/floating-ui.vue.esm.js",
+  "unpkg": "./dist/floating-ui.vue.umd.min.js",
+  "types": "./dist/floating-ui.vue.d.ts",
+  "exports": {
+    "./package.json": "./package.json",
+    ".": {
+      "import": {
+        "types": "./dist/floating-ui.vue.d.mts",
+        "default": "./dist/floating-ui.vue.mjs"
+      },
+      "types": "./dist/floating-ui.vue.d.ts",
+      "module": "./dist/floating-ui.vue.esm.js",
+      "default": "./dist/floating-ui.vue.umd.js"
+    }
+  },
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "changes.json",
+    "README.md"
+  ],
+  "author": "lozinsky",
+  "license": "MIT",
+  "bugs": "https://github.com/floating-ui/floating-ui",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/floating-ui/floating-ui.git",
+    "directory": "packages/vue"
+  },
+  "homepage": "https://floating-ui.com/docs/vue",
+  "keywords": [
+    "@floating-ui/vue",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "tooltip",
+    "popover",
+    "dropdown",
+    "menu",
+    "popup",
+    "positioning",
+    "vue"
+  ],
+  "dependencies": {
+    "@floating-ui/dom": "^1.8.1",
+    "@floating-ui/utils": "^0.2.13"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.1.6",
+    "@testing-library/vue": "^6.6.1",
+    "@vitejs/plugin-vue": "^5.2.3",
+    "vue": "^3.4.4",
+    "config": "0.0.0"
+  },
+  "peerDependencies": {
+    "vue": ">=3.3.0"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "format": "prettier --ignore-path ../../.gitignore --write .",
+    "clean": "rimraf dist out-tsc",
+    "test": "vitest run",
+    "test:watch": "vitest watch",
+    "build": "rollup -c",
+    "build:api": "build-api --tsc tsconfig.lib.json",
+    "dev": "vite",
+    "publint": "publint",
+    "typecheck": "tsc -b"
+  },
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "@floating-ui/vue",
+    "originalVersion": "2.0.2",
+    "processedAt": "2026-12-19T08:08:30.474Z",
+    "smokeTest": "failed"
+  }
+}

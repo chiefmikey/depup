@@ -403,5 +403,15 @@
       "timestamp": "2026-12-16T00:24:02.879Z",
       "version": "8.1.9-depup.0"
     }
+  },
+  "8.1.10": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-19T08:07:35.683Z",
+      "version": "8.1.10-depup.0"
+    }
   }
 }

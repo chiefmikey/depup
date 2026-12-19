@@ -12,7 +12,7 @@ npm install @depup/ghost
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 6.85.0 | **DepUp version**: 6.85.0-depup.0 | **Updated**: 12/19/2026 | **Import test**: failed
+**Original version**: 6.85.0 | **DepUp version**: 6.85.0-depup.1 | **Updated**: 12/19/2026 | **Import test**: failed
 
 ## What changed
 
@@ -26,25 +26,26 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @x402/evm | `2.29.0` | `^2.34.0` |
 | @x402/hono | `2.29.0` | `^2.34.0` |
 | better-auth | `1.7.30` | `^1.7.31` |
-| cache-manager | `4.1.0` | `^7.2.11` |
+| cache-manager | `4.1.0` | `^7.2.12` |
 | entities | `4.5.0` | `^9.0.0` |
 | express | `4.22.3` | `^5.3.0` |
 | fastq | `^1.20.1` | `^1.20.5` |
 | file-type | `21.3.4` | `^22.4.0` |
-| glob | `15.0.5` | `^15.0.8` |
+| glob | `15.0.5` | `^15.0.9` |
 | hono | `4.13.23` | `^5.0.3` |
 | html5parser | `2.0.2` | `^3.0.1` |
 | image-size | `2.3.0` | `^2.4.0` |
 | intl-messageformat | `5.4.3` | `^12.2.2` |
-| js-yaml | `4.3.3` | `^5.6.0` |
+| js-yaml | `4.3.3` | `^5.6.1` |
 | jsdom | `30.1.3` | `^31.3.0` |
 | juice | `11.1.1` | `^12.2.9` |
-| lru-cache | `11.6.0` | `^11.6.2` |
+| lru-cache | `11.6.0` | `^11.6.3` |
 | mailgun.js | `10.4.0` | `^14.1.2` |
 | mime-types | `2.1.35` | `^3.0.2` |
 | mingo | `2.5.3` | `^7.2.8` |
 | mppx | `0.17.4` | `^0.23.5` |
 | mysql2 | `3.26.7` | `^3.27.0` |
+| nodemailer | `10.6.7` | `^10.6.8` |
 | otplib | `12.0.1` | `^13.6.0` |
 | rate-limiter-flexible | `11.7.1` | `^11.8.0` |
 | sanitize-html | `2.18.2` | `^2.19.0` |
