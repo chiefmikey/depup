@@ -12,7 +12,7 @@ npm install @depup/unbuild
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.6.1 | **DepUp version**: 3.6.1-depup.10 | **Updated**: 12/17/2026 | **Import test**: passed
+**Original version**: 3.6.1 | **DepUp version**: 3.6.1-depup.11 | **Updated**: 12/20/2026 | **Import test**: passed
 
 ## What changed
 
@@ -34,7 +34,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | mlly | `^1.7.4` | `^1.8.2` |
 | pkg-types | `^2.2.0` | `^2.4.0` |
 | pretty-bytes | `^7.0.1` | `^7.2.0` |
-| rollup | `^4.46.2` | `^5.0.0` |
+| rollup | `^4.46.2` | `^5.1.0` |
 | rollup-plugin-dts | `^6.2.1` | `^6.5.1` |
 | tinyglobby | `^0.2.14` | `^0.2.17` |
 

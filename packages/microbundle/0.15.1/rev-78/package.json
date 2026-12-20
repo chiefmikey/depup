@@ -1,6 +1,6 @@
 {
   "name": "@depup/microbundle",
-  "version": "0.15.1-depup.73",
+  "version": "0.15.1-depup.78",
   "description": "Zero-configuration bundler for tiny JS libs, powered by Rollup. (with updated dependencies)",
   "main": "dist/microbundle.js",
   "source": "src/index.js",
@@ -75,48 +75,48 @@
     }
   },
   "dependencies": {
-    "@babel/core": "^8.0.7",
+    "@babel/core": "^8.1.9",
     "@babel/plugin-proposal-class-properties": "^7.18.6",
     "@babel/plugin-syntax-import-meta": "^7.10.4",
-    "@babel/plugin-syntax-jsx": "^8.0.1",
-    "@babel/plugin-transform-flow-strip-types": "^8.0.1",
-    "@babel/plugin-transform-react-jsx": "^8.0.1",
-    "@babel/plugin-transform-regenerator": "^8.0.6",
-    "@babel/preset-env": "^8.0.7",
-    "@babel/preset-flow": "^8.0.1",
-    "@babel/preset-react": "^8.0.1",
-    "@rollup/plugin-alias": "^6.0.0",
-    "@rollup/plugin-babel": "^7.1.0",
-    "@rollup/plugin-commonjs": "^29.0.3",
-    "@rollup/plugin-json": "^6.1.0",
-    "@rollup/plugin-node-resolve": "^16.0.3",
+    "@babel/plugin-syntax-jsx": "^8.1.5",
+    "@babel/plugin-transform-flow-strip-types": "^8.1.5",
+    "@babel/plugin-transform-react-jsx": "^8.1.5",
+    "@babel/plugin-transform-regenerator": "^8.1.8",
+    "@babel/preset-env": "^8.1.5",
+    "@babel/preset-flow": "^8.1.7",
+    "@babel/preset-react": "^8.1.5",
+    "@rollup/plugin-alias": "^6.1.0",
+    "@rollup/plugin-babel": "^7.2.1",
+    "@rollup/plugin-commonjs": "^29.1.2",
+    "@rollup/plugin-json": "^6.2.0",
+    "@rollup/plugin-node-resolve": "^16.1.0",
     "@surma/rollup-plugin-off-main-thread": "^2.2.3",
     "asyncro": "^3.0.0",
-    "autoprefixer": "^10.6.1",
+    "autoprefixer": "^10.7.1",
     "babel-plugin-macros": "^3.1.0",
     "babel-plugin-transform-async-to-promises": "^0.8.18",
     "babel-plugin-transform-replace-expressions": "^0.2.0",
     "brotli-size": "^4.0.0",
-    "builtin-modules": "^5.4.0",
-    "camelcase": "^10.0.0",
+    "builtin-modules": "^5.5.0",
+    "camelcase": "^10.0.1",
     "escape-string-regexp": "^5.0.0",
-    "filesize": "^11.0.26",
+    "filesize": "^11.0.38",
     "gzip-size": "^7.0.0",
     "kleur": "^4.1.5",
     "lodash.merge": "^4.6.2",
-    "postcss": "^8.5.29",
+    "postcss": "^8.5.35",
     "pretty-bytes": "^7.2.0",
-    "rollup": "^4.64.5",
+    "rollup": "^5.1.0",
     "rollup-plugin-bundle-size": "^1.0.3",
     "rollup-plugin-postcss": "^4.0.2",
     "rollup-plugin-terser": "^7.0.2",
     "rollup-plugin-typescript2": "^0.37.0",
-    "rollup-plugin-visualizer": "^7.1.1",
+    "rollup-plugin-visualizer": "^7.3.0",
     "sade": "^1.8.1",
-    "terser": "^5.51.2",
+    "terser": "^5.51.4",
     "tiny-glob": "^0.2.9",
-    "tslib": "^2.8.1",
-    "typescript": "^7.0.2"
+    "tslib": "^2.9.1",
+    "typescript": "^7.1.2"
   },
   "devDependencies": {
     "@babel/cli": "^7.12.10",
@@ -147,7 +147,7 @@
     "changes": {
       "@babel/core": {
         "from": "^7.12.10",
-        "to": "^8.0.7"
+        "to": "^8.1.9"
       },
       "@babel/plugin-proposal-class-properties": {
         "from": "7.12.1",
@@ -155,51 +155,51 @@
       },
       "@babel/plugin-syntax-jsx": {
         "from": "^7.12.1",
-        "to": "^8.0.1"
+        "to": "^8.1.5"
       },
       "@babel/plugin-transform-flow-strip-types": {
         "from": "^7.12.10",
-        "to": "^8.0.1"
+        "to": "^8.1.5"
       },
       "@babel/plugin-transform-react-jsx": {
         "from": "^7.12.11",
-        "to": "^8.0.1"
+        "to": "^8.1.5"
       },
       "@babel/plugin-transform-regenerator": {
         "from": "^7.12.1",
-        "to": "^8.0.6"
+        "to": "^8.1.8"
       },
       "@babel/preset-env": {
         "from": "^7.12.11",
-        "to": "^8.0.7"
+        "to": "^8.1.5"
       },
       "@babel/preset-flow": {
         "from": "^7.12.1",
-        "to": "^8.0.1"
+        "to": "^8.1.7"
       },
       "@babel/preset-react": {
         "from": "^7.12.10",
-        "to": "^8.0.1"
+        "to": "^8.1.5"
       },
       "@rollup/plugin-alias": {
         "from": "^3.1.1",
-        "to": "^6.0.0"
+        "to": "^6.1.0"
       },
       "@rollup/plugin-babel": {
         "from": "^5.2.2",
-        "to": "^7.1.0"
+        "to": "^7.2.1"
       },
       "@rollup/plugin-commonjs": {
         "from": "^17.0.0",
-        "to": "^29.0.3"
+        "to": "^29.1.2"
       },
       "@rollup/plugin-json": {
         "from": "^4.1.0",
-        "to": "^6.1.0"
+        "to": "^6.2.0"
       },
       "@rollup/plugin-node-resolve": {
         "from": "^11.0.1",
-        "to": "^16.0.3"
+        "to": "^16.1.0"
       },
       "@surma/rollup-plugin-off-main-thread": {
         "from": "^2.2.2",
@@ -207,7 +207,7 @@
       },
       "autoprefixer": {
         "from": "^10.1.0",
-        "to": "^10.6.1"
+        "to": "^10.7.1"
       },
       "babel-plugin-macros": {
         "from": "^3.0.1",
@@ -215,11 +215,11 @@
       },
       "builtin-modules": {
         "from": "^3.1.0",
-        "to": "^5.4.0"
+        "to": "^5.5.0"
       },
       "camelcase": {
         "from": "^6.2.0",
-        "to": "^10.0.0"
+        "to": "^10.0.1"
       },
       "escape-string-regexp": {
         "from": "^4.0.0",
@@ -227,7 +227,7 @@
       },
       "filesize": {
         "from": "^6.1.0",
-        "to": "^11.0.26"
+        "to": "^11.0.38"
       },
       "gzip-size": {
         "from": "^6.0.0",
@@ -239,7 +239,7 @@
       },
       "postcss": {
         "from": "^8.2.1",
-        "to": "^8.5.29"
+        "to": "^8.5.35"
       },
       "pretty-bytes": {
         "from": "^5.4.1",
@@ -247,7 +247,7 @@
       },
       "rollup": {
         "from": "^2.35.1",
-        "to": "^4.64.5"
+        "to": "^5.1.0"
       },
       "rollup-plugin-postcss": {
         "from": "^4.0.0",
@@ -259,7 +259,7 @@
       },
       "rollup-plugin-visualizer": {
         "from": "^5.6.0",
-        "to": "^7.1.1"
+        "to": "^7.3.0"
       },
       "sade": {
         "from": "^1.7.4",
@@ -267,7 +267,7 @@
       },
       "terser": {
         "from": "^5.7.0",
-        "to": "^5.51.2"
+        "to": "^5.51.4"
       },
       "tiny-glob": {
         "from": "^0.2.8",
@@ -275,17 +275,17 @@
       },
       "tslib": {
         "from": "^2.0.3",
-        "to": "^2.8.1"
+        "to": "^2.9.1"
       },
       "typescript": {
         "from": "^4.1.3",
-        "to": "^7.0.2"
+        "to": "^7.1.2"
       }
     },
     "depsUpdated": 34,
     "originalPackage": "microbundle",
     "originalVersion": "0.15.1",
-    "processedAt": "2026-10-12T16:42:49.130Z",
+    "processedAt": "2026-12-20T00:35:57.129Z",
     "smokeTest": "failed"
   }
 }

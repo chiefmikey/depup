@@ -1,6 +1,6 @@
 {
   "name": "@depup/unbuild",
-  "version": "3.6.1-depup.6",
+  "version": "3.6.1-depup.11",
   "description": "A unified JavaScript build system (with updated dependencies)",
   "repository": "unjs/unbuild",
   "license": "MIT",
@@ -30,12 +30,12 @@
     "unbuild": "jiti ./src/cli"
   },
   "dependencies": {
-    "@rollup/plugin-alias": "^6.0.0",
-    "@rollup/plugin-commonjs": "^29.0.3",
-    "@rollup/plugin-json": "^6.1.0",
-    "@rollup/plugin-node-resolve": "^16.0.3",
-    "@rollup/plugin-replace": "^6.0.3",
-    "@rollup/pluginutils": "^5.4.0",
+    "@rollup/plugin-alias": "^6.1.0",
+    "@rollup/plugin-commonjs": "^29.1.2",
+    "@rollup/plugin-json": "^6.2.0",
+    "@rollup/plugin-node-resolve": "^16.1.0",
+    "@rollup/plugin-replace": "^6.1.0",
+    "@rollup/pluginutils": "^5.6.1",
     "citty": "^0.2.2",
     "consola": "^3.4.2",
     "defu": "^6.1.7",
@@ -43,13 +43,13 @@
     "fix-dts-default-cjs-exports": "^1.0.1",
     "hookable": "^6.1.2",
     "jiti": "^2.7.0",
-    "magic-string": "^1.4.3",
+    "magic-string": "^1.5.1",
     "mkdist": "^2.4.1",
     "mlly": "^1.8.2",
     "pathe": "^2.0.3",
-    "pkg-types": "^2.3.3",
+    "pkg-types": "^2.4.0",
     "pretty-bytes": "^7.2.0",
-    "rollup": "^4.64.3",
+    "rollup": "^5.1.0",
     "rollup-plugin-dts": "^6.5.1",
     "scule": "^1.3.0",
     "tinyglobby": "^0.2.17",
@@ -88,23 +88,27 @@
     "changes": {
       "@rollup/plugin-alias": {
         "from": "^5.1.1",
-        "to": "^6.0.0"
+        "to": "^6.1.0"
       },
       "@rollup/plugin-commonjs": {
         "from": "^28.0.6",
-        "to": "^29.0.3"
+        "to": "^29.1.2"
+      },
+      "@rollup/plugin-json": {
+        "from": "^6.1.0",
+        "to": "^6.2.0"
       },
       "@rollup/plugin-node-resolve": {
         "from": "^16.0.1",
-        "to": "^16.0.3"
+        "to": "^16.1.0"
       },
       "@rollup/plugin-replace": {
         "from": "^6.0.2",
-        "to": "^6.0.3"
+        "to": "^6.1.0"
       },
       "@rollup/pluginutils": {
         "from": "^5.2.0",
-        "to": "^5.4.0"
+        "to": "^5.6.1"
       },
       "citty": {
         "from": "^0.1.6",
@@ -128,7 +132,7 @@
       },
       "magic-string": {
         "from": "^0.30.17",
-        "to": "^1.4.3"
+        "to": "^1.5.1"
       },
       "mkdist": {
         "from": "^2.3.0",
@@ -140,7 +144,7 @@
       },
       "pkg-types": {
         "from": "^2.2.0",
-        "to": "^2.3.3"
+        "to": "^2.4.0"
       },
       "pretty-bytes": {
         "from": "^7.0.1",
@@ -148,7 +152,7 @@
       },
       "rollup": {
         "from": "^4.46.2",
-        "to": "^4.64.3"
+        "to": "^5.1.0"
       },
       "rollup-plugin-dts": {
         "from": "^6.2.1",
@@ -159,10 +163,10 @@
         "to": "^0.2.17"
       }
     },
-    "depsUpdated": 18,
+    "depsUpdated": 19,
     "originalPackage": "unbuild",
     "originalVersion": "3.6.1",
-    "processedAt": "2026-10-09T15:10:07.263Z",
+    "processedAt": "2026-12-20T00:35:52.280Z",
     "smokeTest": "passed"
   }
 }
