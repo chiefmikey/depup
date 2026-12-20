@@ -1,0 +1,49 @@
+{
+  "name": "@depup/standard-navigation",
+  "version": "0.0.9-depup.0",
+  "description": "Standard navigation API for navigation libraries (with updated dependencies)",
+  "keywords": [
+    "standard-navigation",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "react-navigation",
+    "expo-router"
+  ],
+  "homepage": "https://github.com/react-navigation/standard-navigation#readme",
+  "bugs": {
+    "url": "https://github.com/react-navigation/standard-navigation/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/react-navigation/standard-navigation.git"
+  },
+  "license": "MIT",
+  "author": "Satyajit Sahoo <satyajit.happy@gmail.com>",
+  "type": "module",
+  "files": [
+    "lib",
+    "changes.json",
+    "README.md"
+  ],
+  "main": "lib/src/index.js",
+  "types": "lib/src/index.d.ts",
+  "scripts": {},
+  "peerDependencies": {
+    "react": "*"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.14",
+    "typescript": "^6.0.3"
+  },
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "standard-navigation",
+    "originalVersion": "0.0.9",
+    "processedAt": "2026-12-20T00:30:55.163Z",
+    "smokeTest": "passed"
+  }
+}

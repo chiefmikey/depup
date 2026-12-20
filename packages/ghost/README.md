@@ -12,7 +12,7 @@ npm install @depup/ghost
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 6.85.0 | **DepUp version**: 6.85.0-depup.1 | **Updated**: 12/19/2026 | **Import test**: failed
+**Original version**: 6.85.0 | **DepUp version**: 6.85.0-depup.2 | **Updated**: 12/20/2026 | **Import test**: failed
 
 ## What changed
 
@@ -27,6 +27,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @x402/hono | `2.29.0` | `^2.34.0` |
 | better-auth | `1.7.30` | `^1.7.31` |
 | cache-manager | `4.1.0` | `^7.2.12` |
+| countries-and-timezones | `3.11.0` | `^3.13.0` |
 | entities | `4.5.0` | `^9.0.0` |
 | express | `4.22.3` | `^5.3.0` |
 | fastq | `^1.20.1` | `^1.20.5` |
@@ -35,7 +36,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | hono | `4.13.23` | `^5.0.3` |
 | html5parser | `2.0.2` | `^3.0.1` |
 | image-size | `2.3.0` | `^2.4.0` |
-| intl-messageformat | `5.4.3` | `^12.2.2` |
+| intl-messageformat | `5.4.3` | `^13.0.0` |
 | js-yaml | `4.3.3` | `^5.6.1` |
 | jsdom | `30.1.3` | `^31.3.0` |
 | juice | `11.1.1` | `^12.2.9` |
@@ -52,7 +53,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | snakecase-keys | `9.0.2` | `^9.0.3` |
 | stripe | `8.222.0` | `^23.4.0` |
 | temporal-polyfill | `0.3.2` | `^1.0.9` |
-| tldts | `^7.4.4` | `^7.6.9` |
+| tldts | `^7.4.4` | `^7.6.10` |
 | type-fest | `5.10.0` | `^6.0.3` |
 | ua-parser-js | `1.0.42` | `^2.0.11` |
 
