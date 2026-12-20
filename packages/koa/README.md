@@ -12,7 +12,7 @@ npm install @depup/koa
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.3.1 | **DepUp version**: 3.3.1-depup.1 | **Updated**: 12/17/2026 | **Import test**: passed
+**Original version**: 3.3.1 | **DepUp version**: 3.3.1-depup.2 | **Updated**: 12/20/2026 | **Import test**: passed
 
 ## What changed
 
@@ -23,6 +23,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | content-type | `^1.0.5` | `^3.1.1` |
 | encodeurl | `^2.0.0` | `^3.0.1` |
 | fresh | `~0.5.2` | `^3.0.0` |
+| koa-compose | `^4.1.0` | `^4.3.1` |
 | statuses | `^2.0.1` | `^3.0.0` |
 | type-is | `^2.0.1` | `^3.0.0` |
 | vary | `^1.1.2` | `^2.0.0` |
