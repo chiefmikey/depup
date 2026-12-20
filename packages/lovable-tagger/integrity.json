@@ -391,6 +391,23 @@
       "status": "failed",
       "timestamp": "2026-12-20T00:35:46.306Z",
       "version": "1.3.9-depup.0"
+    },
+    "1": {
+      "changes": {
+        "esbuild": {
+          "from": "^0.28.1",
+          "to": "^0.28.2"
+        },
+        "tailwindcss": {
+          "from": "^3.4.17",
+          "to": "^4.3.5"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-20T08:07:37.989Z",
+      "version": "1.3.9-depup.1"
     }
   }
 }
