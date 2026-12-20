@@ -12,7 +12,7 @@ npm install @depup/umami
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 2.10.0 | **DepUp version**: 2.10.0-depup.80 | **Updated**: 12/17/2026 | **Import test**: failed
+**Original version**: 2.10.0 | **DepUp version**: 2.10.0-depup.81 | **Updated**: 12/20/2026 | **Import test**: failed
 
 ## What changed
 
@@ -23,7 +23,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @prisma/client | `5.7.0` | `^7.10.1` |
 | @prisma/extension-read-replicas | `^0.3.0` | `^0.5.0` |
 | @react-spring/web | `^9.7.3` | `^10.1.2` |
-| @tanstack/react-query | `^5.12.2` | `^5.108.7` |
+| @tanstack/react-query | `^5.12.2` | `^5.108.9` |
 | @umami/prisma-client | `^0.13.0` | `^0.20.0` |
 | @umami/redis-client | `^0.18.0` | `^0.30.0` |
 | chalk | `^4.1.1` | `^6.0.1` |
@@ -49,16 +49,16 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | kafkajs | `^2.1.0` | `^2.2.4` |
 | maxmind | `^4.3.6` | `^5.1.1` |
 | moment-timezone | `^0.5.35` | `^0.6.6` |
-| next | `14.0.4` | `^16.5.2` |
+| next | `14.0.4` | `^16.5.3` |
 | next-basics | `^0.39.0` | `^0.40.0` |
 | node-fetch | `^3.2.8` | `^3.3.2` |
-| prisma | `5.7.0` | `^8.0.0-rc.43` |
+| prisma | `5.7.0` | `^8.0.0-rc.45` |
 | react | `^18.2.0` | `^19.3.1` |
 | react-basics | `^0.122.0` | `^0.126.0` |
 | react-beautiful-dnd | `^13.1.0` | `^13.1.1` |
 | react-dom | `^18.2.0` | `^19.3.1` |
 | react-error-boundary | `^4.0.4` | `^6.1.7` |
-| react-intl | `^6.5.5` | `^12.2.3` |
+| react-intl | `^6.5.5` | `^13.0.0` |
 | react-simple-maps | `^2.3.0` | `^5.1.0` |
 | react-use-measure | `^2.0.4` | `^2.1.7` |
 | react-window | `^1.8.6` | `^2.5.6` |

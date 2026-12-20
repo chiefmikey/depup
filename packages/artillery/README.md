@@ -12,7 +12,7 @@ npm install @depup/artillery
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 2.0.34 | **DepUp version**: 2.0.34-depup.62 | **Updated**: 12/19/2026 | **Import test**: passed
+**Original version**: 2.0.34 | **DepUp version**: 2.0.34-depup.63 | **Updated**: 12/20/2026 | **Import test**: passed
 
 ## What changed
 
@@ -35,8 +35,8 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @azure/storage-queue | `^12.29.0` | `^12.32.0` |
 | @faker-js/faker | `10.5.0` | `^10.6.0` |
 | @oclif/core | `^4.8.0` | `^5.1.18` |
-| @oclif/plugin-help | `^6.2.36` | `^7.0.13` |
-| @oclif/plugin-not-found | `^3.2.73` | `^4.0.12` |
+| @oclif/plugin-help | `^6.2.36` | `^7.0.14` |
+| @oclif/plugin-not-found | `^3.2.73` | `^4.0.14` |
 | @opentelemetry/api | `^1.9.0` | `^1.10.0` |
 | @opentelemetry/context-async-hooks | `^2.10.0` | `^3.2.0` |
 | @opentelemetry/exporter-metrics-otlp-grpc | `^0.221.0` | `^0.303.0` |
@@ -68,11 +68,11 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | form-data | `^4.0.6` | `^4.0.7` |
 | fs-extra | `^11.3.3` | `^11.4.1` |
 | got | `^14.6.6` | `^16.3.2` |
-| hot-shots | `^10.2.1` | `^18.0.2` |
+| hot-shots | `^10.2.1` | `^19.0.0` |
 | hpagent | `^0.1.1` | `^1.2.0` |
 | https-proxy-agent | `^5.0.0` | `^9.1.0` |
 | joi | `^17.13.4` | `^18.3.2` |
-| js-yaml | `^3.15.1` | `^5.6.0` |
+| js-yaml | `^3.15.1` | `^5.6.1` |
 | jsonpath-plus | `^10.3.0` | `^11.3.0` |
 | lodash | `^4.18.0` | `^4.18.1` |
 | mixpanel | `^0.18.0` | `^0.26.0` |
