@@ -1,0 +1,45 @@
+{
+  "name": "@depup/yuku-toolchain__types",
+  "version": "0.19.0-depup.0",
+  "description": "The TypeScript types shared by the Yuku packages (with updated dependencies)",
+  "keywords": [
+    "@yuku-toolchain/types",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "ast",
+    "estree",
+    "javascript",
+    "types",
+    "typescript"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yuku-toolchain/yuku"
+  },
+  "files": [
+    "index.d.ts",
+    "tokens.d.ts",
+    "changes.json",
+    "README.md"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts"
+    }
+  },
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "@yuku-toolchain/types",
+    "originalVersion": "0.19.0",
+    "processedAt": "2026-12-20T00:30:19.222Z",
+    "smokeTest": "failed"
+  }
+}
