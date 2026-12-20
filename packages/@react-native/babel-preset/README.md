@@ -12,13 +12,13 @@ npm install @depup/react-native__babel-preset
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 0.89.1 | **DepUp version**: 0.89.1-depup.1 | **Updated**: 12/18/2026 | **Import test**: passed
+**Original version**: 0.89.1 | **DepUp version**: 0.89.1-depup.2 | **Updated**: 12/20/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @babel/core | `^7.25.2` | `^8.1.8` |
+| @babel/core | `^7.25.2` | `^8.1.9` |
 | @babel/plugin-proposal-export-default-from | `^7.24.7` | `^8.1.5` |
 | @babel/plugin-syntax-export-default-from | `^7.24.7` | `^8.1.5` |
 | @babel/plugin-transform-async-generator-functions | `^7.25.4` | `^8.1.5` |
@@ -40,7 +40,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @babel/plugin-transform-typescript | `^7.25.2` | `^8.1.8` |
 | @babel/plugin-transform-unicode-property-regex | `^7.25.9` | `^8.1.5` |
 | @babel/plugin-transform-unicode-regex | `^7.24.7` | `^8.1.5` |
-| flow-parser | `0.336.0` | `^0.348.0` |
+| flow-parser | `0.336.0` | `^0.349.0` |
 | react-refresh | `^0.14.0` | `^0.19.0` |
 
 

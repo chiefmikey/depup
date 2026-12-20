@@ -12,7 +12,7 @@ npm install @depup/swc__core
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 1.16.31 | **DepUp version**: 1.16.31-depup.0 | **Updated**: 12/15/2026 | **Import test**: passed
+**Original version**: 1.16.32 | **DepUp version**: 1.16.32-depup.0 | **Updated**: 12/20/2026 | **Import test**: passed
 
 ## What changed
 
