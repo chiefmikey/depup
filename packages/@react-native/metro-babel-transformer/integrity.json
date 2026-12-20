@@ -126,6 +126,23 @@
       "status": "published",
       "timestamp": "2026-12-18T00:21:03.385Z",
       "version": "0.89.1-depup.1"
+    },
+    "2": {
+      "changes": {
+        "@babel/core": {
+          "from": "^7.25.2",
+          "to": "^8.1.9"
+        },
+        "flow-parser": {
+          "from": "0.336.0",
+          "to": "^0.349.0"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-20T16:07:21.327Z",
+      "version": "0.89.1-depup.2"
     }
   }
 }
