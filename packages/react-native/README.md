@@ -12,7 +12,7 @@ npm install @depup/react-native
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 0.89.1 | **DepUp version**: 0.89.1-depup.3 | **Updated**: 12/18/2026 | **Import test**: failed
+**Original version**: 0.89.1 | **DepUp version**: 0.89.1-depup.4 | **Updated**: 12/20/2026 | **Import test**: failed
 
 ## What changed
 
@@ -20,7 +20,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 |------------|----------|--------|
 | anser | `^1.4.9` | `^2.4.0` |
 | ansi-regex | `^5.0.0` | `^6.6.0` |
-| flow-parser | `0.336.0` | `^0.348.0` |
+| flow-parser | `0.336.0` | `^0.349.0` |
 | memoize-one | `^6.0.0` | `^7.0.0` |
 | metro-runtime | `^0.88.0` | `^0.88.2` |
 | metro-source-map | `^0.88.0` | `^0.88.2` |
@@ -32,7 +32,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | stacktrace-parser | `^0.1.10` | `^0.1.11` |
 | tinyglobby | `^0.2.15` | `^0.2.17` |
 | whatwg-fetch | `^3.0.0` | `^3.6.20` |
-| ws | `^7.5.10` | `^8.23.3` |
+| ws | `^7.5.10` | `^8.23.4` |
 | yargs | `^17.6.2` | `^18.2.1` |
 
 
