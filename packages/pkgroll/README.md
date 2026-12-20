@@ -12,7 +12,7 @@ npm install @depup/pkgroll
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 2.29.1 | **DepUp version**: 2.29.1-depup.5 | **Updated**: 12/17/2026 | **Import test**: failed
+**Original version**: 2.29.1 | **DepUp version**: 2.29.1-depup.6 | **Updated**: 12/20/2026 | **Import test**: failed
 
 ## What changed
 
@@ -25,7 +25,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @rollup/plugin-node-resolve | `^16.0.3` | `^16.1.0` |
 | cjs-module-lexer | `^2.2.1` | `^2.3.0` |
 | magic-string | `^1.2.2` | `^1.5.1` |
-| rollup | `^4.62.5` | `^5.0.0` |
+| rollup | `^4.62.5` | `^5.1.0` |
 | yaml | `^2.9.0` | `^2.9.1` |
 
 
