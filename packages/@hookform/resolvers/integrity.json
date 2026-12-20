@@ -360,6 +360,14 @@
       "status": "failed",
       "timestamp": "2026-12-20T08:08:02.685Z",
       "version": "7.0.24-depup.1"
+    },
+    "2": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-20T16:07:11.519Z",
+      "version": "7.0.24-depup.2"
     }
   }
 }
