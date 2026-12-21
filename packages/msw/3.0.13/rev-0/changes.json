@@ -1,0 +1,26 @@
+{
+  "bumped": {
+    "@inquirer/confirm": {
+      "from": "^6.4.1",
+      "to": "^8.0.1"
+    },
+    "@mswjs/interceptors": {
+      "from": "^0.45.15",
+      "to": "^0.45.16"
+    },
+    "tough-cookie": {
+      "from": "^6.1.0",
+      "to": "^6.1.1"
+    },
+    "type-fest": {
+      "from": "^5.5.0",
+      "to": "^6.0.3"
+    },
+    "yargs": {
+      "from": "^18.2.0",
+      "to": "^18.2.1"
+    }
+  },
+  "timestamp": "2026-12-21T08:09:05.694Z",
+  "totalUpdated": 5
+}

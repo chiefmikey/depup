@@ -202,5 +202,24 @@
       "timestamp": "2026-12-16T16:06:38.180Z",
       "version": "7.33.19-depup.0"
     }
+  },
+  "7.33.20": {
+    "0": {
+      "changes": {
+        "@microsoft/tsdoc": {
+          "from": "~0.17.0",
+          "to": "^0.17.1"
+        },
+        "@microsoft/tsdoc-config": {
+          "from": "~0.18.2",
+          "to": "^0.18.3"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-21T08:10:10.446Z",
+      "version": "7.33.20-depup.0"
+    }
   }
 }
