@@ -1114,5 +1114,36 @@
       "timestamp": "2026-12-15T16:12:00.957Z",
       "version": "10.1.0-depup.0"
     }
+  },
+  "10.2.0": {
+    "0": {
+      "changes": {
+        "@graphql-tools/executor-graphql-ws": {
+          "from": "^4.0.3",
+          "to": "^4.0.4"
+        },
+        "@graphql-tools/executor-http": {
+          "from": "^4.1.0",
+          "to": "^4.1.2"
+        },
+        "@graphql-tools/wrap": {
+          "from": "^12.0.0",
+          "to": "^12.0.7"
+        },
+        "@whatwg-node/fetch": {
+          "from": "^0.12.0",
+          "to": "^0.12.1"
+        },
+        "tslib": {
+          "from": "^2.4.0",
+          "to": "^2.9.1"
+        }
+      },
+      "depsUpdated": 5,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-21T08:09:25.554Z",
+      "version": "10.2.0-depup.0"
+    }
   }
 }

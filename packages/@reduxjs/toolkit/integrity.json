@@ -153,6 +153,27 @@
       "status": "published",
       "timestamp": "2026-12-11T02:08:40.491Z",
       "version": "2.16.0-depup.0"
+    },
+    "1": {
+      "changes": {
+        "@standard-schema/spec": {
+          "from": "^1.0.0",
+          "to": "^1.1.0"
+        },
+        "immer": {
+          "from": "^11.2.14",
+          "to": "^11.2.15"
+        },
+        "reselect": {
+          "from": "^5.1.0",
+          "to": "^5.4.0"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-21T08:09:39.084Z",
+      "version": "2.16.0-depup.1"
     }
   }
 }
