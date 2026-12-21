@@ -80,14 +80,6 @@
     }
   },
   "0.28.20": {
-    "7": {
-      "changes": {},
-      "depsUpdated": 0,
-      "smokeTest": "failed",
-      "status": "skipped",
-      "timestamp": "2026-07-13T00:46:52.837Z",
-      "version": "0.28.20-depup.7"
-    },
     "8": {
       "changes": {},
       "depsUpdated": 0,
@@ -154,6 +146,27 @@
       "status": "failed",
       "timestamp": "2026-12-15T08:09:45.037Z",
       "version": "0.28.20-depup.11"
+    },
+    "12": {
+      "changes": {
+        "markdown-it": {
+          "from": "^14.3.0",
+          "to": "^15.2.0"
+        },
+        "minimatch": {
+          "from": "^10.2.5",
+          "to": "^11.0.20"
+        },
+        "yaml": {
+          "from": "^2.9.0",
+          "to": "^2.9.1"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-21T16:07:12.632Z",
+      "version": "0.28.20-depup.12"
     }
   }
 }

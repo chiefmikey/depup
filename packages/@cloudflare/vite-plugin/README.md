@@ -12,13 +12,13 @@ npm install @depup/cloudflare__vite-plugin
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 2.2.0 | **DepUp version**: 2.2.0-depup.2 | **Updated**: 12/18/2026 | **Import test**: failed
+**Original version**: 2.2.1 | **DepUp version**: 2.2.1-depup.0 | **Updated**: 12/21/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| ws | `8.23.1` | `^8.23.3` |
+| ws | `8.23.1` | `^8.23.4` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/cloudflare__vite-plugin&labels=bug).

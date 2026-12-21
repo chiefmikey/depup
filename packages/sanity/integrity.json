@@ -13899,6 +13899,51 @@
       "status": "failed",
       "timestamp": "2026-12-17T16:11:00.518Z",
       "version": "7.1.0-depup.3"
+    },
+    "4": {
+      "changes": {
+        "@sanity/comlink": {
+          "from": "^4.0.3",
+          "to": "^4.1.0"
+        },
+        "@sanity/presentation-comlink": {
+          "from": "^2.2.3",
+          "to": "^2.2.4"
+        },
+        "@sanity/sdk": {
+          "from": "^3.21.0",
+          "to": "^3.22.0"
+        },
+        "@sanity/sdk-react": {
+          "from": "^3.21.0",
+          "to": "^3.22.0"
+        },
+        "@sentry/react": {
+          "from": "^11.23.0",
+          "to": "^11.29.0"
+        },
+        "@tanstack/react-virtual": {
+          "from": "^3.14.32",
+          "to": "^3.15.4"
+        },
+        "i18next": {
+          "from": "^27.2.11",
+          "to": "^27.2.16"
+        },
+        "motion": {
+          "from": "^15.0.2",
+          "to": "^15.0.3"
+        },
+        "react-i18next": {
+          "from": "^18.0.3",
+          "to": "^18.0.4"
+        }
+      },
+      "depsUpdated": 9,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-21T16:08:06.921Z",
+      "version": "7.1.0-depup.4"
     }
   }
 }

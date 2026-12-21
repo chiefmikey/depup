@@ -632,6 +632,51 @@
       "status": "failed",
       "timestamp": "2026-12-21T08:09:34.049Z",
       "version": "5.8.2-depup.1"
+    },
+    "2": {
+      "changes": {
+        "@types/multer": {
+          "from": "^2.0.0",
+          "to": "^2.3.0"
+        },
+        "ajv": {
+          "from": "^8.17.1",
+          "to": "^8.20.0"
+        },
+        "content-type": {
+          "from": "^1.0.5",
+          "to": "^3.1.1"
+        },
+        "js-yaml": {
+          "from": "^5.2.2",
+          "to": "^5.6.1"
+        },
+        "media-typer": {
+          "from": "^1.1.0",
+          "to": "^2.0.0"
+        },
+        "multer": {
+          "from": "^2.0.2",
+          "to": "^2.5.0"
+        },
+        "path-to-regexp": {
+          "from": "^8.3.0",
+          "to": "^9.0.1"
+        },
+        "qs": {
+          "from": "^6.14.2",
+          "to": "^6.17.2"
+        },
+        "undici": {
+          "from": "^6.28.0",
+          "to": "^8.14.1"
+        }
+      },
+      "depsUpdated": 9,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-21T16:08:40.748Z",
+      "version": "5.8.2-depup.2"
     }
   }
 }

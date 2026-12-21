@@ -12,14 +12,14 @@ npm install @depup/typedoc
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 0.28.20 | **DepUp version**: 0.28.20-depup.11 | **Updated**: 12/15/2026 | **Import test**: failed
+**Original version**: 0.28.20 | **DepUp version**: 0.28.20-depup.12 | **Updated**: 12/21/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| markdown-it | `^14.3.0` | `^15.1.0` |
-| minimatch | `^10.2.5` | `^11.0.13` |
+| markdown-it | `^14.3.0` | `^15.2.0` |
+| minimatch | `^10.2.5` | `^11.0.20` |
 | yaml | `^2.9.0` | `^2.9.1` |
 
 

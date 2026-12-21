@@ -760,5 +760,20 @@
       "timestamp": "2026-12-19T08:07:29.835Z",
       "version": "3.0.0-depup.2"
     }
+  },
+  "3.0.1": {
+    "0": {
+      "changes": {
+        "@vercel/oidc": {
+          "from": "^6.0.4",
+          "to": "^6.0.6"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-21T16:08:33.802Z",
+      "version": "3.0.1-depup.0"
+    }
   }
 }

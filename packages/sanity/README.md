@@ -12,18 +12,21 @@ npm install @depup/sanity
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 7.1.0 | **DepUp version**: 7.1.0-depup.3 | **Updated**: 12/17/2026 | **Import test**: failed
+**Original version**: 7.1.0 | **DepUp version**: 7.1.0-depup.4 | **Updated**: 12/21/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
+| @sanity/comlink | `^4.0.3` | `^4.1.0` |
+| @sanity/presentation-comlink | `^2.2.3` | `^2.2.4` |
 | @sanity/sdk | `^3.21.0` | `^3.22.0` |
 | @sanity/sdk-react | `^3.21.0` | `^3.22.0` |
-| @sentry/react | `^11.23.0` | `^11.28.0` |
-| @tanstack/react-virtual | `^3.14.32` | `^3.15.3` |
-| i18next | `^27.2.11` | `^27.2.13` |
+| @sentry/react | `^11.23.0` | `^11.29.0` |
+| @tanstack/react-virtual | `^3.14.32` | `^3.15.4` |
+| i18next | `^27.2.11` | `^27.2.16` |
 | motion | `^15.0.2` | `^15.0.3` |
+| react-i18next | `^18.0.3` | `^18.0.4` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/sanity&labels=bug).
