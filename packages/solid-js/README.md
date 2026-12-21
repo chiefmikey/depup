@@ -12,14 +12,14 @@ npm install @depup/solid-js
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 2.0.5 | **DepUp version**: 2.0.5-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 2.0.6 | **DepUp version**: 2.0.6-depup.0 | **Updated**: 12/21/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| seroval | `^1.8.0` | `^1.9.1` |
-| seroval-plugins | `^1.8.0` | `^1.9.0` |
+| seroval | `^1.8.0` | `^1.9.4` |
+| seroval-plugins | `^1.8.0` | `^1.9.1` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/solid-js&labels=bug).

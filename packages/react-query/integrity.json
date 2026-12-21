@@ -1,10 +1,5 @@
 {
   "3.39.3": {
-    "0": {
-      "status": "created",
-      "timestamp": "2026-03-09T08:18:51.920Z",
-      "version": "3.39.3-depup.0"
-    },
     "1": {
       "changes": {
         "@babel/runtime": {
@@ -86,6 +81,27 @@
       "status": "failed",
       "timestamp": "2026-12-11T01:59:58.769Z",
       "version": "3.39.3-depup.4"
+    },
+    "5": {
+      "changes": {
+        "@babel/runtime": {
+          "from": "^7.5.5",
+          "to": "^8.1.8"
+        },
+        "broadcast-channel": {
+          "from": "^3.4.1",
+          "to": "^7.4.0"
+        },
+        "match-sorter": {
+          "from": "^6.0.2",
+          "to": "^8.4.0"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-21T00:20:18.922Z",
+      "version": "3.39.3-depup.5"
     }
   }
 }

@@ -506,5 +506,24 @@
       "timestamp": "2026-12-17T00:18:21.154Z",
       "version": "12.0.6-depup.0"
     }
+  },
+  "12.0.7": {
+    "0": {
+      "changes": {
+        "@graphql-tools/schema": {
+          "from": "^11.0.10",
+          "to": "^11.0.11"
+        },
+        "@graphql-tools/utils": {
+          "from": "^13.2.3",
+          "to": "^13.2.4"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-21T00:20:41.578Z",
+      "version": "12.0.7-depup.0"
+    }
   }
 }

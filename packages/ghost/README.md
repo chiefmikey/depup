@@ -12,7 +12,7 @@ npm install @depup/ghost
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 6.85.0 | **DepUp version**: 6.85.0-depup.2 | **Updated**: 12/20/2026 | **Import test**: failed
+**Original version**: 6.85.0 | **DepUp version**: 6.85.0-depup.3 | **Updated**: 12/21/2026 | **Import test**: failed
 
 ## What changed
 
@@ -28,6 +28,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | better-auth | `1.7.30` | `^1.7.31` |
 | cache-manager | `4.1.0` | `^7.2.12` |
 | countries-and-timezones | `3.11.0` | `^3.13.0` |
+| dompurify | `3.5.1` | `^3.5.2` |
 | entities | `4.5.0` | `^9.0.0` |
 | express | `4.22.3` | `^5.3.0` |
 | fastq | `^1.20.1` | `^1.20.5` |
@@ -40,7 +41,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | js-yaml | `4.3.3` | `^5.6.1` |
 | jsdom | `30.1.3` | `^31.3.0` |
 | juice | `11.1.1` | `^12.2.9` |
-| lru-cache | `11.6.0` | `^11.6.3` |
+| lru-cache | `11.6.0` | `^11.6.4` |
 | mailgun.js | `10.4.0` | `^14.1.2` |
 | mime-types | `2.1.35` | `^3.0.2` |
 | mingo | `2.5.3` | `^7.2.8` |
@@ -48,7 +49,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | mysql2 | `3.26.7` | `^3.27.0` |
 | nodemailer | `10.6.7` | `^10.6.8` |
 | otplib | `12.0.1` | `^13.6.0` |
-| rate-limiter-flexible | `11.7.1` | `^11.8.0` |
+| rate-limiter-flexible | `11.7.1` | `^11.9.0` |
 | sanitize-html | `2.18.2` | `^2.19.0` |
 | snakecase-keys | `9.0.2` | `^9.0.3` |
 | stripe | `8.222.0` | `^23.4.0` |
