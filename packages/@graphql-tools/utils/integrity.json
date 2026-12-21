@@ -542,5 +542,24 @@
       "timestamp": "2026-12-16T16:07:34.370Z",
       "version": "13.2.3-depup.1"
     }
+  },
+  "13.2.4": {
+    "0": {
+      "changes": {
+        "@graphql-typed-document-node/core": {
+          "from": "^3.2.0",
+          "to": "^3.3.0"
+        },
+        "tslib": {
+          "from": "^2.4.0",
+          "to": "^2.9.1"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-21T00:19:51.743Z",
+      "version": "13.2.4-depup.0"
+    }
   }
 }
