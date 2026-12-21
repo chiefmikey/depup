@@ -1,7 +1,7 @@
 {
   "name": "@depup/playwright-test",
   "type": "module",
-  "version": "16.0.0-depup.21",
+  "version": "16.0.0-depup.26",
   "description": "Run mocha and node:test scripts inside real browsers with playwright. (with updated dependencies)",
   "author": "Hugo Dias <hugomrdias@gmail.com> (hugodias.me)",
   "license": "MIT",
@@ -142,7 +142,7 @@
     "depsUpdated": 2,
     "originalPackage": "playwright-test",
     "originalVersion": "16.0.0",
-    "processedAt": "2026-12-19T08:07:43.442Z",
+    "processedAt": "2026-12-21T16:06:51.464Z",
     "smokeTest": "passed"
   }
 }

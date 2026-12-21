@@ -69,5 +69,20 @@
       "timestamp": "2026-12-17T00:23:28.381Z",
       "version": "2.0.2-depup.0"
     }
+  },
+  "2.0.3": {
+    "0": {
+      "changes": {
+        "execa": {
+          "from": "5.1.1",
+          "to": "^10.2.1"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-21T16:06:29.621Z",
+      "version": "2.0.3-depup.0"
+    }
   }
 }
