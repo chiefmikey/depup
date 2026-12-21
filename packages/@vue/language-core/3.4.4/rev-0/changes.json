@@ -1,0 +1,26 @@
+{
+  "bumped": {
+    "@vue/compiler-dom": {
+      "from": "^3.5.0",
+      "to": "^3.5.48"
+    },
+    "@vue/shared": {
+      "from": "^3.5.0",
+      "to": "^3.5.48"
+    },
+    "entities": {
+      "from": "^7.0.1",
+      "to": "^9.0.0"
+    },
+    "muggle-string": {
+      "from": "^0.4.1",
+      "to": "^1.0.6"
+    },
+    "picomatch": {
+      "from": "^4.0.4",
+      "to": "^4.0.7"
+    }
+  },
+  "timestamp": "2026-12-21T00:19:48.001Z",
+  "totalUpdated": 5
+}

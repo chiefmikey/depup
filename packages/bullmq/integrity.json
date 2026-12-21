@@ -1993,6 +1993,19 @@
       "status": "published",
       "timestamp": "2026-12-19T16:07:36.485Z",
       "version": "6.9.0-depup.0"
+    },
+    "1": {
+      "changes": {
+        "cron-parser": {
+          "from": "5.10.7",
+          "to": "^5.11.0"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-21T00:20:08.989Z",
+      "version": "6.9.0-depup.1"
     }
   }
 }

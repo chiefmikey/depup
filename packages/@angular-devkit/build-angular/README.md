@@ -12,14 +12,14 @@ npm install @depup/angular-devkit__build-angular
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 22.3.2 | **DepUp version**: 22.3.2-depup.2 | **Updated**: 12/18/2026 | **Import test**: passed
+**Original version**: 22.3.2 | **DepUp version**: 22.3.2-depup.3 | **Updated**: 12/21/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @babel/core | `8.1.0` | `^8.1.8` |
-| @babel/generator | `8.1.0` | `^8.1.8` |
+| @babel/core | `8.1.0` | `^8.1.9` |
+| @babel/generator | `8.1.0` | `^8.1.9` |
 | @babel/helper-annotate-as-pure | `8.0.0` | `^8.1.5` |
 | @babel/plugin-transform-async-generator-functions | `8.0.6` | `^8.1.5` |
 | @babel/plugin-transform-async-to-generator | `8.0.1` | `^8.1.5` |
@@ -28,7 +28,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @babel/runtime | `8.1.0` | `^8.1.8` |
 | autoprefixer | `10.6.2` | `^10.7.1` |
 | beasties | `0.5.5` | `^0.5.7` |
-| browserslist | `^4.26.0` | `^4.29.6` |
+| browserslist | `^4.26.0` | `^4.30.0` |
 | http-proxy-middleware | `4.2.1` | `^4.2.2` |
 | less-loader | `13.1.0` | `^13.1.3` |
 | piscina | `5.3.2` | `^5.4.0` |
@@ -36,7 +36,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | postcss-loader | `8.2.1` | `^8.2.2` |
 | sass-loader | `17.1.0` | `^17.2.0` |
 | terser | `5.51.2` | `^5.51.4` |
-| webpack | `5.112.2` | `^5.114.0` |
+| webpack | `5.112.2` | `^5.114.1` |
 | webpack-dev-middleware | `8.6.0` | `^8.9.1` |
 | webpack-dev-server | `6.1.0` | `^6.4.1` |
 | webpack-subresource-integrity | `5.1.0` | `^5.2.0-rc.1` |

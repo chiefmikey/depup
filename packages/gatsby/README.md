@@ -12,7 +12,7 @@ npm install @depup/gatsby
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 5.16.1 | **DepUp version**: 5.16.1-depup.142 | **Updated**: 12/19/2026 | **Import test**: failed
+**Original version**: 5.16.1 | **DepUp version**: 5.16.1-depup.143 | **Updated**: 12/21/2026 | **Import test**: failed
 
 ## What changed
 
@@ -33,8 +33,8 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @graphql-codegen/plugin-helpers | `^2.7.2` | `^8.0.0` |
 | @graphql-codegen/typescript | `^2.8.8` | `^7.0.2` |
 | @graphql-codegen/typescript-operations | `^2.5.13` | `^7.0.5` |
-| @graphql-tools/code-file-loader | `^7.3.23` | `^9.1.3` |
-| @graphql-tools/load | `^7.8.14` | `^9.1.4` |
+| @graphql-tools/code-file-loader | `^7.3.23` | `^9.1.4` |
+| @graphql-tools/load | `^7.8.14` | `^9.1.5` |
 | @jridgewell/trace-mapping | `^0.3.18` | `^0.3.31` |
 | @nodelib/fs.walk | `^1.2.8` | `^3.0.1` |
 | @parcel/cache | `2.8.3` | `^2.16.4` |
@@ -53,8 +53,8 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | babel-loader | `^8.3.0` | `^10.1.1` |
 | better-opn | `^2.1.1` | `^3.0.2` |
 | body-parser | `^2.2.2` | `^2.4.0` |
-| browserslist | `^4.21.9` | `^4.29.6` |
-| cache-manager | `^2.11.1` | `^7.2.11` |
+| browserslist | `^4.21.9` | `^4.30.0` |
+| cache-manager | `^2.11.1` | `^7.2.12` |
 | chalk | `^4.1.2` | `^6.0.1` |
 | chokidar | `^3.6.0` | `^6.0.1` |
 | compression | `^1.7.4` | `^1.8.2` |
@@ -82,7 +82,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | fastq | `^1.15.0` | `^1.20.5` |
 | find-cache-dir | `^3.3.2` | `^6.0.0` |
 | fs-extra | `^11.2.0` | `^11.4.1` |
-| glob | `^7.2.3` | `^15.0.8` |
+| glob | `^7.2.3` | `^15.0.9` |
 | globby | `^11.1.0` | `^17.0.0` |
 | got | `^11.8.6` | `^16.3.2` |
 | graphql | `^16.7.1` | `^17.1.0` |

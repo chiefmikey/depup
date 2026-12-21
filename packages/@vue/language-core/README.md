@@ -12,14 +12,15 @@ npm install @depup/vue__language-core
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.4.3 | **DepUp version**: 3.4.3-depup.0 | **Updated**: 12/17/2026 | **Import test**: passed
+**Original version**: 3.4.4 | **DepUp version**: 3.4.4-depup.0 | **Updated**: 12/21/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @vue/compiler-dom | `^3.5.0` | `^3.5.47` |
-| @vue/shared | `^3.5.0` | `^3.5.47` |
+| @vue/compiler-dom | `^3.5.0` | `^3.5.48` |
+| @vue/shared | `^3.5.0` | `^3.5.48` |
+| entities | `^7.0.1` | `^9.0.0` |
 | muggle-string | `^0.4.1` | `^1.0.6` |
 | picomatch | `^4.0.4` | `^4.0.7` |
 
