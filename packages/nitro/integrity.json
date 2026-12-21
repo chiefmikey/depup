@@ -557,5 +557,15 @@
       "timestamp": "2026-12-12T16:08:15.480Z",
       "version": "3.0.261211-rc-depup.2"
     }
+  },
+  "3.0.261221-rc": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-21T16:07:26.799Z",
+      "version": "3.0.261221-rc-depup.0"
+    }
   }
 }

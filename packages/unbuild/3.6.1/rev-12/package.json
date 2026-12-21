@@ -1,6 +1,6 @@
 {
   "name": "@depup/unbuild",
-  "version": "3.6.1-depup.7",
+  "version": "3.6.1-depup.12",
   "description": "A unified JavaScript build system (with updated dependencies)",
   "repository": "unjs/unbuild",
   "license": "MIT",
@@ -31,7 +31,7 @@
   },
   "dependencies": {
     "@rollup/plugin-alias": "^6.1.0",
-    "@rollup/plugin-commonjs": "^29.1.1",
+    "@rollup/plugin-commonjs": "^29.1.2",
     "@rollup/plugin-json": "^6.2.0",
     "@rollup/plugin-node-resolve": "^16.1.0",
     "@rollup/plugin-replace": "^6.1.0",
@@ -43,13 +43,13 @@
     "fix-dts-default-cjs-exports": "^1.0.1",
     "hookable": "^6.1.2",
     "jiti": "^2.7.0",
-    "magic-string": "^1.4.5",
+    "magic-string": "^1.5.2",
     "mkdist": "^2.4.1",
     "mlly": "^1.8.2",
     "pathe": "^2.0.3",
     "pkg-types": "^2.4.0",
     "pretty-bytes": "^7.2.0",
-    "rollup": "^4.70.2",
+    "rollup": "^5.2.0",
     "rollup-plugin-dts": "^6.5.1",
     "scule": "^1.3.0",
     "tinyglobby": "^0.2.17",
@@ -92,7 +92,7 @@
       },
       "@rollup/plugin-commonjs": {
         "from": "^28.0.6",
-        "to": "^29.1.1"
+        "to": "^29.1.2"
       },
       "@rollup/plugin-json": {
         "from": "^6.1.0",
@@ -132,7 +132,7 @@
       },
       "magic-string": {
         "from": "^0.30.17",
-        "to": "^1.4.5"
+        "to": "^1.5.2"
       },
       "mkdist": {
         "from": "^2.3.0",
@@ -152,7 +152,7 @@
       },
       "rollup": {
         "from": "^4.46.2",
-        "to": "^4.70.2"
+        "to": "^5.2.0"
       },
       "rollup-plugin-dts": {
         "from": "^6.2.1",
@@ -166,7 +166,7 @@
     "depsUpdated": 19,
     "originalPackage": "unbuild",
     "originalVersion": "3.6.1",
-    "processedAt": "2026-12-11T02:08:22.015Z",
+    "processedAt": "2026-12-21T16:07:46.541Z",
     "smokeTest": "passed"
   }
 }

@@ -12,7 +12,7 @@ npm install @depup/microbundle
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 0.15.1 | **DepUp version**: 0.15.1-depup.78 | **Updated**: 12/20/2026 | **Import test**: failed
+**Original version**: 0.15.1 | **DepUp version**: 0.15.1-depup.79 | **Updated**: 12/21/2026 | **Import test**: failed
 
 ## What changed
 
@@ -38,12 +38,12 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | builtin-modules | `^3.1.0` | `^5.5.0` |
 | camelcase | `^6.2.0` | `^10.0.1` |
 | escape-string-regexp | `^4.0.0` | `^5.0.0` |
-| filesize | `^6.1.0` | `^11.0.38` |
+| filesize | `^6.1.0` | `^11.0.39` |
 | gzip-size | `^6.0.0` | `^7.0.0` |
 | kleur | `^4.1.3` | `^4.1.5` |
 | postcss | `^8.2.1` | `^8.5.35` |
 | pretty-bytes | `^5.4.1` | `^7.2.0` |
-| rollup | `^2.35.1` | `^5.1.0` |
+| rollup | `^2.35.1` | `^5.2.0` |
 | rollup-plugin-postcss | `^4.0.0` | `^4.0.2` |
 | rollup-plugin-typescript2 | `^0.32.0` | `^0.37.0` |
 | rollup-plugin-visualizer | `^5.6.0` | `^7.3.0` |

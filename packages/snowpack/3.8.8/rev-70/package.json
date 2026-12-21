@@ -1,6 +1,6 @@
 {
   "name": "@depup/snowpack",
-  "version": "3.8.8-depup.65",
+  "version": "3.8.8-depup.70",
   "description": "The ESM-powered frontend build tool. Fast, lightweight, unbundled. (with updated dependencies)",
   "author": "Fred K. Schott <fkschott@gmail.com>",
   "license": "MIT",
@@ -56,7 +56,7 @@
     "deepmerge": "^4.3.1",
     "default-browser-id": "^5.0.1",
     "detect-port": "^2.1.0",
-    "es-module-lexer": "^3.0.5",
+    "es-module-lexer": "^3.0.6",
     "esbuild": "^0.28.2",
     "esinstall": "^1.1.7",
     "estree-walker": "^3.0.3",
@@ -65,15 +65,15 @@
     "fdir": "^6.5.0",
     "find-cache-dir": "^6.0.0",
     "find-up": "^8.0.0",
-    "glob": "^15.0.3",
+    "glob": "^15.0.9",
     "httpie": "^1.1.2",
     "is-plain-object": "^5.1.0",
     "is-reference": "^3.0.3",
     "isbinaryfile": "^6.0.0",
     "jsonschema": "^1.5.0",
     "kleur": "^4.1.5",
-    "magic-string": "^1.4.5",
-    "meriyah": "^7.4.5",
+    "magic-string": "^1.5.2",
+    "meriyah": "^7.4.7",
     "mime-types": "^3.0.2",
     "mkdirp": "^3.0.1",
     "npm-run-path": "^6.0.0",
@@ -85,17 +85,17 @@
     "postcss-modules": "^9.1.4",
     "resolve": "^1.22.14",
     "resolve-from": "^5.0.0",
-    "rimraf": "^6.1.5",
-    "rollup": "^4.71.0",
+    "rimraf": "^6.1.6",
+    "rollup": "^5.2.0",
     "signal-exit": "^4.1.0",
     "slash": "^5.1.0",
     "skypack": "^0.3.2",
     "source-map": "^0.8.0",
-    "strip-ansi": "^7.2.0",
+    "strip-ansi": "^8.0.0",
     "strip-comments": "^2.0.1",
     "utf-8-validate": "^6.1.0",
-    "ws": "^8.23.2",
-    "yargs-parser": "^22.0.0"
+    "ws": "^8.23.4",
+    "yargs-parser": "^22.0.1"
   },
   "devDependencies": {
     "@types/cheerio": "^0.22.29"
@@ -151,7 +151,7 @@
       },
       "es-module-lexer": {
         "from": "^0.3.24",
-        "to": "^3.0.5"
+        "to": "^3.0.6"
       },
       "esbuild": {
         "from": "~0.9.0",
@@ -183,7 +183,7 @@
       },
       "glob": {
         "from": "^7.1.7",
-        "to": "^15.0.3"
+        "to": "^15.0.9"
       },
       "is-plain-object": {
         "from": "^5.0.0",
@@ -207,11 +207,11 @@
       },
       "magic-string": {
         "from": "^0.25.7",
-        "to": "^1.4.5"
+        "to": "^1.5.2"
       },
       "meriyah": {
         "from": "^3.1.6",
-        "to": "^7.4.5"
+        "to": "^7.4.7"
       },
       "mime-types": {
         "from": "^2.1.26",
@@ -255,11 +255,11 @@
       },
       "rimraf": {
         "from": "^3.0.0",
-        "to": "^6.1.5"
+        "to": "^6.1.6"
       },
       "rollup": {
         "from": "~2.37.1",
-        "to": "^4.71.0"
+        "to": "^5.2.0"
       },
       "signal-exit": {
         "from": "^3.0.3",
@@ -275,7 +275,7 @@
       },
       "strip-ansi": {
         "from": "^6.0.0",
-        "to": "^7.2.0"
+        "to": "^8.0.0"
       },
       "utf-8-validate": {
         "from": "^5.0.3",
@@ -283,17 +283,17 @@
       },
       "ws": {
         "from": "^7.3.0",
-        "to": "^8.23.2"
+        "to": "^8.23.4"
       },
       "yargs-parser": {
         "from": "^20.0.0",
-        "to": "^22.0.0"
+        "to": "^22.0.1"
       }
     },
     "depsUpdated": 46,
     "originalPackage": "snowpack",
     "originalVersion": "3.8.8",
-    "processedAt": "2026-12-14T00:25:57.527Z",
+    "processedAt": "2026-12-21T16:07:46.105Z",
     "smokeTest": "failed"
   }
 }

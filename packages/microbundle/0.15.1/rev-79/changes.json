@@ -2,7 +2,7 @@
   "bumped": {
     "@babel/core": {
       "from": "^7.12.10",
-      "to": "^8.1.5"
+      "to": "^8.1.9"
     },
     "@babel/plugin-proposal-class-properties": {
       "from": "7.12.1",
@@ -22,7 +22,7 @@
     },
     "@babel/plugin-transform-regenerator": {
       "from": "^7.12.1",
-      "to": "^8.1.6"
+      "to": "^8.1.8"
     },
     "@babel/preset-env": {
       "from": "^7.12.11",
@@ -30,7 +30,7 @@
     },
     "@babel/preset-flow": {
       "from": "^7.12.1",
-      "to": "^8.1.5"
+      "to": "^8.1.7"
     },
     "@babel/preset-react": {
       "from": "^7.12.10",
@@ -46,7 +46,7 @@
     },
     "@rollup/plugin-commonjs": {
       "from": "^17.0.0",
-      "to": "^29.1.1"
+      "to": "^29.1.2"
     },
     "@rollup/plugin-json": {
       "from": "^4.1.0",
@@ -74,7 +74,7 @@
     },
     "camelcase": {
       "from": "^6.2.0",
-      "to": "^10.0.0"
+      "to": "^10.0.1"
     },
     "escape-string-regexp": {
       "from": "^4.0.0",
@@ -82,7 +82,7 @@
     },
     "filesize": {
       "from": "^6.1.0",
-      "to": "^11.0.36"
+      "to": "^11.0.39"
     },
     "gzip-size": {
       "from": "^6.0.0",
@@ -94,7 +94,7 @@
     },
     "postcss": {
       "from": "^8.2.1",
-      "to": "^8.5.34"
+      "to": "^8.5.35"
     },
     "pretty-bytes": {
       "from": "^5.4.1",
@@ -102,7 +102,7 @@
     },
     "rollup": {
       "from": "^2.35.1",
-      "to": "^4.70.2"
+      "to": "^5.2.0"
     },
     "rollup-plugin-postcss": {
       "from": "^4.0.0",
@@ -134,9 +134,9 @@
     },
     "typescript": {
       "from": "^4.1.3",
-      "to": "^7.0.2"
+      "to": "^7.1.2"
     }
   },
-  "timestamp": "2026-12-11T01:55:37.276Z",
+  "timestamp": "2026-12-21T16:07:20.919Z",
   "totalUpdated": 34
 }

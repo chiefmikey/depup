@@ -12,13 +12,14 @@ npm install @depup/typeorm-extension
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 4.8.0 | **DepUp version**: 4.8.0-depup.2 | **Updated**: 12/12/2026 | **Import test**: failed
+**Original version**: 4.8.0 | **DepUp version**: 4.8.0-depup.3 | **Updated**: 12/21/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| get-tsconfig | `^4.14.3` | `^4.14.7` |
+| envix | `^2.0.1` | `^2.1.0` |
+| get-tsconfig | `^4.14.3` | `^4.14.8` |
 | pascal-case | `^3.1.2` | `^4.0.0` |
 | smob | `^1.5.0` | `^1.6.2` |
 
