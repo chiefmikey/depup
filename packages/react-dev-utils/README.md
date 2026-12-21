@@ -12,7 +12,7 @@ npm install @depup/react-dev-utils
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 12.0.1 | **DepUp version**: 12.0.1-depup.7 | **Updated**: 12/17/2026 | **Import test**: failed
+**Original version**: 12.0.1 | **DepUp version**: 12.0.1-depup.8 | **Updated**: 12/21/2026 | **Import test**: failed
 
 ## What changed
 
@@ -20,11 +20,11 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 |------------|----------|--------|
 | @babel/code-frame | `^7.16.0` | `^8.1.8` |
 | address | `^1.1.2` | `^2.0.3` |
-| browserslist | `^4.18.1` | `^4.29.6` |
+| browserslist | `^4.18.1` | `^4.30.0` |
 | chalk | `^4.1.2` | `^6.0.1` |
 | cross-spawn | `^7.0.3` | `^8.0.0` |
 | escape-string-regexp | `^4.0.0` | `^5.0.0` |
-| filesize | `^8.0.6` | `^11.0.36` |
+| filesize | `^8.0.6` | `^11.0.39` |
 | find-up | `^5.0.0` | `^8.0.0` |
 | fork-ts-checker-webpack-plugin | `^6.5.0` | `^9.2.4` |
 | globby | `^11.0.4` | `^17.0.0` |

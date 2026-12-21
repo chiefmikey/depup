@@ -1,6 +1,6 @@
 {
   "name": "@depup/react-dev-utils",
-  "version": "12.0.1-depup.3",
+  "version": "12.0.1-depup.8",
   "description": "webpack utilities used by Create React App (with updated dependencies)",
   "repository": {
     "type": "git",
@@ -54,29 +54,29 @@
     "README.md"
   ],
   "dependencies": {
-    "@babel/code-frame": "^8.0.0",
+    "@babel/code-frame": "^8.1.8",
     "address": "^2.0.3",
-    "browserslist": "^4.28.7",
-    "chalk": "^6.0.0",
-    "cross-spawn": "^7.0.6",
+    "browserslist": "^4.30.0",
+    "chalk": "^6.0.1",
+    "cross-spawn": "^8.0.0",
     "detect-port-alt": "^1.1.6",
     "escape-string-regexp": "^5.0.0",
-    "filesize": "^11.0.22",
+    "filesize": "^11.0.39",
     "find-up": "^8.0.0",
-    "fork-ts-checker-webpack-plugin": "^9.1.0",
+    "fork-ts-checker-webpack-plugin": "^9.2.4",
     "global-modules": "^2.0.0",
-    "globby": "^16.2.2",
+    "globby": "^17.0.0",
     "gzip-size": "^7.0.0",
-    "immer": "^11.1.15",
+    "immer": "^11.2.15",
     "is-root": "^3.0.0",
     "loader-utils": "^3.3.1",
-    "open": "^11.0.0",
+    "open": "^11.0.4",
     "pkg-up": "^5.0.0",
     "prompts": "^2.4.2",
     "react-error-overlay": "^6.1.0",
     "recursive-readdir": "^2.2.3",
-    "shell-quote": "^1.10.0",
-    "strip-ansi": "^7.2.0",
+    "shell-quote": "^1.12.0",
+    "strip-ansi": "^8.0.0",
     "text-table": "^0.2.0"
   },
   "devDependencies": {
@@ -99,7 +99,7 @@
     "changes": {
       "@babel/code-frame": {
         "from": "^7.16.0",
-        "to": "^8.0.0"
+        "to": "^8.1.8"
       },
       "address": {
         "from": "^1.1.2",
@@ -107,15 +107,15 @@
       },
       "browserslist": {
         "from": "^4.18.1",
-        "to": "^4.28.7"
+        "to": "^4.30.0"
       },
       "chalk": {
         "from": "^4.1.2",
-        "to": "^6.0.0"
+        "to": "^6.0.1"
       },
       "cross-spawn": {
         "from": "^7.0.3",
-        "to": "^7.0.6"
+        "to": "^8.0.0"
       },
       "escape-string-regexp": {
         "from": "^4.0.0",
@@ -123,7 +123,7 @@
       },
       "filesize": {
         "from": "^8.0.6",
-        "to": "^11.0.22"
+        "to": "^11.0.39"
       },
       "find-up": {
         "from": "^5.0.0",
@@ -131,11 +131,11 @@
       },
       "fork-ts-checker-webpack-plugin": {
         "from": "^6.5.0",
-        "to": "^9.1.0"
+        "to": "^9.2.4"
       },
       "globby": {
         "from": "^11.0.4",
-        "to": "^16.2.2"
+        "to": "^17.0.0"
       },
       "gzip-size": {
         "from": "^6.0.0",
@@ -143,7 +143,7 @@
       },
       "immer": {
         "from": "^9.0.7",
-        "to": "^11.1.15"
+        "to": "^11.2.15"
       },
       "is-root": {
         "from": "^2.1.0",
@@ -155,7 +155,7 @@
       },
       "open": {
         "from": "^8.4.0",
-        "to": "^11.0.0"
+        "to": "^11.0.4"
       },
       "pkg-up": {
         "from": "^3.1.0",
@@ -171,17 +171,17 @@
       },
       "shell-quote": {
         "from": "^1.7.3",
-        "to": "^1.10.0"
+        "to": "^1.12.0"
       },
       "strip-ansi": {
         "from": "^6.0.1",
-        "to": "^7.2.0"
+        "to": "^8.0.0"
       }
     },
     "depsUpdated": 20,
     "originalPackage": "react-dev-utils",
     "originalVersion": "12.0.1",
-    "processedAt": "2026-07-26T16:26:12.252Z",
+    "processedAt": "2026-12-21T08:09:48.979Z",
     "smokeTest": "failed"
   }
 }

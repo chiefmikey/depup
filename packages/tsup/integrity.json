@@ -255,35 +255,6 @@
     }
   },
   "9.0.0": {
-    "31": {
-      "changes": {
-        "cac": {
-          "from": "^7.1.0",
-          "to": "^7.1.1"
-        },
-        "chokidar": {
-          "from": "^5.0.0",
-          "to": "^6.0.1"
-        },
-        "rollup": {
-          "from": "^4.64.6",
-          "to": "^5.0.4"
-        },
-        "source-map-js": {
-          "from": "^1.2.2",
-          "to": "^1.3.0"
-        },
-        "tinyexec": {
-          "from": "^1.3.1",
-          "to": "^1.5.1"
-        }
-      },
-      "depsUpdated": 5,
-      "smokeTest": "passed",
-      "status": "failed",
-      "timestamp": "2026-12-19T08:07:43.176Z",
-      "version": "9.0.0-depup.31"
-    },
     "32": {
       "changes": {
         "cac": {
@@ -399,6 +370,35 @@
       "status": "failed",
       "timestamp": "2026-12-21T00:19:39.265Z",
       "version": "9.0.0-depup.35"
+    },
+    "36": {
+      "changes": {
+        "cac": {
+          "from": "^7.1.0",
+          "to": "^7.1.1"
+        },
+        "chokidar": {
+          "from": "^5.0.0",
+          "to": "^6.0.1"
+        },
+        "rollup": {
+          "from": "^4.64.6",
+          "to": "^5.1.0"
+        },
+        "source-map-js": {
+          "from": "^1.2.2",
+          "to": "^1.3.0"
+        },
+        "tinyexec": {
+          "from": "^1.3.1",
+          "to": "^1.6.0"
+        }
+      },
+      "depsUpdated": 5,
+      "smokeTest": "passed",
+      "status": "failed",
+      "timestamp": "2026-12-21T08:09:47.847Z",
+      "version": "9.0.0-depup.36"
     }
   }
 }
