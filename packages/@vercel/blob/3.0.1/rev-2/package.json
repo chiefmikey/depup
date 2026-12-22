@@ -1,0 +1,87 @@
+{
+  "name": "@depup/vercel__blob",
+  "version": "3.0.1-depup.2",
+  "description": "The Vercel Blob JavaScript API client (with updated dependencies)",
+  "homepage": "https://vercel.com/storage/blob",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vercel/storage.git",
+    "directory": "packages/blob"
+  },
+  "license": "Apache-2.0",
+  "sideEffects": false,
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./client": {
+      "import": "./dist/client.js",
+      "require": "./dist/client.cjs"
+    }
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "typesVersions": {
+    "*": {
+      "client": [
+        "dist/client.d.ts"
+      ]
+    }
+  },
+  "files": [
+    "dist",
+    "changes.json",
+    "README.md"
+  ],
+  "dependencies": {
+    "@vercel/oidc": "^6.0.7"
+  },
+  "devDependencies": {
+    "@edge-runtime/jest-environment": "4.0.0",
+    "@edge-runtime/types": "4.0.0",
+    "@types/jest": "30.0.0",
+    "@types/node": "24.12.2",
+    "jest": "30.3.0",
+    "jest-environment-jsdom": "30.3.0",
+    "ts-jest": "29.4.9",
+    "tsup": "8.5.1",
+    "tsconfig": "0.0.0"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "check": "biome check",
+    "publint": "npx publint",
+    "test": "pnpm run test:node && pnpm run test:edge && pnpm run test:browser",
+    "test:browser": "jest --env ./jest/jsdom-env.cjs .browser.test.ts",
+    "test:edge": "jest --env @edge-runtime/jest-environment .edge.test.ts",
+    "test:node": "jest --env node .node.test.ts",
+    "type-check": "tsc --noEmit"
+  },
+  "keywords": [
+    "@vercel/blob",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {
+      "@vercel/oidc": {
+        "from": "^6.0.4",
+        "to": "^6.0.7"
+      }
+    },
+    "depsUpdated": 1,
+    "originalPackage": "@vercel/blob",
+    "originalVersion": "3.0.1",
+    "processedAt": "2026-12-22T08:07:09.267Z",
+    "smokeTest": "failed"
+  }
+}

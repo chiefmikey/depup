@@ -1,0 +1,63 @@
+{
+  "name": "@depup/prosemirror-markdown",
+  "version": "1.14.3-depup.2",
+  "description": "ProseMirror Markdown integration (with updated dependencies)",
+  "type": "module",
+  "main": "dist/index.cjs",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    "import": "./dist/index.js",
+    "require": "./dist/index.cjs"
+  },
+  "sideEffects": false,
+  "license": "MIT",
+  "maintainers": [
+    {
+      "name": "Marijn Haverbeke",
+      "email": "marijn@haverbeke.berlin",
+      "web": "http://marijnhaverbeke.nl"
+    }
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://code.haverbeke.berlin/prosemirror/prosemirror-markdown.git"
+  },
+  "dependencies": {
+    "markdown-it": "^15.2.0",
+    "prosemirror-model": "^1.26.0"
+  },
+  "devDependencies": {
+    "@prosemirror/buildhelper": "^0.1.5",
+    "prosemirror-test-builder": "^1.0.0",
+    "punycode": "^1.4.0"
+  },
+  "scripts": {
+    "test": "pm-runtests"
+  },
+  "keywords": [
+    "prosemirror-markdown",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {
+      "markdown-it": {
+        "from": ">=14 <=15",
+        "to": "^15.2.0"
+      },
+      "prosemirror-model": {
+        "from": "^1.25.0",
+        "to": "^1.26.0"
+      }
+    },
+    "depsUpdated": 2,
+    "originalPackage": "prosemirror-markdown",
+    "originalVersion": "1.14.3",
+    "processedAt": "2026-12-22T08:07:41.712Z",
+    "smokeTest": "passed"
+  }
+}

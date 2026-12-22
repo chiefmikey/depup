@@ -1,6 +1,6 @@
 {
   "name": "@depup/prosemirror-state",
-  "version": "1.4.4-depup.0",
+  "version": "1.4.4-depup.5",
   "description": "ProseMirror editor state (with updated dependencies)",
   "type": "module",
   "main": "dist/index.cjs",
@@ -24,9 +24,9 @@
     "url": "git://github.com/prosemirror/prosemirror-state.git"
   },
   "dependencies": {
-    "prosemirror-model": "^1.25.4",
-    "prosemirror-transform": "^1.11.0",
-    "prosemirror-view": "^1.41.7"
+    "prosemirror-model": "^1.26.0",
+    "prosemirror-transform": "^1.13.1",
+    "prosemirror-view": "^1.45.0"
   },
   "devDependencies": {
     "@prosemirror/buildhelper": "^0.1.5",
@@ -47,21 +47,21 @@
     "changes": {
       "prosemirror-model": {
         "from": "^1.0.0",
-        "to": "^1.25.4"
+        "to": "^1.26.0"
       },
       "prosemirror-transform": {
         "from": "^1.0.0",
-        "to": "^1.11.0"
+        "to": "^1.13.1"
       },
       "prosemirror-view": {
         "from": "^1.27.0",
-        "to": "^1.41.7"
+        "to": "^1.45.0"
       }
     },
     "depsUpdated": 3,
     "originalPackage": "prosemirror-state",
     "originalVersion": "1.4.4",
-    "processedAt": "2026-03-19T00:39:30.702Z",
+    "processedAt": "2026-12-22T08:07:41.647Z",
     "smokeTest": "passed"
   }
 }
