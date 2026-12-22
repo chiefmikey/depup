@@ -12,20 +12,20 @@ npm install @depup/ghost
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 6.85.0 | **DepUp version**: 6.85.0-depup.4 | **Updated**: 12/21/2026 | **Import test**: failed
+**Original version**: 6.85.0 | **DepUp version**: 6.85.0-depup.5 | **Updated**: 12/22/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @aws-sdk/client-s3 | `3.1189.0` | `^3.1194.0` |
+| @aws-sdk/client-s3 | `3.1189.0` | `^3.1195.0` |
 | @better-auth/core | `1.7.30` | `^1.7.31` |
 | @better-auth/oauth-provider | `1.7.30` | `^1.7.31` |
 | @sentry/node | `7.120.4` | `^11.29.0` |
-| @tryghost/mg-clean-html | `0.13.11` | `^0.13.12` |
-| @x402/core | `2.29.0` | `^2.34.0` |
-| @x402/evm | `2.29.0` | `^2.34.0` |
-| @x402/hono | `2.29.0` | `^2.34.0` |
+| @tryghost/mg-clean-html | `0.13.11` | `^0.13.13` |
+| @x402/core | `2.29.0` | `^2.35.0` |
+| @x402/evm | `2.29.0` | `^2.35.0` |
+| @x402/hono | `2.29.0` | `^2.35.0` |
 | better-auth | `1.7.30` | `^1.7.31` |
 | cache-manager | `4.1.0` | `^7.2.12` |
 | countries-and-timezones | `3.11.0` | `^3.13.0` |
@@ -46,7 +46,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | mailgun.js | `10.4.0` | `^14.1.2` |
 | mime-types | `2.1.35` | `^3.0.2` |
 | mingo | `2.5.3` | `^7.2.8` |
-| mppx | `0.17.4` | `^0.23.5` |
+| mppx | `0.17.4` | `^0.23.7` |
 | mysql2 | `3.26.7` | `^3.27.0` |
 | nodemailer | `10.6.7` | `^10.6.10` |
 | otplib | `12.0.1` | `^13.6.0` |

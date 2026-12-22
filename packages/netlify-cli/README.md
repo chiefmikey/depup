@@ -12,28 +12,29 @@ npm install @depup/netlify-cli
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 27.31.0 | **DepUp version**: 27.31.0-depup.4 | **Updated**: 12/21/2026 | **Import test**: failed
+**Original version**: 27.33.0 | **DepUp version**: 27.33.0-depup.0 | **Updated**: 12/22/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | @fastify/static | `^10.0.0` | `^11.0.0` |
-| @inquirer/prompts | `^8.7.2` | `^10.0.1` |
+| @inquirer/prompts | `^8.7.2` | `^10.0.2` |
 | @netlify/ai | `^1.0.2` | `^1.0.4` |
 | @netlify/blobs | `^11.1.9` | `^11.1.15` |
-| @netlify/build | `^37.11.0` | `^37.11.2` |
-| @netlify/config | `^25.9.0` | `^25.9.1` |
+| @netlify/build | `^37.11.3` | `^37.11.4` |
+| @netlify/build-info | `^11.3.1` | `^11.3.2` |
+| @netlify/config | `^25.9.1` | `^25.9.2` |
 | @netlify/dev | `^5.2.6` | `^5.3.0` |
 | @netlify/dev-utils | `^6.1.1` | `^6.1.3` |
-| @netlify/edge-bundler | `^16.2.0` | `^16.2.1` |
+| @netlify/edge-bundler | `^16.2.1` | `^16.2.2` |
 | @netlify/edge-functions | `^4.0.3` | `^5.1.1` |
-| @netlify/edge-functions-bootstrap | `^3.2.0` | `^4.2.0` |
+| @netlify/edge-functions-bootstrap | `^4.1.0` | `^4.2.0` |
 | @netlify/images | `^2.0.5` | `^2.0.10` |
 | @netlify/local-functions-proxy | `^2.0.3` | `^2.0.4` |
 | @netlify/redirect-matcher | `^0.7.0` | `^0.10.0` |
 | @netlify/server-dev | `^0.1.11` | `^0.1.14` |
-| @netlify/zip-it-and-ship-it | `^16.7.0` | `^16.9.0` |
+| @netlify/zip-it-and-ship-it | `^16.9.1` | `^16.9.2` |
 | @opentelemetry/api | `~1.9.0` | `^1.10.0` |
 | chalk | `^6.0.0` | `^6.0.1` |
 | chokidar | `^5.0.0` | `^6.0.1` |
