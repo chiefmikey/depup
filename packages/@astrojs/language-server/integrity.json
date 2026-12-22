@@ -210,6 +210,31 @@
       "status": "failed",
       "timestamp": "2026-12-22T08:07:54.435Z",
       "version": "2.17.5-depup.1"
+    },
+    "2": {
+      "changes": {
+        "@volar/kit": {
+          "from": "~2.4.33",
+          "to": "^2.4.36"
+        },
+        "@volar/language-core": {
+          "from": "~2.4.33",
+          "to": "^2.4.36"
+        },
+        "@volar/language-server": {
+          "from": "~2.4.33",
+          "to": "^2.4.36"
+        },
+        "@volar/language-service": {
+          "from": "~2.4.33",
+          "to": "^2.4.36"
+        }
+      },
+      "depsUpdated": 4,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-22T17:07:26.635Z",
+      "version": "2.17.5-depup.2"
     }
   }
 }
