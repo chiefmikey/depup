@@ -1,0 +1,117 @@
+{
+  "name": "@depup/sentry__server-runtime-injection",
+  "version": "11.29.0-depup.1",
+  "description": "Runtime diagnostics-channel injection hooks for the Sentry JavaScript SDKs. Must be kept external (not bundled) when bundling a server. (with updated dependencies)",
+  "repository": {
+    "type": "git",
+    "url": "git://github.com/getsentry/sentry-javascript.git"
+  },
+  "homepage": "https://github.com/getsentry/sentry-javascript/tree/master/packages/server-runtime-injection",
+  "author": "Sentry",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.19.0 <22.0.0 || >=22.12.0 <23.0.0 || >=23.2.0"
+  },
+  "files": [
+    "/build",
+    "changes.json",
+    "README.md"
+  ],
+  "main": "build/cjs/register.js",
+  "module": "build/esm/register.js",
+  "types": "build/types/register.d.ts",
+  "exports": {
+    "./package.json": "./package.json",
+    ".": {
+      "types": "./build/types/register.d.ts",
+      "import": "./build/esm/register.js",
+      "require": "./build/cjs/register.js"
+    },
+    "./register": {
+      "types": "./build/types/register.d.ts",
+      "import": "./build/esm/register.js",
+      "require": "./build/cjs/register.js"
+    },
+    "./bun": {
+      "types": "./build/types/bun.d.ts",
+      "import": "./build/esm/bun.js",
+      "require": "./build/cjs/bun.js"
+    },
+    "./hook": {
+      "import": "./build/esm/hook.js"
+    },
+    "./import-hook": {
+      "import": "./build/import-hook.mjs"
+    }
+  },
+  "typesVersions": {
+    "*": {
+      "register": [
+        "build/types/register.d.ts"
+      ],
+      "bun": [
+        "build/types/bun.d.ts"
+      ]
+    }
+  },
+  "dependencies": {
+    "@sentry/core": "11.29.0",
+    "@sentry/server-utils": "11.29.0"
+  },
+  "devDependencies": {
+    "@apm-js-collab/code-transformer": "^0.19.0",
+    "@apm-js-collab/tracing-hooks": "^0.14.0",
+    "@sentry-internal/rollup-utils": "11.29.0",
+    "@types/node": "^20.19.0",
+    "@vercel/nft": "^1.11.16",
+    "meriyah": "^6.1.4",
+    "supports-color": "7.2.0"
+  },
+  "sideEffects": [
+    "**/import-hook.mjs"
+  ],
+  "nx": {
+    "targets": {
+      "build:transpile": {
+        "outputs": [
+          "{projectRoot}/build/esm",
+          "{projectRoot}/build/cjs",
+          "{projectRoot}/build/import-hook.mjs",
+          "{projectRoot}/build/THIRD-PARTY-LICENSES.txt"
+        ]
+      }
+    }
+  },
+  "scripts": {
+    "build": "pnpm run \"/^build:(transpile|types)$/\"",
+    "build:dev": "pnpm run build",
+    "build:transpile": "rolldown -c rollup.npm.config.mjs",
+    "build:types": "tsrs -p tsconfig.types.json",
+    "build:tarball": "pnpm pack",
+    "clean": "node ../../scripts/rm.mjs build coverage sentry-server-runtime-injection-*.tgz",
+    "lint:fix": "oxlint . --fix --type-aware",
+    "lint": "oxlint . --type-aware",
+    "lint:types": "oxlint src --type-aware --type-check",
+    "lint:es-compatibility": "node ../../scripts/es-check.mjs es2020",
+    "test:unit": "vitest run",
+    "test": "vitest run",
+    "test:watch": "vitest --watch",
+    "yalc:publish": "pnpm dlx yalc publish --push --sig"
+  },
+  "keywords": [
+    "@sentry/server-runtime-injection",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "@sentry/server-runtime-injection",
+    "originalVersion": "11.29.0",
+    "processedAt": "2026-12-22T08:08:05.345Z",
+    "smokeTest": "failed"
+  }
+}

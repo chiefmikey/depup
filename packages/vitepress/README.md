@@ -12,7 +12,7 @@ npm install @depup/vitepress
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 1.6.4 | **DepUp version**: 1.6.4-depup.62 | **Updated**: 12/21/2026 | **Import test**: failed
+**Original version**: 1.6.4 | **DepUp version**: 1.6.4-depup.63 | **Updated**: 12/22/2026 | **Import test**: failed
 
 ## What changed
 
@@ -21,9 +21,9 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @docsearch/css | `3.8.2` | `^5.3.0` |
 | @docsearch/js | `3.8.2` | `^5.3.0` |
 | @iconify-json/simple-icons | `^1.2.21` | `^1.2.107` |
-| @shikijs/core | `^2.1.0` | `^4.7.0` |
-| @shikijs/transformers | `^2.1.0` | `^4.7.0` |
-| @shikijs/types | `^2.1.0` | `^4.7.0` |
+| @shikijs/core | `^2.1.0` | `^4.8.0` |
+| @shikijs/transformers | `^2.1.0` | `^4.8.0` |
+| @shikijs/types | `^2.1.0` | `^4.8.0` |
 | @types/markdown-it | `^14.1.2` | `^14.2.0` |
 | @vitejs/plugin-vue | `^5.2.1` | `^6.1.2` |
 | @vue/devtools-api | `^7.7.0` | `^8.2.1` |
@@ -32,8 +32,8 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @vueuse/integrations | `^12.4.0` | `^15.1.0` |
 | focus-trap | `^7.6.4` | `^8.2.6` |
 | minisearch | `^7.1.1` | `^7.2.0` |
-| shiki | `^2.1.0` | `^4.7.0` |
-| vite | `^5.4.14` | `^8.4.4` |
+| shiki | `^2.1.0` | `^4.8.0` |
+| vite | `^5.4.14` | `^8.4.5` |
 | vue | `^3.5.13` | `^3.5.48` |
 
 
