@@ -12,18 +12,18 @@ npm install @depup/react-native__dev-middleware
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 0.89.1 | **DepUp version**: 0.89.1-depup.2 | **Updated**: 12/16/2026 | **Import test**: failed
+**Original version**: 0.89.1 | **DepUp version**: 0.89.1-depup.3 | **Updated**: 12/22/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @isaacs/ttlcache | `^1.4.1` | `^2.1.5` |
+| @isaacs/ttlcache | `^1.4.1` | `^3.0.1` |
 | connect | `^3.6.5` | `^3.7.0` |
 | debug | `^4.4.0` | `^4.4.3` |
 | open | `^8.4.2` | `^11.0.4` |
 | serve-static | `^1.16.2` | `^2.2.1` |
-| ws | `^7.5.10` | `^8.23.3` |
+| ws | `^7.5.10` | `^8.23.4` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/react-native__dev-middleware&labels=bug).

@@ -12,14 +12,14 @@ npm install @depup/typescript-eslint__eslint-plugin
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 8.76.0 | **DepUp version**: 8.76.0-depup.0 | **Updated**: 12/15/2026 | **Import test**: passed
+**Original version**: 8.77.0 | **DepUp version**: 8.77.0-depup.0 | **Updated**: 12/22/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | @eslint-community/regexpp | `^4.12.2` | `^4.12.4` |
-| ignore | `^7.0.5` | `^7.0.17` |
+| ignore | `^7.0.5` | `^7.0.18` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/typescript-eslint__eslint-plugin&labels=bug).

@@ -485,5 +485,28 @@
       "timestamp": "2026-12-19T00:18:26.142Z",
       "version": "9.18.0-depup.0"
     }
+  },
+  "9.19.0": {
+    "0": {
+      "changes": {
+        "@types/node": {
+          "from": "^26.6.2",
+          "to": "^26.6.12"
+        },
+        "fflate": {
+          "from": "^0.8.3",
+          "to": "^0.8.4"
+        },
+        "nanoid": {
+          "from": "^6.0.1",
+          "to": "^6.0.2"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-22T00:20:14.297Z",
+      "version": "9.19.0-depup.0"
+    }
   }
 }
