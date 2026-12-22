@@ -508,5 +508,20 @@
       "timestamp": "2026-12-17T00:18:32.990Z",
       "version": "7.10.1-depup.0"
     }
+  },
+  "8.0.0": {
+    "0": {
+      "changes": {
+        "@mongodb-js/saslprep": {
+          "from": "^1.5.0",
+          "to": "^1.6.7"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-22T00:19:29.984Z",
+      "version": "8.0.0-depup.0"
+    }
   }
 }

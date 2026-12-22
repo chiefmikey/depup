@@ -1,0 +1,109 @@
+{
+  "name": "@depup/inquirer",
+  "version": "16.0.2-depup.0",
+  "description": "A collection of common interactive command line user interfaces. (with updated dependencies)",
+  "keywords": [
+    "inquirer",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "answer",
+    "answers",
+    "ask",
+    "base",
+    "cli",
+    "command",
+    "command-line",
+    "confirm",
+    "enquirer",
+    "generate",
+    "generator",
+    "hyper",
+    "input",
+    "inquire",
+    "interface",
+    "iterm",
+    "javascript",
+    "menu",
+    "node",
+    "nodejs",
+    "prompt",
+    "promptly",
+    "prompts",
+    "question",
+    "readline",
+    "scaffold",
+    "scaffolder",
+    "scaffolding",
+    "stdin",
+    "stdout",
+    "terminal",
+    "tty",
+    "ui",
+    "yeoman",
+    "yo",
+    "zsh"
+  ],
+  "homepage": "https://github.com/SBoudrias/Inquirer.js/blob/HEAD/packages/inquirer/README.md",
+  "license": "MIT",
+  "author": "Simon Boudrias <admin@simonboudrias.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SBoudrias/Inquirer.js.git"
+  },
+  "files": [
+    "dist",
+    "changes.json",
+    "README.md"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "tsc": "tsc"
+  },
+  "dependencies": {
+    "@inquirer/ansi": "^3.0.0",
+    "@inquirer/core": "^14.0.2",
+    "@inquirer/prompts": "^10.0.2",
+    "@inquirer/type": "5.1.0",
+    "mute-stream": "^4.0.0",
+    "run-async": "^4.0.6"
+  },
+  "devDependencies": {
+    "@repo/tsconfig": "0.1.0",
+    "@types/mute-stream": "^0.0.4",
+    "rxjs": "^7.8.2",
+    "typescript": "^7.0.2"
+  },
+  "peerDependencies": {
+    "@types/node": ">=18"
+  },
+  "peerDependenciesMeta": {
+    "@types/node": {
+      "optional": true
+    }
+  },
+  "engines": {
+    "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "gitHead": "3ced602454c45d8d1c59b2cea71ae697a58bdc37",
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "inquirer",
+    "originalVersion": "16.0.2",
+    "processedAt": "2026-12-22T00:19:15.721Z",
+    "smokeTest": "passed"
+  }
+}
