@@ -12,15 +12,14 @@ npm install @depup/nestjs__config
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 12.1.1 | **DepUp version**: 12.1.1-depup.2 | **Updated**: 12/14/2026 | **Import test**: failed
+**Original version**: 12.1.2 | **DepUp version**: 12.1.2-depup.0 | **Updated**: 12/22/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| dotenv | `18.0.3` | `^18.0.10` |
 | dotenv-expand | `13.0.0` | `^1000.0.0` |
-| es-toolkit | `1.53.1` | `^1.54.0` |
+| es-toolkit | `1.53.2` | `^1.54.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/nestjs__config&labels=bug).

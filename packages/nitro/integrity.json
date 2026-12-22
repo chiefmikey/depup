@@ -574,6 +574,19 @@
       "status": "failed",
       "timestamp": "2026-12-22T00:20:15.589Z",
       "version": "3.0.261221-rc-depup.1"
+    },
+    "2": {
+      "changes": {
+        "env-runner": {
+          "from": "^0.3.13",
+          "to": "^0.3.14"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-22T16:06:47.422Z",
+      "version": "3.0.261221-rc-depup.2"
     }
   }
 }
