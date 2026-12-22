@@ -12,7 +12,7 @@ npm install @depup/astro
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 7.5.3 | **DepUp version**: 7.5.3-depup.0 | **Updated**: 12/22/2026 | **Import test**: failed
+**Original version**: 7.5.3 | **DepUp version**: 7.5.3-depup.1 | **Updated**: 12/22/2026 | **Import test**: failed
 
 ## What changed
 
@@ -21,7 +21,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | es-module-lexer | `^3.0.5` | `^3.0.6` |
 | magic-string | `^1.4.5` | `^1.5.2` |
 | rolldown | `~1.5.0` | `^1.5.1` |
-| shiki | `^4.6.1` | `^4.7.0` |
+| shiki | `^4.6.1` | `^4.8.0` |
 | tinyclip | `^1.0.3` | `^1.0.4` |
 | tinyexec | `^1.5.1` | `^1.6.0` |
 | unstorage | `^1.17.6` | `^2.0.0-beta.0` |

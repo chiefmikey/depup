@@ -12,15 +12,15 @@ npm install @depup/deck.gl
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 9.4.2 | **DepUp version**: 9.4.2-depup.2 | **Updated**: 12/12/2026 | **Import test**: failed
+**Original version**: 9.4.3 | **DepUp version**: 9.4.3-depup.0 | **Updated**: 12/22/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @loaders.gl/core | `^4.4.3` | `^5.0.7` |
-| @luma.gl/core | `^9.4.2` | `^10.0.4` |
-| @luma.gl/engine | `^9.4.2` | `^10.0.4` |
+| @loaders.gl/core | `^4.4.3` | `^5.0.11` |
+| @luma.gl/core | `^9.4.2` | `^10.0.7` |
+| @luma.gl/engine | `^9.4.2` | `^10.0.7` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/deck.gl&labels=bug).
