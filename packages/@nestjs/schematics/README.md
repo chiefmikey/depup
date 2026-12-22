@@ -12,14 +12,14 @@ npm install @depup/nestjs__schematics
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 12.0.17 | **DepUp version**: 12.0.17-depup.0 | **Updated**: 12/13/2026 | **Import test**: passed
+**Original version**: 12.1.0 | **DepUp version**: 12.1.0-depup.0 | **Updated**: 12/22/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @angular-devkit/core | `22.2.7` | `^22.3.1` |
-| @angular-devkit/schematics | `22.2.7` | `^22.3.1` |
+| @angular-devkit/core | `22.3.0` | `^22.3.2` |
+| @angular-devkit/schematics | `22.3.0` | `^22.3.2` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/nestjs__schematics&labels=bug).

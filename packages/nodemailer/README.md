@@ -12,7 +12,7 @@ npm install @depup/nodemailer
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 10.6.10 | **DepUp version**: 10.6.10-depup.0 | **Updated**: 12/21/2026 | **Import test**: passed
+**Original version**: 11.1.0 | **DepUp version**: 11.1.0-depup.0 | **Updated**: 12/22/2026 | **Import test**: passed
 
 ## What changed
 

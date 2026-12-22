@@ -12,14 +12,15 @@ npm install @depup/prosemirror-view
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 1.44.4 | **DepUp version**: 1.44.4-depup.0 | **Updated**: 12/14/2026 | **Import test**: passed
+**Original version**: 1.45.0 | **DepUp version**: 1.45.0-depup.0 | **Updated**: 12/22/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| prosemirror-model | `^1.25.12` | `^1.25.13` |
+| prosemirror-model | `^1.25.12` | `^1.26.0` |
 | prosemirror-state | `^1.0.0` | `^1.4.4` |
+| prosemirror-transform | `^1.13.0` | `^1.13.1` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/prosemirror-view&labels=bug).

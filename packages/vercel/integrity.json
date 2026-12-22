@@ -7156,6 +7156,14 @@
       "status": "failed",
       "timestamp": "2026-12-22T08:07:20.917Z",
       "version": "69.7.0-depup.0"
+    },
+    "1": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-22T16:08:01.919Z",
+      "version": "69.7.0-depup.1"
     }
   }
 }
