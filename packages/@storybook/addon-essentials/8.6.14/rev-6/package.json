@@ -1,6 +1,6 @@
 {
   "name": "@depup/storybook__addon-essentials",
-  "version": "8.6.14-depup.1",
+  "version": "8.6.14-depup.6",
   "description": "Curated addons to bring out the best of Storybook (with updated dependencies)",
   "keywords": [
     "@storybook/addon-essentials",
@@ -115,13 +115,13 @@
     "@storybook/addon-actions": "^9.0.8",
     "@storybook/addon-backgrounds": "^9.0.8",
     "@storybook/addon-controls": "^9.0.8",
-    "@storybook/addon-docs": "^10.4.0",
+    "@storybook/addon-docs": "^11.1.0",
     "@storybook/addon-highlight": "8.6.14",
     "@storybook/addon-measure": "^9.0.8",
     "@storybook/addon-outline": "^9.0.8",
     "@storybook/addon-toolbars": "^9.0.8",
     "@storybook/addon-viewport": "^9.0.8",
-    "ts-dedent": "^2.2.0"
+    "ts-dedent": "^2.3.0"
   },
   "devDependencies": {
     "typescript": "^5.7.3"
@@ -179,7 +179,7 @@
       },
       "@storybook/addon-docs": {
         "from": "8.6.14",
-        "to": "^10.4.0"
+        "to": "^11.1.0"
       },
       "@storybook/addon-measure": {
         "from": "8.6.14",
@@ -199,13 +199,13 @@
       },
       "ts-dedent": {
         "from": "^2.0.0",
-        "to": "^2.2.0"
+        "to": "^2.3.0"
       }
     },
     "depsUpdated": 9,
     "originalPackage": "@storybook/addon-essentials",
     "originalVersion": "8.6.14",
-    "processedAt": "2026-05-15T07:22:16.823Z",
+    "processedAt": "2026-12-22T16:07:09.627Z",
     "smokeTest": "failed"
   }
 }

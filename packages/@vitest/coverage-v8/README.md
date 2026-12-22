@@ -12,7 +12,7 @@ npm install @depup/vitest__coverage-v8
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 5.1.2 | **DepUp version**: 5.1.2-depup.2 | **Updated**: 12/16/2026 | **Import test**: passed
+**Original version**: 5.1.2 | **DepUp version**: 5.1.2-depup.3 | **Updated**: 12/22/2026 | **Import test**: passed
 
 ## What changed
 
@@ -21,6 +21,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @vitest/istanbul-lib-coverage | `^2.1.1` | `^2.2.0` |
 | @vitest/istanbul-lib-report | `^2.1.1` | `^2.2.0` |
 | ast-v8-to-istanbul | `^1.0.8` | `^1.1.1` |
+| magicast | `^0.5.5` | `^0.6.0` |
 | tinyrainbow | `^3.2.0` | `^3.2.1` |
 
 

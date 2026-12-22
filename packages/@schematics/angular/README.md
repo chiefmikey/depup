@@ -12,13 +12,13 @@ npm install @depup/schematics__angular
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 22.3.2 | **DepUp version**: 22.3.2-depup.3 | **Updated**: 12/18/2026 | **Import test**: failed
+**Original version**: 22.3.2 | **DepUp version**: 22.3.2-depup.4 | **Updated**: 12/22/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| oxc-parser | `0.158.0` | `^0.163.0` |
+| oxc-parser | `0.158.0` | `^0.164.0` |
 | typescript | `6.0.3` | `^7.1.2` |
 
 

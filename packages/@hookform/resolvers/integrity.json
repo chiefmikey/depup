@@ -369,5 +369,15 @@
       "timestamp": "2026-12-20T16:07:11.519Z",
       "version": "7.0.24-depup.2"
     }
+  },
+  "7.0.25": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-22T16:06:46.238Z",
+      "version": "7.0.25-depup.0"
+    }
   }
 }

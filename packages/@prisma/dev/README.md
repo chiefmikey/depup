@@ -12,15 +12,15 @@ npm install @depup/prisma__dev
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 0.27.0 | **DepUp version**: 0.27.0-depup.2 | **Updated**: 12/12/2026 | **Import test**: failed
+**Original version**: 0.27.0 | **DepUp version**: 0.27.0-depup.3 | **Updated**: 12/22/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @electric-sql/pglite | `0.6.1` | `^0.6.3` |
-| @electric-sql/pglite-pgvector | `0.1.1` | `^0.1.3` |
-| @electric-sql/pglite-tools | `0.5.1` | `^0.5.3` |
+| @electric-sql/pglite | `0.6.1` | `^0.6.4` |
+| @electric-sql/pglite-pgvector | `0.1.1` | `^0.2.0` |
+| @electric-sql/pglite-tools | `0.5.1` | `^0.5.4` |
 | foreground-child | `3.3.1` | `^4.0.3` |
 | remeda | `2.33.4` | `^2.62.4` |
 | std-env | `3.10.0` | `^4.3.0` |
