@@ -1,0 +1,46 @@
+{
+  "name": "@depup/supabase__cli-linux-x64",
+  "version": "3.8.0-depup.1",
+  "description": "Supabase CLI binary (linux-x64) (with updated dependencies)",
+  "homepage": "https://github.com/supabase/cli#readme",
+  "bugs": {
+    "url": "https://github.com/supabase/cli/issues"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/supabase/cli.git",
+    "directory": "packages/cli-linux-x64"
+  },
+  "files": [
+    "bin/",
+    "changes.json",
+    "README.md"
+  ],
+  "os": [
+    "linux"
+  ],
+  "cpu": [
+    "x64"
+  ],
+  "libc": [
+    "glibc"
+  ],
+  "preferUnplugged": true,
+  "keywords": [
+    "@supabase/cli-linux-x64",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "@supabase/cli-linux-x64",
+    "originalVersion": "3.8.0",
+    "processedAt": "2026-12-23T08:08:53.327Z",
+    "smokeTest": "failed"
+  }
+}

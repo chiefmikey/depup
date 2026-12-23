@@ -695,6 +695,14 @@
       "status": "failed",
       "timestamp": "2026-12-23T00:20:25.555Z",
       "version": "5.2.1-depup.0"
+    },
+    "1": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-23T08:08:34.651Z",
+      "version": "5.2.1-depup.1"
     }
   }
 }
