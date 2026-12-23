@@ -12,13 +12,13 @@ npm install @depup/testcafe
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.7.9 | **DepUp version**: 3.7.9-depup.4 | **Updated**: 12/18/2026 | **Import test**: failed
+**Original version**: 3.7.9 | **DepUp version**: 3.7.9-depup.5 | **Updated**: 12/23/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @babel/core | `^7.23.2` | `^8.1.8` |
+| @babel/core | `^7.23.2` | `^8.1.9` |
 | @babel/plugin-proposal-decorators | `^7.23.2` | `^8.1.7` |
 | @babel/plugin-transform-async-generator-functions | `^7.25.4` | `^8.1.5` |
 | @babel/plugin-transform-async-to-generator | `^7.22.5` | `^8.1.5` |
@@ -47,7 +47,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | dedent | `^0.4.0` | `^1.7.2` |
 | del | `^3.0.0` | `^9.0.1` |
 | device-specs | `^1.0.0` | `^1.0.1` |
-| devtools-protocol | `0.0.1109433` | `^0.0.1775685` |
+| devtools-protocol | `0.0.1109433` | `^0.0.1781000` |
 | diff | `^8.0.3` | `^9.0.0` |
 | elegant-spinner | `^1.0.1` | `^3.0.0` |
 | emittery | `^0.4.1` | `^2.2.0` |
@@ -85,7 +85,8 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | set-cookie-parser | `^2.5.1` | `^4.1.1` |
 | source-map-support | `^0.5.16` | `^0.5.21` |
 | strip-bom | `^2.0.0` | `^5.0.0` |
-| testcafe-browser-tools | `2.0.26` | `^2.0.27` |
+| testcafe-browser-tools | `2.0.26` | `^2.1.0` |
+| testcafe-hammerhead | `31.7.9` | `^31.7.10` |
 | testcafe-legacy-api | `5.1.8` | `^5.1.9` |
 | testcafe-reporter-json | `^2.1.0` | `^2.2.0` |
 | testcafe-reporter-xunit | `^2.2.1` | `^2.2.3` |

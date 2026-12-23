@@ -2,11 +2,11 @@
   "bumped": {
     "@babel/core": {
       "from": "^7.23.2",
-      "to": "^8.1.5"
+      "to": "^8.1.9"
     },
     "@babel/plugin-proposal-decorators": {
       "from": "^7.23.2",
-      "to": "^8.1.5"
+      "to": "^8.1.7"
     },
     "@babel/plugin-transform-async-generator-functions": {
       "from": "^7.25.4",
@@ -26,7 +26,7 @@
     },
     "@babel/plugin-transform-exponentiation-operator": {
       "from": "^7.22.5",
-      "to": "^8.1.5"
+      "to": "^8.1.8"
     },
     "@babel/plugin-transform-for-of": {
       "from": "^7.22.15",
@@ -50,7 +50,7 @@
     },
     "@babel/preset-flow": {
       "from": "^7.22.15",
-      "to": "^8.1.5"
+      "to": "^8.1.7"
     },
     "@babel/preset-react": {
       "from": "^7.22.15",
@@ -58,7 +58,7 @@
     },
     "@babel/runtime": {
       "from": "^7.23.2",
-      "to": "^8.1.5"
+      "to": "^8.1.8"
     },
     "@types/node": {
       "from": "20.14.5",
@@ -118,7 +118,7 @@
     },
     "devtools-protocol": {
       "from": "0.0.1109433",
-      "to": "^0.0.1768055"
+      "to": "^0.0.1781000"
     },
     "diff": {
       "from": "^8.0.3",
@@ -258,7 +258,7 @@
     },
     "set-cookie-parser": {
       "from": "^2.5.1",
-      "to": "^4.0.0"
+      "to": "^4.1.1"
     },
     "source-map-support": {
       "from": "^0.5.16",
@@ -267,6 +267,14 @@
     "strip-bom": {
       "from": "^2.0.0",
       "to": "^5.0.0"
+    },
+    "testcafe-browser-tools": {
+      "from": "2.0.26",
+      "to": "^2.1.0"
+    },
+    "testcafe-hammerhead": {
+      "from": "31.7.9",
+      "to": "^31.7.10"
     },
     "testcafe-legacy-api": {
       "from": "5.1.8",
@@ -286,9 +294,9 @@
     },
     "typescript": {
       "from": "4.9.5",
-      "to": "^7.0.2"
+      "to": "^7.1.2"
     }
   },
-  "timestamp": "2026-12-11T02:01:40.476Z",
-  "totalUpdated": 72
+  "timestamp": "2026-12-23T16:07:48.994Z",
+  "totalUpdated": 74
 }

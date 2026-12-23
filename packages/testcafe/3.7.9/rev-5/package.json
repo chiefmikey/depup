@@ -2,7 +2,7 @@
   "name": "@depup/testcafe",
   "description": "Automated browser testing for the modern web development stack. (with updated dependencies)",
   "license": "MIT",
-  "version": "3.7.9-depup.0",
+  "version": "3.7.9-depup.5",
   "author": {
     "name": "Developer Express Inc.",
     "url": "https://www.devexpress.com/"
@@ -66,23 +66,23 @@
     "test-functional-local-headless-chrome-esm": "npm run build && npm run test-functional-local-headless-chrome-run-esm"
   },
   "dependencies": {
-    "@babel/core": "^8.1.5",
-    "@babel/plugin-proposal-decorators": "^8.1.5",
+    "@babel/core": "^8.1.9",
+    "@babel/plugin-proposal-decorators": "^8.1.7",
     "@babel/plugin-syntax-dynamic-import": "^7.8.3",
     "@babel/plugin-syntax-import-meta": "^7.10.4",
     "@babel/plugin-transform-async-generator-functions": "^8.1.5",
     "@babel/plugin-transform-async-to-generator": "^8.1.5",
     "@babel/plugin-transform-class-properties": "^8.1.5",
     "@babel/plugin-transform-class-static-block": "^8.1.5",
-    "@babel/plugin-transform-exponentiation-operator": "^8.1.5",
+    "@babel/plugin-transform-exponentiation-operator": "^8.1.8",
     "@babel/plugin-transform-for-of": "^8.1.5",
     "@babel/plugin-transform-object-rest-spread": "^8.1.5",
     "@babel/plugin-transform-private-methods": "^8.1.5",
     "@babel/plugin-transform-runtime": "^8.1.6",
     "@babel/preset-env": "^8.1.5",
-    "@babel/preset-flow": "^8.1.5",
+    "@babel/preset-flow": "^8.1.7",
     "@babel/preset-react": "^8.1.5",
-    "@babel/runtime": "^8.1.5",
+    "@babel/runtime": "^8.1.8",
     "@types/node": "^26.6.12",
     "address": "^2.0.3",
     "async-exit-hook": "^2.0.1",
@@ -99,7 +99,7 @@
     "dedent": "^1.7.2",
     "del": "^9.0.1",
     "device-specs": "^1.0.1",
-    "devtools-protocol": "^0.0.1768055",
+    "devtools-protocol": "^0.0.1781000",
     "diff": "^9.0.0",
     "elegant-spinner": "^3.0.0",
     "email-validator": "^2.0.4",
@@ -144,11 +144,11 @@
     "resolve-from": "^5.0.0",
     "sanitize-filename": "^1.6.5",
     "semver": "^7.8.6",
-    "set-cookie-parser": "^4.0.0",
+    "set-cookie-parser": "^4.1.1",
     "source-map-support": "^0.5.21",
     "strip-bom": "^5.0.0",
-    "testcafe-browser-tools": "2.0.26",
-    "testcafe-hammerhead": "31.7.9",
+    "testcafe-browser-tools": "^2.1.0",
+    "testcafe-hammerhead": "^31.7.10",
     "testcafe-legacy-api": "^5.1.9",
     "testcafe-reporter-json": "^2.2.0",
     "testcafe-reporter-list": "^2.2.0",
@@ -159,7 +159,7 @@
     "time-limit-promise": "^1.0.4",
     "tmp": "0.2.7",
     "tree-kill": "^1.2.2",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "unquote": "^1.1.1",
     "url-to-options": "^2.0.0"
   },
@@ -250,11 +250,11 @@
     "changes": {
       "@babel/core": {
         "from": "^7.23.2",
-        "to": "^8.1.5"
+        "to": "^8.1.9"
       },
       "@babel/plugin-proposal-decorators": {
         "from": "^7.23.2",
-        "to": "^8.1.5"
+        "to": "^8.1.7"
       },
       "@babel/plugin-transform-async-generator-functions": {
         "from": "^7.25.4",
@@ -274,7 +274,7 @@
       },
       "@babel/plugin-transform-exponentiation-operator": {
         "from": "^7.22.5",
-        "to": "^8.1.5"
+        "to": "^8.1.8"
       },
       "@babel/plugin-transform-for-of": {
         "from": "^7.22.15",
@@ -298,7 +298,7 @@
       },
       "@babel/preset-flow": {
         "from": "^7.22.15",
-        "to": "^8.1.5"
+        "to": "^8.1.7"
       },
       "@babel/preset-react": {
         "from": "^7.22.15",
@@ -306,7 +306,7 @@
       },
       "@babel/runtime": {
         "from": "^7.23.2",
-        "to": "^8.1.5"
+        "to": "^8.1.8"
       },
       "@types/node": {
         "from": "20.14.5",
@@ -366,7 +366,7 @@
       },
       "devtools-protocol": {
         "from": "0.0.1109433",
-        "to": "^0.0.1768055"
+        "to": "^0.0.1781000"
       },
       "diff": {
         "from": "^8.0.3",
@@ -506,7 +506,7 @@
       },
       "set-cookie-parser": {
         "from": "^2.5.1",
-        "to": "^4.0.0"
+        "to": "^4.1.1"
       },
       "source-map-support": {
         "from": "^0.5.16",
@@ -515,6 +515,14 @@
       "strip-bom": {
         "from": "^2.0.0",
         "to": "^5.0.0"
+      },
+      "testcafe-browser-tools": {
+        "from": "2.0.26",
+        "to": "^2.1.0"
+      },
+      "testcafe-hammerhead": {
+        "from": "31.7.9",
+        "to": "^31.7.10"
       },
       "testcafe-legacy-api": {
         "from": "5.1.8",
@@ -534,13 +542,13 @@
       },
       "typescript": {
         "from": "4.9.5",
-        "to": "^7.0.2"
+        "to": "^7.1.2"
       }
     },
-    "depsUpdated": 72,
+    "depsUpdated": 74,
     "originalPackage": "testcafe",
     "originalVersion": "3.7.9",
-    "processedAt": "2026-12-11T02:01:59.723Z",
+    "processedAt": "2026-12-23T16:08:03.019Z",
     "smokeTest": "failed"
   }
 }

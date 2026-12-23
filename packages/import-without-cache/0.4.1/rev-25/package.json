@@ -1,7 +1,7 @@
 {
   "name": "@depup/import-without-cache",
   "type": "module",
-  "version": "0.4.1-depup.20",
+  "version": "0.4.1-depup.25",
   "description": "Import ES modules without cache. (with updated dependencies)",
   "author": "Kevin Deng <sxzz@sxzz.moe>",
   "license": "MIT",
@@ -70,7 +70,7 @@
     "depsUpdated": 0,
     "originalPackage": "import-without-cache",
     "originalVersion": "0.4.1",
-    "processedAt": "2026-12-21T08:09:36.508Z",
+    "processedAt": "2026-12-23T16:07:43.517Z",
     "smokeTest": "passed"
   }
 }

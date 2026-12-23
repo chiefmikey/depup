@@ -1,13 +1,5 @@
 {
   "0.4.1": {
-    "20": {
-      "changes": {},
-      "depsUpdated": 0,
-      "smokeTest": "passed",
-      "status": "failed",
-      "timestamp": "2026-12-21T08:09:36.928Z",
-      "version": "0.4.1-depup.20"
-    },
     "21": {
       "changes": {},
       "depsUpdated": 0,
@@ -39,6 +31,14 @@
       "status": "failed",
       "timestamp": "2026-12-23T08:07:39.442Z",
       "version": "0.4.1-depup.24"
+    },
+    "25": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "passed",
+      "status": "failed",
+      "timestamp": "2026-12-23T16:07:44.013Z",
+      "version": "0.4.1-depup.25"
     }
   }
 }

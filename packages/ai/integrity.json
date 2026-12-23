@@ -2463,6 +2463,14 @@
       "status": "failed",
       "timestamp": "2026-12-23T00:20:58.350Z",
       "version": "7.1.18-depup.1"
+    },
+    "2": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-23T16:06:38.162Z",
+      "version": "7.1.18-depup.2"
     }
   }
 }
