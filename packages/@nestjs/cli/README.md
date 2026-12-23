@@ -12,7 +12,7 @@ npm install @depup/nestjs__cli
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 12.1.0 | **DepUp version**: 12.1.0-depup.0 | **Updated**: 12/22/2026 | **Import test**: failed
+**Original version**: 12.1.0 | **DepUp version**: 12.1.0-depup.1 | **Updated**: 12/23/2026 | **Import test**: failed
 
 ## What changed
 
@@ -25,7 +25,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @nestjs/schematics | `^12.0.13` | `^12.1.0` |
 | ansis | `4.5.0` | `^4.6.0` |
 | chokidar | `5.0.0` | `^6.0.1` |
-| minimatch | `11.0.10` | `^11.0.21` |
+| minimatch | `11.0.10` | `^11.0.22` |
 | ora | `9.4.1` | `^10.0.0` |
 | typescript | `~6.0.2` | `^7.1.2` |
 

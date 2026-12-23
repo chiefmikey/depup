@@ -2663,5 +2663,32 @@
       "timestamp": "2026-12-18T00:21:52.817Z",
       "version": "58.1.4-depup.2"
     }
+  },
+  "58.1.5": {
+    "0": {
+      "changes": {
+        "@babel/runtime": {
+          "from": "^7.20.0",
+          "to": "^8.1.8"
+        },
+        "@ungap/structured-clone": {
+          "from": "^1.3.0",
+          "to": "^1.4.0"
+        },
+        "pretty-format": {
+          "from": "^29.7.0",
+          "to": "^30.5.1"
+        },
+        "react-refresh": {
+          "from": "^0.14.2",
+          "to": "^0.19.0"
+        }
+      },
+      "depsUpdated": 4,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-23T00:21:45.112Z",
+      "version": "58.1.5-depup.0"
+    }
   }
 }

@@ -12,7 +12,7 @@ npm install @depup/gatsby
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 5.16.1 | **DepUp version**: 5.16.1-depup.144 | **Updated**: 12/22/2026 | **Import test**: failed
+**Original version**: 5.16.2 | **DepUp version**: 5.16.2-depup.0 | **Updated**: 12/23/2026 | **Import test**: failed
 
 ## What changed
 
@@ -49,7 +49,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | address | `1.2.2` | `^2.0.3` |
 | anser | `^2.1.1` | `^2.4.0` |
 | autoprefixer | `^10.4.14` | `^10.7.1` |
-| axios | `^1.6.4` | `^1.22.0` |
+| axios | `^1.13.5` | `^1.23.0` |
 | babel-loader | `^8.3.0` | `^10.1.1` |
 | better-opn | `^2.1.1` | `^3.0.2` |
 | body-parser | `^2.2.2` | `^2.4.0` |
@@ -82,7 +82,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | fastq | `^1.15.0` | `^1.20.5` |
 | find-cache-dir | `^3.3.2` | `^6.0.0` |
 | fs-extra | `^11.2.0` | `^11.4.1` |
-| glob | `^7.2.3` | `^15.0.9` |
+| glob | `^7.2.3` | `^15.0.10` |
 | globby | `^11.1.0` | `^17.0.0` |
 | got | `^11.8.6` | `^16.3.2` |
 | graphql | `^16.7.1` | `^17.1.0` |
@@ -96,7 +96,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | lmdb | `2.5.3` | `^3.5.12` |
 | lodash | `^4.17.21` | `^4.18.1` |
 | meant | `^1.0.3` | `^2.0.1` |
-| memoizee | `^0.4.15` | `^0.4.17` |
+| memoizee | `^0.4.15` | `^0.4.18` |
 | micromatch | `^4.0.5` | `^4.0.8` |
 | mime | `^3.0.0` | `^4.1.2` |
 | mini-css-extract-plugin | `1.6.2` | `^2.10.2` |
@@ -104,7 +104,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | moment | `^2.29.4` | `^2.31.0` |
 | multer | `^2.0.1` | `^2.5.0` |
 | node-fetch | `^2.6.11` | `^3.3.2` |
-| node-html-parser | `^5.4.2` | `^9.0.22` |
+| node-html-parser | `^7.1.0` | `^9.0.22` |
 | p-defer | `^3.0.0` | `^4.0.1` |
 | path-to-regexp | `0.1.12` | `^9.0.1` |
 | postcss | `^8.4.24` | `^8.5.35` |
@@ -117,13 +117,13 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | semver | `^7.5.3` | `^7.8.6` |
 | signal-exit | `^3.0.7` | `^4.1.0` |
 | slugify | `^1.6.6` | `^1.6.9` |
-| socket.io | `^4.8.1` | `^4.8.4` |
-| socket.io-client | `^4.8.1` | `^4.8.4` |
+| socket.io | `^4.8.3` | `^4.8.4` |
+| socket.io-client | `^4.8.3` | `^4.8.4` |
 | stack-trace | `^0.0.10` | `^1.0.0` |
 | string-similarity | `^1.2.2` | `^4.0.4` |
 | strip-ansi | `^6.0.1` | `^8.0.0` |
 | style-loader | `^2.0.0` | `^4.0.0` |
-| style-to-object | `^0.4.1` | `^2.0.2` |
+| style-to-object | `^0.4.1` | `^2.0.3` |
 | terser-webpack-plugin | `^5.3.9` | `^5.6.1` |
 | tmp | `^0.2.1` | `^0.2.7` |
 | uuid | `^8.3.2` | `^14.0.3` |

@@ -273,6 +273,23 @@
       "status": "published",
       "timestamp": "2026-12-11T02:07:37.379Z",
       "version": "9.5.1-depup.2"
+    },
+    "3": {
+      "changes": {
+        "axios": {
+          "from": "^1.20.0",
+          "to": "^1.23.0"
+        },
+        "joi": {
+          "from": "^18.2.9",
+          "to": "^18.3.2"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-23T00:18:22.641Z",
+      "version": "9.5.1-depup.3"
     }
   }
 }

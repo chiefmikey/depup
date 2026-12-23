@@ -12,22 +12,26 @@ npm install @depup/sanity
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 7.1.0 | **DepUp version**: 7.1.0-depup.5 | **Updated**: 12/22/2026 | **Import test**: failed
+**Original version**: 7.1.0 | **DepUp version**: 7.1.0-depup.6 | **Updated**: 12/23/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | @isaacs/ttlcache | `^2.1.5` | `^3.0.1` |
+| @portabletext/react | `^8.0.2` | `^8.0.3` |
+| @sanity/cli | `^8.42.0` | `^8.43.1` |
 | @sanity/comlink | `^4.0.3` | `^4.1.2` |
 | @sanity/presentation-comlink | `^2.2.3` | `^2.2.6` |
 | @sanity/sdk | `^3.21.0` | `^3.22.0` |
 | @sanity/sdk-react | `^3.21.0` | `^3.22.0` |
+| @sanity/ui | `^4.4.16` | `^4.4.17` |
 | @sentry/react | `^11.23.0` | `^11.29.0` |
 | @tanstack/react-virtual | `^3.14.32` | `^3.15.4` |
 | i18next | `^27.2.11` | `^27.2.16` |
 | motion | `^15.0.2` | `^15.0.3` |
 | react-i18next | `^18.0.3` | `^18.0.4` |
+| react-rx | `^7.1.0` | `^7.1.1` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/sanity&labels=bug).
