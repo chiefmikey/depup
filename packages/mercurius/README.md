@@ -12,7 +12,7 @@ npm install @depup/mercurius
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 16.14.3 | **DepUp version**: 16.14.3-depup.0 | **Updated**: 12/15/2026 | **Import test**: passed
+**Original version**: 16.14.3 | **DepUp version**: 16.14.3-depup.1 | **Updated**: 12/23/2026 | **Import test**: passed
 
 ## What changed
 
@@ -22,12 +22,12 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @fastify/static | `^10.1.0` | `^11.0.0` |
 | @fastify/websocket | `^11.0.0` | `^11.3.8` |
 | fastify-plugin | `^6.0.0` | `^6.0.1` |
-| mqemitter | `^7.0.0` | `^7.1.0` |
+| mqemitter | `^7.0.0` | `^7.2.0` |
 | safe-stable-stringify | `^3.0.0` | `^3.0.1` |
 | secure-json-parse | `^4.1.0` | `^4.1.1` |
 | single-user-cache | `^2.0.0` | `^2.1.0` |
 | tiny-lru | `^13.1.0` | `^13.1.1` |
-| ws | `^8.2.2` | `^8.23.2` |
+| ws | `^8.2.2` | `^8.23.4` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/mercurius&labels=bug).

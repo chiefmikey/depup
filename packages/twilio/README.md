@@ -12,13 +12,13 @@ npm install @depup/twilio
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 6.4.1 | **DepUp version**: 6.4.1-depup.0 | **Updated**: 12/17/2026 | **Import test**: passed
+**Original version**: 6.4.1 | **DepUp version**: 6.4.1-depup.1 | **Updated**: 12/23/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| axios | `^1.13.5` | `^1.22.0` |
+| axios | `^1.13.5` | `^1.23.0` |
 | dayjs | `^1.11.9` | `^1.11.23` |
 | https-proxy-agent | `^5.0.0` | `^9.1.0` |
 | qs | `^6.14.1` | `^6.17.2` |

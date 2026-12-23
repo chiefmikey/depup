@@ -12,13 +12,13 @@ npm install @depup/typesense
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.3.0 | **DepUp version**: 3.3.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 3.3.0 | **DepUp version**: 3.3.0-depup.1 | **Updated**: 12/23/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| axios | `^1.15.0` | `^1.22.0` |
+| axios | `^1.15.0` | `^1.23.0` |
 | tslib | `^2.8.1` | `^2.9.1` |
 
 
