@@ -858,6 +858,19 @@
       "status": "failed",
       "timestamp": "2026-12-22T16:07:38.882Z",
       "version": "8.4.5-depup.2"
+    },
+    "3": {
+      "changes": {
+        "rolldown": {
+          "from": "~1.5.1",
+          "to": "^1.6.0"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-23T16:06:38.966Z",
+      "version": "8.4.5-depup.3"
     }
   }
 }

@@ -12,11 +12,14 @@ npm install @depup/vite
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 8.4.5 | **DepUp version**: 8.4.5-depup.2 | **Updated**: 12/22/2026 | **Import test**: failed
+**Original version**: 8.4.5 | **DepUp version**: 8.4.5-depup.3 | **Updated**: 12/23/2026 | **Import test**: failed
 
 ## What changed
 
-No dependencies were updated (all already at latest).
+| Dependency | Original | Updated |
+|------------|----------|--------|
+| rolldown | `~1.5.1` | `^1.6.0` |
+
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/vite&labels=bug).
 
