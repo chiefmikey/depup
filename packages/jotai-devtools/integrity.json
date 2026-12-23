@@ -622,6 +622,51 @@
       "status": "failed",
       "timestamp": "2026-12-11T01:54:25.544Z",
       "version": "0.15.1-depup.1"
+    },
+    "2": {
+      "changes": {
+        "@mantine/code-highlight": {
+          "from": "7.17.4",
+          "to": "^9.9.1"
+        },
+        "@mantine/core": {
+          "from": "7.17.4",
+          "to": "^9.9.1"
+        },
+        "@mantine/hooks": {
+          "from": "7.17.4",
+          "to": "^9.9.1"
+        },
+        "@redux-devtools/extension": {
+          "from": "^4.0.0",
+          "to": "^4.0.1"
+        },
+        "jsondiffpatch": {
+          "from": "^0.7.6",
+          "to": "^0.7.7"
+        },
+        "react-base16-styling": {
+          "from": "^0.10.0",
+          "to": "^0.10.1"
+        },
+        "react-error-boundary": {
+          "from": "^6.1.6",
+          "to": "^6.1.7"
+        },
+        "react-json-tree": {
+          "from": "^0.20.0",
+          "to": "^0.20.1"
+        },
+        "react-resizable-panels": {
+          "from": "2.1.7",
+          "to": "^4.28.0"
+        }
+      },
+      "depsUpdated": 9,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-23T00:19:20.742Z",
+      "version": "0.15.1-depup.2"
     }
   }
 }

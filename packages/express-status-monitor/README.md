@@ -12,17 +12,17 @@ npm install @depup/express-status-monitor
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 1.3.4 | **DepUp version**: 1.3.4-depup.9 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 1.3.4 | **DepUp version**: 1.3.4-depup.10 | **Updated**: 12/23/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| axios | `0.26.0` | `^1.22.0` |
+| axios | `0.26.0` | `^1.23.0` |
 | debug | `4.1.1` | `^4.4.3` |
 | handlebars | `^4.7.7` | `^4.7.10` |
 | on-headers | `1.0.2` | `^1.1.0` |
-| pidusage | `2.0.18` | `^4.1.0` |
+| pidusage | `2.0.18` | `^4.1.1` |
 | socket.io | `^2.4.1` | `^4.8.4` |
 
 
