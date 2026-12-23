@@ -223,6 +223,14 @@
       "status": "failed",
       "timestamp": "2026-12-23T08:07:28.397Z",
       "version": "6.4.0-depup.1"
+    },
+    "2": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-23T16:07:55.615Z",
+      "version": "6.4.0-depup.2"
     }
   }
 }
