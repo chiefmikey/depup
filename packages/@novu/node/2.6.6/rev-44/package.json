@@ -1,6 +1,6 @@
 {
   "name": "@depup/novu__node",
-  "version": "2.6.6-depup.39",
+  "version": "2.6.6-depup.44",
   "description": "Notification Management Framework (with updated dependencies)",
   "main": "build/main/index.js",
   "typings": "build/main/index.d.ts",
@@ -19,13 +19,13 @@
     "node": ">=10"
   },
   "dependencies": {
-    "axios": "^1.18.1",
+    "axios": "^1.23.0",
     "axios-retry": "^4.5.0",
-    "handlebars": "^4.7.9",
+    "handlebars": "^4.7.10",
     "lodash.get": "^4.4.2",
     "lodash.merge": "^4.6.2",
-    "uuid": "^14.0.1",
-    "@novu/shared": "^2.8.0"
+    "uuid": "^14.0.3",
+    "@novu/shared": "^2.10.0"
   },
   "devDependencies": {
     "@types/jest": "29.5.2",
@@ -89,7 +89,7 @@
     "changes": {
       "axios": {
         "from": "^1.6.8",
-        "to": "^1.18.1"
+        "to": "^1.23.0"
       },
       "axios-retry": {
         "from": "^3.8.0",
@@ -97,21 +97,21 @@
       },
       "handlebars": {
         "from": "^4.7.7",
-        "to": "^4.7.9"
+        "to": "^4.7.10"
       },
       "uuid": {
         "from": "^9.0.1",
-        "to": "^14.0.1"
+        "to": "^14.0.3"
       },
       "@novu/shared": {
         "from": "2.6.6",
-        "to": "^2.8.0"
+        "to": "^2.10.0"
       }
     },
     "depsUpdated": 5,
     "originalPackage": "@novu/node",
     "originalVersion": "2.6.6",
-    "processedAt": "2026-07-14T00:25:21.767Z",
+    "processedAt": "2026-12-23T08:07:21.981Z",
     "smokeTest": "passed"
   }
 }

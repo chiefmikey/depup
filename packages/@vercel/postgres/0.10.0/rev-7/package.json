@@ -1,6 +1,6 @@
 {
   "name": "@depup/vercel__postgres",
-  "version": "0.10.0-depup.2",
+  "version": "0.10.0-depup.7",
   "description": "Connect to Vercel Postgres databases on the Edge (with updated dependencies)",
   "homepage": "https://vercel.com",
   "repository": {
@@ -36,9 +36,9 @@
     "testEnvironment": "node"
   },
   "dependencies": {
-    "@neondatabase/serverless": "^1.1.0",
-    "bufferutil": "^4.1.0",
-    "ws": "^8.20.0"
+    "@neondatabase/serverless": "^1.2.2",
+    "bufferutil": "^4.3.0",
+    "ws": "^8.23.4"
   },
   "devDependencies": {
     "@changesets/cli": "2.27.7",
@@ -80,21 +80,21 @@
     "changes": {
       "@neondatabase/serverless": {
         "from": "^0.9.3",
-        "to": "^1.1.0"
+        "to": "^1.2.2"
       },
       "bufferutil": {
         "from": "^4.0.8",
-        "to": "^4.1.0"
+        "to": "^4.3.0"
       },
       "ws": {
         "from": "^8.17.1",
-        "to": "^8.20.0"
+        "to": "^8.23.4"
       }
     },
     "depsUpdated": 3,
     "originalPackage": "@vercel/postgres",
     "originalVersion": "0.10.0",
-    "processedAt": "2026-04-17T16:27:29.812Z",
+    "processedAt": "2026-12-23T08:07:41.900Z",
     "smokeTest": "failed"
   }
 }
