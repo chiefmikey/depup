@@ -12,17 +12,17 @@ npm install @depup/globalart__nestcord
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 2.4.0 | **DepUp version**: 2.4.0-depup.14 | **Updated**: 12/17/2026 | **Import test**: failed
+**Original version**: 2.4.0 | **DepUp version**: 2.4.0-depup.15 | **Updated**: 12/23/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | @globalart/text-utils | `^1.0.4` | `^4.3.0` |
-| @nestjs/axios | `^4.0.0` | `^12.0.2` |
-| @nestjs/schedule | `^6.0.0` | `^12.0.4` |
-| axios | `^1.9.0` | `^1.22.0` |
-| cron | `4.4.0` | `^5.0.0` |
+| @nestjs/axios | `^4.0.0` | `^12.0.3` |
+| @nestjs/schedule | `^6.0.0` | `^12.0.5` |
+| axios | `^1.9.0` | `^1.23.0` |
+| cron | `4.4.0` | `^5.0.1` |
 | lavalink-client | `^2.5.3` | `^2.11.2` |
 | path-to-regexp | `^8.0.0` | `^9.0.1` |
 
