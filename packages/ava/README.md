@@ -12,7 +12,7 @@ npm install @depup/ava
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 8.6.1 | **DepUp version**: 8.6.1-depup.2 | **Updated**: 12/23/2026 | **Import test**: failed
+**Original version**: 8.6.1 | **DepUp version**: 8.6.1-depup.3 | **Updated**: 12/24/2026 | **Import test**: failed
 
 ## What changed
 
@@ -25,6 +25,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | cli-truncate | `^6.1.1` | `^6.2.1` |
 | globby | `^16.2.4` | `^17.0.0` |
 | indent-string | `^5.0.0` | `^6.0.0` |
+| memoize | `^11.0.0` | `^12.0.0` |
 | p-map | `^7.1.1` | `^7.1.2` |
 | plur | `^6.0.0` | `^7.0.0` |
 | write-file-atomic | `^7.0.1` | `^8.0.0` |

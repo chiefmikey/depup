@@ -1,0 +1,58 @@
+{
+  "name": "@depup/postgres-array",
+  "main": "index.js",
+  "version": "4.0.0-depup.0",
+  "description": "Parse postgres array columns (with updated dependencies)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bendrucker/postgres-array.git"
+  },
+  "author": {
+    "name": "Ben Drucker",
+    "email": "bvdrucker@gmail.com",
+    "url": "bendrucker.me"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "standard && tape test.js",
+    "test:property": "tape test-property.mjs",
+    "test:types": "tsc -p tsconfig.json"
+  },
+  "types": "index.d.ts",
+  "keywords": [
+    "postgres-array",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "postgres",
+    "array",
+    "parser"
+  ],
+  "dependencies": {},
+  "devDependencies": {
+    "@hegeldev/hegel": "^0.6.7",
+    "standard": "^17.0.0",
+    "tape": "^5.0.0",
+    "typescript": "^7.1.2"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "readme.md",
+    "changes.json",
+    "README.md"
+  ],
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "postgres-array",
+    "originalVersion": "4.0.0",
+    "processedAt": "2026-12-24T08:07:52.351Z",
+    "smokeTest": "passed"
+  }
+}
