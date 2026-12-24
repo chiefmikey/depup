@@ -447,5 +447,20 @@
       "timestamp": "2026-12-19T08:08:20.813Z",
       "version": "1.7.31-depup.0"
     }
+  },
+  "1.7.32": {
+    "0": {
+      "changes": {
+        "zod": {
+          "from": "^4.6.6",
+          "to": "^4.6.7"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-24T08:08:27.468Z",
+      "version": "1.7.32-depup.0"
+    }
   }
 }

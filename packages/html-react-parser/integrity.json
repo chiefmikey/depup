@@ -313,6 +313,19 @@
       "status": "failed",
       "timestamp": "2026-12-18T00:21:44.820Z",
       "version": "6.1.13-depup.2"
+    },
+    "3": {
+      "changes": {
+        "react-property": {
+          "from": "2.0.2",
+          "to": "^2.1.0"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-24T08:08:44.586Z",
+      "version": "6.1.13-depup.3"
     }
   }
 }
