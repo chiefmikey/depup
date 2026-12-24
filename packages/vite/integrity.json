@@ -872,5 +872,15 @@
       "timestamp": "2026-12-23T16:06:38.966Z",
       "version": "8.4.5-depup.3"
     }
+  },
+  "8.4.6": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-24T08:08:39.082Z",
+      "version": "8.4.6-depup.0"
+    }
   }
 }
