@@ -12,13 +12,13 @@ npm install @depup/bull
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 4.16.5 | **DepUp version**: 4.16.5-depup.16 | **Updated**: 12/20/2026 | **Import test**: passed
+**Original version**: 4.16.5 | **DepUp version**: 4.16.5-depup.17 | **Updated**: 12/24/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| cron-parser | `^4.9.0` | `^5.11.0` |
+| cron-parser | `^4.9.0` | `^5.12.0` |
 | get-port | `^5.1.1` | `^7.2.0` |
 | ioredis | `^5.3.2` | `^6.2.0` |
 | lodash | `^4.17.21` | `^4.18.1` |
