@@ -12,14 +12,11 @@ npm install @depup/nitro
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.0.261221-rc | **DepUp version**: 3.0.261221-rc-depup.2 | **Updated**: 12/22/2026 | **Import test**: failed
+**Original version**: 3.0.26122300 | **DepUp version**: 3.0.26122300-depup.0 | **Updated**: 12/24/2026 | **Import test**: failed
 
 ## What changed
 
-| Dependency | Original | Updated |
-|------------|----------|--------|
-| env-runner | `^0.3.13` | `^0.3.14` |
-
+No dependencies were updated (all already at latest).
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/nitro&labels=bug).
 

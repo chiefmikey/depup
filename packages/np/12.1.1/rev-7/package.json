@@ -1,6 +1,6 @@
 {
   "name": "@depup/np",
-  "version": "12.1.1-depup.2",
+  "version": "12.1.1-depup.7",
   "description": "A better `npm publish` (with updated dependencies)",
   "license": "MIT",
   "repository": "sindresorhus/np",
@@ -46,14 +46,14 @@
     "clipboardy": "^5.3.2",
     "cosmiconfig": "^10.0.1",
     "del": "^9.0.1",
-    "escape-goat": "^4.0.0",
-    "execa": "^10.1.0",
+    "escape-goat": "^5.0.0",
+    "execa": "^10.2.1",
     "exit-hook": "^5.1.0",
     "github-url-from-git": "^1.5.0",
     "hosted-git-info": "^10.1.1",
-    "ignore-walk": "^9.0.0",
+    "ignore-walk": "^9.0.1",
     "import-local": "^3.2.0",
-    "inquirer": "^14.2.3",
+    "inquirer": "^16.0.2",
     "is-installed-globally": "^1.0.1",
     "is-interactive": "^2.0.0",
     "is-scoped": "^3.0.0",
@@ -66,13 +66,13 @@
     "npm-name": "^8.1.1",
     "onetime": "^8.0.0",
     "open": "^11.0.4",
-    "p-memoize": "^8.0.0",
+    "p-memoize": "^9.0.0",
     "package-directory": "^8.2.0",
     "path-exists": "^5.0.0",
     "read-package-up": "^12.0.0",
     "read-pkg": "^10.1.0",
     "rxjs": "^7.8.2",
-    "semver": "^7.8.5",
+    "semver": "^7.8.6",
     "symbol-observable": "^4.0.0",
     "terminal-link": "^5.0.0",
     "update-notifier": "^7.3.1"
@@ -147,9 +147,13 @@
         "from": "^8.0.1",
         "to": "^9.0.1"
       },
+      "escape-goat": {
+        "from": "^4.0.0",
+        "to": "^5.0.0"
+      },
       "execa": {
         "from": "^9.6.1",
-        "to": "^10.1.0"
+        "to": "^10.2.1"
       },
       "hosted-git-info": {
         "from": "^9.0.2",
@@ -157,11 +161,11 @@
       },
       "ignore-walk": {
         "from": "^8.0.0",
-        "to": "^9.0.0"
+        "to": "^9.0.1"
       },
       "inquirer": {
         "from": "^14.0.2",
-        "to": "^14.2.3"
+        "to": "^16.0.2"
       },
       "is-installed-globally": {
         "from": "^1.0.0",
@@ -175,15 +179,19 @@
         "from": "^11.0.0",
         "to": "^11.0.4"
       },
+      "p-memoize": {
+        "from": "^8.0.0",
+        "to": "^9.0.0"
+      },
       "semver": {
         "from": "^7.7.4",
-        "to": "^7.8.5"
+        "to": "^7.8.6"
       }
     },
-    "depsUpdated": 13,
+    "depsUpdated": 15,
     "originalPackage": "np",
     "originalVersion": "12.1.1",
-    "processedAt": "2026-10-09T00:38:31.706Z",
+    "processedAt": "2026-12-24T00:18:11.410Z",
     "smokeTest": "failed"
   }
 }

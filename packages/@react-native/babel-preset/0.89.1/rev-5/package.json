@@ -1,6 +1,6 @@
 {
   "name": "@depup/react-native__babel-preset",
-  "version": "0.89.1-depup.0",
+  "version": "0.89.1-depup.5",
   "description": "Babel preset for React Native applications (with updated dependencies)",
   "repository": {
     "type": "git",
@@ -33,7 +33,7 @@
     "changes.json"
   ],
   "dependencies": {
-    "@babel/core": "^8.1.8",
+    "@babel/core": "^8.1.9",
     "@babel/plugin-proposal-export-default-from": "^8.1.5",
     "@babel/plugin-syntax-dynamic-import": "^7.8.3",
     "@babel/plugin-syntax-export-default-from": "^8.1.5",
@@ -59,7 +59,7 @@
     "@babel/plugin-transform-unicode-property-regex": "^8.1.5",
     "@babel/plugin-transform-unicode-regex": "^8.1.5",
     "@react-native/babel-plugin-codegen": "0.89.1",
-    "flow-parser": "^0.347.0",
+    "flow-parser": "^0.353.0",
     "babel-plugin-transform-flow-enums": "^0.0.2",
     "react-refresh": "^0.19.0"
   },
@@ -70,7 +70,7 @@
     "changes": {
       "@babel/core": {
         "from": "^7.25.2",
-        "to": "^8.1.8"
+        "to": "^8.1.9"
       },
       "@babel/plugin-proposal-export-default-from": {
         "from": "^7.24.7",
@@ -158,7 +158,7 @@
       },
       "flow-parser": {
         "from": "0.336.0",
-        "to": "^0.347.0"
+        "to": "^0.353.0"
       },
       "react-refresh": {
         "from": "^0.14.0",
@@ -168,7 +168,7 @@
     "depsUpdated": 24,
     "originalPackage": "@react-native/babel-preset",
     "originalVersion": "0.89.1",
-    "processedAt": "2026-12-15T16:12:34.177Z",
+    "processedAt": "2026-12-24T00:19:05.866Z",
     "smokeTest": "passed"
   }
 }

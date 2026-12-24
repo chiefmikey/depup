@@ -409,5 +409,20 @@
       "timestamp": "2026-12-11T16:14:03.736Z",
       "version": "4.8.1-depup.2"
     }
+  },
+  "4.9.0": {
+    "0": {
+      "changes": {
+        "semver": {
+          "from": "^7.7.3",
+          "to": "^7.8.6"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-24T00:18:29.590Z",
+      "version": "4.9.0-depup.0"
+    }
   }
 }
