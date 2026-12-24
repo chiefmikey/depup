@@ -1,0 +1,26 @@
+{
+  "bumped": {
+    "postgres-array": {
+      "from": "~3.0.1",
+      "to": "^3.0.4"
+    },
+    "postgres-bytea": {
+      "from": "~3.0.0",
+      "to": "^3.0.1"
+    },
+    "postgres-date": {
+      "from": "~2.1.0",
+      "to": "^2.1.2"
+    },
+    "postgres-interval": {
+      "from": "^3.0.0",
+      "to": "^4.2.0"
+    },
+    "postgres-range": {
+      "from": "^1.1.1",
+      "to": "^1.1.4"
+    }
+  },
+  "timestamp": "2026-12-24T00:18:03.290Z",
+  "totalUpdated": 5
+}

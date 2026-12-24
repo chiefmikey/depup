@@ -2540,5 +2540,28 @@
       "timestamp": "2026-12-18T16:06:51.022Z",
       "version": "4.17.4-depup.2"
     }
+  },
+  "4.17.5": {
+    "0": {
+      "changes": {
+        "@formatjs/intl-localematcher": {
+          "from": "^0.10.1",
+          "to": "^0.10.4"
+        },
+        "@swc/core": {
+          "from": "~1.16.0",
+          "to": "^1.16.32"
+        },
+        "negotiator": {
+          "from": "^1.0.0",
+          "to": "^1.1.0"
+        }
+      },
+      "depsUpdated": 3,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-24T00:18:27.350Z",
+      "version": "4.17.5-depup.0"
+    }
   }
 }

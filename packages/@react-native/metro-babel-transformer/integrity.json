@@ -93,23 +93,6 @@
     }
   },
   "0.89.1": {
-    "0": {
-      "changes": {
-        "@babel/core": {
-          "from": "^7.25.2",
-          "to": "^8.1.8"
-        },
-        "flow-parser": {
-          "from": "0.336.0",
-          "to": "^0.347.0"
-        }
-      },
-      "depsUpdated": 2,
-      "smokeTest": "passed",
-      "status": "published",
-      "timestamp": "2026-12-15T16:12:17.900Z",
-      "version": "0.89.1-depup.0"
-    },
     "1": {
       "changes": {
         "@babel/core": {
@@ -177,6 +160,23 @@
       "status": "published",
       "timestamp": "2026-12-23T08:07:16.608Z",
       "version": "0.89.1-depup.4"
+    },
+    "5": {
+      "changes": {
+        "@babel/core": {
+          "from": "^7.25.2",
+          "to": "^8.1.9"
+        },
+        "flow-parser": {
+          "from": "0.336.0",
+          "to": "^0.353.0"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-24T00:20:01.434Z",
+      "version": "0.89.1-depup.5"
     }
   }
 }

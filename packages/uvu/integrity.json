@@ -47,6 +47,31 @@
       "status": "failed",
       "timestamp": "2026-04-13T16:38:16.417Z",
       "version": "0.5.6-depup.1"
+    },
+    "2": {
+      "changes": {
+        "dequal": {
+          "from": "^2.0.0",
+          "to": "^2.0.3"
+        },
+        "diff": {
+          "from": "^5.0.0",
+          "to": "^10.0.1"
+        },
+        "kleur": {
+          "from": "^4.0.3",
+          "to": "^4.1.5"
+        },
+        "sade": {
+          "from": "^1.7.3",
+          "to": "^1.8.1"
+        }
+      },
+      "depsUpdated": 4,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-24T00:18:46.498Z",
+      "version": "0.5.6-depup.2"
     }
   }
 }

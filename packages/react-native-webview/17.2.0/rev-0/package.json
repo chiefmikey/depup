@@ -1,0 +1,96 @@
+{
+  "name": "@depup/react-native-webview",
+  "version": "17.2.0-depup.0",
+  "description": "React Native WebView component for iOS, Android, macOS, and Windows (with updated dependencies)",
+  "homepage": "https://github.com/react-native-webview/react-native-webview#readme",
+  "license": "MIT",
+  "author": "Jamon Holmgren <jamon@infinite.red>",
+  "contributors": [
+    "Thibault Malbranche <malbranche.thibault@gmail.com>"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/react-native-webview/react-native-webview.git",
+    "directory": "packages/react-native-webview"
+  },
+  "files": [
+    "android/src",
+    "android/build.gradle",
+    "android/gradle.properties",
+    "apple",
+    "ios",
+    "macos",
+    "windows",
+    "lib",
+    "src",
+    "index.js",
+    "index.d.ts",
+    "react-native-webview.podspec",
+    "Package.swift",
+    "react-native.config.js",
+    "changes.json",
+    "README.md"
+  ],
+  "main": "index.js",
+  "typings": "index.d.ts",
+  "react-native": "src/index.ts",
+  "scripts": {
+    "build": "babel --extensions \".ts,.tsx\" --out-dir lib src",
+    "prepare:types": "tsc --noEmit false --emitDeclarationOnly --declaration --rootDir src --outDir lib",
+    "test": "jest --runInBand",
+    "version": "bun install --cwd ../.. --lockfile-only --ignore-scripts"
+  },
+  "dependencies": {
+    "escape-string-regexp": "^5.0.0",
+    "invariant": "2.2.4"
+  },
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*"
+  },
+  "codegenConfig": {
+    "name": "RNCWebViewSpec",
+    "type": "all",
+    "jsSrcsDir": "./src",
+    "android": {
+      "javaPackageName": "com.reactnativecommunity.webview"
+    },
+    "ios": {
+      "componentProvider": {
+        "RNCWebView": "RNCWebView"
+      },
+      "modulesProvider": {
+        "RNCWebViewModule": "RNCWebViewModule"
+      }
+    }
+  },
+  "main-internal": "src/index.ts",
+  "rn-docs": {
+    "title": "Webview",
+    "type": "Component"
+  },
+  "swiftpmConfig": {
+    "name": "react-native-webview"
+  },
+  "keywords": [
+    "react-native-webview",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {
+      "escape-string-regexp": {
+        "from": "^4.0.0",
+        "to": "^5.0.0"
+      }
+    },
+    "depsUpdated": 1,
+    "originalPackage": "react-native-webview",
+    "originalVersion": "17.2.0",
+    "processedAt": "2026-12-24T00:18:41.249Z",
+    "smokeTest": "failed"
+  }
+}

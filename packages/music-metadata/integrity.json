@@ -532,5 +532,15 @@
       "timestamp": "2026-12-22T00:20:28.657Z",
       "version": "13.6.4-depup.0"
     }
+  },
+  "13.6.5": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-24T00:18:16.057Z",
+      "version": "13.6.5-depup.0"
+    }
   }
 }
