@@ -12,14 +12,13 @@ npm install @depup/mercurius-auth
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 6.0.1 | **DepUp version**: 6.0.1-depup.0 | **Updated**: 12/15/2026 | **Import test**: passed
+**Original version**: 6.1.0 | **DepUp version**: 6.1.0-depup.0 | **Updated**: 12/24/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @fastify/error | `^4.0.0` | `^5.0.0` |
-| fastify-plugin | `^5.0.0` | `^6.0.1` |
+| @fastify/error | `^4.3.0` | `^5.0.0` |
 | graphql | `^16.2.0` | `^17.1.0` |
 
 

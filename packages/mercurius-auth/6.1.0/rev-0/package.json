@@ -1,0 +1,85 @@
+{
+  "name": "@depup/mercurius-auth",
+  "version": "6.1.0-depup.0",
+  "description": "Mercurius Auth Plugin adds configurable Authentication and Authorization support to Mercurius. (with updated dependencies)",
+  "main": "index.js",
+  "types": "types/index.d.ts",
+  "scripts": {
+    "unit": "borp --timeout 300000 --reporter spec 'test/**/*.js'",
+    "cov": "borp --coverage --check-coverage --lines 100 --functions 100 --statements 100 --branches 100 --timeout 300000 --reporter spec 'test/**/*.js'",
+    "lint": "npm run lint:standard && npm run lint:typescript",
+    "lint:standard": "standard | snazzy",
+    "lint:typescript": "standard --parser @typescript-eslint/parser --plugin @typescript-eslint/eslint-plugin types/**/*.ts | snazzy",
+    "typescript": "tstyche",
+    "test": "npm run lint && npm run unit && npm run typescript"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mercurius-js/auth.git"
+  },
+  "author": "Jonny Green <hello@jonnydgreen.com>",
+  "contributors": [
+    {
+      "name": "Matteo Collina",
+      "email": "hello@matteocollina.com"
+    }
+  ],
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/mercurius-js/auth/issues"
+  },
+  "homepage": "https://github.com/mercurius-js/auth",
+  "devDependencies": {
+    "@fastify/pre-commit": "^2.2.1",
+    "@mercuriusjs/federation": "^5.0.0",
+    "@mercuriusjs/gateway": "^5.0.0",
+    "@sinonjs/fake-timers": "^15.5.0",
+    "@types/node": "^26.6.12",
+    "@types/ws": "^8.5.3",
+    "@typescript-eslint/eslint-plugin": "^8.76.0",
+    "@typescript-eslint/parser": "^8.76.0",
+    "autocannon": "^9.0.0",
+    "borp": "^1.0.1",
+    "concurrently": "^10.1.0",
+    "fastify": "^5.12.10",
+    "mercurius": "^16.0.0",
+    "snazzy": "^9.0.0",
+    "standard": "^17.0.0",
+    "tstyche": "^7.2.5",
+    "typescript": "^6.0.3",
+    "wait-on": "^9.5.1"
+  },
+  "dependencies": {
+    "@fastify/error": "^5.0.0",
+    "fastify-plugin": "^6.0.1",
+    "graphql": "^17.1.0"
+  },
+  "pre-commit": [
+    "lint"
+  ],
+  "keywords": [
+    "mercurius-auth",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {
+      "@fastify/error": {
+        "from": "^4.3.0",
+        "to": "^5.0.0"
+      },
+      "graphql": {
+        "from": "^16.2.0",
+        "to": "^17.1.0"
+      }
+    },
+    "depsUpdated": 2,
+    "originalPackage": "mercurius-auth",
+    "originalVersion": "6.1.0",
+    "processedAt": "2026-12-24T16:06:01.823Z",
+    "smokeTest": "passed"
+  }
+}

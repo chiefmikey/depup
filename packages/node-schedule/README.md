@@ -12,13 +12,13 @@ npm install @depup/node-schedule
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 2.1.2 | **DepUp version**: 2.1.2-depup.3 | **Updated**: 12/20/2026 | **Import test**: failed
+**Original version**: 2.1.2 | **DepUp version**: 2.1.2-depup.4 | **Updated**: 12/24/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| cron-parser | `^4.2.0` | `^5.11.0` |
+| cron-parser | `^4.2.0` | `^5.12.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/node-schedule&labels=bug).

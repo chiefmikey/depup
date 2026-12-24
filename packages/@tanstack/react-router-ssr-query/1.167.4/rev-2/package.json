@@ -1,0 +1,103 @@
+{
+  "name": "@depup/tanstack__react-router-ssr-query",
+  "version": "1.167.4-depup.2",
+  "description": "Modern and scalable routing for React applications (with updated dependencies)",
+  "author": "Tanner Linsley",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TanStack/router.git",
+    "directory": "packages/react-router-ssr-query"
+  },
+  "homepage": "https://tanstack.com/router",
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/tannerlinsley"
+  },
+  "keywords": [
+    "@tanstack/react-router-ssr-query",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "react",
+    "location",
+    "router",
+    "routing",
+    "async",
+    "async router",
+    "typescript"
+  ],
+  "type": "module",
+  "types": "dist/esm/index.d.ts",
+  "main": "dist/cjs/index.cjs",
+  "module": "dist/esm/index.js",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/esm/index.d.ts",
+        "default": "./dist/esm/index.js"
+      },
+      "require": {
+        "types": "./dist/cjs/index.d.cts",
+        "default": "./dist/cjs/index.cjs"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "src",
+    "changes.json",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20.19"
+  },
+  "dependencies": {
+    "@tanstack/router-ssr-query-core": "1.169.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.0.1",
+    "react": "~19.3.1",
+    "react-dom": "~19.3.1",
+    "@tanstack/react-router": "1.172.1",
+    "@tanstack/react-query": ">=5.102.0",
+    "vite": "*",
+    "vitest": "^5.1.1",
+    "jsdom": "^25.0.1",
+    "@eslint-react/eslint-plugin": "^1.26.2",
+    "eslint-plugin-react-hooks": "^5.1.0",
+    "@types/react": "^19.2.8",
+    "@types/react-dom": "^19.2.3",
+    "@arethetypeswrong/cli": "^0.18.4",
+    "publint": "^0.3.16",
+    "rimraf": "^6.1.2"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0 || >=19.0.0",
+    "react-dom": ">=18.0.0 || >=19.0.0",
+    "@tanstack/query-core": ">=5.102.0",
+    "@tanstack/react-router": ">=1.170.33",
+    "@tanstack/react-query": ">=5.102.0"
+  },
+  "scripts": {
+    "clean": "rimraf ./dist && rimraf ./coverage",
+    "test:eslint": "eslint ./src",
+    "test:types": "tsc",
+    "test:unit": "exit 0; vitest",
+    "test:unit:dev": "pnpm run test:unit --watch",
+    "test:build": "publint --strict && attw --ignore-rules no-resolution --pack .",
+    "build": "tsdown"
+  },
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "@tanstack/react-router-ssr-query",
+    "originalVersion": "1.167.4",
+    "processedAt": "2026-12-24T16:06:21.365Z",
+    "smokeTest": "failed"
+  }
+}
