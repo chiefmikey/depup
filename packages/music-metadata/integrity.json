@@ -542,5 +542,20 @@
       "timestamp": "2026-12-24T00:18:16.057Z",
       "version": "13.6.5-depup.0"
     }
+  },
+  "13.7.0": {
+    "0": {
+      "changes": {
+        "strtok3": {
+          "from": "^10.10.1",
+          "to": "^10.11.0"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-24T16:06:47.967Z",
+      "version": "13.7.0-depup.0"
+    }
   }
 }

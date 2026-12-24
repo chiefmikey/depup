@@ -107,6 +107,19 @@
       "status": "failed",
       "timestamp": "2026-12-24T08:07:56.725Z",
       "version": "17.2.0-depup.1"
+    },
+    "2": {
+      "changes": {
+        "escape-string-regexp": {
+          "from": "^4.0.0",
+          "to": "^5.0.0"
+        }
+      },
+      "depsUpdated": 1,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-24T16:07:07.045Z",
+      "version": "17.2.0-depup.2"
     }
   }
 }
