@@ -884,35 +884,6 @@
     }
   },
   "0.89.1": {
-    "2": {
-      "changes": {
-        "@babel/core": {
-          "from": "^7.25.2",
-          "to": "^8.1.8"
-        },
-        "@babel/parser": {
-          "from": "^7.29.9",
-          "to": "^8.1.8"
-        },
-        "flow-parser": {
-          "from": "0.336.0",
-          "to": "^0.347.0"
-        },
-        "tinyglobby": {
-          "from": "^0.2.15",
-          "to": "^0.2.17"
-        },
-        "yargs": {
-          "from": "^17.6.2",
-          "to": "^18.2.1"
-        }
-      },
-      "depsUpdated": 5,
-      "smokeTest": "failed",
-      "status": "failed",
-      "timestamp": "2026-12-16T16:06:48.993Z",
-      "version": "0.89.1-depup.2"
-    },
     "3": {
       "changes": {
         "@babel/core": {
@@ -1028,6 +999,35 @@
       "status": "failed",
       "timestamp": "2026-12-23T00:20:08.996Z",
       "version": "0.89.1-depup.6"
+    },
+    "7": {
+      "changes": {
+        "@babel/core": {
+          "from": "^7.25.2",
+          "to": "^8.1.9"
+        },
+        "@babel/parser": {
+          "from": "^7.29.9",
+          "to": "^8.1.9"
+        },
+        "flow-parser": {
+          "from": "0.336.0",
+          "to": "^0.353.0"
+        },
+        "tinyglobby": {
+          "from": "^0.2.15",
+          "to": "^0.2.17"
+        },
+        "yargs": {
+          "from": "^17.6.2",
+          "to": "^18.2.1"
+        }
+      },
+      "depsUpdated": 5,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-24T00:18:10.204Z",
+      "version": "0.89.1-depup.7"
     }
   }
 }

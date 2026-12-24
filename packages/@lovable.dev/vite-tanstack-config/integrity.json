@@ -1839,5 +1839,24 @@
       "timestamp": "2026-12-20T00:35:40.535Z",
       "version": "2.32.1-depup.0"
     }
+  },
+  "2.32.2": {
+    "0": {
+      "changes": {
+        "@tanstack/devtools-vite": {
+          "from": "^0.8.1",
+          "to": "^0.8.8"
+        },
+        "lightningcss": {
+          "from": "^1.30.0",
+          "to": "^1.33.0"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-24T00:17:55.975Z",
+      "version": "2.32.2-depup.0"
+    }
   }
 }

@@ -913,6 +913,14 @@
       "status": "failed",
       "timestamp": "2026-12-23T16:07:47.007Z",
       "version": "1.96.0-depup.1"
+    },
+    "2": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-24T00:19:32.652Z",
+      "version": "1.96.0-depup.2"
     }
   }
 }

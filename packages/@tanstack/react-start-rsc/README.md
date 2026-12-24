@@ -12,7 +12,7 @@ npm install @depup/tanstack__react-start-rsc
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 0.1.70 | **DepUp version**: 0.1.70-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 0.1.72 | **DepUp version**: 0.1.72-depup.0 | **Updated**: 12/24/2026 | **Import test**: passed
 
 ## What changed
 

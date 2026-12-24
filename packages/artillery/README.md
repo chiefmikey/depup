@@ -12,23 +12,23 @@ npm install @depup/artillery
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 2.0.34 | **DepUp version**: 2.0.34-depup.65 | **Updated**: 12/23/2026 | **Import test**: passed
+**Original version**: 2.0.34 | **DepUp version**: 2.0.34-depup.66 | **Updated**: 12/24/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @aws-sdk/client-cloudwatch | `^3.1101.0` | `^3.1196.0` |
-| @aws-sdk/client-cloudwatch-logs | `^3.1101.0` | `^3.1196.0` |
-| @aws-sdk/client-ec2 | `^3.1101.0` | `^3.1196.0` |
-| @aws-sdk/client-ecs | `^3.1101.0` | `^3.1196.0` |
-| @aws-sdk/client-iam | `^3.1101.0` | `^3.1196.0` |
-| @aws-sdk/client-lambda | `^3.1101.0` | `^3.1196.0` |
-| @aws-sdk/client-s3 | `^3.1101.0` | `^3.1196.0` |
-| @aws-sdk/client-sqs | `^3.1101.0` | `^3.1196.0` |
-| @aws-sdk/client-ssm | `^3.1101.0` | `^3.1196.0` |
-| @aws-sdk/client-sts | `^3.1101.0` | `^3.1196.0` |
-| @aws-sdk/credential-providers | `^3.1101.0` | `^3.1196.0` |
+| @aws-sdk/client-cloudwatch | `^3.1101.0` | `^3.1197.0` |
+| @aws-sdk/client-cloudwatch-logs | `^3.1101.0` | `^3.1197.0` |
+| @aws-sdk/client-ec2 | `^3.1101.0` | `^3.1197.0` |
+| @aws-sdk/client-ecs | `^3.1101.0` | `^3.1197.0` |
+| @aws-sdk/client-iam | `^3.1101.0` | `^3.1197.0` |
+| @aws-sdk/client-lambda | `^3.1101.0` | `^3.1197.0` |
+| @aws-sdk/client-s3 | `^3.1101.0` | `^3.1197.0` |
+| @aws-sdk/client-sqs | `^3.1101.0` | `^3.1197.0` |
+| @aws-sdk/client-ssm | `^3.1101.0` | `^3.1197.0` |
+| @aws-sdk/client-sts | `^3.1101.0` | `^3.1197.0` |
+| @aws-sdk/credential-providers | `^3.1101.0` | `^3.1197.0` |
 | @azure/arm-containerinstance | `^9.1.0` | `^11.0.0` |
 | @azure/identity | `^4.13.1` | `^4.14.1` |
 | @azure/storage-blob | `^12.30.0` | `^12.34.0` |
