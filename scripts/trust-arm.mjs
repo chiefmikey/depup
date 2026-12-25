@@ -59,8 +59,9 @@ export const STUCK_FAILED_REVISIONS = 3;
 const BACKOFF_MS = 30_000;
 const MAX_ATTEMPTS = 4;
 // This many packages in a row refused for rate means the limit is on: stop and
-// leave the rest to the next run.
-export const MAX_CONSECUTIVE_DEFERRED = 3;
+// leave the rest to the next run. Each one waits 30+60+120 s, and the longest
+// refusal npm was measured to hold is 381 s (2026-12-25), so four is over twice that.
+export const MAX_CONSECUTIVE_DEFERRED = 4;
 export const LEDGER_VERSION = 3;
 const REGISTRY = 'https://registry.npmjs.org';
 const LOOKUPS_AT_ONCE = 8;

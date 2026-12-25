@@ -727,6 +727,10 @@ describe('rate limits', () => {
     expect(readJson(ledgerFile).armed).toStrictEqual({});
   });
 
+  it('waits out over twice the longest refusal measured before stopping', () => {
+    expect(MAX_CONSECUTIVE_DEFERRED * (30 + 60 + 120)).toBeGreaterThan(2 * 381);
+  });
+
   it('does not create over a registration it could not revoke', async () => {
     const ledgerFile = newLedgerFile();
     await writeLedger(
