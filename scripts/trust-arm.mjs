@@ -33,7 +33,7 @@ import { parseArgs, promisify } from 'node:util';
 import semver from 'semver';
 
 import { ensureSession } from './npm-session.mjs';
-import { flattenPackageName } from './utilities.mjs';
+import { flattenPackageName, SMOKE_HARNESS } from './utilities.mjs';
 
 const execFileAsync = promisify(execFile);
 
@@ -119,6 +119,15 @@ export function publishedSince(integrityData, since) {
   );
 }
 
+// A failed revision that still says something: any failure, except a smoke-test
+// verdict from an older harness, which the current one will retry.
+function isLivingFailure(revision) {
+  return (
+    revision?.status === 'failed' &&
+    (revision.smokeTest !== 'failed' || revision.harness === SMOKE_HARNESS)
+  );
+}
+
 /**
  * Published names whose latest version has failed STUCK_FAILED_REVISIONS or
  * more revisions with none published, so the factory cannot publish them now.
@@ -133,8 +142,7 @@ export function stuckNames(existing) {
     const revisions = Object.values(data[latest] ?? {});
     if (
       !revisions.some((revision) => revision?.status === 'published') &&
-      revisions.filter((revision) => revision?.status === 'failed').length >=
-        STUCK_FAILED_REVISIONS
+      revisions.filter(isLivingFailure).length >= STUCK_FAILED_REVISIONS
     ) {
       stuck.add(publishedName(entry.name));
     }

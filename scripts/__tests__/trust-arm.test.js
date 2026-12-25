@@ -32,6 +32,7 @@ import {
   stuckNames,
   writeLedger,
 } from '../trust-arm.mjs';
+import { SMOKE_HARNESS } from '../utilities.mjs';
 
 const HOUR = 3_600_000;
 const NOW = Date.parse('2026-06-10T12:00:00.000Z');
@@ -170,9 +171,26 @@ describe('stuckNames', () => {
     Object.fromEntries(
       Array.from({ length: count }, (_, index) => [
         `rev-${index}`,
-        { status: 'failed' },
+        { harness: SMOKE_HARNESS, smokeTest: 'failed', status: 'failed' },
       ]),
     );
+
+  it('keeps flagging failures the smoke test did not cause, not old verdicts', () => {
+    const entry = (name, revision) => ({
+      integrityData: {
+        '1.0.0': { 0: revision, 1: revision, 2: revision },
+      },
+      name,
+    });
+
+    const stuck = stuckNames([
+      entry('blocked', { smokeTest: 'passed', status: 'failed' }),
+      entry('old-verdict', { smokeTest: 'failed', status: 'failed' }),
+    ]);
+
+    expect(stuck.size).toBe(1);
+    expect([...stuck][0]).toContain('blocked');
+  });
 
   it('flags a latest version with enough failed revisions and none published', () => {
     const stuck = stuckNames([

@@ -33,6 +33,7 @@ jest.unstable_mockModule('node:child_process', () => ({
 const { PackageDiscoverer } = await import('../cron-discover.mjs');
 const { PackageSyncer } = await import('../cron-sync.mjs');
 const { SelfHealer } = await import('../heal.mjs');
+const { SMOKE_HARNESS } = await import('../utilities.mjs');
 
 // Hermetic: temp directories only, registry / child-process / sleep mocked.
 
@@ -345,14 +346,22 @@ describe('cron-sync.mjs -- dependency checks and retry', () => {
 
   describe('failed-revision retry cap', () => {
     it('does not retry once verification failed the maximum number of times', () => {
-      const failed = { smokeTest: 'failed', status: 'failed' };
+      const failed = {
+        harness: SMOKE_HARNESS,
+        smokeTest: 'failed',
+        status: 'failed',
+      };
       const integrity = { '1.0.0': { 0: failed, 1: failed, 2: failed } };
 
       expect(syncer.shouldRetryFailedRevisions(integrity, '1.0.0')).toBe(false);
     });
 
     it('still retries below the cap and ignores malformed version entries', () => {
-      const failed = { smokeTest: 'failed', status: 'failed' };
+      const failed = {
+        harness: SMOKE_HARNESS,
+        smokeTest: 'failed',
+        status: 'failed',
+      };
 
       expect(
         syncer.shouldRetryFailedRevisions({ '1.0.0': { 0: failed } }, '1.0.0'),
@@ -391,7 +400,11 @@ describe('cron-discover.mjs -- uncovered branches', () => {
   };
 
   describe('checkForUpdates verification retry cap', () => {
-    const failedRevision = { smokeTest: 'failed', status: 'failed' };
+    const failedRevision = {
+      harness: SMOKE_HARNESS,
+      smokeTest: 'failed',
+      status: 'failed',
+    };
 
     it('stops retrying after three verification failures', async () => {
       const file = await writeIntegrity({

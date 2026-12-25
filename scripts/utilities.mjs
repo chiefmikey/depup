@@ -369,3 +369,28 @@ export async function removeReadmeCaseVariants(directory) {
       .map((name) => fs.rm(path.join(directory, name), { force: true })),
   );
 }
+
+// Version of the smoke test. A failed verdict counts toward the retry cap only
+// when the current test produced it, so fixing the test retries every package
+// the old one wrongly rejected. Bump it whenever the verdict logic changes.
+export const SMOKE_HARNESS = 2;
+
+// Number of verification-failed, never-published revisions in one
+// integrity.json version entry ({ [revision]: { smokeTest, status } }).
+export function countVerificationFailures(versionEntry) {
+  if (
+    versionEntry === null ||
+    typeof versionEntry !== 'object' ||
+    Array.isArray(versionEntry)
+  ) {
+    return 0;
+  }
+  return Object.values(versionEntry).filter(
+    (rev) =>
+      rev !== null &&
+      typeof rev === 'object' &&
+      rev.harness === SMOKE_HARNESS &&
+      rev.smokeTest === 'failed' &&
+      rev.status !== 'published',
+  ).length;
+}
