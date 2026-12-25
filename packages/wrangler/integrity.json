@@ -4220,6 +4220,39 @@
       "status": "failed",
       "timestamp": "2026-12-22T17:44:52.685Z",
       "version": "4.177.0-depup.2"
+    },
+    "3": {
+      "changes": {
+        "@cloudflare/workers-types": {
+          "from": "5.20261217.1",
+          "to": "^5.20261223.1"
+        },
+        "@types/yargs": {
+          "from": "17.0.24",
+          "to": "^17.0.35"
+        },
+        "devtools-protocol": {
+          "from": "0.0.1182435",
+          "to": "^0.0.1781925"
+        },
+        "path-to-regexp": {
+          "from": "6.3.0",
+          "to": "^9.0.1"
+        },
+        "undici": {
+          "from": "8.13.1",
+          "to": "^8.14.1"
+        },
+        "workerd": {
+          "from": "1.20261217.1",
+          "to": "^1.20261223.1"
+        }
+      },
+      "depsUpdated": 6,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-25T00:18:36.619Z",
+      "version": "4.177.0-depup.3"
     }
   }
 }

@@ -216,5 +216,24 @@
       "timestamp": "2026-12-11T02:12:28.627Z",
       "version": "4.3.0-depup.1"
     }
+  },
+  "4.4.0": {
+    "0": {
+      "changes": {
+        "@grpc/grpc-js": {
+          "from": "^1.14.4",
+          "to": "^1.14.7"
+        },
+        "rxjs": {
+          "from": "^7.8.1",
+          "to": "^7.8.2"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-25T00:18:47.262Z",
+      "version": "4.4.0-depup.0"
+    }
   }
 }

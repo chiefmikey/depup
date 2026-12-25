@@ -50,5 +50,15 @@
       "timestamp": "2026-10-04T01:29:47.430Z",
       "version": "2.3.2-depup.63"
     }
+  },
+  "3.0.0-alpha.0": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-25T00:18:26.544Z",
+      "version": "3.0.0-alpha.0-depup.0"
+    }
   }
 }
