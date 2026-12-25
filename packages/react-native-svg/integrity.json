@@ -193,23 +193,6 @@
     }
   },
   "15.16.2": {
-    "2": {
-      "changes": {
-        "css-select": {
-          "from": "^5.1.0",
-          "to": "^7.0.0"
-        },
-        "css-tree": {
-          "from": "^1.1.3",
-          "to": "^3.2.1"
-        }
-      },
-      "depsUpdated": 2,
-      "smokeTest": "failed",
-      "status": "failed",
-      "timestamp": "2026-12-11T16:14:06.643Z",
-      "version": "15.16.2-depup.2"
-    },
     "3": {
       "changes": {
         "css-select": {
@@ -281,6 +264,24 @@
       "status": "failed",
       "timestamp": "2026-12-25T12:41:01.395Z",
       "version": "15.16.2-depup.6"
+    },
+    "7": {
+      "changes": {
+        "css-select": {
+          "from": "^5.1.0",
+          "to": "^7.0.0"
+        },
+        "css-tree": {
+          "from": "^1.1.3",
+          "to": "^3.2.1"
+        }
+      },
+      "depsUpdated": 2,
+      "harness": 4,
+      "smokeTest": "not-importable",
+      "status": "failed",
+      "timestamp": "2026-12-25T16:06:14.171Z",
+      "version": "15.16.2-depup.7"
     }
   }
 }

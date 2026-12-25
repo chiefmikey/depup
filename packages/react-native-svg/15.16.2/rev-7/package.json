@@ -1,5 +1,5 @@
 {
-  "version": "15.16.2-depup.2",
+  "version": "15.16.2-depup.7",
   "name": "@depup/react-native-svg",
   "description": "SVG library for react-native (with updated dependencies)",
   "homepage": "https://github.com/software-mansion/react-native-svg",
@@ -200,7 +200,7 @@
     "depsUpdated": 2,
     "originalPackage": "react-native-svg",
     "originalVersion": "15.16.2",
-    "processedAt": "2026-12-11T16:14:06.609Z",
-    "smokeTest": "failed"
+    "processedAt": "2026-12-25T16:06:13.473Z",
+    "smokeTest": "not-importable"
   }
 }

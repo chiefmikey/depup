@@ -1,6 +1,6 @@
 {
   "name": "@depup/electron",
-  "version": "45.8.2-depup.1",
+  "version": "45.8.2-depup.6",
   "repository": "https://github.com/electron/electron",
   "description": "Build cross platform desktop apps with JavaScript, HTML, and CSS (with updated dependencies)",
   "license": "MIT",
@@ -56,7 +56,7 @@
     "depsUpdated": 3,
     "originalPackage": "electron",
     "originalVersion": "45.8.2",
-    "processedAt": "2026-12-19T00:18:26.063Z",
+    "processedAt": "2026-12-25T16:06:07.015Z",
     "smokeTest": "failed"
   }
 }

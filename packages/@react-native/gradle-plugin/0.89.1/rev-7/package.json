@@ -1,6 +1,6 @@
 {
   "name": "@depup/react-native__gradle-plugin",
-  "version": "0.89.1-depup.2",
+  "version": "0.89.1-depup.7",
   "description": "Gradle Plugin for React Native (with updated dependencies)",
   "license": "MIT",
   "repository": {
@@ -48,7 +48,7 @@
     "depsUpdated": 0,
     "originalPackage": "@react-native/gradle-plugin",
     "originalVersion": "0.89.1",
-    "processedAt": "2026-12-16T16:07:48.979Z",
-    "smokeTest": "failed"
+    "processedAt": "2026-12-25T16:05:58.159Z",
+    "smokeTest": "not-importable"
   }
 }
