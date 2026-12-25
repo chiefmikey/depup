@@ -9,16 +9,12 @@ import ora from 'ora';
 import pacote from 'pacote';
 import semver from 'semver';
 
+import { IMPORT_TEST_LIMIT, testImport } from './import-test.mjs';
 import { enforcePublishGate, exitCodeFor } from './publish-gate.mjs';
 import { publishReadme } from './publish-readme.mjs';
+import { addSelfAlias } from './self-import.mjs';
 import {
-  addSelfAlias,
-  testLinkingSelf,
-  withSelfLinked,
-} from './self-import.mjs';
-import {
-  judgeFailedTest,
-  normalizeImportError,
+  judgeCandidate,
   ROOT_ONLY_FIELDS,
   withConsumerManifest,
   writeTestFiles,
@@ -30,6 +26,7 @@ import {
   isEntryPoint,
   isNonSemverSpecifier,
   isRegistryName,
+  listPublishedFiles,
   pruneIntegrityEntries,
   removeReadmeCaseVariants,
   SMOKE_HARNESS,
@@ -442,14 +439,8 @@ class DepUp {
       }
     }
 
-    // Ensure depup artifacts are included in the npm tarball even when
-    // the original package has a restrictive `files` field
     if (Array.isArray(packageJson.files)) {
-      for (const required of ['changes.json', 'README.md']) {
-        if (!packageJson.files.includes(required)) {
-          packageJson.files.push(required);
-        }
-      }
+      packageJson.files = listPublishedFiles(packageJson);
     }
 
     // Description: append context instead of prepending a tag nobody recognizes
@@ -517,21 +508,15 @@ class DepUp {
     if (!context.shouldTest) {
       return 'skipped';
     }
-    this.selfImport = undefined;
-    const testPassed = await testLinkingSelf(this, context, {
-      directory: targetDirectory,
+    this.originalName = context.packageName;
+    const { needsSelf, verdict } = await judgeCandidate(this, context, {
+      bumpResult: context.bumpResult,
+      packageJson,
       scopedName,
+      targetDirectory,
     });
-    const verdict = testPassed
-      ? 'passed'
-      : await judgeFailedTest(this, context, {
-          bumpResult: context.bumpResult,
-          packageJson,
-          scopedName,
-          targetDirectory,
-        });
-    if (verdict !== 'failed') {
-      addSelfAlias(packageJson, this.selfImport);
+    if (needsSelf) {
+      addSelfAlias(packageJson, context.packageName);
     }
     return verdict;
   }
@@ -859,7 +844,7 @@ class DepUp {
     timeout = 300_000,
   ) {
     const spinner = ora('Testing package...').start();
-    this.lastImportError = undefined;
+    this.lastRuns = undefined;
     let installed = false;
 
     try {
@@ -875,13 +860,13 @@ class DepUp {
         timeout,
       );
       spinner.succeed('Package test passed');
-      this.lastTest = { installed };
+      this.lastTest = { ...this.lastRuns, installed };
       return result;
     } catch (error) {
       spinner.fail('Package test failed');
       // A test project that never installed says nothing about the package.
       installed &&= this.testDepsInstalled !== false;
-      this.lastTest = { importError: this.lastImportError, installed };
+      this.lastTest = { ...this.lastRuns, installed };
       if (debug) {
         console.error(chalk.red('Test error:'), error.message);
         if (error.stack) {
@@ -920,6 +905,23 @@ class DepUp {
       }
     }
     return success;
+  }
+
+  // Add the peers a consumer would get to what is installed already. Resolving
+  // everything again with --force would do it too, but takes a minute for gatsby.
+  installPeers(packageDirectory, peers, debug, timeout) {
+    const [, legacyPeerDeps] = this.getProductionInstallMethods();
+    return withConsumerManifest(
+      packageDirectory,
+      () =>
+        this.tryInstallMethods(
+          [legacyPeerDeps],
+          packageDirectory,
+          debug,
+          timeout,
+        ),
+      peers,
+    );
   }
 
   // Every variant below MUST include --ignore-scripts: these installs run
@@ -990,9 +992,17 @@ class DepUp {
     try {
       await this.writeTestFiles(testDirectory, packageDirectory, packageName);
       await this.installTestDeps(testDirectory, debug, timeout);
-      await withSelfLinked(this.selfImport, packageDirectory, () =>
-        this.executeImportTest(testDirectory, debug, timeout),
-      );
+      this.lastRuns = await testImport({
+        directory: packageDirectory,
+        installPeers: (peers) =>
+          this.installPeers(packageDirectory, peers, debug, timeout),
+        originalName: this.originalName,
+        run: () => this.executeImportTest(testDirectory, debug, timeout),
+      });
+      const { alone, linked } = this.lastRuns;
+      if (!alone.passed && !linked?.passed) {
+        throw alone.error;
+      }
       return true;
     } finally {
       await this.cleanupDirectory(testDirectory, debug);
@@ -1053,15 +1063,11 @@ class DepUp {
         cwd: testDirectory,
         env: this.buildSanitizedInstallEnvironment(),
         stdio: debug ? 'inherit' : 'pipe',
-        timeout: Math.min(timeout / 4, 30_000),
+        timeout: Math.min(timeout / 4, IMPORT_TEST_LIMIT),
       });
       testRunSpinner.succeed('Import test passed');
     } catch (error) {
       testRunSpinner.fail('Import test failed');
-      this.lastImportError = await normalizeImportError(
-        error.stderr,
-        path.dirname(testDirectory),
-      );
       // With stdio 'pipe' the child's output is otherwise lost; surface an
       // excerpt (inherit mode already streamed it to the terminal).
       const excerpt = this.truncate(

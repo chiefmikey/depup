@@ -13997,6 +13997,10 @@ describe('depup.mjs -- coverage gap fill', () => {
 
   // ─── runTestInTempDir ────────────────────────────────────────────
   describe('runTestInTempDir', () => {
+    beforeEach(async () => {
+      await fs.writeFile(path.join(tmpDir, 'package.json'), '{}');
+    });
+
     it('creates temp dir, runs test, cleans up', async () => {
       jest.spyOn(depup, 'writeTestFiles').mockResolvedValue();
       jest.spyOn(depup, 'installTestDeps').mockResolvedValue();

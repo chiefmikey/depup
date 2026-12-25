@@ -264,6 +264,25 @@ export function isNonSemverSpecifier(version) {
   );
 }
 
+/**
+ * A restrictive `files` field, extended with what the npm tarball needs: our own
+ * additions, and every dependency the package carries as a file. Upstream may
+ * have put those in its tarball by other means (ghost); without them ours can
+ * never be installed.
+ */
+export function listPublishedFiles({
+  dependencies,
+  files,
+  optionalDependencies,
+}) {
+  const carried = [dependencies, optionalDependencies]
+    .flatMap((group) => Object.values(group ?? {}))
+    .filter((range) => typeof range === 'string' && range.startsWith('file:'))
+    .map((range) => path.posix.normalize(range.slice('file:'.length)))
+    .filter((file) => !/^(?:\.\.|\/|\.\/?$)/u.test(file));
+  return [...new Set([...files, 'changes.json', 'README.md', ...carried])];
+}
+
 async function listScopeDirectories(packagesDirectory, scopeName) {
   const scopeDirectory = path.join(packagesDirectory, scopeName);
   try {
@@ -373,7 +392,7 @@ export async function removeReadmeCaseVariants(directory) {
 // Version of the smoke test. A failed verdict counts toward the retry cap only
 // when the current test produced it, so fixing the test retries every package
 // the old one wrongly rejected. Bump it whenever the verdict logic changes.
-export const SMOKE_HARNESS = 3;
+export const SMOKE_HARNESS = 4;
 
 // Number of verification-failed, never-published revisions in one
 // integrity.json version entry ({ [revision]: { smokeTest, status } }).

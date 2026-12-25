@@ -88,8 +88,11 @@ describe('a bump that breaks a package upstream ships working', () => {
         }
         const passed = isBumped ? works(dependencies) : upstreamPasses;
         depup.lastTest = passed
-          ? { installed: true }
-          : { importError: `broken ${isBumped}`, installed: true };
+          ? { alone: { passed: true }, installed: true }
+          : {
+              alone: { passed: false, stderr: `broken ${isBumped}` },
+              installed: true,
+            };
         return passed;
       });
     return depup;
@@ -186,13 +189,27 @@ describe('a bump that breaks a package upstream ships working', () => {
     expect(depup.tested).toHaveLength(2);
   });
 
-  it('holds nothing when upstream does not work either', async () => {
-    const depup = pipelineWhere(() => false, { upstreamPasses: false });
+  it('holds nothing when upstream could not be tested', async () => {
+    const depup = pipelineWhere(() => false);
+    jest
+      .spyOn(depup, 'downloadPackage')
+      .mockRejectedValue(new Error('offline'));
 
     const { result } = await judge(depup);
 
     expect(result).toBe('failed');
     expect(depup.tested).toHaveLength(1);
+  });
+
+  it('records the full bump when no attempt does as well as upstream', async () => {
+    const depup = pipelineWhere(() => false, { upstreamPasses: false });
+
+    const { bumpResult, packageJson, result } = await judge(depup);
+
+    expect(result).toBe('failed');
+    expect(depup.tested).toHaveLength(3);
+    expect(bumpResult).toMatchObject({ held: {}, updatedCount: 2 });
+    expect(packageJson.dependencies.major).toBe('^2.0.0');
   });
 
   it('starts no attempt it could be killed in', async () => {

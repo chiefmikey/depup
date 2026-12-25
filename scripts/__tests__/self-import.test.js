@@ -17,7 +17,6 @@ import { DepUp } from '../depup.mjs';
 import { publishReadme } from '../publish-readme.mjs';
 import { withSelfLinked } from '../self-import.mjs';
 
-const NOT_FOUND = "Import failed: Cannot find package '@org/x' imported from";
 const ALIAS = 'npm:@depup/org__x@1.0.0-depup.3';
 
 let directory;
@@ -36,8 +35,6 @@ afterEach(async () => {
 const linkPath = () => path.join(directory, 'node_modules', '@org/x');
 
 describe('withSelfLinked', () => {
-  const selfImport = () => ({ directory, packageName: '@org/x' });
-
   // The renamed package a consumer would install, with an entry that imports
   // the original name.
   const importRenamed = async () => {
@@ -68,52 +65,40 @@ describe('withSelfLinked', () => {
       "Cannot find package '@org/x'",
     );
 
-    await withSelfLinked(selfImport(), directory, importRenamed);
+    await withSelfLinked(directory, '@org/x', importRenamed);
 
     expect(existsSync(linkPath())).toBe(false);
   });
 
   it('removes the link when the test throws', async () => {
     await expect(
-      withSelfLinked(selfImport(), directory, () => {
+      withSelfLinked(directory, '@org/x', () => {
         throw new Error('boom');
       }),
     ).rejects.toThrow('boom');
     expect(existsSync(linkPath())).toBe(false);
   });
 
-  it('keeps what is installed under that name', async () => {
+  it('leaves alone what is installed under that name', async () => {
     await fs.mkdir(linkPath(), { recursive: true });
+    const run = jest.fn();
 
-    await withSelfLinked(selfImport(), directory, () => {});
+    await expect(withSelfLinked(directory, '@org/x', run)).resolves.toBeNull();
 
+    expect(run).not.toHaveBeenCalled();
     expect((await fs.lstat(linkPath())).isDirectory()).toBe(true);
-  });
-
-  it.each([
-    ['no package needs it', () => {}],
-    ['another copy needs it', () => ({ ...selfImport(), directory: '/other' })],
-  ])('links nothing when %s', async (_label, record) => {
-    const linked = await withSelfLinked(record(), directory, () =>
-      existsSync(linkPath()),
-    );
-
-    expect(linked).toBe(false);
   });
 });
 
-describe('a package that imports itself by its original name', () => {
-  // `outcomes` are the import errors of successive tests; undefined passes.
-  const maybeTest = async (outcomes, packageJson = {}) => {
+describe('a package that needs its original name', () => {
+  // What the import test reports: whether it passes alone, and when linked.
+  const maybeTest = async (runs, packageJson = {}) => {
     const depup = new DepUp();
-    const linked = [];
     jest.spyOn(depup, 'downloadPackage').mockResolvedValue();
     jest.spyOn(depup, 'removeNpmrc').mockResolvedValue();
     jest.spyOn(depup, 'testPackage').mockImplementation(async () => {
-      linked.push(depup.selfImport !== undefined);
-      const importError = outcomes.shift();
-      depup.lastTest = { importError, installed: true };
-      return importError === undefined;
+      depup.lastTest = { ...runs, installed: true };
+      return runs.alone.passed || Boolean(runs.linked?.passed);
     });
     const manifest = {
       name: '@depup/org__x',
@@ -133,62 +118,40 @@ describe('a package that imports itself by its original name', () => {
       '@depup/org__x',
       manifest,
     );
-    return { linked, manifest, result };
+    return { manifest, originalName: depup.originalName, result };
   };
+  const failure = { exitCode: 1, passed: false, stderr: 'no entry' };
 
   it('publishes depending on itself under that name', async () => {
-    const { linked, manifest, result } = await maybeTest(
-      [`${NOT_FOUND} <pkg>/index.js`, undefined],
+    const { manifest, originalName, result } = await maybeTest(
+      { alone: failure, linked: { passed: true } },
       { dependencies: { a: '^1.0.0' } },
     );
 
     expect(result).toBe('passed');
-    expect(linked).toStrictEqual([false, true]);
+    expect(originalName).toBe('@org/x');
     expect(manifest.dependencies).toStrictEqual({
       '@org/x': ALIAS,
       a: '^1.0.0',
     });
   });
 
-  it('recognizes a required subpath of itself', async () => {
-    const { manifest } = await maybeTest([
-      "Import failed: Cannot find module '@org/x/part'",
-      undefined,
-    ]);
-
-    expect(manifest.dependencies).toStrictEqual({ '@org/x': ALIAS });
-  });
-
-  it('is compared with upstream only once it can find itself', async () => {
-    const missingPeer = "Import failed: Cannot find package 'react'";
-    const { manifest, result } = await maybeTest([
-      `${NOT_FOUND} <pkg>/index.js`,
-      missingPeer,
-      missingPeer,
-    ]);
-
-    expect(result).toBe('not-importable');
-    expect(manifest.dependencies).toStrictEqual({ '@org/x': ALIAS });
-  });
-
-  it('gets no alias when it still fails', async () => {
-    const { manifest, result } = await maybeTest([
-      `${NOT_FOUND} <pkg>/index.js`,
-      'Import failed: other',
-      undefined,
-    ]);
-
-    expect(result).toBe('failed');
-    expect(manifest.dependencies).toBeUndefined();
-  });
-
   it.each([
-    ["Cannot find package '@org/x-core' imported from <pkg>"],
-    ["Cannot find package 'react' imported from <pkg>"],
-  ])('is not what "%s" means', async (importError) => {
-    const { linked, manifest } = await maybeTest([importError, undefined]);
+    ['passes without it', { alone: { passed: true } }, 'passed'],
+    [
+      'fails like upstream without it',
+      { alone: failure, linked: failure },
+      'not-importable',
+    ],
+    [
+      'fails either way',
+      { alone: { ...failure, stderr: '' }, linked: { ...failure, stderr: '' } },
+      'failed',
+    ],
+  ])('gets no alias when it %s', async (_label, runs, expected) => {
+    const { manifest, result } = await maybeTest(runs);
 
-    expect(linked).toStrictEqual([false, false]);
+    expect(result).toBe(expected);
     expect(manifest.dependencies).toBeUndefined();
   });
 });

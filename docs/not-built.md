@@ -17,6 +17,10 @@
   the self-dependency that fixes them under npm, and the known alternatives run upstream's old
   code or change its source. Reopen if pnpm users ask for one. See the same decision.
 - 2026-12-25: testing a package the way a consumer installs it, from its tarball in an empty
-  project with its peers. Reason: it changes the verdict for all 2,381 packages to unblock
-  gatsby. Reopen if a published package turns out broken for a missing dependency: the test runs
-  inside this repo, so a package can find our own node_modules (tsup finds `typescript`).
+  project with its peers. Reason: it changes the verdict for all 2,381 packages. Built instead:
+  the required peers are added when the import error names one. Reopen if a published package
+  turns out broken for a missing dependency: the test runs inside this repo, so a package can
+  find our own node_modules (tsup finds `typescript`).
+- 2026-12-25: running the import test with `--version` so that programs answer and exit. Reason:
+  nx answers before loading its commands, so a broken copy passes. Reopen only as an extra check,
+  never as a pass. See the same decision.

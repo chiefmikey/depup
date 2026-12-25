@@ -8,7 +8,8 @@ import path from 'node:path';
 
 import chalk from 'chalk';
 
-import { passesWithHeldBumps } from './held-bumps.mjs';
+import { judgeWithHeldBumps } from './held-bumps.mjs';
+import { importScript } from './import-test.mjs';
 
 const PACKAGE_JSON = 'package.json';
 
@@ -24,14 +25,21 @@ export const ROOT_ONLY_FIELDS = ['devEngines', 'overrides'];
  * Run an install with what consumers never get hidden from the manifest. npm
  * resolves devDependencies even under --omit=dev, so one the registry does not
  * have (a private workspace package) fails the whole install and the real
- * dependencies never arrive. The manifest is put back byte for byte.
+ * dependencies never arrive. `peers` are added as dependencies, because npm skips
+ * peers under --legacy-peer-deps. The manifest is put back byte for byte.
  */
-export async function withConsumerManifest(packageDirectory, install) {
+export async function withConsumerManifest(packageDirectory, install, peers) {
   const manifestPath = path.join(packageDirectory, PACKAGE_JSON);
   const original = await fs.readFile(manifestPath, 'utf8');
   const runtimeManifest = JSON.parse(original);
   for (const field of ['devDependencies', ...ROOT_ONLY_FIELDS]) {
     delete runtimeManifest[field];
+  }
+  if (peers) {
+    runtimeManifest.dependencies = {
+      ...peers,
+      ...runtimeManifest.dependencies,
+    };
   }
   try {
     await fs.writeFile(manifestPath, JSON.stringify(runtimeManifest));
@@ -39,18 +47,6 @@ export async function withConsumerManifest(packageDirectory, install) {
   } finally {
     await fs.writeFile(manifestPath, original);
   }
-}
-
-/**
- * The import error with the package directory taken out, so two copies of one
- * package give the same text.
- */
-export async function normalizeImportError(stderr, packageDirectory) {
-  const realDirectory = await fs.realpath(packageDirectory);
-  return String(stderr ?? '')
-    .replaceAll(realDirectory, '<pkg>')
-    .replaceAll(packageDirectory, '<pkg>')
-    .trim();
 }
 
 /** The throwaway project that depends on the package and imports it. */
@@ -73,27 +69,16 @@ export async function writeTestFiles(
     JSON.stringify(testPackageJson, undefined, 2),
   );
 
-  const safePackageName = JSON.stringify(packageName);
-  const testFile = `
-try {
-  const test = await import(${safePackageName});
-  console.log('Import successful:', typeof test);
-  console.log('Default export:', typeof test.default);
-  if (test.default && typeof test.default === 'object') {
-    console.log('Exports:', Object.keys(test.default).slice(0, 5).join(', '));
-  }
-} catch (error) {
-  console.error('Import failed:', error.message);
-  process.exit(1);
-}
-`;
-
-  await fs.writeFile(path.join(testDirectory, 'test.mjs'), testFile);
+  await fs.writeFile(
+    path.join(testDirectory, 'test.mjs'),
+    importScript(packageName),
+  );
 }
 
 /**
  * Run the import test on the untouched upstream tarball. Returns
- * `{ importError, installed, passed }`, or null when it could not be tested.
+ * `{ alone, installed, linked, passed }` (see import-test.mjs), or null when it
+ * could not be tested.
  */
 export async function testUpstream(pipeline, context, scopedName) {
   const scratch = await fs.mkdtemp(path.join(os.tmpdir(), 'depup-upstream-'));
@@ -121,48 +106,92 @@ export async function testUpstream(pipeline, context, scopedName) {
   }
 }
 
-// Both copies installed and gave the very same import error.
-function failsAlike(bumped, upstream) {
+// Both runs failed, and said and returned the very same thing.
+function failsAlike(ours, theirs) {
   return Boolean(
-    bumped?.installed &&
-    bumped.importError &&
-    upstream?.installed &&
-    upstream.importError === bumped.importError,
+    ours?.stderr &&
+    ours.stderr === theirs?.stderr &&
+    ours.exitCode === theirs.exitCode,
   );
 }
 
 /**
- * What a failed import test means for this publish, judged against the
- * untouched upstream package:
+ * The verdict on a tested copy of ours, or null when it does worse than
+ * upstream. Upstream is taken as its users have it, under its own name;
+ * `needsSelf` says ours only does as well with that name leading to it.
+ */
+function verdictOn(ours, upstream) {
+  if (ours.passed) {
+    return { needsSelf: Boolean(ours.linked), verdict: 'passed' };
+  }
+  if (ours.installed && upstream?.installed) {
+    const theirs = upstream.linked ?? upstream.alone;
+    if (failsAlike(ours.alone, theirs)) {
+      return { needsSelf: false, verdict: 'not-importable' };
+    }
+    if (failsAlike(ours.linked, theirs)) {
+      return { needsSelf: true, verdict: 'not-importable' };
+    }
+  }
+  return null;
+}
+
+// The verdict on the candidate after comparing it with upstream.
+async function judgeAgainstUpstream(pipeline, context, candidate, test) {
+  const bumped = await test();
+  if (bumped.passed || !context.upstreamSpec) {
+    return verdictOn(bumped);
+  }
+  const upstream = await testUpstream(pipeline, context, candidate.scopedName);
+  if (!upstream?.passed && !upstream?.installed) {
+    return null;
+  }
+  return (
+    verdictOn(bumped, upstream) ??
+    judgeWithHeldBumps(pipeline, context, candidate, async () =>
+      verdictOn(await test(), upstream),
+    )
+  );
+}
+
+/**
+ * Test the candidate and say what the result means for this publish, judged
+ * against the untouched upstream package. Returns `{ needsSelf, verdict }`:
  *
- *  - upstream fails with the very same error: `not-importable`. Type
- *    declarations, platform binaries, bin-only and browser-only packages cannot
- *    be imported by plain Node even before we touch them.
- *  - upstream passes, so a bump broke it: `passed` when it works with bumps
- *    held (the candidate then describes what is applied, see held-bumps.mjs).
- *  - anything else: `failed`.
+ *  - `passed`: it imports.
+ *  - `not-importable`: it fails exactly as upstream does. Type declarations,
+ *    platform binaries, bin-only and browser-only packages cannot be imported by
+ *    plain Node even before we touch them.
+ *  - `failed`: it does worse than upstream, also with bumps held. (When holding
+ *    some helps, the candidate describes what is applied, see held-bumps.mjs.)
+ *
+ * `needsSelf`: publish it depending on itself, see self-import.mjs.
  *
  * `candidate` is `{ bumpResult, packageJson, scopedName, targetDirectory }`.
  */
-export async function judgeFailedTest(pipeline, context, candidate) {
-  const { packageJson, scopedName } = candidate;
+export async function judgeCandidate(pipeline, context, candidate) {
+  const { packageJson, scopedName, targetDirectory } = candidate;
   const label = `${scopedName}@${packageJson.version}`;
-  const bumped = pipeline.lastTest;
-  const upstream = context.upstreamSpec
-    ? await testUpstream(pipeline, context, scopedName)
-    : null;
-  if (upstream?.passed) {
-    if (await passesWithHeldBumps(pipeline, context, candidate)) {
-      return 'passed';
-    }
-  } else if (failsAlike(bumped, upstream)) {
+  const test = async () => {
+    const passed = await pipeline.testPackage(
+      targetDirectory,
+      scopedName,
+      context.debug,
+      context.timeout,
+    );
+    return { ...pipeline.lastTest, passed };
+  };
+  const judged = await judgeAgainstUpstream(pipeline, context, candidate, test);
+  if (!judged) {
+    console.warn(chalk.yellow(`Tests failed for ${label}`));
+    return { needsSelf: false, verdict: 'failed' };
+  }
+  if (judged.verdict === 'not-importable') {
     console.warn(
       chalk.yellow(
         `${label}: the untouched upstream package fails the import test the same way, so the bump did not break it`,
       ),
     );
-    return 'not-importable';
   }
-  console.warn(chalk.yellow(`Tests failed for ${label}`));
-  return 'failed';
+  return judged;
 }
