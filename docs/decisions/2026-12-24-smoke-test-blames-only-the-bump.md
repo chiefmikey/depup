@@ -75,8 +75,8 @@ imports their own original name (`import 'vite'` inside vite). Node resolves
 that through the package's `exports`, but only while package.json carries that
 name, so publishing as `@depup/vite` breaks it for everyone who installs it.
 
-- When the import error names the package itself, the test runs again with that
-  name linked to the package. If the verdict is then publishable, the published
+- When the import fails, the test runs again with the original name linked to the
+  package. If the verdict is then publishable, the published
   manifest gets `"vite": "npm:@depup/vite@<this version>"`.
 - Under npm the consumer gets a second copy, which the self-imports load.
 - pnpm drops a dependency that resolves to the package itself, so these packages
@@ -98,12 +98,57 @@ first fails. All 126 other packages in the probe still stage.
 Eleven of the 64 had not failed the import test. The security gate (7) or
 `npm pack` (4) had stopped them.
 
-The 12 left are blocked for reasons no held bump can fix:
+The 12 left were blocked for reasons no held bump can fix. The last four were
+limits of the test, removed in the next section:
 
 - 7 ship a `.jar`, which the security gate refuses.
 - `electron` downloads a release named after its own version, which `-depup.N`
   changes.
-- `nx`, `ghost` and `@expo/cli` start their program when imported. Upstream
-  fails our test too, but with a different error.
-- `gatsby` fails our test install (`ERESOLVE`) and then lacks `react`. A consumer
-  who installs it with `react` can import it, so this is a limit of the test.
+- `nx`, `ghost` and `@expo/cli` start their program when imported.
+- `gatsby` fails our test install (`ERESOLVE`) and then lacks `react`.
+
+## 2026-12-25: judge a package by how it behaves for its users
+
+Harness 4 changes what the import test accepts. No rule names a package.
+
+- **A server left running passes.** A package that imports and then keeps Node
+  alive is ended with exit code 0 five seconds before the time limit
+  (`@expo/cli`, `ghost`). One that ends by itself is judged by how it ended, so a
+  crash after the import still fails.
+- **The original name is tried whatever the error says.** `nx` reports a missing
+  platform binary when it cannot find itself.
+- **Upstream is compared as its users have it**, with its own name resolving.
+  Printing the same and exiting with the same code is the same behavior. When
+  both copies fail but differently, breaking bumps are held as if upstream had
+  passed. `nx` prints its help and exits 1 either way, so its verdict is
+  `not-importable`, but the published copy is known to act like upstream.
+- **A missing required peer is installed.** npm installs required peers for a
+  consumer, but not under `--legacy-peer-deps`, which our install falls back to.
+  If the error names one, the required peers are added once and the import runs
+  again (`gatsby`). If it then fails, the package is judged as before.
+- **Dependencies carried as files are published.** `ghost` lists 30 as
+  `file:components/*.tgz`, which its `files` field leaves out, so our tarball
+  could not be installed. They are now added to `files`.
+
+`ghost` does not crash after importing, as first thought: it was serving when our
+time limit killed it. With every bump it does crash, because of `otplib`, and is
+published with the breaking bumps held. `npm install ghost` fails for upstream
+too (`ENOENT` on those files), and so it does for ours. Ghost-CLI unpacks the
+tarball and installs inside it, and our staged copy boots that way.
+
+Rejected: running the test with `--version` so that programs answer and exit. `nx`
+answers before it loads its commands, so the fully bumped copy passes although
+every real command crashes (`yargs.terminalWidth is not a function`).
+
+Every step short of publishing ran in GitHub Actions (run 51784038040) for 326
+packages: the 190 from the earlier probe and all 136 others whose verdict was
+`not-importable`. The four packages now stage, so 8 of the 64 stay blocked: the 7
+with a `.jar`, and `electron`. `next` and `react-spring` changed from
+`not-importable` to `passed`. No package that passed before is blocked.
+
+Limits:
+
+- A package that imports and then hangs forever passes, as a server does.
+- A crash later than about 25 seconds after the start is not seen.
+- Peers of the added peers are not installed, so a package that names `react-dom`
+  but not `react` can still lack `react`.
