@@ -1,5 +1,6 @@
 /** The README published with a package. */
 import { heldTable } from './held-bumps.mjs';
+import { selfAliasNote } from './self-import.mjs';
 import { toScopedName } from './utilities.mjs';
 
 function changesSection(bumped) {
@@ -30,6 +31,7 @@ function heldSection(held) {
 export function publishReadme({
   baseVersion,
   changesData,
+  packageJson,
   packageName,
   testResult,
 }) {
@@ -59,6 +61,7 @@ export function publishReadme({
     `| Deps updated | ${changesData.totalUpdated || 0} |`,
     ...changesSection(changesData.bumped),
     ...held,
+    ...selfAliasNote(packageJson, packageName),
     '',
     '---',
     '',

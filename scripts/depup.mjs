@@ -12,6 +12,11 @@ import semver from 'semver';
 import { enforcePublishGate, exitCodeFor } from './publish-gate.mjs';
 import { publishReadme } from './publish-readme.mjs';
 import {
+  addSelfAlias,
+  testLinkingSelf,
+  withSelfLinked,
+} from './self-import.mjs';
+import {
   judgeFailedTest,
   normalizeImportError,
   ROOT_ONLY_FIELDS,
@@ -212,7 +217,12 @@ class DepUp {
     );
 
     const testResult = await this.maybeTest(
-      { ...context, bumpResult, upstreamSpec: `${packageName}@${baseVersion}` },
+      {
+        ...context,
+        bumpResult,
+        packageName,
+        upstreamSpec: `${packageName}@${baseVersion}`,
+      },
       targetDirectory,
       scopedName,
       packageJson,
@@ -507,21 +517,23 @@ class DepUp {
     if (!context.shouldTest) {
       return 'skipped';
     }
-    const testPassed = await this.testPackage(
-      targetDirectory,
+    this.selfImport = undefined;
+    const testPassed = await testLinkingSelf(this, context, {
+      directory: targetDirectory,
       scopedName,
-      context.debug,
-      context.timeout,
-    );
-    if (testPassed) {
-      return 'passed';
-    }
-    return judgeFailedTest(this, context, {
-      bumpResult: context.bumpResult,
-      packageJson,
-      scopedName,
-      targetDirectory,
     });
+    const verdict = testPassed
+      ? 'passed'
+      : await judgeFailedTest(this, context, {
+          bumpResult: context.bumpResult,
+          packageJson,
+          scopedName,
+          targetDirectory,
+        });
+    if (verdict !== 'failed') {
+      addSelfAlias(packageJson, this.selfImport);
+    }
+    return verdict;
   }
 
   async fetchManifest(packageSpec, timeout) {
@@ -978,7 +990,9 @@ class DepUp {
     try {
       await this.writeTestFiles(testDirectory, packageDirectory, packageName);
       await this.installTestDeps(testDirectory, debug, timeout);
-      await this.executeImportTest(testDirectory, debug, timeout);
+      await withSelfLinked(this.selfImport, packageDirectory, () =>
+        this.executeImportTest(testDirectory, debug, timeout),
+      );
       return true;
     } finally {
       await this.cleanupDirectory(testDirectory, debug);

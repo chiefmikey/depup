@@ -12,6 +12,8 @@ import path from 'node:path';
 import chalk from 'chalk';
 import semver from 'semver';
 
+import { testLinkingSelf } from './self-import.mjs';
+
 const PACKAGE_JSON = 'package.json';
 // The callers kill a run at `timeout`, and a killed run is never recorded. Past
 // this share of it no further attempt starts, so the failure is recorded.
@@ -74,12 +76,10 @@ async function testFreshCopy(pipeline, context, candidate) {
     path.join(targetDirectory, PACKAGE_JSON),
     JSON.stringify(packageJson, undefined, 2),
   );
-  return pipeline.testPackage(
-    targetDirectory,
+  return testLinkingSelf(pipeline, context, {
+    directory: targetDirectory,
     scopedName,
-    context.debug,
-    context.timeout,
-  );
+  });
 }
 
 /**

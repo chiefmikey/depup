@@ -67,3 +67,40 @@ consumer, but `npm pack` refused four packages that ask for pnpm
 (`EOVERRIDE`). Both fields are removed from the published manifest and hidden
 from the test install, so the bumped and the upstream copy are tested as a
 consumer gets them.
+
+## 2026-12-25: a renamed package that imports itself depends on itself
+
+Seventeen of the blocked packages were not broken by a bump at all. Their code
+imports their own original name (`import 'vite'` inside vite). Node resolves
+that through the package's `exports`, but only while package.json carries that
+name, so publishing as `@depup/vite` breaks it for everyone who installs it.
+
+- When the import error names the package itself, the test runs again with that
+  name linked to the package. If the verdict is then publishable, the published
+  manifest gets `"vite": "npm:@depup/vite@<this version>"`.
+- Under npm the consumer gets a second copy, which the self-imports load.
+- pnpm drops a dependency that resolves to the package itself, so these packages
+  still do not import under pnpm. That is no worse than without the alias. Yarn
+  is untested.
+- Rejected: depending on the upstream package, because it runs the code we meant
+  to update; rewriting the imports, because it changes upstream's code.
+- Only a self-import the import test reaches is found. One in a subpath that the
+  test does not load is not.
+
+## 2026-12-25: what a probe of the real pipeline showed
+
+Every step short of publishing ran in GitHub Actions (run 51774545106) for the
+64 blocked packages. 52 are now publishable: 31 with the breaking bumps held, 17
+with the self-dependency, 4 as they are. Holding every bump rescued none beyond
+those; it stays as the last step because it only costs time when the first
+fails. 126 packages that already published still do.
+
+The 12 left are blocked for reasons no held bump can fix:
+
+- 7 ship a `.jar`, which the security gate refuses.
+- `electron` downloads a release named after its own version, which `-depup.N`
+  changes.
+- `nx`, `ghost` and `@expo/cli` start their program when imported. Upstream
+  fails our test too, but with a different error.
+- `gatsby` fails our test install (`ERESOLVE`) and then lacks `react`. A consumer
+  who installs it with `react` can import it, so this is a limit of the test.
