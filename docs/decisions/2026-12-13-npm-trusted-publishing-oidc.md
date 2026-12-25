@@ -23,19 +23,21 @@ Trusted publishing (GitHub OIDC) needs the package to exist first and one 2FA-ga
   (npm web-login session in `~/.depup-npm`) 30 minutes before each cron tick, for the
   packages that tick will publish (cap 150). A config must complete its first publish
   within 2 days or it expires, so bulk pre-registration of all ~2,374 packages is not
-  viable. One TOTP covers many `npm trust` calls; an armed entry validates when
-  integrity.json shows a newer published revision; unvalidated arms past 44 h are revoked
-  and re-armed.
+  viable. One TOTP covers many `npm trust` calls; an armed entry validates only when
+  the registry shows a version uploaded by a trusted publisher since arming
+  (`_npmUser.trustedPublisher`); unvalidated arms past 44 h are revoked and re-armed.
 - Only `cron.yml` is armed. `bump.yml`, `depup.yml`, `depup-secure.yml` and
   `process-package-request.yml` stay token-only after January (known limitation; npm
-  validates the calling workflow file name, one config per file).
+  validates the calling workflow file name, one config per file). `bump.yml` runs on
+  every push, so past the cutoff its `route` job skips the sync and `cron.yml` takes the
+  packages at its next tick.
 - After the cutoff, brand-new names are queued, not published: discovery skips
   never-published names (`queued=N`), package requests get a `queued` label and one
   marker comment and stay open. The queue is the existing lists plus open issues.
   A model-free watch (hey timer, `depup-npm-namespace-oidc.py`) wakes the project when
   npm ships namespace-wide `@scope/*` OIDC, then intake is re-enabled.
 - Token preflight (`npm whoami`) warns instead of aborting: OIDC covers existing packages.
-- Armer login (2026-12-24): npm login sessions expire after a few days, and the manual
+- Armer login (2026-12-24): npm login sessions expire after about 12 hours, and the manual
   browser re-login depended on a thread wake that never ran, so arming stopped with E401.
   `scripts/npm-session.mjs` now checks the session before arming and, when npm rejects it,
   logs in through the registry API with the vault password and TOTP. No browser, no person.
@@ -45,6 +47,15 @@ Trusted publishing (GitHub OIDC) needs the package to exist first and one 2FA-ga
   expired unused. A package shipping its own `Readme.md` used to fail staging with a
   case-insensitive duplicate of the generated `README.md` (fixed: the generated file
   replaces any case variant).
+
+- Armer records (2026-12-25): validating from integrity.json counted token publishes
+  (`bump.yml`, the fallback) as proof, so 43 of 175 "validated" packages had never used
+  their registration and would never have been re-armed. The same run had written off 17
+  packages as missing that had since had their first publish. Both are now read from the
+  registry: old ledgers are re-checked once, `missing` is re-checked every run.
+- Rate limits (2026-12-25): npm refuses bursts of `npm trust` calls. A refused package is
+  `deferred` to the next run (doubling back-off; 3 in a row ends the run) and the run is
+  red only on a real failure or when nothing at all was armed.
 
 ## Revisit when
 

@@ -204,3 +204,38 @@ describe('the npm version guard script', () => {
     expect(result.stdout).toContain('::error::npm 10.0.0 is older than 11.5.1');
   });
 });
+
+describe('bump.yml past the token cutoff', () => {
+  const { jobs } = documents['bump.yml'];
+  const repository = path.resolve(import.meta.dirname, '..', '..');
+  const readCutoff = async (until) => {
+    const output = path.join(
+      mkdtempSync(path.join(tmpdir(), 'bump-cutoff-')),
+      'output',
+    );
+    const script = jobs.route.steps.find(({ id }) => id === 'policy').run;
+    await execFileAsync('bash', ['-euo', 'pipefail', '-c', script], {
+      cwd: repository,
+      env: {
+        ...process.env,
+        DEPUP_TOKEN_PUBLISH_UNTIL: until,
+        GITHUB_OUTPUT: output,
+      },
+    });
+    const text = readFileSync(output, 'utf8');
+    rmSync(path.dirname(output), { force: true, recursive: true });
+    return text;
+  };
+
+  it.each([
+    ['2000-01-01T00:00:00Z', 'publish=false\n'],
+    ['2999-01-01T00:00:00Z', 'publish=true\n'],
+  ])('with a cutoff of %s answers %s', async (until, answer) => {
+    await expect(readCutoff(until)).resolves.toBe(answer);
+  });
+
+  it('syncs only while the token may publish', () => {
+    expect(jobs.sync.needs).toContain('route');
+    expect(jobs.sync.if).toContain("needs.route.outputs.publish == 'true' &&");
+  });
+});

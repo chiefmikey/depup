@@ -15,6 +15,8 @@ on:
 #                token, no secrets. Nothing below runs unless it passes.
 #   preflight -- holds NPM_TOKEN and GPG_PRIVATE_KEY only to fail fast before
 #                any work; runs no package code and checks out nothing.
+#   route     -- no secret: reads the token cutoff. Past it nothing below runs,
+#                because npm trusts only cron.yml for these packages.
 #   sync      -- runs UNTRUSTED package code (download, bump, test, security
 #                gate) and stages the results. References no secret: read-only
 #                token, no persisted checkout credential. depup.mjs refuses
@@ -94,16 +96,47 @@ jobs:
             exit 1
           fi
 
-  sync:
-    name: Sync Packages
+  # After the token cutoff in scripts/publish-policy.mjs this workflow cannot
+  # publish: npm trusts one workflow file per package, and that is cron.yml. A
+  # sync here would fail every publish, so the next cron.yml tick takes them.
+  route:
+    name: Check Token Cutoff
     needs: preflight
     runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    outputs:
+      publish: ${{ steps.policy.outputs.publish }}
+    steps:
+      - name: Checkout Policy
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          sparse-checkout: scripts
+
+      - name: Setup Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
+
+      - name: Read Token Cutoff
+        id: policy
+        run: |
+          node --input-type=module -e "import { tokenPublishAllowed } from './scripts/publish-policy.mjs'; console.log('publish=' + tokenPublishAllowed())" >> "$GITHUB_OUTPUT"
+
+  sync:
+    name: Sync Packages
+    needs: [preflight, route]
+    runs-on: ubuntu-latest
     timeout-minutes: 120
-    # Skip if the push was from an automated workflow (De Pup or github-actions)
+    # Skip if the push was from an automated workflow (De Pup or
+    # github-actions), or past the token cutoff.
     if: >-
-      github.event_name == 'workflow_dispatch' ||
-      (github.event.head_commit.author.name != 'De Pup' &&
-       github.event.head_commit.author.name != 'github-actions[bot]')
+      needs.route.outputs.publish == 'true' &&
+      (github.event_name == 'workflow_dispatch' ||
+       (github.event.head_commit.author.name != 'De Pup' &&
+        github.event.head_commit.author.name != 'github-actions[bot]'))
     # Runs untrusted package code: no secrets, read-only token.
     permissions:
       contents: read
