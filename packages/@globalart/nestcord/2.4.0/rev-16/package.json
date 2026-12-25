@@ -1,7 +1,7 @@
 {
   "name": "@depup/globalart__nestcord",
   "description": "A module for creating Discord bots using NestJS, based on Discord.js (with updated dependencies)",
-  "version": "2.4.0-depup.11",
+  "version": "2.4.0-depup.16",
   "scripts": {
     "build": "rimraf dist && tsc -p tsconfig.build.json",
     "prepublish:npm": "npm run build",
@@ -52,14 +52,14 @@
     "url": "https://github.com/GlobalartInc/nestcord"
   },
   "dependencies": {
-    "@globalart/text-utils": "^4.2.0",
-    "@nestjs/axios": "^12.0.0",
-    "@nestjs/schedule": "^12.0.1",
-    "axios": "^1.20.0",
-    "cron": "4.4.0",
+    "@globalart/text-utils": "^4.4.0",
+    "@nestjs/axios": "^12.0.3",
+    "@nestjs/schedule": "^12.0.5",
+    "axios": "^1.23.0",
+    "cron": "^5.0.1",
     "deepmerge": "^4.3.1",
-    "lavalink-client": "^2.11.0",
-    "path-to-regexp": "^8.4.2"
+    "lavalink-client": "^2.11.2",
+    "path-to-regexp": "^9.0.1"
   },
   "devDependencies": {
     "@commitlint/cli": "20.5.0",
@@ -101,33 +101,37 @@
     "changes": {
       "@globalart/text-utils": {
         "from": "^1.0.4",
-        "to": "^4.2.0"
+        "to": "^4.4.0"
       },
       "@nestjs/axios": {
         "from": "^4.0.0",
-        "to": "^12.0.0"
+        "to": "^12.0.3"
       },
       "@nestjs/schedule": {
         "from": "^6.0.0",
-        "to": "^12.0.1"
+        "to": "^12.0.5"
       },
       "axios": {
         "from": "^1.9.0",
-        "to": "^1.20.0"
+        "to": "^1.23.0"
+      },
+      "cron": {
+        "from": "4.4.0",
+        "to": "^5.0.1"
       },
       "lavalink-client": {
         "from": "^2.5.3",
-        "to": "^2.11.0"
+        "to": "^2.11.2"
       },
       "path-to-regexp": {
         "from": "^8.0.0",
-        "to": "^8.4.2"
+        "to": "^9.0.1"
       }
     },
-    "depsUpdated": 6,
+    "depsUpdated": 7,
     "originalPackage": "@globalart/nestcord",
     "originalVersion": "2.4.0",
-    "processedAt": "2026-08-27T11:23:40.649Z",
+    "processedAt": "2026-12-25T00:18:37.749Z",
     "smokeTest": "failed"
   }
 }
