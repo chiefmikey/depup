@@ -211,6 +211,20 @@
       "status": "published",
       "timestamp": "2026-12-25T08:08:00.596Z",
       "version": "2.0.0-depup.3"
+    },
+    "4": {
+      "changes": {
+        "@peculiar/utils": {
+          "from": "^4.1.0",
+          "to": "^4.2.0"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-25T18:56:54.055Z",
+      "version": "2.0.0-depup.4"
     }
   }
 }

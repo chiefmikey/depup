@@ -1,0 +1,68 @@
+{
+  "name": "@depup/earendil-works__pi-telemetry",
+  "version": "1.12.0-depup.0",
+  "description": "Vendor-neutral telemetry contracts and typed schema utilities for pi (with updated dependencies)",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./render": {
+      "source": "./src/render.ts",
+      "types": "./dist/render.d.ts",
+      "import": "./dist/render.js"
+    },
+    "./testing": {
+      "source": "./src/testing/index.ts",
+      "types": "./dist/testing/index.d.ts",
+      "import": "./dist/testing/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "changes.json"
+  ],
+  "scripts": {
+    "clean": "node ../../scripts/package-files.mjs clean dist",
+    "build": "tsc -p tsconfig.build.json",
+    "test": "vitest --run"
+  },
+  "keywords": [
+    "@earendil-works/pi-telemetry",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "telemetry",
+    "tracing",
+    "observability"
+  ],
+  "author": "Mario Zechner",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/earendil-works/pi.git",
+    "directory": "packages/telemetry"
+  },
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.19",
+    "vitest": "4.1.12"
+  },
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "@earendil-works/pi-telemetry",
+    "originalVersion": "1.12.0",
+    "processedAt": "2026-12-25T18:55:44.456Z",
+    "smokeTest": "passed"
+  }
+}

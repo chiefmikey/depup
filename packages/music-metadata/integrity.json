@@ -556,6 +556,24 @@
       "status": "published",
       "timestamp": "2026-12-24T16:06:47.967Z",
       "version": "13.7.0-depup.0"
+    },
+    "1": {
+      "changes": {
+        "@borewit/text-codec": {
+          "from": "^0.2.3",
+          "to": "^1.0.0"
+        },
+        "strtok3": {
+          "from": "^10.10.1",
+          "to": "^10.11.0"
+        }
+      },
+      "depsUpdated": 2,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-25T18:56:34.639Z",
+      "version": "13.7.0-depup.1"
     }
   }
 }
