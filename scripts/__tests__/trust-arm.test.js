@@ -24,12 +24,16 @@ import {
   classifyFailure,
   emptyLedger,
   errorLine,
+  exitCode,
   EXPIRY_MS,
+  LEDGER_VERSION,
+  MAX_CONSECUTIVE_DEFERRED,
   publishedName,
   publishedSince,
   readLedger,
   STUCK_FAILED_REVISIONS,
   stuckNames,
+  usedTrustSince,
   writeLedger,
 } from '../trust-arm.mjs';
 import { SMOKE_HARNESS } from '../utilities.mjs';
@@ -90,8 +94,28 @@ const makeRun = (answer = () => ({ kind: 'ok', stdout: '' })) => {
 
 const readCode = async () => '123456';
 
+/** A packument whose 1.0.0 was uploaded at `timestamp`, trusted or not. */
+const packument = (timestamp, trusted = true) => ({
+  time: { '1.0.0': timestamp },
+  versions: {
+    '1.0.0': {
+      _npmUser: trusted ? { trustedPublisher: { id: 'github' } } : {},
+    },
+  },
+});
+
+// Unless a test says otherwise, npm knows none of the names.
+const noPackument = async () => null;
+
 const armWith = (options) =>
-  arm({ getOtp: readCode, now: NOW, sleepMs: 0, ...options });
+  arm({
+    backoffMs: 0,
+    getOtp: readCode,
+    now: NOW,
+    readDocument: noPackument,
+    sleepMs: 0,
+    ...options,
+  });
 
 describe('publishedName', () => {
   it('prefixes unscoped names', () => {
@@ -338,7 +362,7 @@ describe('ledger file', () => {
       file: 'x.yml',
       missing: [],
       validated: {},
-      version: 2,
+      version: LEDGER_VERSION,
     });
   });
 
@@ -503,6 +527,7 @@ describe('arm', () => {
       existing: [{ integrityData: published(ago(1)), name: 'lodash' }],
       ledgerFile,
       needs: ['@depup/lodash'],
+      readDocument: async () => packument(ago(1)),
       run,
     });
     const ledger = readJson(ledgerFile);
@@ -574,5 +599,171 @@ describe('arm', () => {
     expect(counts.failed).toBe(8);
     expect(calls).toHaveLength(8);
     expect(readJson(ledgerFile).armed).toStrictEqual({});
+  });
+});
+
+describe('usedTrustSince', () => {
+  const since = '2026-06-01T00:00:00.000Z';
+
+  it.each([
+    ['2026-06-02T00:00:00.000Z', true, true],
+    ['2026-06-02T00:00:00.000Z', false, false],
+    ['2026-05-30T00:00:00.000Z', true, false],
+  ])('published %s, trusted %s -> %s', (at, trusted, used) => {
+    expect(Boolean(usedTrustSince(packument(at, trusted), since))).toBe(used);
+  });
+
+  it('is false for a package npm does not know', () => {
+    expect(usedTrustSince(null, since)).toBe(false);
+  });
+});
+
+describe('arming against the registry', () => {
+  it('keeps armed a package that published with the token', async () => {
+    const ledgerFile = newLedgerFile();
+    await writeLedger(
+      ledgerFile,
+      ledgerWith({ armed: { '@depup/lodash': { at: ago(5) } } }),
+    );
+    const { run } = makeRun();
+    const counts = await armWith({
+      existing: [{ integrityData: published(ago(1)), name: 'lodash' }],
+      ledgerFile,
+      needs: [],
+      readDocument: async () => packument(ago(1), false),
+      run,
+    });
+
+    expect(counts.validated).toBe(0);
+    expect(readJson(ledgerFile).validated).toStrictEqual({});
+    expect(Object.keys(readJson(ledgerFile).armed)).toStrictEqual([
+      '@depup/lodash',
+    ]);
+  });
+
+  it('re-checks an old ledger once and re-arms what was never used', async () => {
+    const ledgerFile = newLedgerFile();
+    await writeLedger(
+      ledgerFile,
+      ledgerWith({
+        validated: { '@depup/token': ago(5), '@depup/trusted': ago(5) },
+        version: 2,
+      }),
+    );
+    const { calls, run } = makeRun((arguments_) => ({
+      kind: 'ok',
+      stdout:
+        arguments_[0] === 'list' ? '[{"id":"old","file":"cron.yml"}]' : '',
+    }));
+    const counts = await armWith({
+      ledgerFile,
+      needs: ['@depup/token', '@depup/trusted'],
+      readDocument: async (name) =>
+        packument(ago(1), name === '@depup/trusted'),
+      run,
+    });
+    const ledger = readJson(ledgerFile);
+
+    expect(counts.rearmed).toBe(1);
+    expect(calls.map(({ args }) => args[0])).toStrictEqual([
+      'list',
+      'revoke',
+      'github',
+    ]);
+    expect(Object.keys(ledger.validated)).toStrictEqual(['@depup/trusted']);
+    expect(ledger.version).toBe(LEDGER_VERSION);
+  });
+
+  it('stays on the old ledger version until every lookup answers', async () => {
+    const ledgerFile = newLedgerFile();
+    jest.spyOn(console, 'error').mockImplementation(() => {});
+    await writeLedger(
+      ledgerFile,
+      ledgerWith({ validated: { '@depup/a': ago(5) }, version: 2 }),
+    );
+    const { run } = makeRun();
+    await armWith({
+      ledgerFile,
+      needs: [],
+      readDocument: async () => {
+        throw new Error('registry down');
+      },
+      run,
+    });
+    const ledger = readJson(ledgerFile);
+
+    expect(ledger.version).toBe(2);
+    expect(Object.keys(ledger.validated)).toStrictEqual(['@depup/a']);
+  });
+
+  it('arms a once-missing package after its first publish', async () => {
+    const ledgerFile = newLedgerFile();
+    await writeLedger(ledgerFile, ledgerWith({ missing: ['@depup/new'] }));
+    const { run } = makeRun();
+    const counts = await armWith({
+      ledgerFile,
+      needs: ['@depup/new'],
+      readDocument: async () => packument(ago(1), false),
+      run,
+    });
+
+    expect(counts.armed).toBe(1);
+    expect(readJson(ledgerFile).missing).toStrictEqual([]);
+  });
+});
+
+describe('rate limits', () => {
+  const needs = Array.from({ length: 6 }, (_, index) => `@depup/r${index}`);
+
+  it('defers instead of failing, and stops after a few in a row', async () => {
+    const ledgerFile = newLedgerFile();
+    jest.spyOn(console, 'error').mockImplementation(() => {});
+    const { calls, run } = makeRun(() => ({ kind: 'rate', stdout: '' }));
+    const counts = await armWith({ ledgerFile, needs, run });
+
+    expect(counts.failed).toBe(0);
+    expect(counts.deferred).toBe(MAX_CONSECUTIVE_DEFERRED);
+    expect(calls).toHaveLength(MAX_CONSECUTIVE_DEFERRED * 4);
+    expect(readJson(ledgerFile).armed).toStrictEqual({});
+  });
+
+  it('does not create over a registration it could not revoke', async () => {
+    const ledgerFile = newLedgerFile();
+    await writeLedger(
+      ledgerFile,
+      ledgerWith({ armed: { '@depup/a': { at: ago(50), file: 'cron.yml' } } }),
+    );
+    const { calls, run } = makeRun(() => ({ kind: 'rate', stdout: '' }));
+    const counts = await armWith({ ledgerFile, needs: ['@depup/a'], run });
+
+    expect(counts.deferred).toBe(1);
+    expect(calls.every(({ args }) => args[0] === 'list')).toBe(true);
+    expect(readJson(ledgerFile).armed['@depup/a'].at).toBe(ago(50));
+  });
+
+  it('fails a re-arm that still conflicts after clearing', async () => {
+    const ledgerFile = newLedgerFile();
+    jest.spyOn(console, 'error').mockImplementation(() => {});
+    await writeLedger(
+      ledgerFile,
+      ledgerWith({ armed: { '@depup/a': { at: ago(50), file: 'cron.yml' } } }),
+    );
+    const { run } = makeRun((arguments_) => ({
+      kind: arguments_[0] === 'github' ? 'exists' : 'ok',
+      stdout: '',
+    }));
+    const counts = await armWith({ ledgerFile, needs: ['@depup/a'], run });
+
+    expect(counts.failed).toBe(1);
+    expect(readJson(ledgerFile).armed['@depup/a'].at).toBe(ago(50));
+  });
+
+  it.each([
+    [{ armed: 0, deferred: 0, exists: 0, failed: 0, rearmed: 0 }, 0],
+    [{ armed: 2, deferred: 3, exists: 0, failed: 0, rearmed: 0 }, 0],
+    [{ armed: 0, deferred: 3, exists: 0, failed: 0, rearmed: 0 }, 1],
+    [{ armed: 9, deferred: 0, exists: 0, failed: 1, rearmed: 0 }, 1],
+  ])('exits %o -> %i', (counts, code) => {
+    expect(exitCode(counts)).toBe(code);
   });
 });

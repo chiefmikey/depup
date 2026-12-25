@@ -23,6 +23,11 @@
  * read only when npm answers EOTP (never per package, never more often than
  * every 20 s). Resumable: the ledger records every registration.
  *
+ * A registration counts as validated only when the registry shows a version
+ * published through it: the factory's own records cannot tell a token publish
+ * from a trusted one. npm limits how fast trust calls may go; a package it
+ * turns away is deferred to the next run, not failed.
+ *
  * No package code runs here: only registry reads and `npm trust`.
  */
 import { execFile } from 'node:child_process';
@@ -53,6 +58,14 @@ const MAX_CONSECUTIVE_UNKNOWN = 8;
 export const STUCK_FAILED_REVISIONS = 3;
 const BACKOFF_MS = 30_000;
 const MAX_ATTEMPTS = 4;
+// This many packages in a row refused for rate means the limit is on: stop and
+// leave the rest to the next run.
+export const MAX_CONSECUTIVE_DEFERRED = 3;
+export const LEDGER_VERSION = 3;
+const REGISTRY = 'https://registry.npmjs.org';
+const LOOKUPS_AT_ONCE = 8;
+// Marks a registration as expired, so the next need revokes and re-creates it.
+const EXPIRED_AT = new Date(0).toISOString();
 
 /** Original package name (or directory name) -> the published @depup name. */
 export function publishedName(originalName) {
@@ -77,7 +90,13 @@ export function classifyFailure(text) {
 }
 
 export function emptyLedger(file) {
-  return { armed: {}, file, missing: [], validated: {}, version: 2 };
+  return {
+    armed: {},
+    file,
+    missing: [],
+    validated: {},
+    version: LEDGER_VERSION,
+  };
 }
 
 export async function readLedger(file, workflowFile) {
@@ -119,6 +138,52 @@ export function publishedSince(integrityData, since) {
         Date.parse(revision.timestamp) > Date.parse(since),
     ),
   );
+}
+
+/**
+ * The registry document for `name`, null when npm has no such package.
+ */
+export async function readPackument(name) {
+  const response = await fetch(`${REGISTRY}/${name.replace('/', '%2F')}`, {
+    signal: AbortSignal.timeout(30_000),
+  });
+  if (response.status === 404) {
+    return null;
+  }
+  if (!response.ok) {
+    throw new Error(`registry answered ${response.status} for ${name}`);
+  }
+  return response.json();
+}
+
+/**
+ * True when a version newer than `since` was uploaded by a trusted publisher,
+ * which npm marks on the uploading user.
+ */
+export function usedTrustSince(packument, since) {
+  return Object.entries(packument?.versions ?? {}).some(
+    ([version, manifest]) =>
+      manifest?._npmUser?.trustedPublisher &&
+      Date.parse(packument.time?.[version]) > Date.parse(since),
+  );
+}
+
+// Look names up a few at a time. A lookup that fails is left out, so nothing is
+// decided on a registry that did not answer.
+async function lookUp(names, readDocument) {
+  const found = new Map();
+  for (let index = 0; index < names.length; index += LOOKUPS_AT_ONCE) {
+    await Promise.all(
+      names.slice(index, index + LOOKUPS_AT_ONCE).map(async (name) => {
+        try {
+          found.set(name, await readDocument(name));
+        } catch (error) {
+          console.error(`lookup ${name}: ${error.message}`);
+        }
+      }),
+    );
+  }
+  return found;
 }
 
 /**
@@ -227,26 +292,28 @@ function createCodes(getOtp) {
   return codes;
 }
 
-// One `npm trust` call with the code refreshed on EOTP and a back-off on rate
-// limits. Returns { kind, stdout } with the final kind.
-async function call({ args, codes, environment, run }) {
+// One `npm trust` call with the code refreshed on EOTP and a doubling back-off
+// on rate limits. Returns { kind, stdout } with the final kind.
+async function call({ args, backoffMs, codes, environment, run }) {
   // One code covers many calls: read the first lazily, refresh only on EOTP.
   if (!codes.current) {
     await codes.refresh();
   }
   let result = { kind: 'ok' };
+  let wait = backoffMs;
   for (let attempt = 0; attempt < MAX_ATTEMPTS; attempt += 1) {
     if (result.kind === 'otp') {
       await codes.refresh();
     } else if (result.kind === 'rate') {
-      await sleep(BACKOFF_MS);
+      await sleep(wait);
+      wait *= 2;
     }
     result = await run({ args, environment, otp: codes.current });
     if (result.kind !== 'otp' && result.kind !== 'rate') {
       return result;
     }
   }
-  return { kind: 'unknown', stdout: '' };
+  return result;
 }
 
 const createArguments = (name, file) => [
@@ -274,65 +341,117 @@ function parseTrustList(text) {
 }
 
 // An expired registration still blocks a new one (409). Find it by workflow
-// file, revoke it, and the caller creates a fresh one.
-async function revokeExisting({ codes, environment, file, name, run }) {
-  const listed = await call({
-    args: ['list', name, '--json'],
-    codes,
-    environment,
-    run,
-  });
+// file and revoke it, so the caller can create a fresh one. Returns 'ok', or the
+// kind of the call that failed: creating after that would answer 409 and record
+// the dead registration as armed.
+async function revokeExisting({ file, name, ...context }) {
+  const listed = await call({ args: ['list', name, '--json'], ...context });
+  if (listed.kind !== 'ok') {
+    return listed.kind;
+  }
   const ids = parseTrustList(listed.stdout)
     .filter((entry) => entry.file === file && entry.id)
     .map((entry) => entry.id);
   for (const id of ids) {
-    await call({
+    const revoked = await call({
       args: ['revoke', name, `--id=${id}`],
-      codes,
-      environment,
-      run,
+      ...context,
     });
+    if (revoked.kind !== 'ok') {
+      return revoked.kind;
+    }
   }
-  return ids.length;
+  return 'ok';
 }
 
-async function armOne({ codes, environment, file, name, rearm, run }) {
+async function armOne({ file, name, rearm, ...context }) {
   if (rearm) {
-    await revokeExisting({ codes, environment, file, name, run });
+    const cleared = await revokeExisting({ file, name, ...context });
+    if (cleared !== 'ok') {
+      return cleared;
+    }
   }
   const created = await call({
     args: createArguments(name, file),
-    codes,
-    environment,
-    run,
+    ...context,
   });
-  return created.kind;
+  // A conflict straight after clearing means the dead registration is still
+  // there: recording it as armed would hide that for good.
+  return rearm && created.kind === 'exists' ? 'stale' : created.kind;
 }
 
-const isKnownOutcome = (kind) =>
-  kind === 'ok' || kind === 'exists' || kind === 'missing';
+// The package now has a registration: just created, or already there.
+const isRegistered = (kind) => kind === 'ok' || kind === 'exists';
 
-// Armed entries whose package has since published are done for good: move them
-// to validated. Returns how many.
-function validateArmed({ existing, ledger, now }) {
+const isKnownOutcome = (kind) => isRegistered(kind) || kind === 'missing';
+
+// Armed entries the registry shows were used are done for good: move them to
+// validated. The factory's records only narrow down which to look up. Returns
+// how many.
+async function validateArmed({ existing, ledger, now, readDocument }) {
   const byName = new Map(
     existing.map((entry) => [publishedName(entry.name), entry]),
   );
-  const done = Object.entries(ledger.armed).filter(([name, { at }]) =>
-    publishedSince(byName.get(name)?.integrityData, at),
+  const candidates = Object.entries(ledger.armed)
+    .filter(([name, { at }]) =>
+      publishedSince(byName.get(name)?.integrityData, at),
+    )
+    .map(([name]) => name);
+  const found = await lookUp(candidates, readDocument);
+  const done = candidates.filter((name) =>
+    usedTrustSince(found.get(name), ledger.armed[name].at),
   );
-  for (const [name] of done) {
+  for (const name of done) {
     ledger.validated[name] = new Date(now).toISOString();
     delete ledger.armed[name];
   }
   return done.length;
 }
 
+// Earlier ledgers called any later publish a validation, token publishes
+// included. Check every one once; an unused one goes back to armed, expired.
+// Stays on the old version until every lookup has answered.
+async function auditValidated({ file, ledger, readDocument }) {
+  if (ledger.version >= LEDGER_VERSION) {
+    return;
+  }
+  const names = Object.keys(ledger.validated);
+  const found = await lookUp(names, readDocument);
+  for (const [name, packument] of found) {
+    if (!usedTrustSince(packument, EXPIRED_AT)) {
+      delete ledger.validated[name];
+      ledger.armed[name] = { at: EXPIRED_AT, file };
+    }
+  }
+  if (found.size === names.length) {
+    Object.assign(ledger, { version: LEDGER_VERSION });
+  }
+}
+
+// A name npm did not know may have had its first publish since.
+async function forgetFound({ ledger, readDocument }) {
+  const found = await lookUp(ledger.missing, readDocument);
+  Object.assign(ledger, {
+    missing: ledger.missing.filter((name) => !found.get(name)),
+  });
+}
+
+// Bring the ledger up to date with the registry before choosing what to arm.
+// Returns how many registrations were newly validated.
+async function settleLedger(context) {
+  await auditValidated(context);
+  await forgetFound(context);
+  return validateArmed(context);
+}
+
 function countKey({ kind, rearm }) {
   if (kind === 'missing') {
     return 'missing';
   }
-  if (kind !== 'ok' && kind !== 'exists') {
+  if (kind === 'rate') {
+    return 'deferred';
+  }
+  if (!isRegistered(kind)) {
     return 'failed';
   }
   if (rearm) {
@@ -343,21 +462,28 @@ function countKey({ kind, rearm }) {
 
 function recordOutcome({ counts, file, kind, ledger, name, rearm }) {
   counts[countKey({ kind, rearm })] += 1;
-  if (kind === 'ok' || kind === 'exists') {
+  if (isRegistered(kind)) {
     ledger.armed[name] = { at: new Date().toISOString(), file };
   } else if (kind === 'missing') {
     ledger.missing.push(name);
-  } else {
-    console.error(`unknown failure: ${name} ${file}`);
+  } else if (kind !== 'rate') {
+    console.error(`${kind} failure: ${name} ${file}`);
+  }
+}
+
+function printPlan(toArm, file) {
+  for (const name of toArm) {
+    console.log(`dry-run: arm ${name} ${file}`);
   }
 }
 
 /**
  * Validate what published since arming, then arm what the factory is about to
  * publish. Returns counts. Stops early on a run of unknown failures, which
- * means something systemic changed.
+ * means something systemic changed, or of rate limits.
  */
 export async function arm({
+  backoffMs,
   cap = DEFAULT_CAP,
   dryRun = false,
   environment = process.env,
@@ -367,11 +493,18 @@ export async function arm({
   ledgerFile,
   needs,
   now = Date.now(),
+  readDocument = readPackument,
   run = npmTrust,
   sleepMs = 2000,
 }) {
   const ledger = await readLedger(ledgerFile, file);
-  const validated = validateArmed({ existing, ledger, now });
+  const validated = await settleLedger({
+    existing,
+    file,
+    ledger,
+    now,
+    readDocument,
+  });
   const { outstanding, toArm } = chooseToArm({
     cap,
     ledger,
@@ -381,12 +514,11 @@ export async function arm({
   });
   const counts = { ...emptyCounts(), outstanding, validated };
   if (dryRun) {
-    for (const name of toArm) {
-      console.log(`dry-run: arm ${name} ${file}`);
-    }
+    printPlan(toArm, file);
     return counts;
   }
   await armAll({
+    backoffMs,
     codes: createCodes(getOtp),
     counts,
     environment,
@@ -402,18 +534,33 @@ export async function arm({
 }
 
 // Arm each name in turn, saving the ledger after every one; stops early after a
-// run of unknown failures.
-async function armAll({ ledgerFile, sleepMs, toArm, ...context }) {
-  const { codes, counts, environment, file, ledger, run } = context;
+// run of unknown failures or of rate limits.
+async function armAll({
+  backoffMs = BACKOFF_MS,
+  counts,
+  ledger,
+  ledgerFile,
+  sleepMs,
+  toArm,
+  ...context
+}) {
+  const { file } = context;
+  const calls = { ...context, backoffMs };
   let unknownRun = 0;
+  let deferredRun = 0;
   for (const name of toArm) {
     const rearm = Boolean(ledger.armed[name]);
-    const kind = await armOne({ codes, environment, file, name, rearm, run });
+    const kind = await armOne({ ...calls, name, rearm });
     recordOutcome({ counts, file, kind, ledger, name, rearm });
-    unknownRun = isKnownOutcome(kind) ? 0 : unknownRun + 1;
+    deferredRun = kind === 'rate' ? deferredRun + 1 : 0;
+    unknownRun = isKnownOutcome(kind) || kind === 'rate' ? 0 : unknownRun + 1;
     await writeLedger(ledgerFile, ledger);
     if (unknownRun >= MAX_CONSECUTIVE_UNKNOWN) {
       console.error('stopping: too many consecutive unknown failures');
+      return;
+    }
+    if (deferredRun >= MAX_CONSECUTIVE_DEFERRED) {
+      console.error('stopping: npm is rate limiting; the next run continues');
       return;
     }
     await sleep(sleepMs);
@@ -422,6 +569,7 @@ async function armAll({ ledgerFile, sleepMs, toArm, ...context }) {
 
 const emptyCounts = () => ({
   armed: 0,
+  deferred: 0,
   exists: 0,
   failed: 0,
   missing: 0,
@@ -429,6 +577,14 @@ const emptyCounts = () => ({
   rearmed: 0,
   validated: 0,
 });
+
+/**
+ * Red on a failure, or when the rate limit let nothing at all through: a few
+ * deferred packages are normal, a run that armed none is not.
+ */
+export function exitCode({ armed, deferred, exists, failed, rearmed }) {
+  return failed > 0 || (deferred > 0 && armed + exists + rearmed === 0) ? 1 : 0;
+}
 
 // The factory's own pre-check: which packages need an update right now.
 async function planNeeds() {
@@ -478,7 +634,7 @@ async function main() {
       .map(([key, value]) => `${key}=${value}`)
       .join(' ')}`,
   );
-  return counts.failed > 0 ? 1 : 0;
+  return exitCode(counts);
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
