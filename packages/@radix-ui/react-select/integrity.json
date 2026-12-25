@@ -347,6 +347,15 @@
       "status": "failed",
       "timestamp": "2026-12-19T00:18:02.783Z",
       "version": "2.5.1-depup.2"
+    },
+    "3": {
+      "changes": {},
+      "depsUpdated": 0,
+      "harness": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-25T08:10:38.537Z",
+      "version": "2.5.1-depup.3"
     }
   }
 }

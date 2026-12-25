@@ -383,6 +383,15 @@
       "status": "failed",
       "timestamp": "2026-12-17T15:27:15.020Z",
       "version": "16.5.3-depup.2"
+    },
+    "3": {
+      "changes": {},
+      "depsUpdated": 0,
+      "harness": 2,
+      "smokeTest": "not-importable",
+      "status": "published",
+      "timestamp": "2026-12-25T08:10:31.197Z",
+      "version": "16.5.3-depup.3"
     }
   }
 }

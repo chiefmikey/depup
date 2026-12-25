@@ -116,6 +116,24 @@
       "status": "failed",
       "timestamp": "2026-12-12T00:24:58.126Z",
       "version": "0.9.1-depup.2"
+    },
+    "3": {
+      "changes": {
+        "react-docgen-typescript": {
+          "from": "^2.2.2",
+          "to": "^2.4.0"
+        },
+        "tinyglobby": {
+          "from": "^0.2.16",
+          "to": "^0.2.17"
+        }
+      },
+      "depsUpdated": 2,
+      "harness": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-25T08:09:54.846Z",
+      "version": "0.9.1-depup.3"
     }
   }
 }

@@ -115,6 +115,24 @@
       "status": "failed",
       "timestamp": "2026-12-23T16:06:52.276Z",
       "version": "12.1.2-depup.2"
+    },
+    "3": {
+      "changes": {
+        "dotenv-expand": {
+          "from": "13.0.0",
+          "to": "^1000.0.0"
+        },
+        "es-toolkit": {
+          "from": "1.53.2",
+          "to": "^1.54.0"
+        }
+      },
+      "depsUpdated": 2,
+      "harness": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-25T08:10:09.069Z",
+      "version": "12.1.2-depup.3"
     }
   }
 }

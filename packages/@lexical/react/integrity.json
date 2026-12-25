@@ -355,6 +355,20 @@
       "status": "failed",
       "timestamp": "2026-12-12T00:25:02.576Z",
       "version": "0.54.0-depup.2"
+    },
+    "3": {
+      "changes": {
+        "@floating-ui/react": {
+          "from": "^0.27.19",
+          "to": "^0.27.20"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 2,
+      "smokeTest": "not-importable",
+      "status": "published",
+      "timestamp": "2026-12-25T08:09:58.706Z",
+      "version": "0.54.0-depup.3"
     }
   }
 }

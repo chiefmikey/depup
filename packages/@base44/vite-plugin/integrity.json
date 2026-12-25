@@ -1623,6 +1623,32 @@
       "status": "failed",
       "timestamp": "2026-12-12T00:24:16.863Z",
       "version": "1.0.56-depup.2"
+    },
+    "3": {
+      "changes": {
+        "@babel/generator": {
+          "from": "^7.28.5",
+          "to": "^8.1.9"
+        },
+        "@babel/parser": {
+          "from": "^7.28.5",
+          "to": "^8.1.9"
+        },
+        "@babel/traverse": {
+          "from": "^7.28.5",
+          "to": "^8.1.8"
+        },
+        "@babel/types": {
+          "from": "^7.28.5",
+          "to": "^8.1.8"
+        }
+      },
+      "depsUpdated": 4,
+      "harness": 2,
+      "smokeTest": "not-importable",
+      "status": "published",
+      "timestamp": "2026-12-25T08:09:40.862Z",
+      "version": "1.0.56-depup.3"
     }
   }
 }

@@ -411,5 +411,16 @@
       "timestamp": "2026-12-25T00:18:19.021Z",
       "version": "7.3.4-depup.0"
     }
+  },
+  "8.0.0": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "harness": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-25T08:09:12.940Z",
+      "version": "8.0.0-depup.0"
+    }
   }
 }

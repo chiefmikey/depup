@@ -12,7 +12,7 @@ npm install @depup/react-pdf-viewer
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 0.1.0 | **DepUp version**: 0.1.0-depup.12 | **Updated**: 12/18/2026 | **Import test**: failed
+**Original version**: 0.1.0 | **DepUp version**: 0.1.0-depup.13 | **Updated**: 12/25/2026 | **Import test**: not-importable
 
 ## What changed
 
@@ -21,7 +21,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | pdfjs-dist | `^2.0.197` | `^6.5.438` |
 | react | `^16.2.0` | `^19.3.1` |
 | react-dom | `^16.2.0` | `^19.3.1` |
-| webpack | `^3.10.0` | `^5.114.0` |
+| webpack | `^3.10.0` | `^5.114.4` |
 | webpack-dev-server | `^2.9.7` | `^6.4.1` |
 
 

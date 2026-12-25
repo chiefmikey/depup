@@ -270,6 +270,15 @@
       "status": "failed",
       "timestamp": "2026-12-25T06:38:03.954Z",
       "version": "9.12.0-depup.3"
+    },
+    "4": {
+      "changes": {},
+      "depsUpdated": 0,
+      "harness": 2,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-25T08:07:00.173Z",
+      "version": "9.12.0-depup.4"
     }
   }
 }

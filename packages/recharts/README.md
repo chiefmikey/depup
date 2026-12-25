@@ -12,7 +12,7 @@ npm install @depup/recharts
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.11.3 | **DepUp version**: 3.11.3-depup.4 | **Updated**: 12/23/2026 | **Import test**: failed
+**Original version**: 3.11.3 | **DepUp version**: 3.11.3-depup.5 | **Updated**: 12/25/2026 | **Import test**: passed
 
 ## What changed
 
@@ -22,7 +22,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | es-toolkit | `^1.39.3` | `^1.54.0` |
 | eventemitter3 | `^5.0.1` | `^5.0.4` |
 | immer | `^11.1.8` | `^11.2.26` |
-| react-redux | `8.x.x || 9.x.x` | `^9.3.2` |
+| react-redux | `8.x.x || 9.x.x` | `^9.3.3` |
 | reselect | `5.2.0` | `^5.4.0` |
 | use-sync-external-store | `^1.2.2` | `^1.7.0` |
 | victory-vendor | `^38.1.1` | `^38.2.1` |

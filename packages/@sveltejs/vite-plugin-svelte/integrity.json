@@ -79,6 +79,20 @@
       "status": "failed",
       "timestamp": "2026-12-22T16:08:45.054Z",
       "version": "7.4.0-depup.2"
+    },
+    "3": {
+      "changes": {
+        "vitefu": {
+          "from": "^1.1.2",
+          "to": "^1.1.4"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-25T08:11:44.930Z",
+      "version": "7.4.0-depup.3"
     }
   }
 }

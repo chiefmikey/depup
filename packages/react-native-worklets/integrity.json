@@ -2231,6 +2231,72 @@
       "status": "failed",
       "timestamp": "2026-12-24T16:07:02.134Z",
       "version": "0.15.0-depup.2"
+    },
+    "3": {
+      "changes": {
+        "@babel/generator": {
+          "from": "^7.27.1",
+          "to": "^8.1.9"
+        },
+        "@babel/plugin-transform-arrow-functions": {
+          "from": "^7.27.1",
+          "to": "^8.1.5"
+        },
+        "@babel/plugin-transform-class-properties": {
+          "from": "^7.28.6",
+          "to": "^8.1.5"
+        },
+        "@babel/plugin-transform-classes": {
+          "from": "^7.28.6",
+          "to": "^8.1.8"
+        },
+        "@babel/plugin-transform-nullish-coalescing-operator": {
+          "from": "^7.28.6",
+          "to": "^8.1.5"
+        },
+        "@babel/plugin-transform-optional-chaining": {
+          "from": "^7.28.6",
+          "to": "^8.1.8"
+        },
+        "@babel/plugin-transform-shorthand-properties": {
+          "from": "^7.27.1",
+          "to": "^8.1.5"
+        },
+        "@babel/plugin-transform-template-literals": {
+          "from": "^7.27.1",
+          "to": "^8.1.5"
+        },
+        "@babel/plugin-transform-unicode-regex": {
+          "from": "^7.27.1",
+          "to": "^8.1.5"
+        },
+        "@babel/preset-typescript": {
+          "from": "^7.28.5",
+          "to": "^8.1.8"
+        },
+        "@babel/traverse": {
+          "from": "^7.27.1",
+          "to": "^8.1.8"
+        },
+        "@babel/types": {
+          "from": "^7.27.1",
+          "to": "^8.1.8"
+        },
+        "@jridgewell/sourcemap-codec": {
+          "from": "^1.5.5",
+          "to": "^1.6.0"
+        },
+        "semver": {
+          "from": "^7.7.4",
+          "to": "^7.8.6"
+        }
+      },
+      "depsUpdated": 14,
+      "harness": 2,
+      "smokeTest": "not-importable",
+      "status": "published",
+      "timestamp": "2026-12-25T08:08:02.838Z",
+      "version": "0.15.0-depup.3"
     }
   }
 }

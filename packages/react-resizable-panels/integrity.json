@@ -565,6 +565,15 @@
       "status": "failed",
       "timestamp": "2026-12-24T16:07:20.979Z",
       "version": "4.28.1-depup.0"
+    },
+    "1": {
+      "changes": {},
+      "depsUpdated": 0,
+      "harness": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-25T08:08:10.948Z",
+      "version": "4.28.1-depup.1"
     }
   }
 }

@@ -49,6 +49,15 @@
       "status": "failed",
       "timestamp": "2026-12-23T16:06:38.761Z",
       "version": "12.0.3-depup.2"
+    },
+    "3": {
+      "changes": {},
+      "depsUpdated": 0,
+      "harness": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-25T08:10:07.919Z",
+      "version": "12.0.3-depup.3"
     }
   }
 }

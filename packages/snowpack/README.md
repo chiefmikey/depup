@@ -12,7 +12,7 @@ npm install @depup/snowpack
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.8.8 | **DepUp version**: 3.8.8-depup.71 | **Updated**: 12/23/2026 | **Import test**: failed
+**Original version**: 3.8.8 | **DepUp version**: 3.8.8-depup.72 | **Updated**: 12/25/2026 | **Import test**: failed
 
 ## What changed
 
@@ -37,13 +37,13 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | fdir | `^5.0.0` | `^6.5.0` |
 | find-cache-dir | `^3.3.1` | `^6.0.0` |
 | find-up | `^5.0.0` | `^8.0.0` |
-| glob | `^7.1.7` | `^15.0.10` |
+| glob | `^7.1.7` | `^15.0.12` |
 | is-plain-object | `^5.0.0` | `^5.1.0` |
 | is-reference | `^1.2.1` | `^3.0.3` |
 | isbinaryfile | `^4.0.6` | `^6.0.0` |
 | jsonschema | `~1.2.5` | `^1.5.0` |
 | kleur | `^4.1.1` | `^4.1.5` |
-| magic-string | `^0.25.7` | `^1.5.2` |
+| magic-string | `^0.25.7` | `^1.5.3` |
 | meriyah | `^3.1.6` | `^7.4.7` |
 | mime-types | `^2.1.26` | `^3.0.2` |
 | mkdirp | `^1.0.3` | `^3.0.1` |

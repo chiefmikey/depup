@@ -1516,6 +1516,24 @@
       "status": "failed",
       "timestamp": "2026-12-22T16:08:24.463Z",
       "version": "2.9.49-depup.2"
+    },
+    "3": {
+      "changes": {
+        "color": {
+          "from": "^4.2.3",
+          "to": "^5.0.3"
+        },
+        "use-latest-callback": {
+          "from": "^0.2.4",
+          "to": "^0.3.5"
+        }
+      },
+      "depsUpdated": 2,
+      "harness": 2,
+      "smokeTest": "not-importable",
+      "status": "published",
+      "timestamp": "2026-12-25T08:11:00.763Z",
+      "version": "2.9.49-depup.3"
     }
   }
 }
