@@ -26,6 +26,7 @@ import {
   isEntryPoint,
   isNonSemverSpecifier,
   isRegistryName,
+  listPublishedFiles,
   pruneIntegrityEntries,
   removeReadmeCaseVariants,
   SMOKE_HARNESS,
@@ -438,14 +439,8 @@ class DepUp {
       }
     }
 
-    // Ensure depup artifacts are included in the npm tarball even when
-    // the original package has a restrictive `files` field
     if (Array.isArray(packageJson.files)) {
-      for (const required of ['changes.json', 'README.md']) {
-        if (!packageJson.files.includes(required)) {
-          packageJson.files.push(required);
-        }
-      }
+      packageJson.files = listPublishedFiles(packageJson);
     }
 
     // Description: append context instead of prepending a tag nobody recognizes

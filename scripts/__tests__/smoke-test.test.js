@@ -106,6 +106,39 @@ describe('preparePackageJson', () => {
       engines: { node: '>=20' },
     });
   });
+
+  it('ships the dependencies the package carries as files', async () => {
+    await fs.writeFile(
+      path.join(temporaryDirectory, 'package.json'),
+      JSON.stringify({
+        dependencies: {
+          a: 'file:components/a.tgz',
+          b: '^1.0.0',
+          outside: 'file:../outside.tgz',
+          self: 'file:.',
+        },
+        files: ['index.js', 'README.md'],
+        name: 'x',
+        optionalDependencies: { c: 'file:./components/c.tgz' },
+      }),
+    );
+
+    const { files } = await new DepUp().preparePackageJson(
+      temporaryDirectory,
+      '@depup/x',
+      '1.0.0',
+      0,
+      'x',
+    );
+
+    expect(files).toStrictEqual([
+      'index.js',
+      'README.md',
+      'changes.json',
+      'components/a.tgz',
+      'components/c.tgz',
+    ]);
+  });
 });
 
 describe('normalizeImportError', () => {
