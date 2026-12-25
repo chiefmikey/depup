@@ -12,7 +12,7 @@ npm install @depup/tanstack__react-router-ssr-query
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 1.167.4 | **DepUp version**: 1.167.4-depup.2 | **Updated**: 12/24/2026 | **Import test**: failed
+**Original version**: 1.167.4 | **DepUp version**: 1.167.4-depup.3 | **Updated**: 12/25/2026 | **Import test**: passed
 
 ## What changed
 

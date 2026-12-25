@@ -12,13 +12,13 @@ npm install @depup/xyflow__react
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 13.1.0 | **DepUp version**: 13.1.0-depup.2 | **Updated**: 12/12/2026 | **Import test**: failed
+**Original version**: 13.1.0 | **DepUp version**: 13.1.0-depup.3 | **Updated**: 12/25/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| zustand | `^5.0.15` | `^5.1.0` |
+| zustand | `^5.0.15` | `^5.1.1` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/xyflow__react&labels=bug).

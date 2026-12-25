@@ -1463,6 +1463,28 @@
       "status": "failed",
       "timestamp": "2026-12-20T00:29:43.111Z",
       "version": "3.35.3-depup.2"
+    },
+    "3": {
+      "changes": {
+        "@types/use-sync-external-store": {
+          "from": "^0.0.6",
+          "to": "^1.7.0"
+        },
+        "fast-equals": {
+          "from": "^5.3.3",
+          "to": "^6.4.4"
+        },
+        "use-sync-external-store": {
+          "from": "^1.4.0",
+          "to": "^1.7.0"
+        }
+      },
+      "depsUpdated": 3,
+      "harness": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-25T08:09:10.909Z",
+      "version": "3.35.3-depup.3"
     }
   }
 }

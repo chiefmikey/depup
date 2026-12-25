@@ -430,6 +430,20 @@
       "status": "failed",
       "timestamp": "2026-12-12T00:27:19.732Z",
       "version": "13.1.0-depup.2"
+    },
+    "3": {
+      "changes": {
+        "zustand": {
+          "from": "^5.0.15",
+          "to": "^5.1.1"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-25T08:09:18.098Z",
+      "version": "13.1.0-depup.3"
     }
   }
 }

@@ -366,6 +366,20 @@
       "status": "failed",
       "timestamp": "2026-12-24T16:06:07.184Z",
       "version": "6.0.15-depup.2"
+    },
+    "3": {
+      "changes": {
+        "@floating-ui/dom": {
+          "from": "^1.7.6",
+          "to": "^1.8.1"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-25T08:14:46.780Z",
+      "version": "6.0.15-depup.3"
     }
   }
 }

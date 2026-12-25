@@ -1,0 +1,30 @@
+{
+  "duration_ms": 480,
+  "findings": [
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: config/files/.browserslistrc.template",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: tailwind/files/.postcssrc.json.template",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: workspace/files/.prettierrc.template",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    }
+  ],
+  "passed": true,
+  "scanned_at": "2026-12-25T08:08:46.404Z",
+  "scans": {
+    "malware_scan": "skipped (clamav unavailable)",
+    "pattern_scan": "passed",
+    "vulnerability_scan": "passed"
+  }
+}

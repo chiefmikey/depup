@@ -1,26 +1,5 @@
 {
   "7.13.0": {
-    "92": {
-      "changes": {
-        "@redocly/openapi-core": {
-          "from": "^1.34.6",
-          "to": "^2.95.1"
-        },
-        "supports-color": {
-          "from": "^10.2.2",
-          "to": "^11.0.0"
-        },
-        "yargs-parser": {
-          "from": "^21.1.1",
-          "to": "^22.0.1"
-        }
-      },
-      "depsUpdated": 3,
-      "smokeTest": "failed",
-      "status": "failed",
-      "timestamp": "2026-12-17T16:09:25.912Z",
-      "version": "7.13.0-depup.92"
-    },
     "93": {
       "changes": {
         "@redocly/openapi-core": {
@@ -105,6 +84,28 @@
       "status": "failed",
       "timestamp": "2026-12-25T06:38:59.431Z",
       "version": "7.13.0-depup.96"
+    },
+    "97": {
+      "changes": {
+        "@redocly/openapi-core": {
+          "from": "^1.34.6",
+          "to": "^2.99.0"
+        },
+        "supports-color": {
+          "from": "^10.2.2",
+          "to": "^11.0.0"
+        },
+        "yargs-parser": {
+          "from": "^21.1.1",
+          "to": "^22.0.1"
+        }
+      },
+      "depsUpdated": 3,
+      "harness": 2,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-25T08:13:21.231Z",
+      "version": "7.13.0-depup.97"
     }
   }
 }

@@ -92,6 +92,20 @@
       "status": "failed",
       "timestamp": "2026-12-23T08:08:37.068Z",
       "version": "12.0.5-depup.2"
+    },
+    "3": {
+      "changes": {
+        "cron": {
+          "from": "4.4.0",
+          "to": "^5.0.1"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-25T08:07:35.126Z",
+      "version": "12.0.5-depup.3"
     }
   }
 }

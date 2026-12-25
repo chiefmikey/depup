@@ -288,6 +288,15 @@
       "status": "failed",
       "timestamp": "2026-12-22T16:07:01.283Z",
       "version": "11.29.0-depup.2"
+    },
+    "3": {
+      "changes": {},
+      "depsUpdated": 0,
+      "harness": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-25T08:08:42.884Z",
+      "version": "11.29.0-depup.3"
     }
   }
 }

@@ -53,6 +53,20 @@
       "status": "failed",
       "timestamp": "2026-10-13T16:11:47.404Z",
       "version": "6.1.0-depup.2"
+    },
+    "3": {
+      "changes": {
+        "classnames": {
+          "from": "^2.3.2",
+          "to": "^2.5.1"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-25T08:13:53.766Z",
+      "version": "6.1.0-depup.3"
     }
   }
 }

@@ -800,6 +800,20 @@
       "status": "failed",
       "timestamp": "2026-12-22T08:07:09.270Z",
       "version": "3.0.1-depup.2"
+    },
+    "3": {
+      "changes": {
+        "@vercel/oidc": {
+          "from": "^6.0.4",
+          "to": "^6.0.8"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-25T08:09:17.665Z",
+      "version": "3.0.1-depup.3"
     }
   }
 }

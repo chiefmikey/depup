@@ -12,13 +12,13 @@ npm install @depup/react-three__postprocessing
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.2.2 | **DepUp version**: 3.2.2-depup.2 | **Updated**: 12/12/2026 | **Import test**: failed
+**Original version**: 3.2.2 | **DepUp version**: 3.2.2-depup.3 | **Updated**: 12/25/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| n8ao | `^2.0.0` | `^2.1.1` |
+| n8ao | `^2.0.0` | `^2.1.2` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/react-three__postprocessing&labels=bug).

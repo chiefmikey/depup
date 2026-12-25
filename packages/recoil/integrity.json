@@ -28,6 +28,15 @@
       "status": "failed",
       "timestamp": "2026-10-10T16:10:21.039Z",
       "version": "0.7.7-depup.3"
+    },
+    "4": {
+      "changes": {},
+      "depsUpdated": 0,
+      "harness": 2,
+      "smokeTest": "not-importable",
+      "status": "published",
+      "timestamp": "2026-12-25T08:14:47.864Z",
+      "version": "0.7.7-depup.4"
     }
   }
 }

@@ -1391,6 +1391,28 @@
       "status": "failed",
       "timestamp": "2026-12-23T00:20:29.573Z",
       "version": "7.5.5-depup.2"
+    },
+    "3": {
+      "changes": {
+        "escape-string-regexp": {
+          "from": "^4.0.0",
+          "to": "^5.0.0"
+        },
+        "nanoid": {
+          "from": "^3.3.20",
+          "to": "^6.0.2"
+        },
+        "use-latest-callback": {
+          "from": "^0.2.4",
+          "to": "^0.3.5"
+        }
+      },
+      "depsUpdated": 3,
+      "harness": 2,
+      "smokeTest": "not-importable",
+      "status": "published",
+      "timestamp": "2026-12-25T08:08:13.218Z",
+      "version": "7.5.5-depup.3"
     }
   }
 }

@@ -12,14 +12,15 @@ npm install @depup/react-email__render
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 2.3.2 | **DepUp version**: 2.3.2-depup.2 | **Updated**: 12/12/2026 | **Import test**: failed
+**Original version**: 2.3.2 | **DepUp version**: 2.3.2-depup.3 | **Updated**: 12/25/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | entities | `^4.5.0` | `^9.0.0` |
-| prettier | `^3.5.3` | `^3.10.2` |
+| html5parser | `^3.0.0` | `^3.0.1` |
+| prettier | `^3.5.3` | `^3.10.3` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/react-email__render&labels=bug).
