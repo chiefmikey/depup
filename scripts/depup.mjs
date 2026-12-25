@@ -854,6 +854,8 @@ class DepUp {
       return result;
     } catch (error) {
       spinner.fail('Package test failed');
+      // A test project that never installed says nothing about the package.
+      installed &&= this.testDepsInstalled !== false;
       this.lastTest = { importError: this.lastImportError, installed };
       if (debug) {
         console.error(chalk.red('Test error:'), error.message);
@@ -987,6 +989,7 @@ class DepUp {
       timeout,
     );
 
+    this.testDepsInstalled = success;
     if (success) {
       testInstallSpinner.succeed('Test dependencies installed');
     } else {

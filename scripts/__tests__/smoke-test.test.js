@@ -186,6 +186,22 @@ describe('maybeTest with a package upstream cannot import either', () => {
   });
 });
 
+describe('testPackage when the test project will not install', () => {
+  it('does not count as installed, so upstream cannot excuse it', async () => {
+    const depup = new DepUp();
+    jest.spyOn(depup, 'installProductionDeps').mockResolvedValue(true);
+    jest.spyOn(depup, 'runTestInTempDir').mockImplementation(async () => {
+      jest.spyOn(depup, 'tryInstallMethods').mockReturnValue(false);
+      await depup.installTestDeps(temporaryDirectory, false, 1000);
+      throw new Error('cannot find package');
+    });
+
+    await depup.testPackage(temporaryDirectory, '@depup/x', false, 1000);
+
+    expect(depup.lastTest.installed).toBe(false);
+  });
+});
+
 describe('countVerificationFailures', () => {
   const failure = (overrides) => ({
     harness: SMOKE_HARNESS,
