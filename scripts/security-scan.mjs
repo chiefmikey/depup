@@ -362,11 +362,34 @@ class SecurityScanner {
           path.join(stagedDirectory, name),
         );
       }
+      await this.removeDevelopmentEngines(stagedDirectory);
     } catch (error) {
       await fs.rm(stagedDirectory, { force: true, recursive: true });
       throw error;
     }
     return stagedDirectory;
+  }
+
+  // devEngines names the tools a package's own authors build with (often pnpm
+  // or yarn), and npm refuses to audit under it (EBADDEVENGINES). Only the
+  // staged copy is changed.
+  async removeDevelopmentEngines(stagedDirectory) {
+    const manifestPath = path.join(stagedDirectory, 'package.json');
+    let manifest;
+    try {
+      manifest = JSON.parse(await fs.readFile(manifestPath));
+    } catch (error) {
+      // No manifest, or one npm will reject itself: leave the verdict to audit.
+      if (error.code === 'ENOENT' || error instanceof SyntaxError) {
+        return;
+      }
+      throw error;
+    }
+    if (manifest?.devEngines === undefined) {
+      return;
+    }
+    delete manifest.devEngines;
+    await fs.writeFile(manifestPath, JSON.stringify(manifest, undefined, 2));
   }
 
   // Missing files are skipped, and so are symlinks and directories: the

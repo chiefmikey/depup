@@ -175,21 +175,27 @@ describe('stuckNames', () => {
       ]),
     );
 
-  it('keeps flagging failures the smoke test did not cause, not old verdicts', () => {
+  it('counts only failed verifications, never a failed publish', () => {
     const entry = (name, revision) => ({
       integrityData: {
         '1.0.0': { 0: revision, 1: revision, 2: revision },
       },
       name,
     });
+    const revision = (smokeTest) => ({
+      harness: SMOKE_HARNESS,
+      smokeTest,
+      status: 'failed',
+    });
 
     const stuck = stuckNames([
-      entry('blocked', { smokeTest: 'passed', status: 'failed' }),
+      entry('unarmed', revision('passed')),
+      entry('unarmed-untestable', revision('not-importable')),
       entry('old-verdict', { smokeTest: 'failed', status: 'failed' }),
+      entry('broken', revision('failed')),
     ]);
 
-    expect(stuck.size).toBe(1);
-    expect([...stuck][0]).toContain('blocked');
+    expect([...stuck]).toStrictEqual(['@depup/broken']);
   });
 
   it('flags a latest version with enough failed revisions and none published', () => {

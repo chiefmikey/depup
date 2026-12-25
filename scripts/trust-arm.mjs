@@ -33,7 +33,7 @@ import { parseArgs, promisify } from 'node:util';
 import semver from 'semver';
 
 import { ensureSession } from './npm-session.mjs';
-import { flattenPackageName, isLivingFailure } from './utilities.mjs';
+import { countVerificationFailures, flattenPackageName } from './utilities.mjs';
 
 const execFileAsync = promisify(execFile);
 
@@ -45,9 +45,11 @@ export const DEFAULT_CAP = 150;
 export const EXPIRY_MS = 44 * 3_600_000;
 const MIN_CODE_REFRESH_MS = 20_000;
 const MAX_CONSECUTIVE_UNKNOWN = 8;
-// A package whose latest upstream version already failed staging or publishing
-// this many times with nothing published is stuck: arming it only burns a
-// registration that expires unused.
+// A package whose latest upstream version already failed verification this many
+// times with nothing published is stuck: arming it only burns a registration
+// that expires unused. A failed publish never counts: a package that was not
+// armed in time fails to publish, and counting that would keep it unarmed for
+// good.
 export const STUCK_FAILED_REVISIONS = 3;
 const BACKOFF_MS = 30_000;
 const MAX_ATTEMPTS = 4;
@@ -120,8 +122,8 @@ export function publishedSince(integrityData, since) {
 }
 
 /**
- * Published names whose latest version has failed STUCK_FAILED_REVISIONS or
- * more revisions with none published, so the factory cannot publish them now.
+ * Published names whose latest version has failed verification in
+ * STUCK_FAILED_REVISIONS or more revisions with none published.
  */
 export function stuckNames(existing) {
   const stuck = new Set();
@@ -133,7 +135,7 @@ export function stuckNames(existing) {
     const revisions = Object.values(data[latest] ?? {});
     if (
       !revisions.some((revision) => revision?.status === 'published') &&
-      revisions.filter(isLivingFailure).length >= STUCK_FAILED_REVISIONS
+      countVerificationFailures(data[latest]) >= STUCK_FAILED_REVISIONS
     ) {
       stuck.add(publishedName(entry.name));
     }
