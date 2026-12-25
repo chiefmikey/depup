@@ -13276,47 +13276,6 @@
     }
   },
   "7.5.3": {
-    "1": {
-      "changes": {
-        "es-module-lexer": {
-          "from": "^3.0.5",
-          "to": "^3.0.6"
-        },
-        "magic-string": {
-          "from": "^1.4.5",
-          "to": "^1.5.2"
-        },
-        "rolldown": {
-          "from": "~1.5.0",
-          "to": "^1.5.1"
-        },
-        "shiki": {
-          "from": "^4.6.1",
-          "to": "^4.8.0"
-        },
-        "tinyclip": {
-          "from": "^1.0.3",
-          "to": "^1.0.4"
-        },
-        "tinyexec": {
-          "from": "^1.5.1",
-          "to": "^1.6.0"
-        },
-        "unstorage": {
-          "from": "^1.17.6",
-          "to": "^2.0.0-beta.0"
-        },
-        "vite": {
-          "from": "^8.4.2",
-          "to": "^8.4.5"
-        }
-      },
-      "depsUpdated": 8,
-      "smokeTest": "failed",
-      "status": "failed",
-      "timestamp": "2026-12-22T07:27:16.738Z",
-      "version": "7.5.3-depup.1"
-    },
     "2": {
       "changes": {
         "es-module-lexer": {
@@ -13496,6 +13455,56 @@
       "status": "failed",
       "timestamp": "2026-12-24T08:07:45.134Z",
       "version": "7.5.3-depup.5"
+    },
+    "6": {
+      "changes": {
+        "diff": {
+          "from": "^9.0.0",
+          "to": "^10.0.1"
+        },
+        "es-module-lexer": {
+          "from": "^3.0.5",
+          "to": "^3.0.6"
+        },
+        "magic-string": {
+          "from": "^1.4.5",
+          "to": "^1.5.3"
+        },
+        "magicast": {
+          "from": "^0.5.5",
+          "to": "^0.6.0"
+        },
+        "rolldown": {
+          "from": "~1.5.0",
+          "to": "^1.6.0"
+        },
+        "shiki": {
+          "from": "^4.6.1",
+          "to": "^4.8.2"
+        },
+        "tinyclip": {
+          "from": "^1.0.3",
+          "to": "^1.0.4"
+        },
+        "tinyexec": {
+          "from": "^1.5.1",
+          "to": "^1.6.0"
+        },
+        "unstorage": {
+          "from": "^1.17.6",
+          "to": "^2.0.0-beta.0"
+        },
+        "vite": {
+          "from": "^8.4.2",
+          "to": "^8.4.6"
+        }
+      },
+      "depsUpdated": 10,
+      "harness": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-25T08:10:57.354Z",
+      "version": "7.5.3-depup.6"
     }
   }
 }

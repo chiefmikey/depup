@@ -1,0 +1,168 @@
+{
+  "duration_ms": 338,
+  "findings": [
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: .yarnrc.yml",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: lib/init-templates/.init-version.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: lib/init-templates/.no-packagejson-validator",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: lib/init-templates/.recommended-feature-flags.json",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: lib/init-templates/app/csharp/.template.gitignore",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: lib/init-templates/app/fsharp/.template.gitignore",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: lib/init-templates/app/go/.template.gitignore",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: lib/init-templates/app/java/.template.gitignore",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: lib/init-templates/app/javascript/.template.gitignore",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: lib/init-templates/app/javascript/.template.npmignore",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: lib/init-templates/app/python/.template.gitignore",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Suspicious file extension: lib/init-templates/app/python/source.bat",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: lib/init-templates/app/typescript/.template.gitignore",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: lib/init-templates/app/typescript/.template.npmignore",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: lib/init-templates/lib/typescript/.template.gitignore",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: lib/init-templates/lib/typescript/.template.npmignore",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: lib/init-templates/sample-app/csharp/.template.gitignore",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: lib/init-templates/sample-app/fsharp/.template.gitignore",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: lib/init-templates/sample-app/go/.template.gitignore",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: lib/init-templates/sample-app/java/.template.gitignore",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: lib/init-templates/sample-app/javascript/.template.gitignore",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: lib/init-templates/sample-app/javascript/.template.npmignore",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: lib/init-templates/sample-app/python/.template.gitignore",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Suspicious file extension: lib/init-templates/sample-app/python/source.bat",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: lib/init-templates/sample-app/typescript/.template.gitignore",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: lib/init-templates/sample-app/typescript/.template.npmignore",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    }
+  ],
+  "passed": true,
+  "scanned_at": "2026-12-25T08:10:59.981Z",
+  "scans": {
+    "malware_scan": "skipped (clamav unavailable)",
+    "pattern_scan": "passed",
+    "vulnerability_scan": "passed"
+  }
+}

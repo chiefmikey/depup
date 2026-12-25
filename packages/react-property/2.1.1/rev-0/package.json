@@ -1,0 +1,66 @@
+{
+  "name": "@depup/react-property",
+  "version": "2.1.1-depup.0",
+  "description": "HTML and SVG DOM property configs used by React. (with updated dependencies)",
+  "main": "lib/index.js",
+  "scripts": {
+    "build": "npm run clean && rollup -c rollup.config.possibleStandardNames.mjs && scripts/build.js && rollup -c && tsc lib/*.js --declaration --allowJs --emitDeclarationOnly",
+    "clean": "rm -rf lib",
+    "lint": "eslint .",
+    "lint:fix": "npm run lint -- --fix",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/remarkablemark/react-dom-core"
+  },
+  "bugs": {
+    "url": "https://github.com/remarkablemark/react-dom-core/issues"
+  },
+  "keywords": [
+    "react-property",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "html",
+    "svg",
+    "dom",
+    "property",
+    "attribute",
+    "config",
+    "react",
+    "react-dom"
+  ],
+  "files": [
+    "/lib",
+    "changes.json",
+    "README.md"
+  ],
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@rollup/plugin-alias": "6.1.0",
+    "@rollup/plugin-sucrase": "5.2.0",
+    "@vitest/coverage-v8": "5.1.2",
+    "eslint": "10.17.0",
+    "eslint-plugin-prettier": "5.5.7",
+    "globals": "17.15.1",
+    "prettier": "3.10.3",
+    "rollup": "5.2.1",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.77.0",
+    "vitest": "5.1.2"
+  },
+  "license": "MIT",
+  "gitHead": "aee8d5f45ece78561cbf567513c175bcc5c65a82",
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "react-property",
+    "originalVersion": "2.1.1",
+    "processedAt": "2026-12-25T08:07:25.195Z",
+    "smokeTest": "passed"
+  }
+}

@@ -1,82 +1,5 @@
 {
   "1.6.4": {
-    "60": {
-      "changes": {
-        "@docsearch/css": {
-          "from": "3.8.2",
-          "to": "^5.2.0"
-        },
-        "@docsearch/js": {
-          "from": "3.8.2",
-          "to": "^5.2.0"
-        },
-        "@iconify-json/simple-icons": {
-          "from": "^1.2.21",
-          "to": "^1.2.106"
-        },
-        "@shikijs/core": {
-          "from": "^2.1.0",
-          "to": "^4.6.1"
-        },
-        "@shikijs/transformers": {
-          "from": "^2.1.0",
-          "to": "^4.6.1"
-        },
-        "@shikijs/types": {
-          "from": "^2.1.0",
-          "to": "^4.6.1"
-        },
-        "@types/markdown-it": {
-          "from": "^14.1.2",
-          "to": "^14.2.0"
-        },
-        "@vitejs/plugin-vue": {
-          "from": "^5.2.1",
-          "to": "^6.1.1"
-        },
-        "@vue/devtools-api": {
-          "from": "^7.7.0",
-          "to": "^8.2.1"
-        },
-        "@vue/shared": {
-          "from": "^3.5.13",
-          "to": "^3.5.47"
-        },
-        "@vueuse/core": {
-          "from": "^12.4.0",
-          "to": "^15.1.0"
-        },
-        "@vueuse/integrations": {
-          "from": "^12.4.0",
-          "to": "^15.1.0"
-        },
-        "focus-trap": {
-          "from": "^7.6.4",
-          "to": "^8.2.6"
-        },
-        "minisearch": {
-          "from": "^7.1.1",
-          "to": "^7.2.0"
-        },
-        "shiki": {
-          "from": "^2.1.0",
-          "to": "^4.6.1"
-        },
-        "vite": {
-          "from": "^5.4.14",
-          "to": "^8.4.2"
-        },
-        "vue": {
-          "from": "^3.5.13",
-          "to": "^3.5.47"
-        }
-      },
-      "depsUpdated": 17,
-      "smokeTest": "failed",
-      "status": "failed",
-      "timestamp": "2026-12-11T02:03:37.411Z",
-      "version": "1.6.4-depup.60"
-    },
     "61": {
       "changes": {
         "@docsearch/css": {
@@ -384,6 +307,84 @@
       "status": "failed",
       "timestamp": "2026-12-23T00:20:00.024Z",
       "version": "1.6.4-depup.64"
+    },
+    "65": {
+      "changes": {
+        "@docsearch/css": {
+          "from": "3.8.2",
+          "to": "^5.3.0"
+        },
+        "@docsearch/js": {
+          "from": "3.8.2",
+          "to": "^5.3.0"
+        },
+        "@iconify-json/simple-icons": {
+          "from": "^1.2.21",
+          "to": "^1.2.107"
+        },
+        "@shikijs/core": {
+          "from": "^2.1.0",
+          "to": "^4.8.2"
+        },
+        "@shikijs/transformers": {
+          "from": "^2.1.0",
+          "to": "^4.8.2"
+        },
+        "@shikijs/types": {
+          "from": "^2.1.0",
+          "to": "^4.8.2"
+        },
+        "@types/markdown-it": {
+          "from": "^14.1.2",
+          "to": "^14.2.0"
+        },
+        "@vitejs/plugin-vue": {
+          "from": "^5.2.1",
+          "to": "^6.1.2"
+        },
+        "@vue/devtools-api": {
+          "from": "^7.7.0",
+          "to": "^8.2.1"
+        },
+        "@vue/shared": {
+          "from": "^3.5.13",
+          "to": "^3.5.48"
+        },
+        "@vueuse/core": {
+          "from": "^12.4.0",
+          "to": "^15.1.0"
+        },
+        "@vueuse/integrations": {
+          "from": "^12.4.0",
+          "to": "^15.1.0"
+        },
+        "focus-trap": {
+          "from": "^7.6.4",
+          "to": "^8.2.6"
+        },
+        "minisearch": {
+          "from": "^7.1.1",
+          "to": "^7.3.0"
+        },
+        "shiki": {
+          "from": "^2.1.0",
+          "to": "^4.8.2"
+        },
+        "vite": {
+          "from": "^5.4.14",
+          "to": "^8.4.6"
+        },
+        "vue": {
+          "from": "^3.5.13",
+          "to": "^3.5.48"
+        }
+      },
+      "depsUpdated": 17,
+      "harness": 2,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-25T08:07:52.848Z",
+      "version": "1.6.4-depup.65"
     }
   }
 }

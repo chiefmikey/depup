@@ -12,7 +12,7 @@ npm install @depup/firebase__auth-compat
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 0.6.18 | **DepUp version**: 0.6.18-depup.2 | **Updated**: 12/15/2026 | **Import test**: failed
+**Original version**: 0.6.18 | **DepUp version**: 0.6.18-depup.3 | **Updated**: 12/25/2026 | **Import test**: passed
 
 ## What changed
 

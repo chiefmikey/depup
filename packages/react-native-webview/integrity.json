@@ -120,6 +120,20 @@
       "status": "failed",
       "timestamp": "2026-12-24T16:07:07.045Z",
       "version": "17.2.0-depup.2"
+    },
+    "3": {
+      "changes": {
+        "escape-string-regexp": {
+          "from": "^4.0.0",
+          "to": "^5.0.0"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 2,
+      "smokeTest": "not-importable",
+      "status": "published",
+      "timestamp": "2026-12-25T08:07:20.794Z",
+      "version": "17.2.0-depup.3"
     }
   }
 }

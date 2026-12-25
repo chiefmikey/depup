@@ -12,7 +12,7 @@ npm install @depup/swc__cli
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 0.8.2 | **DepUp version**: 0.8.2-depup.2 | **Updated**: 12/12/2026 | **Import test**: failed
+**Original version**: 0.8.2 | **DepUp version**: 0.8.2-depup.3 | **Updated**: 12/25/2026 | **Import test**: passed
 
 ## What changed
 
@@ -20,7 +20,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 |------------|----------|--------|
 | @xhmikosr/bin-wrapper | `^14.0.0` | `^14.5.2` |
 | commander | `^8.3.0` | `^15.1.0` |
-| minimatch | `^9.0.3` | `^11.0.12` |
+| minimatch | `^9.0.3` | `^11.0.23` |
 | piscina | `^4.3.1` | `^5.4.0` |
 | semver | `^7.3.8` | `^7.8.6` |
 | slash | `3.0.0` | `^5.1.0` |

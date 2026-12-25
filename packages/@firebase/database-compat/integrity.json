@@ -234,6 +234,20 @@
       "status": "failed",
       "timestamp": "2026-12-15T16:12:23.409Z",
       "version": "2.1.10-depup.2"
+    },
+    "3": {
+      "changes": {
+        "tslib": {
+          "from": "^2.1.0",
+          "to": "^2.9.1"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 2,
+      "smokeTest": "not-importable",
+      "status": "published",
+      "timestamp": "2026-12-25T08:08:49.306Z",
+      "version": "2.1.10-depup.3"
     }
   }
 }
