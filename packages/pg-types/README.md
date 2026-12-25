@@ -12,13 +12,13 @@ npm install @depup/pg-types
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 4.1.0 | **DepUp version**: 4.1.0-depup.3 | **Updated**: 12/24/2026 | **Import test**: passed
+**Original version**: 4.1.1 | **DepUp version**: 4.1.1-depup.0 | **Updated**: 12/25/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| postgres-array | `~3.0.1` | `^4.0.0` |
+| postgres-array | `~3.0.1` | `^4.0.1` |
 | postgres-bytea | `~3.0.0` | `^3.0.1` |
 | postgres-date | `~2.1.0` | `^2.1.2` |
 | postgres-interval | `^3.0.0` | `^4.2.0` |
