@@ -14,7 +14,8 @@ import { publishReadme } from './publish-readme.mjs';
 import {
   judgeFailedTest,
   normalizeImportError,
-  withoutDevelopmentDependencies,
+  ROOT_ONLY_FIELDS,
+  withConsumerManifest,
   writeTestFiles,
 } from './smoke-test.mjs';
 import { resolveStageDirectory, stagePackage } from './staged-artifact.mjs';
@@ -406,6 +407,9 @@ class DepUp {
     // Remove fields that would cause publish to fail or go to wrong registry
     delete packageJson.publishConfig;
     delete packageJson.private;
+    for (const field of ROOT_ONLY_FIELDS) {
+      delete packageJson[field];
+    }
 
     // Remove dangerous lifecycle scripts from original package
     if (packageJson.scripts) {
@@ -882,7 +886,7 @@ class DepUp {
       installSpinner.stop();
     }
 
-    const success = await withoutDevelopmentDependencies(packageDirectory, () =>
+    const success = await withConsumerManifest(packageDirectory, () =>
       this.tryInstallMethods(
         this.getProductionInstallMethods(),
         packageDirectory,

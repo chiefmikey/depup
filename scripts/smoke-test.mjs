@@ -13,19 +13,26 @@ import { passesWithHeldBumps } from './held-bumps.mjs';
 const PACKAGE_JSON = 'package.json';
 
 /**
- * Run an install with devDependencies hidden from the manifest. npm resolves
- * them even under --omit=dev, so one the registry does not have (a private
- * workspace package) fails the whole install and the real dependencies never
- * arrive. Consumers never install them. The manifest is put back byte for byte.
+ * Manifest fields npm reads only in the project being worked on, never in an
+ * installed package. Kept, they change nothing for consumers but make our own
+ * npm commands fail: `devEngines` refuses to pack under npm (EBADDEVENGINES),
+ * and `overrides` can contradict a bumped dependency (EOVERRIDE).
  */
-export async function withoutDevelopmentDependencies(
-  packageDirectory,
-  install,
-) {
+export const ROOT_ONLY_FIELDS = ['devEngines', 'overrides'];
+
+/**
+ * Run an install with what consumers never get hidden from the manifest. npm
+ * resolves devDependencies even under --omit=dev, so one the registry does not
+ * have (a private workspace package) fails the whole install and the real
+ * dependencies never arrive. The manifest is put back byte for byte.
+ */
+export async function withConsumerManifest(packageDirectory, install) {
   const manifestPath = path.join(packageDirectory, PACKAGE_JSON);
   const original = await fs.readFile(manifestPath, 'utf8');
   const runtimeManifest = JSON.parse(original);
-  delete runtimeManifest.devDependencies;
+  for (const field of ['devDependencies', ...ROOT_ONLY_FIELDS]) {
+    delete runtimeManifest[field];
+  }
   try {
     await fs.writeFile(manifestPath, JSON.stringify(runtimeManifest));
     return await install();

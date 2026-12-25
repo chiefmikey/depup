@@ -57,3 +57,13 @@ attempt that passes is published:
 - The sync check reads a held dependency as the version that was tried.
   Otherwise it would be outdated on every run and republish forever. When
   something newer than the tried version appears, the full bump is tried again.
+
+## 2026-12-25: drop manifest fields that only stop our own npm commands
+
+npm reads `devEngines` and `overrides` only in the project being worked on,
+never in an installed package. In the published manifest they do nothing for a
+consumer, but `npm pack` refused four packages that ask for pnpm
+(`EBADDEVENGINES`) and one whose override contradicts its bumped dependency
+(`EOVERRIDE`). Both fields are removed from the published manifest and hidden
+from the test install, so the bumped and the upstream copy are tested as a
+consumer gets them.

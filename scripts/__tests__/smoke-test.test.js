@@ -15,7 +15,7 @@ import { DepUp } from '../depup.mjs';
 import {
   judgeFailedTest,
   normalizeImportError,
-  withoutDevelopmentDependencies,
+  withConsumerManifest,
 } from '../smoke-test.mjs';
 import { countVerificationFailures, SMOKE_HARNESS } from '../utilities.mjs';
 
@@ -32,11 +32,13 @@ afterEach(async () => {
   await fs.rm(temporaryDirectory, { force: true, recursive: true });
 });
 
-describe('withoutDevelopmentDependencies', () => {
+describe('withConsumerManifest', () => {
   const manifest = `{
   "name": "x",
   "dependencies": { "a": "1.0.0" },
-  "devDependencies": { "@private/tsconfig": "0.0.0" }
+  "devDependencies": { "@private/tsconfig": "0.0.0" },
+  "devEngines": { "packageManager": { "name": "pnpm" } },
+  "overrides": { "a": "2.0.0" }
 }
 `;
   const manifestPath = () => path.join(temporaryDirectory, 'package.json');
@@ -46,10 +48,9 @@ describe('withoutDevelopmentDependencies', () => {
     await fs.writeFile(manifestPath(), manifest);
   });
 
-  it('hides devDependencies from the install and restores the bytes', async () => {
-    const seen = await withoutDevelopmentDependencies(
-      temporaryDirectory,
-      async () => JSON.parse(await read()),
+  it('hides what consumers never get and restores the bytes', async () => {
+    const seen = await withConsumerManifest(temporaryDirectory, async () =>
+      JSON.parse(await read()),
     );
 
     expect(seen).toStrictEqual({ dependencies: { a: '1.0.0' }, name: 'x' });
@@ -57,29 +58,56 @@ describe('withoutDevelopmentDependencies', () => {
   });
 
   it('keeps them hidden until an asynchronous install has finished', async () => {
-    const seen = await withoutDevelopmentDependencies(
-      temporaryDirectory,
-      async () => {
-        await new Promise((resolve) => {
-          setImmediate(resolve);
-        });
-        await new Promise((resolve) => {
-          setImmediate(resolve);
-        });
-        return JSON.parse(await read());
-      },
-    );
+    const seen = await withConsumerManifest(temporaryDirectory, async () => {
+      await new Promise((resolve) => {
+        setImmediate(resolve);
+      });
+      await new Promise((resolve) => {
+        setImmediate(resolve);
+      });
+      return JSON.parse(await read());
+    });
 
     expect(seen.devDependencies).toBeUndefined();
   });
 
   it('restores the manifest when the install throws', async () => {
     await expect(
-      withoutDevelopmentDependencies(temporaryDirectory, async () => {
+      withConsumerManifest(temporaryDirectory, async () => {
         throw new Error('boom');
       }),
     ).rejects.toThrow('boom');
     await expect(read()).resolves.toBe(manifest);
+  });
+});
+
+describe('preparePackageJson', () => {
+  it('drops the fields npm reads only in the root project', async () => {
+    await fs.writeFile(
+      path.join(temporaryDirectory, 'package.json'),
+      JSON.stringify({
+        dependencies: { a: '1.0.0' },
+        devEngines: { packageManager: { name: 'pnpm' } },
+        engines: { node: '>=20' },
+        name: 'x',
+        overrides: { a: '2.0.0' },
+      }),
+    );
+
+    const manifest = await new DepUp().preparePackageJson(
+      temporaryDirectory,
+      '@depup/x',
+      '1.0.0',
+      0,
+      'x',
+    );
+
+    expect(manifest).not.toHaveProperty('devEngines');
+    expect(manifest).not.toHaveProperty('overrides');
+    expect(manifest).toMatchObject({
+      dependencies: { a: '1.0.0' },
+      engines: { node: '>=20' },
+    });
   });
 });
 
