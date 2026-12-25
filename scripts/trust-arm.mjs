@@ -16,10 +16,10 @@
  *       [--ledger config/trust-ledger.json] [--sleep-ms 2000]
  *       [--names @depup/a,@depup/b]   (explicit names skip the pre-check)
  *
- * Run from the repository root on a current checkout of main. Needs an npm
- * session that can pass 2FA (`npm login --auth-type=web` into the userconfig
- * named by NPM_CONFIG_USERCONFIG) and the npmjs.com item in 1Password for the
- * one-time code. One code covers many `npm trust` calls, so a fresh code is
+ * Run from the repository root on a current checkout of main. Needs the
+ * npmjs.com item in 1Password: the npm session in the userconfig named by
+ * NPM_CONFIG_USERCONFIG is renewed from it when expired (npm-session.mjs), and
+ * it supplies the one-time codes. One code covers many `npm trust` calls, so a fresh code is
  * read only when npm answers EOTP (never per package, never more often than
  * every 20 s). Resumable: the ledger records every registration.
  *
@@ -32,6 +32,7 @@ import { parseArgs, promisify } from 'node:util';
 
 import semver from 'semver';
 
+import { ensureSession } from './npm-session.mjs';
 import { flattenPackageName } from './utilities.mjs';
 
 const execFileAsync = promisify(execFile);
@@ -458,6 +459,10 @@ async function main() {
         needs: values.names.split(','),
       }
     : await planNeeds();
+  const userconfig = process.env.NPM_CONFIG_USERCONFIG;
+  if (userconfig && !values['dry-run']) {
+    console.log(`npm session ${await ensureSession({ userconfig })}`);
+  }
   const counts = await arm({
     cap: Number(values.cap),
     dryRun: values['dry-run'],

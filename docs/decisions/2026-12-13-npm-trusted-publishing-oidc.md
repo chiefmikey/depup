@@ -35,10 +35,11 @@ Trusted publishing (GitHub OIDC) needs the package to exist first and one 2FA-ga
   A model-free watch (hey timer, `depup-npm-namespace-oidc.py`) wakes the project when
   npm ships namespace-wide `@scope/*` OIDC, then intake is re-enabled.
 - Token preflight (`npm whoami`) warns instead of aborting: OIDC covers existing packages.
-- Operating lessons (2026-12-17): the armer's npm web login (`~/.depup-npm/npmrc`)
-  expires in about 4 days, so the watch goes red at 72 h and the wake re-logs in through
-  the browser with the vault TOTP; after 2026-12-31 an expired login stops all publishing,
-  so this is the one human-free-but-fragile link. The armer skips packages whose latest
+- Armer login (2026-12-24): npm login sessions expire after a few days, and the manual
+  browser re-login depended on a thread wake that never ran, so arming stopped with E401.
+  `scripts/npm-session.mjs` now checks the session before arming and, when npm rejects it,
+  logs in through the registry API with the vault password and TOTP. No browser, no person.
+- Operating lessons (2026-12-17): The armer skips packages whose latest
   version already failed 3 revisions with none published (arming them only burns a
   registration), and the watch is red only when nothing validated in 72 h while arms
   expired unused. A package shipping its own `Readme.md` used to fail staging with a
