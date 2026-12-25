@@ -31,3 +31,29 @@ or bumped.
 
 `not-importable` means "we did not break it", not "it works": such a package
 gets no runtime verification beyond installing.
+
+## 2026-12-25: publish without the bump that broke it
+
+The health check is green, and 64 of 2,381 packages were still blocked, although
+52 of them pass the import test as upstream ships them. When the bumped copy
+fails and upstream passes, the package is now tested again and the first
+attempt that passes is published:
+
+1. with every breaking bump held at the range upstream declares;
+2. with every bump held.
+
+- A bump is breaking when the new version satisfies neither upstream's range nor
+  `^` its version, so a 0.x minor counts and a range that already admits the new
+  version does not. On the 64 packages the outcome was the same as counting
+  majors only.
+- There is no search for the one offending dependency. It would cost an install
+  per dependency, and the callers kill a run at 300 seconds.
+- A killed run is never recorded, so no new attempt starts once 40% of that time
+  is used. The failure is recorded and a later run retries.
+- What is published describes itself: `changes`, `depsUpdated` and the README
+  table list only what was applied, and `held` lists each kept range with the
+  bump that was tried. When nothing passes, the failed revision records the full
+  bump.
+- The sync check reads a held dependency as the version that was tried.
+  Otherwise it would be outdated on every run and republish forever. When
+  something newer than the tried version appears, the full bump is tried again.

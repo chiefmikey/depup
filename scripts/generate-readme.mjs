@@ -4,6 +4,7 @@ import path from 'node:path';
 
 import semver from 'semver';
 
+import { heldTable } from './held-bumps.mjs';
 import { flattenPackageName } from './utilities.mjs';
 
 class ReadmeGenerator {
@@ -158,19 +159,30 @@ This package inherits the license from [{{originalPackage}}](https://www.npmjs.c
       return 'No dependency changes in the latest revision.';
     }
 
-    const changes = Object.entries(latestData.changes);
-    if (changes.length === 0) {
-      return 'No dependencies were updated (all already at latest).';
+    return this.formatRevisionChanges(latestData);
+  }
+
+  // The applied changes of one revision, then the bumps it had to leave out.
+  formatRevisionChanges({ changes, held }) {
+    const heldLines = heldTable(held);
+    const entries = Object.entries(changes);
+    if (entries.length === 0) {
+      return (
+        heldLines.join('\n') ||
+        'No dependencies were updated (all already at latest).'
+      );
     }
 
     let table = '| Dependency | Original | Updated |\n';
     table += '|------------|----------|--------|\n';
-    for (const [depName, change] of changes) {
+    for (const [depName, change] of entries) {
       const from = change?.from || '?';
       const to = change?.to || '?';
       table += `| ${depName} | \`${from}\` | \`${to}\` |\n`;
     }
-    return table;
+    return heldLines.length === 0
+      ? table
+      : `${table}\n${heldLines.join('\n')}\n`;
   }
 
   generateIntegrityTable(integrityData, votesData) {

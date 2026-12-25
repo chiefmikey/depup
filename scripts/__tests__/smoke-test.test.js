@@ -13,7 +13,7 @@ import {
 
 import { DepUp } from '../depup.mjs';
 import {
-  failsUpstreamToo,
+  judgeFailedTest,
   normalizeImportError,
   withoutDevelopmentDependencies,
 } from '../smoke-test.mjs';
@@ -102,31 +102,41 @@ describe('normalizeImportError', () => {
   });
 });
 
-describe('failsUpstreamToo', () => {
-  const context = { timeout: 1000, upstreamSpec: 'x@1.0.0' };
-  const names = '@depup/x';
+describe('judgeFailedTest', () => {
   const failedAlike = { importError: 'no entry', installed: true };
 
-  const pipeline = (upstream, passed = false) => {
+  const pipelineWith = (upstream, { bumped = failedAlike, passed } = {}) => {
     const fake = {
       cleanupDirectory: jest.fn(async (directory) => {
         await fs.rm(directory, { force: true, recursive: true });
       }),
       downloadPackage: jest.fn(async () => {}),
-      lastTest: failedAlike,
+      lastTest: bumped,
       removeNpmrc: jest.fn(async () => {}),
       testPackage: jest.fn(async () => {
         fake.lastTest = upstream;
-        return passed;
+        return Boolean(passed);
       }),
     };
     return fake;
   };
 
-  it('is true when upstream installs and fails with the same error', async () => {
-    const fake = pipeline(failedAlike);
+  const judge = (pipeline, context = { upstreamSpec: 'x@1.0.0' }) =>
+    judgeFailedTest(
+      pipeline,
+      { startedAt: Date.now(), timeout: 1000, ...context },
+      {
+        bumpResult: { changes: [], updatedCount: 0 },
+        packageJson: { version: '1.0.0-depup.0' },
+        scopedName: '@depup/x',
+        targetDirectory: temporaryDirectory,
+      },
+    );
 
-    await expect(failsUpstreamToo(fake, context, names)).resolves.toBe(true);
+  it('is not-importable when upstream installs and fails with the same error', async () => {
+    const fake = pipelineWith(failedAlike);
+
+    await expect(judge(fake)).resolves.toBe('not-importable');
 
     const [spec, scratch] = fake.downloadPackage.mock.calls[0];
     expect(spec).toBe('x@1.0.0');
@@ -135,54 +145,39 @@ describe('failsUpstreamToo', () => {
   });
 
   it.each([
-    ['upstream imports', { installed: true }, true],
-    ['the error differs', { importError: 'other', installed: true }, false],
-    ['upstream does not install', { ...failedAlike, installed: false }, false],
-  ])('is false when %s', async (_label, upstream, passed) => {
-    await expect(
-      failsUpstreamToo(pipeline(upstream, passed), context, names),
-    ).resolves.toBe(false);
+    ['upstream imports', { installed: true }, { passed: true }],
+    ['the error differs', { importError: 'other', installed: true }, {}],
+    ['upstream does not install', { ...failedAlike, installed: false }, {}],
+    [
+      'our copy never installed',
+      failedAlike,
+      { bumped: { ...failedAlike, installed: false } },
+    ],
+    [
+      'neither copy gave an import error',
+      { installed: true },
+      { bumped: { installed: true } },
+    ],
+    ['our copy was never tested', failedAlike, { bumped: null }],
+  ])('is failed when %s', async (_label, upstream, options) => {
+    await expect(judge(pipelineWith(upstream, options))).resolves.toBe(
+      'failed',
+    );
   });
 
-  it('is false when the upstream download fails', async () => {
-    const fake = pipeline(failedAlike);
+  it('is failed when the upstream download fails', async () => {
+    const fake = pipelineWith(failedAlike);
     fake.downloadPackage.mockRejectedValue(new Error('offline'));
 
-    await expect(failsUpstreamToo(fake, context, names)).resolves.toBe(false);
+    await expect(judge(fake)).resolves.toBe('failed');
     expect(fake.cleanupDirectory).toHaveBeenCalledTimes(1);
   });
 
-  it.each([
-    ['there is no upstream to compare', { timeout: 1000 }, failedAlike],
-    ['our copy never installed', context, { ...failedAlike, installed: false }],
-    ['our copy gave no import error', context, { installed: true }],
-  ])('does not download when %s', async (_label, given, bumped) => {
-    const fake = pipeline(failedAlike);
-    fake.lastTest = bumped;
+  it('does not download when there is no upstream to compare', async () => {
+    const fake = pipelineWith(failedAlike);
 
-    await expect(failsUpstreamToo(fake, given, names)).resolves.toBe(false);
+    await expect(judge(fake, {})).resolves.toBe('failed');
     expect(fake.downloadPackage).not.toHaveBeenCalled();
-  });
-});
-
-describe('maybeTest with a package upstream cannot import either', () => {
-  it('lets it publish as not-importable', async () => {
-    const depup = new DepUp();
-    jest.spyOn(depup, 'downloadPackage').mockResolvedValue();
-    jest.spyOn(depup, 'removeNpmrc').mockResolvedValue();
-    jest.spyOn(depup, 'testPackage').mockImplementation(async () => {
-      depup.lastTest = { importError: 'types only', installed: true };
-      return false;
-    });
-
-    const result = await depup.maybeTest(
-      { shouldTest: true, timeout: 1000, upstreamSpec: 'x@1.0.0' },
-      temporaryDirectory,
-      '@depup/x',
-      { version: '1.0.0-depup.0' },
-    );
-
-    expect(result).toBe('not-importable');
   });
 });
 
