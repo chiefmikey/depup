@@ -91,9 +91,12 @@ name, so publishing as `@depup/vite` breaks it for everyone who installs it.
 
 Every step short of publishing ran in GitHub Actions (run 51774545106) for the
 64 blocked packages. 52 are now publishable: 31 with the breaking bumps held, 17
-with the self-dependency, 4 as they are. Holding every bump rescued none beyond
-those; it stays as the last step because it only costs time when the first
-fails. 126 packages that already published still do.
+with the self-dependency, 4 without `devEngines`. Holding every bump rescued
+none beyond those; it stays as the last step because it only costs time when the
+first fails. All 126 other packages in the probe still stage.
+
+Eleven of the 64 had not failed the import test. The security gate (7) or
+`npm pack` (4) had stopped them.
 
 The 12 left are blocked for reasons no held bump can fix:
 
