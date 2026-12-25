@@ -282,15 +282,17 @@ describe('chooseToArm', () => {
       ...parts,
     });
 
-  it('limits to the cap minus outstanding registrations', () => {
+  it('arms up to the cap however many registrations are still waiting', () => {
     const result = choose({
-      cap: 3,
-      ledger: ledgerWith({ armed: { '@depup/x': { at: ago(1) } } }),
+      cap: 2,
+      ledger: ledgerWith({
+        armed: { '@depup/x': { at: ago(1) }, '@depup/y': { at: ago(1) } },
+      }),
       needs: ['@depup/a', '@depup/b', '@depup/c'],
     });
 
     expect(result).toStrictEqual({
-      outstanding: 1,
+      outstanding: 2,
       toArm: ['@depup/a', '@depup/b'],
     });
   });
@@ -340,16 +342,6 @@ describe('chooseToArm', () => {
     const result = choose({ needs: ['@depup/b', '@depup/a', '@depup/b'] });
 
     expect(result.toArm).toStrictEqual(['@depup/a', '@depup/b']);
-  });
-
-  it('returns nothing when there is no room', () => {
-    const result = choose({
-      cap: 1,
-      ledger: ledgerWith({ armed: { '@depup/x': { at: ago(1) } } }),
-      needs: ['@depup/a'],
-    });
-
-    expect(result.toArm).toStrictEqual([]);
   });
 });
 

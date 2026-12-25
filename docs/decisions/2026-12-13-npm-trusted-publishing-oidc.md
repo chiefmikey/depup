@@ -20,8 +20,8 @@ Trusted publishing (GitHub OIDC) needs the package to exist first and one 2FA-ga
   manifests keep the original package's `repository.url`, which provenance would reject.
   Proven: the 2026-12-13 sync published 10 packages, `oidc=10 token=0`.
 - Trust configs are created just in time by `scripts/trust-arm.mjs`, run on mikmac
-  (npm web-login session in `~/.depup-npm`) 30 minutes before each cron tick, for the
-  packages that tick will publish (cap 150). A config must complete its first publish
+  (npm session in `~/.depup-npm`) before each cron tick, for the
+  packages that tick will publish (at most 400 per run). A config must complete its first publish
   within 2 days or it expires, so bulk pre-registration of all ~2,374 packages is not
   viable. One TOTP covers many `npm trust` calls; an armed entry validates only when
   the registry shows a version uploaded by a trusted publisher since arming
@@ -56,6 +56,13 @@ Trusted publishing (GitHub OIDC) needs the package to exist first and one 2FA-ga
 - Rate limits (2026-12-25): npm refuses bursts of `npm trust` calls. A refused package is
   `deferred` to the next run (doubling back-off; 3 in a row ends the run) and the run is
   red only on a real failure or when nothing at all was armed.
+- Cap and timing (2026-12-25): the first large tick after arming resumed published 38
+  through OIDC and 199 with the token. Arming began 30 minutes ahead and was still
+  running when publishing started (38), and a cap of 150 that also counted waiting
+  registrations cut off the end of the alphabet (the rest). The cap now bounds only one
+  run's new registrations, and each tick gets two arm runs: the bulk 3 hours ahead and a
+  top-up 30 minutes ahead for versions released in between. A version released after the
+  top-up cannot be armed in time: past the cutoff it fails once and publishes next tick.
 
 ## Revisit when
 
