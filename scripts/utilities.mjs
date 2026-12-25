@@ -394,3 +394,12 @@ export function countVerificationFailures(versionEntry) {
       rev.status !== 'published',
   ).length;
 }
+
+// A failed revision that still says something: any failure, except a smoke-test
+// verdict from an older harness, which the current one will retry.
+export function isLivingFailure(revision) {
+  return (
+    revision?.status === 'failed' &&
+    (revision.smokeTest !== 'failed' || revision.harness === SMOKE_HARNESS)
+  );
+}

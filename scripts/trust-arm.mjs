@@ -33,7 +33,7 @@ import { parseArgs, promisify } from 'node:util';
 import semver from 'semver';
 
 import { ensureSession } from './npm-session.mjs';
-import { flattenPackageName, SMOKE_HARNESS } from './utilities.mjs';
+import { flattenPackageName, isLivingFailure } from './utilities.mjs';
 
 const execFileAsync = promisify(execFile);
 
@@ -116,15 +116,6 @@ export function publishedSince(integrityData, since) {
         revision?.status === 'published' &&
         Date.parse(revision.timestamp) > Date.parse(since),
     ),
-  );
-}
-
-// A failed revision that still says something: any failure, except a smoke-test
-// verdict from an older harness, which the current one will retry.
-function isLivingFailure(revision) {
-  return (
-    revision?.status === 'failed' &&
-    (revision.smokeTest !== 'failed' || revision.harness === SMOKE_HARNESS)
   );
 }
 
