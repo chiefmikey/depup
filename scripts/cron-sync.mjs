@@ -5,6 +5,7 @@ import path from 'node:path';
 import fetch from 'npm-registry-fetch';
 import semver from 'semver';
 
+import { comparableDependencies } from './held-bumps.mjs';
 import {
   countVerificationFailures,
   getShardConfig,
@@ -636,8 +637,7 @@ class PackageSyncer {
 
       // Only check production dependencies (not devDependencies) since those
       // are what matter for consumers of the published package
-      const dependencies = packageJson.dependencies || {};
-      const dependencyEntries = Object.entries(dependencies);
+      const dependencyEntries = comparableDependencies(packageJson);
 
       if (dependencyEntries.length === 0) {
         return false;

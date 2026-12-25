@@ -10,10 +10,17 @@ import pacote from 'pacote';
 import semver from 'semver';
 
 import { enforcePublishGate, exitCodeFor } from './publish-gate.mjs';
+import { publishReadme } from './publish-readme.mjs';
 import {
-  classifyFailedTest,
+  addSelfAlias,
+  testLinkingSelf,
+  withSelfLinked,
+} from './self-import.mjs';
+import {
+  judgeFailedTest,
   normalizeImportError,
-  withoutDevelopmentDependencies,
+  ROOT_ONLY_FIELDS,
+  withConsumerManifest,
   writeTestFiles,
 } from './smoke-test.mjs';
 import { resolveStageDirectory, stagePackage } from './staged-artifact.mjs';
@@ -146,6 +153,7 @@ class DepUp {
         shouldBumpDeps,
         shouldPublish,
         shouldTest,
+        startedAt: Date.now(),
         timeout,
       });
     } catch (error) {
@@ -208,16 +216,23 @@ class DepUp {
       JSON.stringify(packageJson, undefined, 2),
     );
 
-    const changesData = await this.writeChangesJson(
-      bumpResult,
-      targetDirectory,
-    );
-
     const testResult = await this.maybeTest(
-      { ...context, upstreamSpec: `${packageName}@${baseVersion}` },
+      {
+        ...context,
+        bumpResult,
+        packageName,
+        upstreamSpec: `${packageName}@${baseVersion}`,
+      },
       targetDirectory,
       scopedName,
       packageJson,
+    );
+
+    // After the test: a package that only works with some bumps held leaves
+    // bumpResult and packageJson describing what is really applied.
+    const changesData = await this.writeChangesJson(
+      bumpResult,
+      targetDirectory,
     );
 
     await this.preparePublishArtifacts({
@@ -402,6 +417,9 @@ class DepUp {
     // Remove fields that would cause publish to fail or go to wrong registry
     delete packageJson.publishConfig;
     delete packageJson.private;
+    for (const field of ROOT_ONLY_FIELDS) {
+      delete packageJson[field];
+    }
 
     // Remove dangerous lifecycle scripts from original package
     if (packageJson.scripts) {
@@ -485,6 +503,9 @@ class DepUp {
       }
     }
     changesData.totalUpdated = Object.keys(changesData.bumped).length;
+    if (Object.keys(bumpResult.held ?? {}).length > 0) {
+      changesData.held = bumpResult.held;
+    }
     await fs.writeFile(
       path.join(targetDirectory, 'changes.json'),
       JSON.stringify(changesData, undefined, 2),
@@ -496,19 +517,23 @@ class DepUp {
     if (!context.shouldTest) {
       return 'skipped';
     }
-    const testPassed = await this.testPackage(
-      targetDirectory,
-      scopedName,
-      context.debug,
-      context.timeout,
-    );
-    if (testPassed) {
-      return 'passed';
-    }
-    return classifyFailedTest(this, context, {
-      label: `${scopedName}@${packageJson.version}`,
+    this.selfImport = undefined;
+    const testPassed = await testLinkingSelf(this, context, {
+      directory: targetDirectory,
       scopedName,
     });
+    const verdict = testPassed
+      ? 'passed'
+      : await judgeFailedTest(this, context, {
+          bumpResult: context.bumpResult,
+          packageJson,
+          scopedName,
+          targetDirectory,
+        });
+    if (verdict !== 'failed') {
+      addSelfAlias(packageJson, this.selfImport);
+    }
+    return verdict;
   }
 
   async fetchManifest(packageSpec, timeout) {
@@ -873,7 +898,7 @@ class DepUp {
       installSpinner.stop();
     }
 
-    const success = await withoutDevelopmentDependencies(packageDirectory, () =>
+    const success = await withConsumerManifest(packageDirectory, () =>
       this.tryInstallMethods(
         this.getProductionInstallMethods(),
         packageDirectory,
@@ -965,7 +990,9 @@ class DepUp {
     try {
       await this.writeTestFiles(testDirectory, packageDirectory, packageName);
       await this.installTestDeps(testDirectory, debug, timeout);
-      await this.executeImportTest(testDirectory, debug, timeout);
+      await withSelfLinked(this.selfImport, packageDirectory, () =>
+        this.executeImportTest(testDirectory, debug, timeout),
+      );
       return true;
     } finally {
       await this.cleanupDirectory(testDirectory, debug);
@@ -1250,7 +1277,7 @@ class DepUp {
     baseVersion,
     revision,
     version,
-    { changes, depsUpdated, smokeTest, status = 'published' } = {},
+    { changes, depsUpdated, held, smokeTest, status = 'published' } = {},
   ) {
     const integrityFile = path.join(packageDirectory, 'integrity.json');
 
@@ -1288,6 +1315,7 @@ class DepUp {
       changes: changes || {},
       depsUpdated: depsUpdated || 0,
       harness: SMOKE_HARNESS,
+      ...(held && { held }),
       smokeTest: smokeTest || 'skipped',
       status,
       timestamp: new Date().toISOString(),
@@ -1346,6 +1374,7 @@ class DepUp {
       {
         changes: changesData.bumped,
         depsUpdated: changesData.totalUpdated || 0,
+        held: changesData.held,
         smokeTest: testResult || 'skipped',
         status: this.getPublishStatus(
           shouldPublish,
@@ -1435,6 +1464,7 @@ class DepUp {
     packageJson.depup = {
       changes: changesData.bumped || {},
       depsUpdated: changesData.totalUpdated || 0,
+      ...(changesData.held && { held: changesData.held }),
       originalPackage: packageName,
       originalVersion: baseVersion,
       processedAt: new Date().toISOString(),
@@ -1449,68 +1479,11 @@ class DepUp {
     await this.generatePublishReadme(context);
   }
 
-  async generatePublishReadme(context) {
-    const {
-      baseVersion,
-      changesData,
-      packageName,
-      targetDirectory,
-      testResult,
-    } = context;
-    const scopedName = toScopedName(packageName);
-    const npmUrl = `https://www.npmjs.com/package/${packageName}`;
-    const date = new Date().toISOString().split('T')[0];
-    const lines = [
-      `# ${scopedName}`,
-      '',
-      `> Dependency-bumped version of [${packageName}](${npmUrl})`,
-      '',
-      'Generated by [DepUp](https://github.com/depup/npm) -- all production',
-      'dependencies bumped to latest versions.',
-      '',
-      '## Installation',
-      '',
-      `\`\`\`bash\nnpm install ${scopedName}\n\`\`\``,
-      '',
-      '| Field | Value |',
-      '|-------|-------|',
-      `| Original | [${packageName}](${npmUrl}) @ ${baseVersion} |`,
-      `| Processed | ${date} |`,
-      `| Smoke test | ${testResult} |`,
-      `| Deps updated | ${changesData.totalUpdated || 0} |`,
-    ];
-
-    const bumped = Object.entries(changesData.bumped || {});
-    if (bumped.length > 0) {
-      lines.push(
-        '',
-        '## Dependency Changes',
-        '',
-        '| Dependency | From | To |',
-        '|------------|------|-----|',
-      );
-      for (const [dep, version] of bumped.toSorted(([a], [b]) =>
-        a.localeCompare(b),
-      )) {
-        if (typeof version === 'object' && version !== null) {
-          lines.push(`| ${dep} | ${version.from} | ${version.to} |`);
-        }
-      }
-    }
-
-    lines.push(
-      '',
-      '---',
-      '',
-      `Source: https://github.com/depup/npm | Original: ${npmUrl}`,
-      '',
-      'License inherited from the original package.',
-    );
-
+  async generatePublishReadme({ targetDirectory, ...context }) {
     await removeReadmeCaseVariants(targetDirectory);
     await fs.writeFile(
       path.join(targetDirectory, 'README.md'),
-      lines.join('\n'),
+      publishReadme(context),
     );
   }
 

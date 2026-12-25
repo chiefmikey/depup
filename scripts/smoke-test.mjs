@@ -8,22 +8,31 @@ import path from 'node:path';
 
 import chalk from 'chalk';
 
+import { passesWithHeldBumps } from './held-bumps.mjs';
+
 const PACKAGE_JSON = 'package.json';
 
 /**
- * Run an install with devDependencies hidden from the manifest. npm resolves
- * them even under --omit=dev, so one the registry does not have (a private
- * workspace package) fails the whole install and the real dependencies never
- * arrive. Consumers never install them. The manifest is put back byte for byte.
+ * Manifest fields npm reads only in the project being worked on, never in an
+ * installed package. Kept, they change nothing for consumers but make our own
+ * npm commands fail: `devEngines` refuses to pack under npm (EBADDEVENGINES),
+ * and `overrides` can contradict a bumped dependency (EOVERRIDE).
  */
-export async function withoutDevelopmentDependencies(
-  packageDirectory,
-  install,
-) {
+export const ROOT_ONLY_FIELDS = ['devEngines', 'overrides'];
+
+/**
+ * Run an install with what consumers never get hidden from the manifest. npm
+ * resolves devDependencies even under --omit=dev, so one the registry does not
+ * have (a private workspace package) fails the whole install and the real
+ * dependencies never arrive. The manifest is put back byte for byte.
+ */
+export async function withConsumerManifest(packageDirectory, install) {
   const manifestPath = path.join(packageDirectory, PACKAGE_JSON);
   const original = await fs.readFile(manifestPath, 'utf8');
   const runtimeManifest = JSON.parse(original);
-  delete runtimeManifest.devDependencies;
+  for (const field of ['devDependencies', ...ROOT_ONLY_FIELDS]) {
+    delete runtimeManifest[field];
+  }
   try {
     await fs.writeFile(manifestPath, JSON.stringify(runtimeManifest));
     return await install();
@@ -83,16 +92,10 @@ try {
 }
 
 /**
- * Type declarations, platform binaries, bin-only and browser-only packages
- * cannot be imported by plain Node even before we touch them. So when the
- * import test fails, run the same test on the upstream tarball: the failure is
- * ours unless upstream installs and fails with the very same error.
+ * Run the import test on the untouched upstream tarball. Returns
+ * `{ importError, installed, passed }`, or null when it could not be tested.
  */
-export async function failsUpstreamToo(pipeline, context, scopedName) {
-  const bumped = pipeline.lastTest;
-  if (!context.upstreamSpec || !bumped?.installed || !bumped.importError) {
-    return false;
-  }
+export async function testUpstream(pipeline, context, scopedName) {
   const scratch = await fs.mkdtemp(path.join(os.tmpdir(), 'depup-upstream-'));
   try {
     await pipeline.downloadPackage(
@@ -107,28 +110,52 @@ export async function failsUpstreamToo(pipeline, context, scopedName) {
       context.debug,
       context.timeout,
     );
-    return (
-      !passed &&
-      pipeline.lastTest.installed &&
-      pipeline.lastTest.importError === bumped.importError
-    );
+    return { ...pipeline.lastTest, passed };
   } catch (error) {
     console.warn(
       chalk.yellow(`Could not test the upstream package: ${error.message}`),
     );
-    return false;
+    return null;
   } finally {
     await pipeline.cleanupDirectory(scratch, context.debug);
   }
 }
 
-/** What a failed import test means for this publish. */
-export async function classifyFailedTest(
-  pipeline,
-  context,
-  { label, scopedName },
-) {
-  if (await failsUpstreamToo(pipeline, context, scopedName)) {
+// Both copies installed and gave the very same import error.
+function failsAlike(bumped, upstream) {
+  return Boolean(
+    bumped?.installed &&
+    bumped.importError &&
+    upstream?.installed &&
+    upstream.importError === bumped.importError,
+  );
+}
+
+/**
+ * What a failed import test means for this publish, judged against the
+ * untouched upstream package:
+ *
+ *  - upstream fails with the very same error: `not-importable`. Type
+ *    declarations, platform binaries, bin-only and browser-only packages cannot
+ *    be imported by plain Node even before we touch them.
+ *  - upstream passes, so a bump broke it: `passed` when it works with bumps
+ *    held (the candidate then describes what is applied, see held-bumps.mjs).
+ *  - anything else: `failed`.
+ *
+ * `candidate` is `{ bumpResult, packageJson, scopedName, targetDirectory }`.
+ */
+export async function judgeFailedTest(pipeline, context, candidate) {
+  const { packageJson, scopedName } = candidate;
+  const label = `${scopedName}@${packageJson.version}`;
+  const bumped = pipeline.lastTest;
+  const upstream = context.upstreamSpec
+    ? await testUpstream(pipeline, context, scopedName)
+    : null;
+  if (upstream?.passed) {
+    if (await passesWithHeldBumps(pipeline, context, candidate)) {
+      return 'passed';
+    }
+  } else if (failsAlike(bumped, upstream)) {
     console.warn(
       chalk.yellow(
         `${label}: the untouched upstream package fails the import test the same way, so the bump did not break it`,
