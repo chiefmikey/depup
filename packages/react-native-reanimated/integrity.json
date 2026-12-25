@@ -463,6 +463,20 @@
       "status": "failed",
       "timestamp": "2026-12-25T08:08:00.911Z",
       "version": "4.9.0-depup.3"
+    },
+    "4": {
+      "changes": {
+        "semver": {
+          "from": "^7.7.3",
+          "to": "^7.8.6"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 2,
+      "smokeTest": "not-importable",
+      "status": "failed",
+      "timestamp": "2026-12-25T10:20:29.541Z",
+      "version": "4.9.0-depup.4"
     }
   }
 }

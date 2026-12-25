@@ -496,6 +496,32 @@
       "status": "failed",
       "timestamp": "2026-12-22T07:28:04.311Z",
       "version": "10.14.0-depup.2"
+    },
+    "3": {
+      "changes": {
+        "@eslint-community/eslint-utils": {
+          "from": "^4.9.1",
+          "to": "^4.10.1"
+        },
+        "nth-check": {
+          "from": "^2.1.1",
+          "to": "^3.0.1"
+        },
+        "postcss-selector-parser": {
+          "from": "^7.1.7",
+          "to": "^7.2.1"
+        },
+        "semver": {
+          "from": "^7.8.5",
+          "to": "^7.8.6"
+        }
+      },
+      "depsUpdated": 4,
+      "harness": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-25T10:16:45.844Z",
+      "version": "10.14.0-depup.3"
     }
   }
 }

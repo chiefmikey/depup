@@ -139,6 +139,32 @@
       "status": "failed",
       "timestamp": "2026-12-12T00:27:52.146Z",
       "version": "5.2.1-depup.2"
+    },
+    "3": {
+      "changes": {
+        "@types/superagent": {
+          "from": "^8.1.7",
+          "to": "^8.1.11"
+        },
+        "methods": {
+          "from": "^1.1.2",
+          "to": "^2.0.0"
+        },
+        "picoquery": {
+          "from": "^2.0.0",
+          "to": "^3.0.2"
+        },
+        "superagent": {
+          "from": "^10.0.0",
+          "to": "^10.4.2"
+        }
+      },
+      "depsUpdated": 4,
+      "harness": 2,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-25T10:15:45.348Z",
+      "version": "5.2.1-depup.3"
     }
   }
 }

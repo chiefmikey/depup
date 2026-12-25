@@ -2166,6 +2166,20 @@
       "status": "failed",
       "timestamp": "2026-12-25T08:11:36.918Z",
       "version": "11.1.0-depup.3"
+    },
+    "4": {
+      "changes": {
+        "webpack": {
+          "from": "5",
+          "to": "^5.114.4"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 2,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-25T10:15:28.153Z",
+      "version": "11.1.0-depup.4"
     }
   }
 }

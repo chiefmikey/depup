@@ -3001,6 +3001,20 @@
       "status": "failed",
       "timestamp": "2026-12-23T08:08:14.802Z",
       "version": "2.2.3-depup.2"
+    },
+    "3": {
+      "changes": {
+        "ws": {
+          "from": "8.23.1",
+          "to": "^8.23.4"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-25T10:14:26.389Z",
+      "version": "2.2.3-depup.3"
     }
   }
 }

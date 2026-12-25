@@ -12,13 +12,13 @@ npm install @depup/downshift
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 9.6.0 | **DepUp version**: 9.6.0-depup.2 | **Updated**: 12/13/2026 | **Import test**: failed
+**Original version**: 9.6.0 | **DepUp version**: 9.6.0-depup.3 | **Updated**: 12/25/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @babel/runtime | `^7.28.6` | `^8.1.7` |
+| @babel/runtime | `^7.28.6` | `^8.1.8` |
 | compute-scroll-into-view | `^3.1.1` | `^4.0.0` |
 | react-is | `^18.2.0` | `^19.3.1` |
 | tslib | `^2.8.1` | `^2.9.1` |

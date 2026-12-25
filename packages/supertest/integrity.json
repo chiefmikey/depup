@@ -140,6 +140,24 @@
       "status": "failed",
       "timestamp": "2026-12-25T08:08:44.768Z",
       "version": "7.3.2-depup.3"
+    },
+    "4": {
+      "changes": {
+        "methods": {
+          "from": "^1.1.2",
+          "to": "^2.0.0"
+        },
+        "superagent": {
+          "from": "^10.4.1",
+          "to": "^10.4.2"
+        }
+      },
+      "depsUpdated": 2,
+      "harness": 2,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-25T10:21:07.428Z",
+      "version": "7.3.2-depup.4"
     }
   }
 }

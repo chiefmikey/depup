@@ -12,7 +12,7 @@ npm install @depup/vitest__eslint-plugin
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 1.6.28 | **DepUp version**: 1.6.28-depup.2 | **Updated**: 12/22/2026 | **Import test**: passed
+**Original version**: 1.6.29 | **DepUp version**: 1.6.29-depup.0 | **Updated**: 12/25/2026 | **Import test**: passed
 
 ## What changed
 

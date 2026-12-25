@@ -652,5 +652,16 @@
       "timestamp": "2026-12-25T06:40:03.334Z",
       "version": "18.0.4-depup.3"
     }
+  },
+  "18.0.5": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "harness": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-25T10:20:02.995Z",
+      "version": "18.0.5-depup.0"
+    }
   }
 }

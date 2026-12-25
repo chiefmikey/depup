@@ -675,6 +675,28 @@
       "status": "failed",
       "timestamp": "2026-12-23T00:18:27.976Z",
       "version": "9.4.3-depup.2"
+    },
+    "3": {
+      "changes": {
+        "@loaders.gl/core": {
+          "from": "^4.4.3",
+          "to": "^5.0.11"
+        },
+        "@luma.gl/core": {
+          "from": "^9.4.2",
+          "to": "^10.0.7"
+        },
+        "@luma.gl/engine": {
+          "from": "^9.4.2",
+          "to": "^10.0.7"
+        }
+      },
+      "depsUpdated": 3,
+      "harness": 2,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-25T10:16:17.409Z",
+      "version": "9.4.3-depup.3"
     }
   }
 }

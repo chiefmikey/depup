@@ -766,6 +766,24 @@
       "status": "failed",
       "timestamp": "2026-12-25T08:09:29.570Z",
       "version": "3.1003.0-depup.3"
+    },
+    "4": {
+      "changes": {
+        "@smithy/core": {
+          "from": "^3.43.2",
+          "to": "^3.43.3"
+        },
+        "tslib": {
+          "from": "^2.6.2",
+          "to": "^2.9.1"
+        }
+      },
+      "depsUpdated": 2,
+      "harness": 2,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-25T10:14:16.098Z",
+      "version": "3.1003.0-depup.4"
     }
   }
 }

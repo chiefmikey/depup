@@ -341,6 +341,20 @@
       "status": "failed",
       "timestamp": "2026-12-25T08:09:18.511Z",
       "version": "3.13.0-depup.3"
+    },
+    "4": {
+      "changes": {
+        "use-sync-external-store": {
+          "from": "^1.2.0",
+          "to": "^1.7.0"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 2,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-25T10:15:17.249Z",
+      "version": "3.13.0-depup.4"
     }
   }
 }

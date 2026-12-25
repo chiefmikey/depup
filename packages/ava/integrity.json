@@ -808,59 +808,6 @@
     }
   },
   "8.6.1": {
-    "0": {
-      "changes": {
-        "@vercel/nft": {
-          "from": "^1.11.0",
-          "to": "^1.11.23"
-        },
-        "acorn": {
-          "from": "^8.19.0",
-          "to": "^8.19.2"
-        },
-        "cbor2": {
-          "from": "^2.4.0",
-          "to": "^2.4.2"
-        },
-        "ci-info": {
-          "from": "^4.4.0",
-          "to": "^4.5.0"
-        },
-        "cli-truncate": {
-          "from": "^6.1.1",
-          "to": "^6.2.1"
-        },
-        "globby": {
-          "from": "^16.2.4",
-          "to": "^17.0.0"
-        },
-        "indent-string": {
-          "from": "^5.0.0",
-          "to": "^6.0.0"
-        },
-        "p-map": {
-          "from": "^7.1.1",
-          "to": "^7.1.2"
-        },
-        "plur": {
-          "from": "^6.0.0",
-          "to": "^7.0.0"
-        },
-        "write-file-atomic": {
-          "from": "^7.0.1",
-          "to": "^8.0.0"
-        },
-        "yargs": {
-          "from": "^18.2.0",
-          "to": "^18.2.1"
-        }
-      },
-      "depsUpdated": 11,
-      "smokeTest": "failed",
-      "status": "failed",
-      "timestamp": "2026-12-23T00:18:18.843Z",
-      "version": "8.6.1-depup.0"
-    },
     "1": {
       "changes": {
         "@vercel/nft": {
@@ -1081,6 +1028,64 @@
       "status": "failed",
       "timestamp": "2026-12-25T08:10:54.544Z",
       "version": "8.6.1-depup.4"
+    },
+    "5": {
+      "changes": {
+        "@vercel/nft": {
+          "from": "^1.11.0",
+          "to": "^1.11.23"
+        },
+        "acorn": {
+          "from": "^8.19.0",
+          "to": "^8.19.2"
+        },
+        "cbor2": {
+          "from": "^2.4.0",
+          "to": "^2.4.2"
+        },
+        "ci-info": {
+          "from": "^4.4.0",
+          "to": "^4.5.0"
+        },
+        "cli-truncate": {
+          "from": "^6.1.1",
+          "to": "^6.2.1"
+        },
+        "globby": {
+          "from": "^16.2.4",
+          "to": "^17.0.0"
+        },
+        "indent-string": {
+          "from": "^5.0.0",
+          "to": "^6.0.0"
+        },
+        "memoize": {
+          "from": "^11.0.0",
+          "to": "^12.0.0"
+        },
+        "p-map": {
+          "from": "^7.1.1",
+          "to": "^7.1.2"
+        },
+        "plur": {
+          "from": "^6.0.0",
+          "to": "^7.0.0"
+        },
+        "write-file-atomic": {
+          "from": "^7.0.1",
+          "to": "^8.0.0"
+        },
+        "yargs": {
+          "from": "^18.2.0",
+          "to": "^18.2.1"
+        }
+      },
+      "depsUpdated": 12,
+      "harness": 2,
+      "smokeTest": "not-importable",
+      "status": "failed",
+      "timestamp": "2026-12-25T10:15:34.858Z",
+      "version": "8.6.1-depup.5"
     }
   }
 }

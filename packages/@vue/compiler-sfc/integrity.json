@@ -844,6 +844,32 @@
       "status": "failed",
       "timestamp": "2026-12-25T08:10:50.586Z",
       "version": "3.5.48-depup.3"
+    },
+    "4": {
+      "changes": {
+        "@babel/parser": {
+          "from": "^7.29.12",
+          "to": "^8.1.9"
+        },
+        "estree-walker": {
+          "from": "^2.0.2",
+          "to": "^3.0.3"
+        },
+        "magic-string": {
+          "from": "^0.30.21",
+          "to": "^1.5.3"
+        },
+        "postcss": {
+          "from": "^8.5.32",
+          "to": "^8.5.35"
+        }
+      },
+      "depsUpdated": 4,
+      "harness": 2,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-25T10:15:31.974Z",
+      "version": "3.5.48-depup.4"
     }
   }
 }
