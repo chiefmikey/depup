@@ -1402,27 +1402,6 @@
     }
   },
   "45.8.2": {
-    "0": {
-      "changes": {
-        "@electron-internal/extract-zip": {
-          "from": "^1.0.1",
-          "to": "^1.0.11"
-        },
-        "@electron/get": {
-          "from": "^5.0.0",
-          "to": "^5.1.1"
-        },
-        "@types/node": {
-          "from": "^24.9.0",
-          "to": "^26.6.12"
-        }
-      },
-      "depsUpdated": 3,
-      "smokeTest": "failed",
-      "status": "failed",
-      "timestamp": "2026-12-18T16:06:45.477Z",
-      "version": "45.8.2-depup.0"
-    },
     "1": {
       "changes": {
         "@electron-internal/extract-zip": {
@@ -1508,6 +1487,28 @@
       "status": "failed",
       "timestamp": "2026-12-25T11:36:33.007Z",
       "version": "45.8.2-depup.4"
+    },
+    "5": {
+      "changes": {
+        "@electron-internal/extract-zip": {
+          "from": "^1.0.1",
+          "to": "^1.0.11"
+        },
+        "@electron/get": {
+          "from": "^5.0.0",
+          "to": "^5.1.1"
+        },
+        "@types/node": {
+          "from": "^24.9.0",
+          "to": "^26.6.12"
+        }
+      },
+      "depsUpdated": 3,
+      "harness": 4,
+      "smokeTest": "failed",
+      "status": "failed",
+      "timestamp": "2026-12-25T12:37:15.038Z",
+      "version": "45.8.2-depup.5"
     }
   }
 }

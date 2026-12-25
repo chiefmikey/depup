@@ -187,23 +187,6 @@
     }
   },
   "9.1.1": {
-    "1": {
-      "changes": {
-        "debug": {
-          "from": "^4.3.4",
-          "to": "^4.4.3"
-        },
-        "quickjs-wasi": {
-          "from": "^3.0.0",
-          "to": "^3.7.1"
-        }
-      },
-      "depsUpdated": 2,
-      "smokeTest": "failed",
-      "status": "failed",
-      "timestamp": "2026-12-11T08:15:23.559Z",
-      "version": "9.1.1-depup.1"
-    },
     "2": {
       "changes": {
         "debug": {
@@ -272,6 +255,24 @@
       "status": "published",
       "timestamp": "2026-12-25T06:39:09.724Z",
       "version": "9.1.1-depup.5"
+    },
+    "6": {
+      "changes": {
+        "debug": {
+          "from": "^4.3.4",
+          "to": "^4.4.3"
+        },
+        "quickjs-wasi": {
+          "from": "^3.0.0",
+          "to": "^3.11.0"
+        }
+      },
+      "depsUpdated": 2,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-25T12:37:59.483Z",
+      "version": "9.1.1-depup.6"
     }
   }
 }
