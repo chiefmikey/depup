@@ -1,7 +1,7 @@
 /**
- * What to publish when the newest dependencies break a package that still works
- * as upstream ships it: the same package with the breaking bumps held at the
- * range upstream declares, or with every bump held if that is not enough.
+ * What to publish when the newest dependencies make a package behave worse than
+ * upstream ships it: the same package with the breaking bumps held at the range
+ * upstream declares, or with every bump held if that is not enough.
  *
  * `held` records are { [dependency]: { kept, tried } }: the upstream range that
  * was kept and the bump that was tried and given up.
@@ -11,8 +11,6 @@ import path from 'node:path';
 
 import chalk from 'chalk';
 import semver from 'semver';
-
-import { testLinkingSelf } from './self-import.mjs';
 
 const PACKAGE_JSON = 'package.json';
 // The callers kill a run at `timeout`, and a killed run is never recorded. Past
@@ -61,10 +59,10 @@ function applyHeld({ bumpResult, packageJson }, changes, heldChanges) {
   }
 }
 
-// Test the candidate from a clean copy: the last attempt left its installs
+// Put a clean copy of the candidate in place: the last attempt left its installs
 // behind, and ran code that could write into the package.
-async function testFreshCopy(pipeline, context, candidate) {
-  const { packageJson, scopedName, targetDirectory } = candidate;
+async function renewCopy(pipeline, context, candidate) {
+  const { packageJson, targetDirectory } = candidate;
   await fs.rm(targetDirectory, { force: true, recursive: true });
   await pipeline.downloadPackage(
     context.upstreamSpec,
@@ -76,18 +74,15 @@ async function testFreshCopy(pipeline, context, candidate) {
     path.join(targetDirectory, PACKAGE_JSON),
     JSON.stringify(packageJson, undefined, 2),
   );
-  return testLinkingSelf(pipeline, context, {
-    directory: targetDirectory,
-    scopedName,
-  });
 }
 
 /**
- * Find the first set of held bumps that passes the import test. On success the
- * candidate's bump result and manifest describe that set; on failure they are
- * the full bump again, so the failed revision records what was tried.
+ * Find the first set of held bumps that `test` gives a verdict, and return that
+ * verdict. The candidate's bump result and manifest then describe that set. With
+ * no verdict they are the full bump again, so the failed revision records what
+ * was tried.
  */
-export async function passesWithHeldBumps(pipeline, context, candidate) {
+export async function judgeWithHeldBumps(pipeline, context, candidate, test) {
   const { changes } = candidate.bumpResult;
   const deadline = context.startedAt + context.timeout * ATTEMPT_BUDGET_SHARE;
   let heldCount = 0;
@@ -101,13 +96,15 @@ export async function passesWithHeldBumps(pipeline, context, candidate) {
       heldCount = heldChanges.length;
       console.log(chalk.cyan(`Retrying with ${label} (${heldCount})`));
       applyHeld(candidate, changes, heldChanges);
-      if (await testFreshCopy(pipeline, context, candidate)) {
-        return true;
+      await renewCopy(pipeline, context, candidate);
+      const verdict = await test();
+      if (verdict) {
+        return verdict;
       }
     }
   }
   applyHeld(candidate, changes, []);
-  return false;
+  return null;
 }
 
 /**
@@ -131,7 +128,7 @@ export function heldTable(held) {
   }
   return [
     'These stay at the range the original declares, because the package stopped',
-    'importing when they were updated:',
+    'working when they were updated:',
     '',
     '| Dependency | Kept | Not applied |',
     '|------------|------|-------------|',

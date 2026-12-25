@@ -12,11 +12,8 @@ import {
 } from '@jest/globals';
 
 import { DepUp } from '../depup.mjs';
-import {
-  judgeFailedTest,
-  normalizeImportError,
-  withConsumerManifest,
-} from '../smoke-test.mjs';
+import { normalizeImportError } from '../import-test.mjs';
+import { judgeCandidate, withConsumerManifest } from '../smoke-test.mjs';
 import { countVerificationFailures, SMOKE_HARNESS } from '../utilities.mjs';
 
 let temporaryDirectory;
@@ -115,12 +112,12 @@ describe('normalizeImportError', () => {
   it('gives the same text for two copies of a package', async () => {
     const other = path.join(temporaryDirectory, 'other');
     await fs.mkdir(other);
-    const message = (directory) =>
-      `Import failed: Cannot find module '${directory}/index.js'\n`;
+    const message = (directory, pid) =>
+      `(node:${pid}) [DEP0005] DeprecationWarning: old\nImport failed: Cannot find module '${directory}/index.js'\n`;
 
     await expect(
-      normalizeImportError(message(temporaryDirectory), temporaryDirectory),
-    ).resolves.toBe(await normalizeImportError(message(other), other));
+      normalizeImportError(message(temporaryDirectory, 11), temporaryDirectory),
+    ).resolves.toBe(await normalizeImportError(message(other, 222), other));
   });
 
   it('treats a missing stderr as empty', async () => {
@@ -130,82 +127,174 @@ describe('normalizeImportError', () => {
   });
 });
 
-describe('judgeFailedTest', () => {
-  const failedAlike = { importError: 'no entry', installed: true };
+describe('judgeCandidate', () => {
+  const failure = (stderr, exitCode = 1) => ({
+    exitCode,
+    passed: false,
+    stderr,
+  });
+  const noEntry = { alone: failure('no entry'), installed: true };
+  const passes = { alone: { passed: true }, installed: true };
 
-  const pipelineWith = (upstream, { bumped = failedAlike, passed } = {}) => {
+  // Each test of our copy takes the next of `ours`, and keeps the last.
+  const pipelineWith = ({ ours, upstream }) => {
+    const remaining = [...ours];
     const fake = {
       cleanupDirectory: jest.fn(async (directory) => {
         await fs.rm(directory, { force: true, recursive: true });
       }),
-      downloadPackage: jest.fn(async () => {}),
-      lastTest: bumped,
+      downloadPackage: jest.fn(async (_spec, directory) => {
+        await fs.mkdir(directory, { recursive: true });
+      }),
       removeNpmrc: jest.fn(async () => {}),
-      testPackage: jest.fn(async () => {
-        fake.lastTest = upstream;
-        return Boolean(passed);
+      testPackage: jest.fn(async (directory) => {
+        let result = upstream;
+        if (directory === temporaryDirectory) {
+          result = remaining.length > 1 ? remaining.shift() : remaining[0];
+        }
+        fake.lastTest = result;
+        return Boolean(result?.alone?.passed || result?.linked?.passed);
       }),
     };
     return fake;
   };
 
-  const judge = (pipeline, context = { upstreamSpec: 'x@1.0.0' }) =>
-    judgeFailedTest(
-      pipeline,
-      { startedAt: Date.now(), timeout: 1000, ...context },
+  const judge = async (fake, context = { upstreamSpec: 'x@1.0.0' }) => {
+    const bumpResult = {
+      changes: [{ depName: 'a', from: '^1.0.0', to: '^2.0.0' }],
+      updatedCount: 1,
+    };
+    const judged = await judgeCandidate(
+      fake,
+      { startedAt: Date.now(), timeout: 300_000, ...context },
       {
-        bumpResult: { changes: [], updatedCount: 0 },
-        packageJson: { version: '1.0.0-depup.0' },
+        bumpResult,
+        packageJson: { dependencies: {}, version: '1.0.0-depup.0' },
         scopedName: '@depup/x',
         targetDirectory: temporaryDirectory,
       },
     );
+    return { ...judged, held: Object.keys(bumpResult.held ?? {}) };
+  };
 
-  it('is not-importable when upstream installs and fails with the same error', async () => {
-    const fake = pipelineWith(failedAlike);
+  it('is not-importable when upstream installs and fails the same way', async () => {
+    const fake = pipelineWith({ ours: [noEntry], upstream: noEntry });
 
-    await expect(judge(fake)).resolves.toBe('not-importable');
+    await expect(judge(fake)).resolves.toStrictEqual({
+      held: [],
+      needsSelf: false,
+      verdict: 'not-importable',
+    });
 
     const [spec, scratch] = fake.downloadPackage.mock.calls[0];
     expect(spec).toBe('x@1.0.0');
-    expect(fake.testPackage.mock.calls[0][1]).toBe('@depup/x');
+    expect(fake.testPackage.mock.calls[1]).toStrictEqual([
+      scratch,
+      '@depup/x',
+      undefined,
+      300_000,
+    ]);
     expect(existsSync(scratch)).toBe(false);
   });
 
   it.each([
-    ['upstream imports', { installed: true }, { passed: true }],
-    ['the error differs', { importError: 'other', installed: true }, {}],
-    ['upstream does not install', { ...failedAlike, installed: false }, {}],
+    ['upstream imports', { ours: [noEntry], upstream: passes }],
+    [
+      'the error differs',
+      {
+        ours: [noEntry],
+        upstream: { alone: failure('other'), installed: true },
+      },
+    ],
+    [
+      'only the exit code differs',
+      {
+        ours: [noEntry],
+        upstream: { alone: failure('no entry', 2), installed: true },
+      },
+    ],
+    [
+      'upstream does not install',
+      { ours: [noEntry], upstream: { ...noEntry, installed: false } },
+    ],
     [
       'our copy never installed',
-      failedAlike,
-      { bumped: { ...failedAlike, installed: false } },
+      { ours: [{ ...noEntry, installed: false }], upstream: noEntry },
     ],
     [
-      'neither copy gave an import error',
-      { installed: true },
-      { bumped: { installed: true } },
+      'neither copy said why',
+      {
+        ours: [{ alone: failure(''), installed: true }],
+        upstream: { alone: failure(''), installed: true },
+      },
     ],
-    ['our copy was never tested', failedAlike, { bumped: null }],
-  ])('is failed when %s', async (_label, upstream, options) => {
-    await expect(judge(pipelineWith(upstream, options))).resolves.toBe(
-      'failed',
-    );
+    ['our copy was never tested', { ours: [undefined], upstream: noEntry }],
+  ])('is failed when %s', async (_label, results) => {
+    await expect(judge(pipelineWith(results))).resolves.toStrictEqual({
+      held: [],
+      needsSelf: false,
+      verdict: 'failed',
+    });
   });
 
   it('is failed when the upstream download fails', async () => {
-    const fake = pipelineWith(failedAlike);
+    const fake = pipelineWith({ ours: [noEntry], upstream: noEntry });
     fake.downloadPackage.mockRejectedValue(new Error('offline'));
 
-    await expect(judge(fake)).resolves.toBe('failed');
+    await expect(judge(fake)).resolves.toMatchObject({ verdict: 'failed' });
     expect(fake.cleanupDirectory).toHaveBeenCalledTimes(1);
   });
 
   it('does not download when there is no upstream to compare', async () => {
-    const fake = pipelineWith(failedAlike);
+    const fake = pipelineWith({ ours: [noEntry], upstream: noEntry });
 
-    await expect(judge(fake, {})).resolves.toBe('failed');
+    await expect(judge(fake, {})).resolves.toMatchObject({ verdict: 'failed' });
     expect(fake.downloadPackage).not.toHaveBeenCalled();
+  });
+
+  // Like nx: it needs its own name, and even then starts a program that prints
+  // help and exits 1, for upstream too.
+  describe('a program that needs its own name and exits 1', () => {
+    const missing = failure('Missing Platform Dependency');
+    const help = failure('no command given');
+    const crash = failure('TypeError: terminalWidth is not a function');
+    const upstream = {
+      alone: failure('not a workspace'),
+      installed: true,
+      linked: help,
+    };
+    const ours = (linked) => ({ alone: missing, installed: true, linked });
+
+    it('is published with its own name when it then does as upstream', async () => {
+      await expect(
+        judge(pipelineWith({ ours: [ours(help)], upstream })),
+      ).resolves.toStrictEqual({
+        held: [],
+        needsSelf: true,
+        verdict: 'not-importable',
+      });
+    });
+
+    it('holds the bump that makes it do worse than upstream', async () => {
+      await expect(
+        judge(pipelineWith({ ours: [ours(crash), ours(help)], upstream })),
+      ).resolves.toStrictEqual({
+        held: ['a'],
+        needsSelf: true,
+        verdict: 'not-importable',
+      });
+    });
+
+    it('is failed when both only look alike without the name', async () => {
+      await expect(
+        judge(
+          pipelineWith({
+            ours: [ours(crash)],
+            upstream: { ...upstream, alone: missing },
+          }),
+        ),
+      ).resolves.toMatchObject({ verdict: 'failed' });
+    });
   });
 });
 
