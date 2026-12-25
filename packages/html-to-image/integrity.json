@@ -121,5 +121,16 @@
       "timestamp": "2026-12-25T10:19:44.225Z",
       "version": "2.3.6-depup.0"
     }
+  },
+  "2.3.7": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "harness": 3,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-25T11:39:07.061Z",
+      "version": "2.3.7-depup.0"
+    }
   }
 }

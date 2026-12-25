@@ -2114,19 +2114,6 @@
     }
   },
   "11.1.0": {
-    "0": {
-      "changes": {
-        "webpack": {
-          "from": "5",
-          "to": "^5.114.2"
-        }
-      },
-      "depsUpdated": 1,
-      "smokeTest": "failed",
-      "status": "failed",
-      "timestamp": "2026-12-22T16:08:40.337Z",
-      "version": "11.1.0-depup.0"
-    },
     "1": {
       "changes": {
         "webpack": {
@@ -2180,6 +2167,20 @@
       "status": "failed",
       "timestamp": "2026-12-25T10:15:28.153Z",
       "version": "11.1.0-depup.4"
+    },
+    "5": {
+      "changes": {
+        "webpack": {
+          "from": "5",
+          "to": "^5.114.4"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 3,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-25T11:35:46.774Z",
+      "version": "11.1.0-depup.5"
     }
   }
 }

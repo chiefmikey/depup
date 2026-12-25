@@ -1,38 +1,5 @@
 {
   "4.2.3": {
-    "1": {
-      "changes": {
-        "typescript": {
-          "from": ">=5 <6.1.0",
-          "to": "^7.0.2"
-        },
-        "@sonarsource/analyzer-commons-configurations": {
-          "from": "^2.31.0-5284",
-          "to": "^2.38.0-15814"
-        },
-        "@eslint-community/regexpp": {
-          "from": "^4.12.3",
-          "to": "^4.12.4"
-        },
-        "minimatch": {
-          "from": "^11.0.9",
-          "to": "^11.0.13"
-        },
-        "builtin-modules": {
-          "from": "^3.3.0",
-          "to": "^5.5.0"
-        },
-        "globals": {
-          "from": "^17.14.0",
-          "to": "^17.15.0"
-        }
-      },
-      "depsUpdated": 6,
-      "smokeTest": "failed",
-      "status": "failed",
-      "timestamp": "2026-12-13T08:09:08.558Z",
-      "version": "4.2.3-depup.1"
-    },
     "2": {
       "changes": {
         "typescript": {
@@ -165,6 +132,42 @@
       "status": "failed",
       "timestamp": "2026-12-25T10:16:50.867Z",
       "version": "4.2.3-depup.5"
+    },
+    "6": {
+      "changes": {
+        "@sonarsource/analyzer-commons-configurations": {
+          "from": "^2.31.0-5284",
+          "to": "^2.39.0-15870"
+        },
+        "@eslint-community/regexpp": {
+          "from": "^4.12.3",
+          "to": "^4.12.4"
+        },
+        "minimatch": {
+          "from": "^11.0.9",
+          "to": "^11.0.23"
+        },
+        "globals": {
+          "from": "^17.14.0",
+          "to": "^17.15.1"
+        }
+      },
+      "depsUpdated": 4,
+      "harness": 3,
+      "held": {
+        "typescript": {
+          "kept": ">=5 <6.1.0",
+          "tried": "^7.1.2"
+        },
+        "builtin-modules": {
+          "kept": "^3.3.0",
+          "tried": "^5.5.0"
+        }
+      },
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-25T11:36:36.922Z",
+      "version": "4.2.3-depup.6"
     }
   }
 }

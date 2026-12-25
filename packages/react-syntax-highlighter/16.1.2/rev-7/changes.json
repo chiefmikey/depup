@@ -1,0 +1,19 @@
+{
+  "bumped": {},
+  "timestamp": "2026-12-25T11:39:57.307Z",
+  "totalUpdated": 0,
+  "held": {
+    "@babel/runtime": {
+      "kept": "^7.28.4",
+      "tried": "^8.1.8"
+    },
+    "highlight.js": {
+      "kept": "^10.4.1",
+      "tried": "^11.13.0"
+    },
+    "lowlight": {
+      "kept": "^1.17.0",
+      "tried": "^3.3.0"
+    }
+  }
+}

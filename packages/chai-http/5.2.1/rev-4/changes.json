@@ -1,0 +1,24 @@
+{
+  "bumped": {
+    "@types/superagent": {
+      "from": "^8.1.7",
+      "to": "^8.1.11"
+    },
+    "superagent": {
+      "from": "^10.0.0",
+      "to": "^10.4.2"
+    }
+  },
+  "timestamp": "2026-12-25T11:36:03.306Z",
+  "totalUpdated": 2,
+  "held": {
+    "methods": {
+      "kept": "^1.1.2",
+      "tried": "^2.0.0"
+    },
+    "picoquery": {
+      "kept": "^2.0.0",
+      "tried": "^3.0.2"
+    }
+  }
+}

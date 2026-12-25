@@ -12,7 +12,7 @@ npm install @depup/ts-node
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 10.9.2 | **DepUp version**: 10.9.2-depup.40 | **Updated**: 12/25/2026 | **Import test**: failed
+**Original version**: 10.9.2 | **DepUp version**: 10.9.2-depup.41 | **Updated**: 12/25/2026 | **Import test**: passed
 
 ## What changed
 
@@ -20,16 +20,22 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 |------------|----------|--------|
 | @cspotcode/source-map-support | `^0.8.0` | `^0.8.1` |
 | @tsconfig/node10 | `^1.0.7` | `^1.0.14` |
-| @tsconfig/node12 | `^1.0.7` | `^12.1.9` |
-| @tsconfig/node14 | `^1.0.0` | `^14.1.10` |
-| @tsconfig/node16 | `^1.0.2` | `^16.1.10` |
 | acorn | `^8.4.1` | `^8.19.2` |
 | acorn-walk | `^8.1.1` | `^8.3.5` |
-| arg | `^4.1.0` | `^5.0.2` |
 | create-require | `^1.1.0` | `^1.1.1` |
-| diff | `^4.0.1` | `^10.0.1` |
 | make-error | `^1.1.1` | `^1.3.6` |
-| yn | `3.1.1` | `^5.1.0` |
+
+These stay at the range the original declares, because the package stopped
+importing when they were updated:
+
+| Dependency | Kept | Not applied |
+|------------|------|-------------|
+| @tsconfig/node12 | ^1.0.7 | ^12.1.9 |
+| @tsconfig/node14 | ^1.0.0 | ^14.1.10 |
+| @tsconfig/node16 | ^1.0.2 | ^16.1.10 |
+| arg | ^4.1.0 | ^5.0.2 |
+| diff | ^4.0.1 | ^10.0.1 |
+| yn | 3.1.1 | ^5.1.0 |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/ts-node&labels=bug).

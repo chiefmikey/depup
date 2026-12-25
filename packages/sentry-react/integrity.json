@@ -1,38 +1,5 @@
 {
   "2.1.3": {
-    "79": {
-      "changes": {
-        "@sentry/browser": {
-          "from": "^8.51.0",
-          "to": "^11.27.0"
-        },
-        "@sentry/core": {
-          "from": "^8.51.0",
-          "to": "^11.27.0"
-        },
-        "@sentry/react": {
-          "from": "^8.51.0",
-          "to": "^11.27.0"
-        },
-        "@sentry/types": {
-          "from": "^8.51.0",
-          "to": "^10.75.2"
-        },
-        "fmrs": {
-          "from": "^2.0.3",
-          "to": "^3.0.0"
-        },
-        "use-shallow-memo": {
-          "from": "^1.1.0",
-          "to": "^1.1.1"
-        }
-      },
-      "depsUpdated": 6,
-      "smokeTest": "failed",
-      "status": "failed",
-      "timestamp": "2026-12-11T16:15:27.145Z",
-      "version": "2.1.3-depup.79"
-    },
     "80": {
       "changes": {
         "@sentry/browser": {
@@ -166,6 +133,42 @@
       "status": "failed",
       "timestamp": "2026-12-25T10:20:58.694Z",
       "version": "2.1.3-depup.83"
+    },
+    "84": {
+      "changes": {
+        "use-shallow-memo": {
+          "from": "^1.1.0",
+          "to": "^1.1.1"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 3,
+      "held": {
+        "@sentry/browser": {
+          "kept": "^8.51.0",
+          "tried": "^11.29.0"
+        },
+        "@sentry/core": {
+          "kept": "^8.51.0",
+          "tried": "^11.29.0"
+        },
+        "@sentry/react": {
+          "kept": "^8.51.0",
+          "tried": "^11.29.0"
+        },
+        "@sentry/types": {
+          "kept": "^8.51.0",
+          "tried": "^10.75.2"
+        },
+        "fmrs": {
+          "kept": "^2.0.3",
+          "tried": "^3.0.0"
+        }
+      },
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-25T11:40:14.517Z",
+      "version": "2.1.3-depup.84"
     }
   }
 }

@@ -542,19 +542,6 @@
     }
   },
   "12.7.6": {
-    "0": {
-      "changes": {
-        "path-to-regexp": {
-          "from": "8.4.2",
-          "to": "^9.0.1"
-        }
-      },
-      "depsUpdated": 1,
-      "smokeTest": "failed",
-      "status": "failed",
-      "timestamp": "2026-12-22T16:06:34.224Z",
-      "version": "12.7.6-depup.0"
-    },
     "1": {
       "changes": {
         "path-to-regexp": {
@@ -608,6 +595,21 @@
       "status": "failed",
       "timestamp": "2026-12-25T10:15:19.365Z",
       "version": "12.7.6-depup.4"
+    },
+    "5": {
+      "changes": {},
+      "depsUpdated": 0,
+      "harness": 3,
+      "held": {
+        "path-to-regexp": {
+          "kept": "8.4.2",
+          "tried": "^9.0.1"
+        }
+      },
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-25T11:34:23.884Z",
+      "version": "12.7.6-depup.5"
     }
   }
 }

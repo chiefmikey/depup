@@ -499,27 +499,6 @@
     }
   },
   "1.23.0": {
-    "0": {
-      "changes": {
-        "follow-redirects": {
-          "from": "^1.16.2",
-          "to": "^1.16.3"
-        },
-        "form-data": {
-          "from": "^4.0.6",
-          "to": "^4.0.7"
-        },
-        "https-proxy-agent": {
-          "from": "^5.0.1",
-          "to": "^9.1.0"
-        }
-      },
-      "depsUpdated": 3,
-      "smokeTest": "failed",
-      "status": "failed",
-      "timestamp": "2026-12-23T00:18:12.785Z",
-      "version": "1.23.0-depup.0"
-    },
     "1": {
       "changes": {
         "follow-redirects": {
@@ -605,6 +584,30 @@
       "status": "failed",
       "timestamp": "2026-12-25T10:15:38.257Z",
       "version": "1.23.0-depup.4"
+    },
+    "5": {
+      "changes": {
+        "follow-redirects": {
+          "from": "^1.16.2",
+          "to": "^1.16.3"
+        },
+        "form-data": {
+          "from": "^4.0.6",
+          "to": "^4.0.7"
+        }
+      },
+      "depsUpdated": 2,
+      "harness": 3,
+      "held": {
+        "https-proxy-agent": {
+          "kept": "^5.0.1",
+          "tried": "^9.1.0"
+        }
+      },
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-25T11:35:56.772Z",
+      "version": "1.23.0-depup.5"
     }
   }
 }

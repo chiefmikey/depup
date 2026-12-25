@@ -661,27 +661,6 @@
     }
   },
   "3.5.48": {
-    "0": {
-      "changes": {
-        "@babel/parser": {
-          "from": "^7.29.12",
-          "to": "^8.1.8"
-        },
-        "entities": {
-          "from": "^7.0.1",
-          "to": "^9.0.0"
-        },
-        "estree-walker": {
-          "from": "^2.0.2",
-          "to": "^3.0.3"
-        }
-      },
-      "depsUpdated": 3,
-      "smokeTest": "failed",
-      "status": "failed",
-      "timestamp": "2026-12-18T08:09:07.443Z",
-      "version": "3.5.48-depup.0"
-    },
     "1": {
       "changes": {
         "@babel/parser": {
@@ -767,6 +746,29 @@
       "status": "failed",
       "timestamp": "2026-12-25T10:15:31.434Z",
       "version": "3.5.48-depup.4"
+    },
+    "5": {
+      "changes": {},
+      "depsUpdated": 0,
+      "harness": 3,
+      "held": {
+        "@babel/parser": {
+          "kept": "^7.29.12",
+          "tried": "^8.1.9"
+        },
+        "entities": {
+          "kept": "^7.0.1",
+          "tried": "^9.0.0"
+        },
+        "estree-walker": {
+          "kept": "^2.0.2",
+          "tried": "^3.0.3"
+        }
+      },
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-25T11:35:43.590Z",
+      "version": "3.5.48-depup.5"
     }
   }
 }

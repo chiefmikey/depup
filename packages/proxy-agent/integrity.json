@@ -244,27 +244,6 @@
     }
   },
   "8.0.3": {
-    "1": {
-      "changes": {
-        "debug": {
-          "from": "^4.3.4",
-          "to": "^4.4.3"
-        },
-        "lru-cache": {
-          "from": "^7.14.1",
-          "to": "^11.6.0"
-        },
-        "proxy-from-env": {
-          "from": "^2.0.0",
-          "to": "^2.1.0"
-        }
-      },
-      "depsUpdated": 3,
-      "smokeTest": "failed",
-      "status": "failed",
-      "timestamp": "2026-12-11T08:15:34.818Z",
-      "version": "8.0.3-depup.1"
-    },
     "2": {
       "changes": {
         "debug": {
@@ -351,6 +330,30 @@
       "status": "failed",
       "timestamp": "2026-12-25T10:20:03.065Z",
       "version": "8.0.3-depup.5"
+    },
+    "6": {
+      "changes": {
+        "debug": {
+          "from": "^4.3.4",
+          "to": "^4.4.3"
+        },
+        "proxy-from-env": {
+          "from": "^2.0.0",
+          "to": "^2.1.0"
+        }
+      },
+      "depsUpdated": 2,
+      "harness": 3,
+      "held": {
+        "lru-cache": {
+          "kept": "^7.14.1",
+          "tried": "^11.6.6"
+        }
+      },
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-25T11:39:35.850Z",
+      "version": "8.0.3-depup.6"
     }
   }
 }

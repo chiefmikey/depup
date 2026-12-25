@@ -2676,47 +2676,6 @@
     }
   },
   "2.58.15": {
-    "0": {
-      "changes": {
-        "@noble/curves": {
-          "from": "1.9.1",
-          "to": "^2.5.2"
-        },
-        "@noble/hashes": {
-          "from": "1.8.0",
-          "to": "^2.5.1"
-        },
-        "@scure/bip32": {
-          "from": "1.7.0",
-          "to": "^2.5.0"
-        },
-        "@scure/bip39": {
-          "from": "1.6.0",
-          "to": "^2.5.0"
-        },
-        "abitype": {
-          "from": "1.2.3",
-          "to": "^1.3.0"
-        },
-        "isows": {
-          "from": "1.0.7",
-          "to": "^1.0.8"
-        },
-        "ox": {
-          "from": "0.16.9",
-          "to": "^1.10.7"
-        },
-        "ws": {
-          "from": "8.23.1",
-          "to": "^8.23.4"
-        }
-      },
-      "depsUpdated": 8,
-      "smokeTest": "failed",
-      "status": "failed",
-      "timestamp": "2026-12-22T08:07:28.651Z",
-      "version": "2.58.15-depup.0"
-    },
     "1": {
       "changes": {
         "@noble/curves": {
@@ -2882,6 +2841,50 @@
       "status": "failed",
       "timestamp": "2026-12-25T10:21:30.800Z",
       "version": "2.58.15-depup.4"
+    },
+    "5": {
+      "changes": {
+        "abitype": {
+          "from": "1.2.3",
+          "to": "^1.3.0"
+        },
+        "isows": {
+          "from": "1.0.7",
+          "to": "^1.0.8"
+        },
+        "ws": {
+          "from": "8.23.1",
+          "to": "^8.23.4"
+        }
+      },
+      "depsUpdated": 3,
+      "harness": 3,
+      "held": {
+        "@noble/curves": {
+          "kept": "1.9.1",
+          "tried": "^2.5.2"
+        },
+        "@noble/hashes": {
+          "kept": "1.8.0",
+          "tried": "^2.5.1"
+        },
+        "@scure/bip32": {
+          "kept": "1.7.0",
+          "tried": "^2.5.0"
+        },
+        "@scure/bip39": {
+          "kept": "1.6.0",
+          "tried": "^2.5.0"
+        },
+        "ox": {
+          "kept": "0.16.9",
+          "tried": "^1.10.7"
+        }
+      },
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-25T11:41:12.398Z",
+      "version": "2.58.15-depup.5"
     }
   }
 }

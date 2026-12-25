@@ -1,0 +1,68 @@
+{
+  "bumped": {
+    "axios": {
+      "from": "1.7.7",
+      "to": "^1.23.0"
+    },
+    "form-data": {
+      "from": "4.0.0",
+      "to": "^4.0.7"
+    },
+    "fs-extra": {
+      "from": "11.2.0",
+      "to": "^11.4.1"
+    },
+    "get-port-please": {
+      "from": "3.1.2",
+      "to": "^3.2.0"
+    },
+    "playwright-core": {
+      "from": "1.47.2",
+      "to": "^1.66.1"
+    },
+    "serve-handler": {
+      "from": "6.1.6",
+      "to": "^6.1.8"
+    }
+  },
+  "timestamp": "2026-12-25T11:39:12.756Z",
+  "totalUpdated": 6,
+  "held": {
+    "bundle-require": {
+      "kept": "4.0.2",
+      "tried": "^5.1.0"
+    },
+    "esbuild": {
+      "kept": "0.24.0",
+      "tried": "^0.28.2"
+    },
+    "execa": {
+      "kept": "5.1.1",
+      "tried": "^10.2.1"
+    },
+    "odiff-bin": {
+      "kept": "2.6.1",
+      "tried": "^4.5.1"
+    },
+    "pixelmatch": {
+      "kept": "5.3.0",
+      "tried": "^8.0.0"
+    },
+    "posthog-node": {
+      "kept": "3.5.0",
+      "tried": "^6.13.5"
+    },
+    "shelljs": {
+      "kept": "0.8.5",
+      "tried": "^0.10.0"
+    },
+    "yargs": {
+      "kept": "17.7.2",
+      "tried": "^18.2.1"
+    },
+    "zod": {
+      "kept": "3.23.8",
+      "tried": "^4.6.7"
+    }
+  }
+}

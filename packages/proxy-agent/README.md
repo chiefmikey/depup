@@ -12,15 +12,21 @@ npm install @depup/proxy-agent
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 8.0.3 | **DepUp version**: 8.0.3-depup.5 | **Updated**: 12/25/2026 | **Import test**: failed
+**Original version**: 8.0.3 | **DepUp version**: 8.0.3-depup.6 | **Updated**: 12/25/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | debug | `^4.3.4` | `^4.4.3` |
-| lru-cache | `^7.14.1` | `^11.6.6` |
 | proxy-from-env | `^2.0.0` | `^2.1.0` |
+
+These stay at the range the original declares, because the package stopped
+importing when they were updated:
+
+| Dependency | Kept | Not applied |
+|------------|------|-------------|
+| lru-cache | ^7.14.1 | ^11.6.6 |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/proxy-agent&labels=bug).

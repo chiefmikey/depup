@@ -12,7 +12,7 @@ npm install @depup/react-native-reanimated
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 4.9.0 | **DepUp version**: 4.9.0-depup.4 | **Updated**: 12/25/2026 | **Import test**: not-importable
+**Original version**: 4.9.0 | **DepUp version**: 4.9.0-depup.5 | **Updated**: 12/25/2026 | **Import test**: not-importable
 
 ## What changed
 

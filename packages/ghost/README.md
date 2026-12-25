@@ -12,7 +12,7 @@ npm install @depup/ghost
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 6.85.1 | **DepUp version**: 6.85.1-depup.4 | **Updated**: 12/25/2026 | **Import test**: failed
+**Original version**: 6.85.1 | **DepUp version**: 6.85.1-depup.5 | **Updated**: 12/25/2026 | **Import test**: failed
 
 ## What changed
 
@@ -45,7 +45,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | mime-types | `2.1.35` | `^3.0.2` |
 | mingo | `2.5.3` | `^7.2.8` |
 | mppx | `0.17.4` | `^0.24.2` |
-| nodemailer | `10.6.7` | `^11.1.0` |
+| nodemailer | `10.6.7` | `^11.2.0` |
 | otplib | `12.0.1` | `^13.6.0` |
 | rate-limiter-flexible | `11.8.0` | `^11.9.0` |
 | snakecase-keys | `9.0.3` | `^9.1.0` |

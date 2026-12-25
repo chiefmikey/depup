@@ -698,5 +698,21 @@
       "timestamp": "2026-12-25T10:16:17.409Z",
       "version": "9.4.3-depup.3"
     }
+  },
+  "10.0.0": {
+    "0": {
+      "changes": {
+        "@loaders.gl/core": {
+          "from": "~5.0.10",
+          "to": "^5.0.11"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 3,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-25T11:36:22.942Z",
+      "version": "10.0.0-depup.0"
+    }
   }
 }

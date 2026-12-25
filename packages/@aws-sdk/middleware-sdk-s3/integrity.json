@@ -1865,23 +1865,6 @@
     }
   },
   "3.972.99": {
-    "0": {
-      "changes": {
-        "@smithy/core": {
-          "from": "^3.43.2",
-          "to": "^3.43.3"
-        },
-        "tslib": {
-          "from": "^2.6.2",
-          "to": "^2.9.1"
-        }
-      },
-      "depsUpdated": 2,
-      "smokeTest": "failed",
-      "status": "failed",
-      "timestamp": "2026-12-24T00:19:40.643Z",
-      "version": "3.972.99-depup.0"
-    },
     "1": {
       "changes": {
         "@smithy/core": {
@@ -1951,6 +1934,24 @@
       "status": "failed",
       "timestamp": "2026-12-25T10:14:16.199Z",
       "version": "3.972.99-depup.4"
+    },
+    "5": {
+      "changes": {
+        "@smithy/core": {
+          "from": "^3.43.2",
+          "to": "^3.43.3"
+        },
+        "tslib": {
+          "from": "^2.6.2",
+          "to": "^2.9.1"
+        }
+      },
+      "depsUpdated": 2,
+      "harness": 3,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-25T11:34:13.460Z",
+      "version": "3.972.99-depup.5"
     }
   }
 }

@@ -1,0 +1,120 @@
+{
+  "bumped": {
+    "@types/micromatch": {
+      "from": "^4.0.2",
+      "to": "^4.0.10"
+    },
+    "defu": {
+      "from": "^6.1.4",
+      "to": "^6.1.7"
+    },
+    "get-port-please": {
+      "from": "^3.1.2",
+      "to": "^3.2.0"
+    },
+    "nitropack": {
+      "from": "^2.11.10",
+      "to": "^2.14.0"
+    },
+    "node-fetch-native": {
+      "from": "^1.6.6",
+      "to": "^1.6.7"
+    },
+    "resolve": {
+      "from": "^1.22.10",
+      "to": "^1.22.14"
+    },
+    "serve-placeholder": {
+      "from": "^2.0.1",
+      "to": "^2.0.2"
+    },
+    "tinyglobby": {
+      "from": "^0.2.14",
+      "to": "^0.2.17"
+    },
+    "ufo": {
+      "from": "^1.6.1",
+      "to": "^1.6.4"
+    },
+    "zod": {
+      "from": "^4.0.0",
+      "to": "^4.6.7"
+    }
+  },
+  "timestamp": "2026-12-25T11:41:07.341Z",
+  "totalUpdated": 10,
+  "held": {
+    "@babel/core": {
+      "kept": "^7.22.11",
+      "tried": "^8.1.9"
+    },
+    "@babel/plugin-syntax-jsx": {
+      "kept": "^7.22.5",
+      "tried": "^8.1.5"
+    },
+    "@babel/plugin-syntax-typescript": {
+      "kept": "^7.22.5",
+      "tried": "^8.1.5"
+    },
+    "boxen": {
+      "kept": "^8.0.1",
+      "tried": "^9.0.0"
+    },
+    "chokidar": {
+      "kept": "^4.0.3",
+      "tried": "^6.0.1"
+    },
+    "citty": {
+      "kept": "^0.1.6",
+      "tried": "^0.2.2"
+    },
+    "crossws": {
+      "kept": "^0.3.4",
+      "tried": "^0.4.17"
+    },
+    "dax-sh": {
+      "kept": "^0.43.0",
+      "tried": "^0.44.1"
+    },
+    "es-module-lexer": {
+      "kept": "^1.7.0",
+      "tried": "^3.0.6"
+    },
+    "esbuild": {
+      "kept": "^0.25.3",
+      "tried": "^0.28.2"
+    },
+    "h3": {
+      "kept": "1.15.3",
+      "tried": "^2.1.2"
+    },
+    "hookable": {
+      "kept": "^5.5.3",
+      "tried": "^6.1.2"
+    },
+    "path-to-regexp": {
+      "kept": "^6.2.1",
+      "tried": "^9.0.1"
+    },
+    "pathe": {
+      "kept": "^1.1.1",
+      "tried": "^2.0.3"
+    },
+    "serve-static": {
+      "kept": "^1.15.0",
+      "tried": "^2.2.1"
+    },
+    "unctx": {
+      "kept": "^2.4.1",
+      "tried": "^3.0.1"
+    },
+    "unstorage": {
+      "kept": "^1.16.0",
+      "tried": "^2.0.0-beta.0"
+    },
+    "vite": {
+      "kept": "^6.4.1",
+      "tried": "^8.4.6"
+    }
+  }
+}

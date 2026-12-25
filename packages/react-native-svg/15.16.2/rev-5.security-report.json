@@ -1,0 +1,30 @@
+{
+  "duration_ms": 453,
+  "findings": [
+    {
+      "blocking": true,
+      "detail": "Suspicious file extension: android/gradle/wrapper/gradle-wrapper.jar",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Suspicious file extension: android/gradlew.bat",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: windows/.clang-format",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    }
+  ],
+  "passed": false,
+  "scanned_at": "2026-12-25T11:40:02.182Z",
+  "scans": {
+    "malware_scan": "skipped (clamav unavailable)",
+    "pattern_scan": "failed",
+    "vulnerability_scan": "passed"
+  }
+}

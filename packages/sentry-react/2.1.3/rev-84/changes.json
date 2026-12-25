@@ -1,0 +1,32 @@
+{
+  "bumped": {
+    "use-shallow-memo": {
+      "from": "^1.1.0",
+      "to": "^1.1.1"
+    }
+  },
+  "timestamp": "2026-12-25T11:40:13.683Z",
+  "totalUpdated": 1,
+  "held": {
+    "@sentry/browser": {
+      "kept": "^8.51.0",
+      "tried": "^11.29.0"
+    },
+    "@sentry/core": {
+      "kept": "^8.51.0",
+      "tried": "^11.29.0"
+    },
+    "@sentry/react": {
+      "kept": "^8.51.0",
+      "tried": "^11.29.0"
+    },
+    "@sentry/types": {
+      "kept": "^8.51.0",
+      "tried": "^10.75.2"
+    },
+    "fmrs": {
+      "kept": "^2.0.3",
+      "tried": "^3.0.0"
+    }
+  }
+}

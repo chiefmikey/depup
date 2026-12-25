@@ -1,0 +1,64 @@
+{
+  "bumped": {
+    "fast-glob": {
+      "from": "^3.2.5",
+      "to": "^3.3.3"
+    },
+    "json5": {
+      "from": "^2.2.0",
+      "to": "^2.2.3"
+    },
+    "shellwords-ts": {
+      "from": "^3.0.0",
+      "to": "^3.0.1"
+    },
+    "tslib": {
+      "from": "2.1.0",
+      "to": "^2.9.1"
+    }
+  },
+  "timestamp": "2026-12-25T11:40:40.905Z",
+  "totalUpdated": 4,
+  "held": {
+    "chalk": {
+      "kept": "^4.1.0",
+      "tried": "^6.0.1"
+    },
+    "cross-spawn": {
+      "kept": "^7.0.3",
+      "tried": "^8.0.0"
+    },
+    "ignore": {
+      "kept": "^5.1.8",
+      "tried": "^7.0.18"
+    },
+    "micro-memoize": {
+      "kept": "^4.0.9",
+      "tried": "^5.2.4"
+    },
+    "npm-run-path": {
+      "kept": "4.0.1",
+      "tried": "^6.0.0"
+    },
+    "ps-list": {
+      "kept": "^7.2.0",
+      "tried": "^9.0.0"
+    },
+    "string-width": {
+      "kept": "^4.2.0",
+      "tried": "^9.0.0"
+    },
+    "type-fest": {
+      "kept": "^0.21.2",
+      "tried": "^6.0.3"
+    },
+    "wrap-ansi": {
+      "kept": "^7.0.0",
+      "tried": "^11.0.0"
+    },
+    "yargs": {
+      "kept": "^16.2.0",
+      "tried": "^18.2.1"
+    }
+  }
+}

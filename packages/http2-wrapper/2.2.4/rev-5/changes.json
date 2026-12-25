@@ -1,0 +1,16 @@
+{
+  "bumped": {
+    "resolve-alpn": {
+      "from": "^1.2.0",
+      "to": "^1.2.1"
+    }
+  },
+  "timestamp": "2026-12-25T11:39:07.016Z",
+  "totalUpdated": 1,
+  "held": {
+    "quick-lru": {
+      "kept": "^5.1.1",
+      "tried": "^8.0.0"
+    }
+  }
+}

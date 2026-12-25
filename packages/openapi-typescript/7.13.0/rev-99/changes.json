@@ -1,0 +1,19 @@
+{
+  "bumped": {},
+  "timestamp": "2026-12-25T11:39:37.733Z",
+  "totalUpdated": 0,
+  "held": {
+    "@redocly/openapi-core": {
+      "kept": "^1.34.6",
+      "tried": "^2.99.0"
+    },
+    "supports-color": {
+      "kept": "^10.2.2",
+      "tried": "^11.0.0"
+    },
+    "yargs-parser": {
+      "kept": "^21.1.1",
+      "tried": "^22.0.1"
+    }
+  }
+}

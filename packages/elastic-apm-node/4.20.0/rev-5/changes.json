@@ -1,0 +1,84 @@
+{
+  "bumped": {
+    "@opentelemetry/api": {
+      "from": "^1.4.1",
+      "to": "^1.10.0"
+    },
+    "agentkeepalive": {
+      "from": "^4.2.1",
+      "to": "^4.6.0"
+    },
+    "core-util-is": {
+      "from": "^1.0.2",
+      "to": "^1.0.3"
+    },
+    "end-of-stream": {
+      "from": "^1.4.4",
+      "to": "^1.4.5"
+    },
+    "error-stack-parser": {
+      "from": "^2.0.6",
+      "to": "^2.1.4"
+    },
+    "fast-safe-stringify": {
+      "from": "^2.0.7",
+      "to": "^2.1.1"
+    },
+    "module-details-from-path": {
+      "from": "^1.0.3",
+      "to": "^1.0.4"
+    },
+    "require-in-the-middle": {
+      "from": "^8.0.0",
+      "to": "^8.0.1"
+    },
+    "semver": {
+      "from": "^7.5.4",
+      "to": "^7.8.6"
+    }
+  },
+  "timestamp": "2026-12-25T11:36:32.972Z",
+  "totalUpdated": 9,
+  "held": {
+    "@opentelemetry/core": {
+      "kept": "^2.8.0",
+      "tried": "^3.2.0"
+    },
+    "@opentelemetry/sdk-metrics": {
+      "kept": "^2.8.0",
+      "tried": "^3.2.0"
+    },
+    "basic-auth": {
+      "kept": "^2.0.1",
+      "tried": "^3.1.0"
+    },
+    "cookie": {
+      "kept": "^0.7.1",
+      "tried": "^2.0.2"
+    },
+    "escape-string-regexp": {
+      "kept": "^4.0.0",
+      "tried": "^5.0.0"
+    },
+    "import-in-the-middle": {
+      "kept": "^2.0.6",
+      "tried": "^3.7.2"
+    },
+    "lru-cache": {
+      "kept": "10.2.0",
+      "tried": "^11.6.6"
+    },
+    "measured-reporting": {
+      "kept": "^1.51.1",
+      "tried": "^2.0.0"
+    },
+    "pino": {
+      "kept": "^8.15.0",
+      "tried": "^10.4.0"
+    },
+    "readable-stream": {
+      "kept": "^3.6.2",
+      "tried": "^4.8.0"
+    }
+  }
+}

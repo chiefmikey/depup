@@ -1,0 +1,20 @@
+{
+  "bumped": {
+    "follow-redirects": {
+      "from": "^1.16.2",
+      "to": "^1.16.3"
+    },
+    "form-data": {
+      "from": "^4.0.6",
+      "to": "^4.0.7"
+    }
+  },
+  "timestamp": "2026-12-25T11:35:55.906Z",
+  "totalUpdated": 2,
+  "held": {
+    "https-proxy-agent": {
+      "kept": "^5.0.1",
+      "tried": "^9.1.0"
+    }
+  }
+}

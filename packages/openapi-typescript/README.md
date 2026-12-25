@@ -12,16 +12,18 @@ npm install @depup/openapi-typescript
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 7.13.0 | **DepUp version**: 7.13.0-depup.98 | **Updated**: 12/25/2026 | **Import test**: failed
+**Original version**: 7.13.0 | **DepUp version**: 7.13.0-depup.99 | **Updated**: 12/25/2026 | **Import test**: passed
 
 ## What changed
 
-| Dependency | Original | Updated |
-|------------|----------|--------|
-| @redocly/openapi-core | `^1.34.6` | `^2.99.0` |
-| supports-color | `^10.2.2` | `^11.0.0` |
-| yargs-parser | `^21.1.1` | `^22.0.1` |
+These stay at the range the original declares, because the package stopped
+importing when they were updated:
 
+| Dependency | Kept | Not applied |
+|------------|------|-------------|
+| @redocly/openapi-core | ^1.34.6 | ^2.99.0 |
+| supports-color | ^10.2.2 | ^11.0.0 |
+| yargs-parser | ^21.1.1 | ^22.0.1 |
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/openapi-typescript&labels=bug).
 

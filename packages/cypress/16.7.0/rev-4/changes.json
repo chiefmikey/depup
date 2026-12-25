@@ -1,0 +1,112 @@
+{
+  "bumped": {
+    "@cypress/request": {
+      "from": "^4.0.0",
+      "to": "^4.0.1"
+    },
+    "@types/sizzle": {
+      "from": "^2.3.2",
+      "to": "^2.3.10"
+    },
+    "@types/tmp": {
+      "from": "^0.2.3",
+      "to": "^0.2.6"
+    },
+    "ci-info": {
+      "from": "^4.1.0",
+      "to": "^4.5.0"
+    },
+    "cli-table3": {
+      "from": "0.6.1",
+      "to": "^0.6.5"
+    },
+    "common-tags": {
+      "from": "^1.8.0",
+      "to": "^1.8.2"
+    },
+    "debug": {
+      "from": "^4.3.4",
+      "to": "^4.4.3"
+    },
+    "eventemitter2": {
+      "from": "6.4.7",
+      "to": "^6.4.9"
+    },
+    "lodash": {
+      "from": "^4.17.23",
+      "to": "^4.18.1"
+    },
+    "tmp": {
+      "from": "~0.2.4",
+      "to": "^0.2.7"
+    },
+    "yauzl": {
+      "from": "^3.3.1",
+      "to": "^3.4.0"
+    }
+  },
+  "timestamp": "2026-12-25T11:36:07.423Z",
+  "totalUpdated": 11,
+  "held": {
+    "@types/sinonjs__fake-timers": {
+      "kept": "8.1.1",
+      "tried": "^15.0.1"
+    },
+    "buffer": {
+      "kept": "^5.7.1",
+      "tried": "^6.0.3"
+    },
+    "chalk": {
+      "kept": "^4.1.0",
+      "tried": "^6.0.1"
+    },
+    "chrome-remote-interface": {
+      "kept": "0.33.3",
+      "tried": "^0.34.0"
+    },
+    "commander": {
+      "kept": "^6.2.1",
+      "tried": "^15.1.0"
+    },
+    "execa": {
+      "kept": "4.1.0",
+      "tried": "^10.2.1"
+    },
+    "fs-extra": {
+      "kept": "^9.1.0",
+      "tried": "^11.4.1"
+    },
+    "is-installed-globally": {
+      "kept": "~0.4.0",
+      "tried": "^1.0.1"
+    },
+    "listr2": {
+      "kept": "^9.0.5",
+      "tried": "^12.1.0"
+    },
+    "log-symbols": {
+      "kept": "^4.0.0",
+      "tried": "^7.0.1"
+    },
+    "pretty-bytes": {
+      "kept": "^5.6.0",
+      "tried": "^7.2.0"
+    },
+    "proxy-from-env": {
+      "kept": "1.0.0",
+      "tried": "^2.1.0"
+    },
+    "supports-color": {
+      "kept": "^8.1.1",
+      "tried": "^11.0.0"
+    },
+    "systeminformation": {
+      "kept": "^5.33.16",
+      "tried": "^6.4.0"
+    },
+    "untildify": {
+      "kept": "^4.0.0",
+      "tried": "^6.0.0"
+    }
+  }
+}

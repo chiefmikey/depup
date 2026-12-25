@@ -1,62 +1,5 @@
 {
   "10.9.2": {
-    "36": {
-      "changes": {
-        "@cspotcode/source-map-support": {
-          "from": "^0.8.0",
-          "to": "^0.8.1"
-        },
-        "@tsconfig/node10": {
-          "from": "^1.0.7",
-          "to": "^1.0.12"
-        },
-        "@tsconfig/node12": {
-          "from": "^1.0.7",
-          "to": "^12.1.7"
-        },
-        "@tsconfig/node14": {
-          "from": "^1.0.0",
-          "to": "^14.1.8"
-        },
-        "@tsconfig/node16": {
-          "from": "^1.0.2",
-          "to": "^16.1.8"
-        },
-        "acorn": {
-          "from": "^8.4.1",
-          "to": "^8.17.0"
-        },
-        "acorn-walk": {
-          "from": "^8.1.1",
-          "to": "^8.3.5"
-        },
-        "arg": {
-          "from": "^4.1.0",
-          "to": "^5.0.2"
-        },
-        "create-require": {
-          "from": "^1.1.0",
-          "to": "^1.1.1"
-        },
-        "diff": {
-          "from": "^4.0.1",
-          "to": "^9.0.0"
-        },
-        "make-error": {
-          "from": "^1.1.1",
-          "to": "^1.3.6"
-        },
-        "yn": {
-          "from": "3.1.1",
-          "to": "^5.1.0"
-        }
-      },
-      "depsUpdated": 12,
-      "smokeTest": "failed",
-      "status": "failed",
-      "timestamp": "2026-06-28T00:53:21.060Z",
-      "version": "10.9.2-depup.36"
-    },
     "37": {
       "changes": {
         "@cspotcode/source-map-support": {
@@ -286,6 +229,66 @@
       "status": "failed",
       "timestamp": "2026-12-25T10:21:11.701Z",
       "version": "10.9.2-depup.40"
+    },
+    "41": {
+      "changes": {
+        "@cspotcode/source-map-support": {
+          "from": "^0.8.0",
+          "to": "^0.8.1"
+        },
+        "@tsconfig/node10": {
+          "from": "^1.0.7",
+          "to": "^1.0.14"
+        },
+        "acorn": {
+          "from": "^8.4.1",
+          "to": "^8.19.2"
+        },
+        "acorn-walk": {
+          "from": "^8.1.1",
+          "to": "^8.3.5"
+        },
+        "create-require": {
+          "from": "^1.1.0",
+          "to": "^1.1.1"
+        },
+        "make-error": {
+          "from": "^1.1.1",
+          "to": "^1.3.6"
+        }
+      },
+      "depsUpdated": 6,
+      "harness": 3,
+      "held": {
+        "@tsconfig/node12": {
+          "kept": "^1.0.7",
+          "tried": "^12.1.9"
+        },
+        "@tsconfig/node14": {
+          "kept": "^1.0.0",
+          "tried": "^14.1.10"
+        },
+        "@tsconfig/node16": {
+          "kept": "^1.0.2",
+          "tried": "^16.1.10"
+        },
+        "arg": {
+          "kept": "^4.1.0",
+          "tried": "^5.0.2"
+        },
+        "diff": {
+          "kept": "^4.0.1",
+          "tried": "^10.0.1"
+        },
+        "yn": {
+          "kept": "3.1.1",
+          "tried": "^5.1.0"
+        }
+      },
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-25T11:40:42.050Z",
+      "version": "10.9.2-depup.41"
     }
   }
 }

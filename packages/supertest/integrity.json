@@ -72,23 +72,6 @@
     }
   },
   "7.3.2": {
-    "0": {
-      "changes": {
-        "methods": {
-          "from": "^1.1.2",
-          "to": "^2.0.0"
-        },
-        "superagent": {
-          "from": "^10.4.1",
-          "to": "^10.4.2"
-        }
-      },
-      "depsUpdated": 2,
-      "smokeTest": "failed",
-      "status": "failed",
-      "timestamp": "2026-12-11T02:07:33.541Z",
-      "version": "7.3.2-depup.0"
-    },
     "1": {
       "changes": {
         "methods": {
@@ -158,6 +141,26 @@
       "status": "failed",
       "timestamp": "2026-12-25T10:21:07.428Z",
       "version": "7.3.2-depup.4"
+    },
+    "5": {
+      "changes": {
+        "superagent": {
+          "from": "^10.4.1",
+          "to": "^10.4.2"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 3,
+      "held": {
+        "methods": {
+          "kept": "^1.1.2",
+          "tried": "^2.0.0"
+        }
+      },
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-25T11:40:10.481Z",
+      "version": "7.3.2-depup.5"
     }
   }
 }

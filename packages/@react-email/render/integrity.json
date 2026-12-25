@@ -491,23 +491,6 @@
     }
   },
   "2.3.2": {
-    "0": {
-      "changes": {
-        "entities": {
-          "from": "^4.5.0",
-          "to": "^9.0.0"
-        },
-        "prettier": {
-          "from": "^3.5.3",
-          "to": "^3.10.2"
-        }
-      },
-      "depsUpdated": 2,
-      "smokeTest": "failed",
-      "status": "failed",
-      "timestamp": "2026-12-11T02:14:04.775Z",
-      "version": "2.3.2-depup.0"
-    },
     "1": {
       "changes": {
         "entities": {
@@ -585,6 +568,30 @@
       "status": "failed",
       "timestamp": "2026-12-25T10:15:22.987Z",
       "version": "2.3.2-depup.4"
+    },
+    "5": {
+      "changes": {
+        "html5parser": {
+          "from": "^3.0.0",
+          "to": "^3.0.1"
+        },
+        "prettier": {
+          "from": "^3.5.3",
+          "to": "^3.10.3"
+        }
+      },
+      "depsUpdated": 2,
+      "harness": 3,
+      "held": {
+        "entities": {
+          "kept": "^4.5.0",
+          "tried": "^9.0.0"
+        }
+      },
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-25T11:34:21.897Z",
+      "version": "2.3.2-depup.5"
     }
   }
 }

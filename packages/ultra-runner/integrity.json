@@ -1,70 +1,5 @@
 {
   "3.10.5": {
-    "4": {
-      "changes": {
-        "chalk": {
-          "from": "^4.1.0",
-          "to": "^6.0.1"
-        },
-        "cross-spawn": {
-          "from": "^7.0.3",
-          "to": "^7.0.6"
-        },
-        "fast-glob": {
-          "from": "^3.2.5",
-          "to": "^3.3.3"
-        },
-        "ignore": {
-          "from": "^5.1.8",
-          "to": "^7.0.12"
-        },
-        "json5": {
-          "from": "^2.2.0",
-          "to": "^2.2.3"
-        },
-        "micro-memoize": {
-          "from": "^4.0.9",
-          "to": "^5.2.0"
-        },
-        "npm-run-path": {
-          "from": "4.0.1",
-          "to": "^6.0.0"
-        },
-        "ps-list": {
-          "from": "^7.2.0",
-          "to": "^9.0.0"
-        },
-        "shellwords-ts": {
-          "from": "^3.0.0",
-          "to": "^3.0.1"
-        },
-        "string-width": {
-          "from": "^4.2.0",
-          "to": "^8.3.0"
-        },
-        "tslib": {
-          "from": "2.1.0",
-          "to": "^2.8.1"
-        },
-        "type-fest": {
-          "from": "^0.21.2",
-          "to": "^5.10.0"
-        },
-        "wrap-ansi": {
-          "from": "^7.0.0",
-          "to": "^10.0.2"
-        },
-        "yargs": {
-          "from": "^16.2.0",
-          "to": "^18.2.0"
-        }
-      },
-      "depsUpdated": 14,
-      "smokeTest": "failed",
-      "status": "failed",
-      "timestamp": "2026-10-09T15:10:15.380Z",
-      "version": "3.10.5-depup.4"
-    },
     "5": {
       "changes": {
         "chalk": {
@@ -326,6 +261,74 @@
       "status": "failed",
       "timestamp": "2026-12-25T10:21:11.456Z",
       "version": "3.10.5-depup.8"
+    },
+    "9": {
+      "changes": {
+        "fast-glob": {
+          "from": "^3.2.5",
+          "to": "^3.3.3"
+        },
+        "json5": {
+          "from": "^2.2.0",
+          "to": "^2.2.3"
+        },
+        "shellwords-ts": {
+          "from": "^3.0.0",
+          "to": "^3.0.1"
+        },
+        "tslib": {
+          "from": "2.1.0",
+          "to": "^2.9.1"
+        }
+      },
+      "depsUpdated": 4,
+      "harness": 3,
+      "held": {
+        "chalk": {
+          "kept": "^4.1.0",
+          "tried": "^6.0.1"
+        },
+        "cross-spawn": {
+          "kept": "^7.0.3",
+          "tried": "^8.0.0"
+        },
+        "ignore": {
+          "kept": "^5.1.8",
+          "tried": "^7.0.18"
+        },
+        "micro-memoize": {
+          "kept": "^4.0.9",
+          "tried": "^5.2.4"
+        },
+        "npm-run-path": {
+          "kept": "4.0.1",
+          "tried": "^6.0.0"
+        },
+        "ps-list": {
+          "kept": "^7.2.0",
+          "tried": "^9.0.0"
+        },
+        "string-width": {
+          "kept": "^4.2.0",
+          "tried": "^9.0.0"
+        },
+        "type-fest": {
+          "kept": "^0.21.2",
+          "tried": "^6.0.3"
+        },
+        "wrap-ansi": {
+          "kept": "^7.0.0",
+          "tried": "^11.0.0"
+        },
+        "yargs": {
+          "kept": "^16.2.0",
+          "tried": "^18.2.1"
+        }
+      },
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-25T11:40:41.791Z",
+      "version": "3.10.5-depup.9"
     }
   }
 }

@@ -1,0 +1,56 @@
+{
+  "bumped": {
+    "@cspotcode/source-map-support": {
+      "from": "^0.8.0",
+      "to": "^0.8.1"
+    },
+    "@tsconfig/node10": {
+      "from": "^1.0.7",
+      "to": "^1.0.14"
+    },
+    "acorn": {
+      "from": "^8.4.1",
+      "to": "^8.19.2"
+    },
+    "acorn-walk": {
+      "from": "^8.1.1",
+      "to": "^8.3.5"
+    },
+    "create-require": {
+      "from": "^1.1.0",
+      "to": "^1.1.1"
+    },
+    "make-error": {
+      "from": "^1.1.1",
+      "to": "^1.3.6"
+    }
+  },
+  "timestamp": "2026-12-25T11:40:41.019Z",
+  "totalUpdated": 6,
+  "held": {
+    "@tsconfig/node12": {
+      "kept": "^1.0.7",
+      "tried": "^12.1.9"
+    },
+    "@tsconfig/node14": {
+      "kept": "^1.0.0",
+      "tried": "^14.1.10"
+    },
+    "@tsconfig/node16": {
+      "kept": "^1.0.2",
+      "tried": "^16.1.10"
+    },
+    "arg": {
+      "kept": "^4.1.0",
+      "tried": "^5.0.2"
+    },
+    "diff": {
+      "kept": "^4.0.1",
+      "tried": "^10.0.1"
+    },
+    "yn": {
+      "kept": "3.1.1",
+      "tried": "^5.1.0"
+    }
+  }
+}

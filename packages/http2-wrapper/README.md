@@ -12,14 +12,20 @@ npm install @depup/http2-wrapper
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 2.2.4 | **DepUp version**: 2.2.4-depup.4 | **Updated**: 12/25/2026 | **Import test**: failed
+**Original version**: 2.2.4 | **DepUp version**: 2.2.4-depup.5 | **Updated**: 12/25/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| quick-lru | `^5.1.1` | `^8.0.0` |
 | resolve-alpn | `^1.2.0` | `^1.2.1` |
+
+These stay at the range the original declares, because the package stopped
+importing when they were updated:
+
+| Dependency | Kept | Not applied |
+|------------|------|-------------|
+| quick-lru | ^5.1.1 | ^8.0.0 |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/http2-wrapper&labels=bug).
