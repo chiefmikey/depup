@@ -25,14 +25,21 @@ export const ROOT_ONLY_FIELDS = ['devEngines', 'overrides'];
  * Run an install with what consumers never get hidden from the manifest. npm
  * resolves devDependencies even under --omit=dev, so one the registry does not
  * have (a private workspace package) fails the whole install and the real
- * dependencies never arrive. The manifest is put back byte for byte.
+ * dependencies never arrive. `peers` are added as dependencies, because npm skips
+ * peers under --legacy-peer-deps. The manifest is put back byte for byte.
  */
-export async function withConsumerManifest(packageDirectory, install) {
+export async function withConsumerManifest(packageDirectory, install, peers) {
   const manifestPath = path.join(packageDirectory, PACKAGE_JSON);
   const original = await fs.readFile(manifestPath, 'utf8');
   const runtimeManifest = JSON.parse(original);
   for (const field of ['devDependencies', ...ROOT_ONLY_FIELDS]) {
     delete runtimeManifest[field];
+  }
+  if (peers) {
+    runtimeManifest.dependencies = {
+      ...peers,
+      ...runtimeManifest.dependencies,
+    };
   }
   try {
     await fs.writeFile(manifestPath, JSON.stringify(runtimeManifest));

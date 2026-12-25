@@ -57,14 +57,14 @@ export async function normalizeImportError(stderr, packageDirectory) {
     .trim();
 }
 
-// The peers npm installs along with this package for a consumer.
+// The peers npm installs along with this package for a consumer: name to range.
 async function readRequiredPeers(directory) {
   const manifest = JSON.parse(
     await fs.readFile(path.join(directory, 'package.json')),
   );
-  return new Set(
-    Object.keys(manifest.peerDependencies ?? {}).filter(
-      (name) => !manifest.peerDependenciesMeta?.[name]?.optional,
+  return new Map(
+    Object.entries(manifest.peerDependencies ?? {}).filter(
+      ([name]) => !manifest.peerDependenciesMeta?.[name]?.optional,
     ),
   );
 }
@@ -89,8 +89,8 @@ function missingPackages(stderr) {
  * alias would (see self-import.mjs). `linked` is empty when that name is already
  * installed, or when the import never finished.
  *
- * `run` throws when the test fails. `installPeers` is called at most once, and
- * only when the package lacks a peer it requires.
+ * `run` throws when the test fails. `installPeers` is called at most once, with
+ * the peers the package requires, and only when it lacks one of them.
  */
 export async function testImport({
   directory,
@@ -119,8 +119,9 @@ export async function testImport({
     ) {
       return outcome;
     }
+    const peers = Object.fromEntries(requiredPeers);
     requiredPeers.clear();
-    return (await installPeers()) ? tryImport() : outcome;
+    return (await installPeers(peers)) ? tryImport() : outcome;
   };
 
   const alone = await attemptWithPeers(attempt);

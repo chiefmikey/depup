@@ -1,5 +1,5 @@
 import { execFileSync } from 'node:child_process';
-import { promises as fs } from 'node:fs';
+import { promises as fs, readFileSync } from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 
@@ -159,7 +159,9 @@ describe('a package that lacks a peer', () => {
       await expect(
         testFixture(`require('${specifier}');`, { peerDependencies }),
       ).resolves.toBe(true);
-      expect(depup.installPeers).toHaveBeenCalledTimes(1);
+      expect(depup.installPeers.mock.calls).toStrictEqual([
+        [directory, peerDependencies, false, 300_000],
+      ]);
       expect(depup.lastTest.linked).toBeUndefined();
     },
   );
@@ -197,18 +199,33 @@ describe('a package that lacks a peer', () => {
 });
 
 describe('installPeers', () => {
-  it('runs only the install that provides peers, without scripts', async () => {
+  it('adds the peers to the tree that is there, without scripts', async () => {
     depup.installPeers.mockRestore();
+    const manifestPath = path.join(directory, 'package.json');
+    const manifest = JSON.stringify({ dependencies: { a: '1.0.0' } });
+    await fs.writeFile(manifestPath, manifest);
+    let installed;
     const install = jest
       .spyOn(depup, 'tryInstallMethods')
-      .mockReturnValue(true);
-    await fs.writeFile(path.join(directory, 'package.json'), '{}');
+      .mockImplementation(() => {
+        installed = JSON.parse(readFileSync(manifestPath));
+        return true;
+      });
 
-    await expect(depup.installPeers(directory, false, 1000)).resolves.toBe(
-      true,
-    );
+    await expect(
+      depup.installPeers(directory, { peer: '^1.0.0' }, false, 1000),
+    ).resolves.toBe(true);
+
+    expect(installed.dependencies).toStrictEqual({
+      a: '1.0.0',
+      peer: '^1.0.0',
+    });
     expect(install.mock.calls[0][0]).toStrictEqual([
-      ['npm', ['install', '--omit=dev', '--force', '--ignore-scripts']],
+      [
+        'npm',
+        ['install', '--omit=dev', '--legacy-peer-deps', '--ignore-scripts'],
+      ],
     ]);
+    await expect(fs.readFile(manifestPath, 'utf8')).resolves.toBe(manifest);
   });
 });

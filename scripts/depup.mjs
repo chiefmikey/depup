@@ -907,16 +907,20 @@ class DepUp {
     return success;
   }
 
-  // Install once more with the peers a consumer would get. Only --force both
-  // installs them and accepts the conflicts that ruled out a plain install.
-  installPeers(packageDirectory, debug, timeout) {
-    return withConsumerManifest(packageDirectory, () =>
-      this.tryInstallMethods(
-        this.getProductionInstallMethods().slice(-1),
-        packageDirectory,
-        debug,
-        timeout,
-      ),
+  // Add the peers a consumer would get to what is installed already. Resolving
+  // everything again with --force would do it too, but takes a minute for gatsby.
+  installPeers(packageDirectory, peers, debug, timeout) {
+    const [, legacyPeerDeps] = this.getProductionInstallMethods();
+    return withConsumerManifest(
+      packageDirectory,
+      () =>
+        this.tryInstallMethods(
+          [legacyPeerDeps],
+          packageDirectory,
+          debug,
+          timeout,
+        ),
+      peers,
     );
   }
 
@@ -990,7 +994,8 @@ class DepUp {
       await this.installTestDeps(testDirectory, debug, timeout);
       this.lastRuns = await testImport({
         directory: packageDirectory,
-        installPeers: () => this.installPeers(packageDirectory, debug, timeout),
+        installPeers: (peers) =>
+          this.installPeers(packageDirectory, peers, debug, timeout),
         originalName: this.originalName,
         run: () => this.executeImportTest(testDirectory, debug, timeout),
       });
