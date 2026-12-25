@@ -12,7 +12,7 @@ npm install @depup/nx
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 24.2.1 | **DepUp version**: 24.2.1-depup.2 | **Updated**: 12/24/2026 | **Import test**: failed
+**Original version**: 24.2.1 | **DepUp version**: 24.2.1-depup.3 | **Updated**: 12/25/2026 | **Import test**: failed
 
 ## What changed
 
@@ -21,7 +21,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @clack/core | `1.4.3` | `^1.6.0` |
 | @clack/prompts | `1.7.0` | `^1.9.0` |
 | @emnapi/wasi-threads | `1.2.3` | `^2.3.0` |
-| @isaacs/nonrecursive-glob-match | `1.1.0` | `^1.1.10` |
+| @isaacs/nonrecursive-glob-match | `1.1.0` | `^1.1.11` |
 | @jest/diff-sequences | `30.3.0` | `^30.5.0` |
 | @napi-rs/wasm-runtime | `1.2.7` | `^1.3.1` |
 | @tybys/wasm-util | `0.10.3` | `^0.11.3` |
@@ -48,7 +48,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | is-fullwidth-code-point | `3.0.0` | `^5.1.0` |
 | isexe | `2.0.0` | `^4.0.0` |
 | lines-and-columns | `2.0.3` | `^2.0.4` |
-| minimatch | `11.0.8` | `^11.0.22` |
+| minimatch | `11.0.8` | `^11.0.23` |
 | npm-run-path | `4.0.1` | `^6.0.0` |
 | path-key | `3.1.1` | `^4.0.0` |
 | readable-stream | `3.6.2` | `^4.8.0` |

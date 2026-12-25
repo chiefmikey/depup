@@ -975,14 +975,6 @@
     }
   },
   "12.43.0": {
-    "0": {
-      "changes": {},
-      "depsUpdated": 0,
-      "smokeTest": "failed",
-      "status": "failed",
-      "timestamp": "2026-12-18T08:08:27.674Z",
-      "version": "12.43.0-depup.0"
-    },
     "1": {
       "changes": {},
       "depsUpdated": 0,
@@ -1024,6 +1016,20 @@
       "status": "failed",
       "timestamp": "2026-12-24T16:07:05.783Z",
       "version": "12.43.0-depup.4"
+    },
+    "5": {
+      "changes": {
+        "cron-parser": {
+          "from": "^5.10.7",
+          "to": "^5.12.0"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-25T06:39:10.135Z",
+      "version": "12.43.0-depup.5"
     }
   }
 }

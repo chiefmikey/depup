@@ -12,7 +12,7 @@ npm install @depup/netlify-cli
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 27.33.0 | **DepUp version**: 27.33.0-depup.3 | **Updated**: 12/24/2026 | **Import test**: failed
+**Original version**: 27.33.0 | **DepUp version**: 27.33.0-depup.4 | **Updated**: 12/25/2026 | **Import test**: not-importable
 
 ## What changed
 

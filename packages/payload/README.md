@@ -12,7 +12,7 @@ npm install @depup/payload
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.97.0 | **DepUp version**: 3.97.0-depup.3 | **Updated**: 12/18/2026 | **Import test**: failed
+**Original version**: 3.97.0 | **DepUp version**: 3.97.0-depup.4 | **Updated**: 12/25/2026 | **Import test**: failed
 
 ## What changed
 
@@ -22,8 +22,8 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @types/busboy | `1.5.4` | `^1.5.5` |
 | ajv | `8.18.0` | `^8.20.0` |
 | ci-info | `^4.1.0` | `^4.5.0` |
-| console-table-printer | `2.12.1` | `^2.16.1` |
-| croner | `10.0.1` | `^11.2.0` |
+| console-table-printer | `2.12.1` | `^2.16.4` |
+| croner | `10.0.1` | `^11.2.1` |
 | file-type | `21.3.4` | `^22.4.0` |
 | get-tsconfig | `4.8.1` | `^4.14.8` |
 | image-dimensions | `2.5.1` | `^2.6.0` |
@@ -41,7 +41,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | tsx | `4.23.15` | `^4.23.16` |
 | undici | `7.30.1` | `^8.14.1` |
 | uuid | `13.0.2` | `^14.0.3` |
-| ws | `^8.16.0` | `^8.23.3` |
+| ws | `^8.16.0` | `^8.23.4` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/payload&labels=bug).

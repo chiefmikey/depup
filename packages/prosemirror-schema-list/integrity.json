@@ -42,27 +42,6 @@
     }
   },
   "1.6.1": {
-    "0": {
-      "changes": {
-        "prosemirror-model": {
-          "from": "^1.0.0",
-          "to": "^1.25.13"
-        },
-        "prosemirror-transform": {
-          "from": "^1.7.3",
-          "to": "^1.12.8"
-        },
-        "prosemirror-state": {
-          "from": "^1.0.0",
-          "to": "^1.4.4"
-        }
-      },
-      "depsUpdated": 3,
-      "smokeTest": "failed",
-      "status": "failed",
-      "timestamp": "2026-12-11T02:01:08.166Z",
-      "version": "1.6.1-depup.0"
-    },
     "1": {
       "changes": {
         "prosemirror-model": {
@@ -146,6 +125,28 @@
       "status": "failed",
       "timestamp": "2026-12-22T16:07:19.184Z",
       "version": "1.6.1-depup.4"
+    },
+    "5": {
+      "changes": {
+        "prosemirror-model": {
+          "from": "^1.0.0",
+          "to": "^1.26.0"
+        },
+        "prosemirror-transform": {
+          "from": "^1.7.3",
+          "to": "^1.13.1"
+        },
+        "prosemirror-state": {
+          "from": "^1.0.0",
+          "to": "^1.4.4"
+        }
+      },
+      "depsUpdated": 3,
+      "harness": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-25T06:39:40.167Z",
+      "version": "1.6.1-depup.5"
     }
   }
 }

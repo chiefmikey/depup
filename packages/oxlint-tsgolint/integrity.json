@@ -189,6 +189,15 @@
       "status": "failed",
       "timestamp": "2026-12-19T00:18:31.358Z",
       "version": "7.1.2000-depup.2"
+    },
+    "3": {
+      "changes": {},
+      "depsUpdated": 0,
+      "harness": 2,
+      "smokeTest": "not-importable",
+      "status": "published",
+      "timestamp": "2026-12-25T06:39:10.189Z",
+      "version": "7.1.2000-depup.3"
     }
   }
 }

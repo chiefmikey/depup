@@ -12,14 +12,14 @@ npm install @depup/react-devtools-core
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 8.0.1 | **DepUp version**: 8.0.1-depup.2 | **Updated**: 12/15/2026 | **Import test**: failed
+**Original version**: 8.0.1 | **DepUp version**: 8.0.1-depup.3 | **Updated**: 12/25/2026 | **Import test**: not-importable
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | shell-quote | `^1.11.0` | `^1.12.0` |
-| ws | `^7.5.11` | `^8.23.2` |
+| ws | `^7.5.11` | `^8.23.4` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/react-devtools-core&labels=bug).

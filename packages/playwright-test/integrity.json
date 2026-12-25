@@ -1009,23 +1009,6 @@
     }
   },
   "16.0.0": {
-    "30": {
-      "changes": {
-        "chokidar": {
-          "from": "^6.0.0",
-          "to": "^6.0.1"
-        },
-        "playwright-core": {
-          "from": "1.65.1",
-          "to": "^1.66.1"
-        }
-      },
-      "depsUpdated": 2,
-      "smokeTest": "passed",
-      "status": "failed",
-      "timestamp": "2026-12-23T08:08:12.694Z",
-      "version": "16.0.0-depup.30"
-    },
     "31": {
       "changes": {
         "chokidar": {
@@ -1093,6 +1076,24 @@
       "status": "failed",
       "timestamp": "2026-12-25T05:50:33.123Z",
       "version": "16.0.0-depup.34"
+    },
+    "35": {
+      "changes": {
+        "chokidar": {
+          "from": "^6.0.0",
+          "to": "^6.0.1"
+        },
+        "playwright-core": {
+          "from": "1.65.1",
+          "to": "^1.66.1"
+        }
+      },
+      "depsUpdated": 2,
+      "harness": 2,
+      "smokeTest": "passed",
+      "status": "failed",
+      "timestamp": "2026-12-25T06:39:20.315Z",
+      "version": "16.0.0-depup.35"
     }
   }
 }
