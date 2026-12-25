@@ -1,6 +1,6 @@
 {
   "name": "@depup/umami",
-  "version": "2.10.0-depup.78",
+  "version": "2.10.0-depup.83",
   "description": "A simple, fast, privacy-focused alternative to Google Analytics. (with updated dependencies)",
   "author": "Mike Cao <mike@mikecao.com>",
   "license": "MIT",
@@ -60,60 +60,60 @@
     ".next/cache"
   ],
   "dependencies": {
-    "@clickhouse/client": "^1.24.1",
-    "@fontsource/inter": "^5.3.0",
+    "@clickhouse/client": "^1.26.0",
+    "@fontsource/inter": "^6.0.0",
     "@prisma/client": "^7.10.1",
     "@prisma/extension-read-replicas": "^0.5.0",
     "@react-spring/web": "^10.1.2",
-    "@tanstack/react-query": "^5.104.4",
+    "@tanstack/react-query": "^5.108.9",
     "@umami/prisma-client": "^0.20.0",
     "@umami/redis-client": "^0.30.0",
     "chalk": "^6.0.1",
-    "chart.js": "^4.5.1",
+    "chart.js": "^4.6.4",
     "chartjs-adapter-date-fns": "^3.0.0",
     "classnames": "^2.5.1",
-    "colord": "^2.10.0",
+    "colord": "^2.14.1",
     "cors": "^2.8.6",
-    "cross-spawn": "^7.0.6",
+    "cross-spawn": "^8.0.0",
     "date-fns": "^4.4.0",
     "date-fns-tz": "^3.2.0",
-    "dateformat": "^5.0.4",
+    "dateformat": "^5.0.5",
     "debug": "^4.4.3",
     "del": "^9.0.1",
     "detect-browser": "^5.3.0",
-    "dotenv": "^18.0.8",
+    "dotenv": "^18.0.10",
     "fs-extra": "^11.4.1",
-    "immer": "^11.1.21",
+    "immer": "^11.2.26",
     "ipaddr.js": "^2.5.0",
     "is-ci": "^4.1.0",
     "is-docker": "^4.0.0",
     "is-localhost-ip": "^3.0.1",
-    "isbot": "^5.2.2",
+    "isbot": "^5.2.8",
     "kafkajs": "^2.2.4",
-    "maxmind": "^5.0.7",
+    "maxmind": "^5.1.1",
     "md5": "^2.3.0",
-    "moment-timezone": "^0.6.5",
-    "next": "^16.4.2",
+    "moment-timezone": "^0.6.6",
+    "next": "^16.5.3",
     "next-basics": "^0.40.0",
     "node-fetch": "^3.3.2",
     "npm-run-all": "^4.1.5",
-    "prisma": "^8.0.0-rc.23",
+    "prisma": "^8.0.1",
     "react": "^19.3.1",
     "react-basics": "^0.126.0",
     "react-beautiful-dnd": "^13.1.1",
     "react-dom": "^19.3.1",
-    "react-error-boundary": "^6.1.6",
-    "react-intl": "^12.1.4",
-    "react-simple-maps": "^5.0.5",
+    "react-error-boundary": "^6.1.7",
+    "react-intl": "^13.0.0",
+    "react-simple-maps": "^5.1.0",
     "react-use-measure": "^2.1.7",
-    "react-window": "^2.4.0",
+    "react-window": "^2.5.7",
     "request-ip": "^3.3.0",
-    "semver": "^7.8.5",
+    "semver": "^7.8.6",
     "thenby": "^1.4.1",
     "timezone-support": "^3.1.0",
     "uuid": "^14.0.3",
     "yup": "^1.7.1",
-    "zustand": "^5.0.15"
+    "zustand": "^5.1.1"
   },
   "devDependencies": {
     "@formatjs/cli": "^4.2.29",
@@ -177,11 +177,11 @@
     "changes": {
       "@clickhouse/client": {
         "from": "^0.2.2",
-        "to": "^1.24.1"
+        "to": "^1.26.0"
       },
       "@fontsource/inter": {
         "from": "^4.5.15",
-        "to": "^5.3.0"
+        "to": "^6.0.0"
       },
       "@prisma/client": {
         "from": "5.7.0",
@@ -197,7 +197,7 @@
       },
       "@tanstack/react-query": {
         "from": "^5.12.2",
-        "to": "^5.104.4"
+        "to": "^5.108.9"
       },
       "@umami/prisma-client": {
         "from": "^0.13.0",
@@ -213,7 +213,7 @@
       },
       "chart.js": {
         "from": "^4.2.1",
-        "to": "^4.5.1"
+        "to": "^4.6.4"
       },
       "classnames": {
         "from": "^2.3.1",
@@ -221,7 +221,7 @@
       },
       "colord": {
         "from": "^2.9.2",
-        "to": "^2.10.0"
+        "to": "^2.14.1"
       },
       "cors": {
         "from": "^2.8.5",
@@ -229,7 +229,7 @@
       },
       "cross-spawn": {
         "from": "^7.0.3",
-        "to": "^7.0.6"
+        "to": "^8.0.0"
       },
       "date-fns": {
         "from": "^2.23.0",
@@ -241,7 +241,7 @@
       },
       "dateformat": {
         "from": "^5.0.3",
-        "to": "^5.0.4"
+        "to": "^5.0.5"
       },
       "debug": {
         "from": "^4.3.4",
@@ -257,7 +257,7 @@
       },
       "dotenv": {
         "from": "^10.0.0",
-        "to": "^18.0.8"
+        "to": "^18.0.10"
       },
       "fs-extra": {
         "from": "^10.0.1",
@@ -265,7 +265,7 @@
       },
       "immer": {
         "from": "^9.0.12",
-        "to": "^11.1.21"
+        "to": "^11.2.26"
       },
       "ipaddr.js": {
         "from": "^2.0.1",
@@ -285,7 +285,7 @@
       },
       "isbot": {
         "from": "^3.4.5",
-        "to": "^5.2.2"
+        "to": "^5.2.8"
       },
       "kafkajs": {
         "from": "^2.1.0",
@@ -293,15 +293,15 @@
       },
       "maxmind": {
         "from": "^4.3.6",
-        "to": "^5.0.7"
+        "to": "^5.1.1"
       },
       "moment-timezone": {
         "from": "^0.5.35",
-        "to": "^0.6.5"
+        "to": "^0.6.6"
       },
       "next": {
         "from": "14.0.4",
-        "to": "^16.4.2"
+        "to": "^16.5.3"
       },
       "next-basics": {
         "from": "^0.39.0",
@@ -313,7 +313,7 @@
       },
       "prisma": {
         "from": "5.7.0",
-        "to": "^8.0.0-rc.23"
+        "to": "^8.0.1"
       },
       "react": {
         "from": "^18.2.0",
@@ -333,15 +333,15 @@
       },
       "react-error-boundary": {
         "from": "^4.0.4",
-        "to": "^6.1.6"
+        "to": "^6.1.7"
       },
       "react-intl": {
         "from": "^6.5.5",
-        "to": "^12.1.4"
+        "to": "^13.0.0"
       },
       "react-simple-maps": {
         "from": "^2.3.0",
-        "to": "^5.0.5"
+        "to": "^5.1.0"
       },
       "react-use-measure": {
         "from": "^2.0.4",
@@ -349,11 +349,11 @@
       },
       "react-window": {
         "from": "^1.8.6",
-        "to": "^2.4.0"
+        "to": "^2.5.7"
       },
       "semver": {
         "from": "^7.5.4",
-        "to": "^7.8.5"
+        "to": "^7.8.6"
       },
       "thenby": {
         "from": "^1.3.4",
@@ -373,13 +373,13 @@
       },
       "zustand": {
         "from": "^4.3.8",
-        "to": "^5.0.15"
+        "to": "^5.1.1"
       }
     },
     "depsUpdated": 50,
     "originalPackage": "umami",
     "originalVersion": "2.10.0",
-    "processedAt": "2026-10-18T16:09:55.431Z",
-    "smokeTest": "failed"
+    "processedAt": "2026-12-25T16:06:35.413Z",
+    "smokeTest": "not-importable"
   }
 }

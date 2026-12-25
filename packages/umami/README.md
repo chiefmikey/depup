@@ -12,14 +12,14 @@ npm install @depup/umami
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 2.10.0 | **DepUp version**: 2.10.0-depup.82 | **Updated**: 12/25/2026 | **Import test**: not-importable
+**Original version**: 2.10.0 | **DepUp version**: 2.10.0-depup.83 | **Updated**: 12/25/2026 | **Import test**: not-importable
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | @clickhouse/client | `^0.2.2` | `^1.26.0` |
-| @fontsource/inter | `^4.5.15` | `^5.3.2` |
+| @fontsource/inter | `^4.5.15` | `^6.0.0` |
 | @prisma/client | `5.7.0` | `^7.10.1` |
 | @prisma/extension-read-replicas | `^0.3.0` | `^0.5.0` |
 | @react-spring/web | `^9.7.3` | `^10.1.2` |
@@ -45,7 +45,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | is-ci | `^3.0.1` | `^4.1.0` |
 | is-docker | `^3.0.0` | `^4.0.0` |
 | is-localhost-ip | `^1.4.0` | `^3.0.1` |
-| isbot | `^3.4.5` | `^5.2.7` |
+| isbot | `^3.4.5` | `^5.2.8` |
 | kafkajs | `^2.1.0` | `^2.2.4` |
 | maxmind | `^4.3.6` | `^5.1.1` |
 | moment-timezone | `^0.5.35` | `^0.6.6` |

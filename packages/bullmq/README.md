@@ -12,14 +12,14 @@ npm install @depup/bullmq
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 6.9.1 | **DepUp version**: 6.9.1-depup.1 | **Updated**: 12/25/2026 | **Import test**: passed
+**Original version**: 6.9.2 | **DepUp version**: 6.9.2-depup.0 | **Updated**: 12/25/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | cron-parser | `5.10.7` | `^5.12.0` |
-| msgpackr | `2.1.4` | `^2.1.5` |
+| msgpackr | `2.1.4` | `^2.1.6` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/bullmq&labels=bug).

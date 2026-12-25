@@ -12,7 +12,7 @@ npm install @depup/expo-image
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 58.0.19 | **DepUp version**: 58.0.19-depup.6 | **Updated**: 12/25/2026 | **Import test**: not-importable
+**Original version**: 58.0.19 | **DepUp version**: 58.0.19-depup.7 | **Updated**: 12/25/2026 | **Import test**: not-importable
 
 ## What changed
 
