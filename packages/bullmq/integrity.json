@@ -2021,6 +2021,23 @@
       "status": "published",
       "timestamp": "2026-12-23T16:07:06.181Z",
       "version": "6.9.1-depup.0"
+    },
+    "1": {
+      "changes": {
+        "cron-parser": {
+          "from": "5.10.7",
+          "to": "^5.12.0"
+        },
+        "msgpackr": {
+          "from": "2.1.4",
+          "to": "^2.1.5"
+        }
+      },
+      "depsUpdated": 2,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-25T00:18:58.152Z",
+      "version": "6.9.1-depup.1"
     }
   }
 }
