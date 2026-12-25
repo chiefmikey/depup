@@ -98,7 +98,7 @@ jobs:
     name: Sync Packages
     needs: preflight
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 120
     # Skip if the push was from an automated workflow (De Pup or github-actions)
     if: >-
       github.event_name == 'workflow_dispatch' ||
@@ -165,7 +165,7 @@ jobs:
     # An unsuccessful sync commits and publishes nothing (as before).
     if: needs.sync.result == 'success'
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     # Holds NPM_TOKEN (first publishes of new names, and the fallback for a
     # package without a trust config until the cutoff in
     # scripts/publish-policy.mjs) and an OIDC id-token (npm trusted

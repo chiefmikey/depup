@@ -33,7 +33,7 @@ import { parseArgs, promisify } from 'node:util';
 import semver from 'semver';
 
 import { ensureSession } from './npm-session.mjs';
-import { flattenPackageName } from './utilities.mjs';
+import { flattenPackageName, isLivingFailure } from './utilities.mjs';
 
 const execFileAsync = promisify(execFile);
 
@@ -133,8 +133,7 @@ export function stuckNames(existing) {
     const revisions = Object.values(data[latest] ?? {});
     if (
       !revisions.some((revision) => revision?.status === 'published') &&
-      revisions.filter((revision) => revision?.status === 'failed').length >=
-        STUCK_FAILED_REVISIONS
+      revisions.filter(isLivingFailure).length >= STUCK_FAILED_REVISIONS
     ) {
       stuck.add(publishedName(entry.name));
     }

@@ -6,6 +6,7 @@ import fetch from 'npm-registry-fetch';
 import semver from 'semver';
 
 import {
+  countVerificationFailures,
   getShardConfig,
   isNonSemverSpecifier,
   listPackageDirectories,
@@ -59,25 +60,6 @@ function isTransientRegistryError(error) {
   return /fetch failed|timed? ?out|socket hang up|network/iu.test(
     error?.message || '',
   );
-}
-
-// Number of verification-failed, never-published revisions in one
-// integrity.json version entry ({ [revision]: { smokeTest, status } }).
-function countVerificationFailures(versionEntry) {
-  if (
-    versionEntry === null ||
-    typeof versionEntry !== 'object' ||
-    Array.isArray(versionEntry)
-  ) {
-    return 0;
-  }
-  return Object.values(versionEntry).filter(
-    (rev) =>
-      rev !== null &&
-      typeof rev === 'object' &&
-      rev.smokeTest === 'failed' &&
-      rev.status !== 'published',
-  ).length;
 }
 
 class PackageSyncer {

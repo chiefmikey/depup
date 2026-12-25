@@ -10,6 +10,12 @@ import pacote from 'pacote';
 import semver from 'semver';
 
 import { enforcePublishGate, exitCodeFor } from './publish-gate.mjs';
+import {
+  classifyFailedTest,
+  normalizeImportError,
+  withoutDevelopmentDependencies,
+  writeTestFiles,
+} from './smoke-test.mjs';
 import { resolveStageDirectory, stagePackage } from './staged-artifact.mjs';
 import {
   buildSanitizedEnvironment,
@@ -19,6 +25,7 @@ import {
   isRegistryName,
   pruneIntegrityEntries,
   removeReadmeCaseVariants,
+  SMOKE_HARNESS,
   toScopedName,
 } from './utilities.mjs';
 
@@ -207,7 +214,7 @@ class DepUp {
     );
 
     const testResult = await this.maybeTest(
-      context,
+      { ...context, upstreamSpec: `${packageName}@${baseVersion}` },
       targetDirectory,
       scopedName,
       packageJson,
@@ -495,12 +502,13 @@ class DepUp {
       context.debug,
       context.timeout,
     );
-    if (!testPassed) {
-      console.warn(
-        chalk.yellow(`Tests failed for ${scopedName}@${packageJson.version}`),
-      );
+    if (testPassed) {
+      return 'passed';
     }
-    return testPassed ? 'passed' : 'failed';
+    return classifyFailedTest(this, context, {
+      label: `${scopedName}@${packageJson.version}`,
+      scopedName,
+    });
   }
 
   async fetchManifest(packageSpec, timeout) {
@@ -826,9 +834,15 @@ class DepUp {
     timeout = 300_000,
   ) {
     const spinner = ora('Testing package...').start();
+    this.lastImportError = undefined;
+    let installed = false;
 
     try {
-      await this.installProductionDeps(packageDirectory, debug, timeout);
+      installed = await this.installProductionDeps(
+        packageDirectory,
+        debug,
+        timeout,
+      );
       const result = await this.runTestInTempDir(
         packageDirectory,
         packageName,
@@ -836,9 +850,13 @@ class DepUp {
         timeout,
       );
       spinner.succeed('Package test passed');
+      this.lastTest = { installed };
       return result;
     } catch (error) {
       spinner.fail('Package test failed');
+      // A test project that never installed says nothing about the package.
+      installed &&= this.testDepsInstalled !== false;
+      this.lastTest = { importError: this.lastImportError, installed };
       if (debug) {
         console.error(chalk.red('Test error:'), error.message);
         if (error.stack) {
@@ -855,11 +873,13 @@ class DepUp {
       installSpinner.stop();
     }
 
-    const success = this.tryInstallMethods(
-      this.getProductionInstallMethods(),
-      packageDirectory,
-      debug,
-      timeout,
+    const success = await withoutDevelopmentDependencies(packageDirectory, () =>
+      this.tryInstallMethods(
+        this.getProductionInstallMethods(),
+        packageDirectory,
+        debug,
+        timeout,
+      ),
     );
 
     if (success) {
@@ -874,6 +894,7 @@ class DepUp {
         );
       }
     }
+    return success;
   }
 
   // Every variant below MUST include --ignore-scripts: these installs run
@@ -951,37 +972,8 @@ class DepUp {
     }
   }
 
-  async writeTestFiles(testDirectory, packageDirectory, packageName) {
-    const testPackageJson = {
-      dependencies: {
-        [packageName]: `file:${packageDirectory}`,
-      },
-      name: 'depup-test',
-      type: 'module',
-      version: '1.0.0',
-    };
-
-    await fs.writeFile(
-      path.join(testDirectory, PACKAGE_JSON),
-      JSON.stringify(testPackageJson, undefined, 2),
-    );
-
-    const safePackageName = JSON.stringify(packageName);
-    const testFile = `
-try {
-  const test = await import(${safePackageName});
-  console.log('Import successful:', typeof test);
-  console.log('Default export:', typeof test.default);
-  if (test.default && typeof test.default === 'object') {
-    console.log('Exports:', Object.keys(test.default).slice(0, 5).join(', '));
-  }
-} catch (error) {
-  console.error('Import failed:', error.message);
-  process.exit(1);
-}
-`;
-
-    await fs.writeFile(path.join(testDirectory, 'test.mjs'), testFile);
+  writeTestFiles(testDirectory, packageDirectory, packageName) {
+    return writeTestFiles(testDirectory, packageDirectory, packageName);
   }
 
   async installTestDeps(testDirectory, debug, timeout) {
@@ -997,6 +989,7 @@ try {
       timeout,
     );
 
+    this.testDepsInstalled = success;
     if (success) {
       testInstallSpinner.succeed('Test dependencies installed');
     } else {
@@ -1038,6 +1031,10 @@ try {
       testRunSpinner.succeed('Import test passed');
     } catch (error) {
       testRunSpinner.fail('Import test failed');
+      this.lastImportError = await normalizeImportError(
+        error.stderr,
+        path.dirname(testDirectory),
+      );
       // With stdio 'pipe' the child's output is otherwise lost; surface an
       // excerpt (inherit mode already streamed it to the terminal).
       const excerpt = this.truncate(
@@ -1290,6 +1287,7 @@ try {
     integrityData[baseVersion][revision] = {
       changes: changes || {},
       depsUpdated: depsUpdated || 0,
+      harness: SMOKE_HARNESS,
       smokeTest: smokeTest || 'skipped',
       status,
       timestamp: new Date().toISOString(),

@@ -33,6 +33,7 @@ import {
   isNonSemverSpecifier,
   listPackageDirectories,
   sleep,
+  SMOKE_HARNESS,
   toScopedName,
 } from '../utilities.mjs';
 
@@ -13891,6 +13892,13 @@ describe('depup.mjs -- coverage gap fill', () => {
 
   // ─── installProductionDeps ───────────────────────────────────────
   describe('installProductionDeps', () => {
+    beforeEach(async () => {
+      await fs.writeFile(
+        path.join(tmpDir, 'package.json'),
+        JSON.stringify({ name: 'x', version: '1.0.0' }),
+      );
+    });
+
     it('calls tryInstallMethods', async () => {
       const trySpy = jest
         .spyOn(depup, 'tryInstallMethods')
@@ -17312,6 +17320,7 @@ describe('cron-sync handling of verification failures (exit 3)', () => {
   });
 
   const failedRevision = (status = 'failed') => ({
+    harness: SMOKE_HARNESS,
     smokeTest: 'failed',
     status,
   });

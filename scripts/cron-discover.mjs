@@ -9,6 +9,7 @@ import ora from 'ora';
 import { isDeprecated } from './deprecation.mjs';
 import { tokenPublishAllowed } from './publish-policy.mjs';
 import {
+  countVerificationFailures,
   excludeNeverPublished,
   getShardConfig,
   logFailureBreakdown,
@@ -28,25 +29,6 @@ const EXIT_SECURITY_BLOCKED = 4;
 // absorb flaky installs, but a genuinely broken package must not be re-run
 // (download, install, test) on every cron cycle forever.
 const MAX_VERIFICATION_ATTEMPTS = 3;
-
-// Number of verification-failed, never-published revisions in one
-// integrity.json version entry ({ [revision]: { smokeTest, status } }).
-function countVerificationFailures(versionEntry) {
-  if (
-    versionEntry === null ||
-    typeof versionEntry !== 'object' ||
-    Array.isArray(versionEntry)
-  ) {
-    return 0;
-  }
-  return Object.values(versionEntry).filter(
-    (rev) =>
-      rev !== null &&
-      typeof rev === 'object' &&
-      rev.smokeTest === 'failed' &&
-      rev.status !== 'published',
-  ).length;
-}
 
 // True when a config/optional file is simply absent. Real filesystem errors
 // always carry a code (EACCES, EISDIR, EIO, ...) and are NOT "missing"; a

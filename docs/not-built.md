@@ -8,3 +8,7 @@
 - 2026-12-13: trusted publishers for bump.yml, depup.yml, depup-secure.yml and
   process-package-request.yml. Reason: unused configs expire; cron.yml publishes every update.
   Reopen if bump.yml should publish directly without the token.
+- 2026-12-24: holding a dependency at its previous major when the newest one breaks the import
+  (about 100 packages in the 2026-12-24 probe). Reason: outside the stuck-package fix; needs a
+  per-package search for the offending dependency. Reopen when the factory health check is green
+  and those packages matter. See docs/decisions/2026-12-24-smoke-test-blames-only-the-bump.md.
