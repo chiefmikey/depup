@@ -8,11 +8,12 @@
  * its first successful publish within 2 days, and the first publish binds it
  * permanently. Registering every package up front would let most of them
  * expire unused. Instead each run asks the factory's own pre-check which
- * packages need an update now and arms only those, up to a cap that matches
- * what the next sync runs can publish. The next cron run publishes them
- * through OIDC, which validates each registration for good.
+ * packages need an update now and arms only those. The next cron run publishes
+ * them through OIDC, which validates each registration for good. The cap only
+ * bounds how long one run can take: registrations still waiting from earlier
+ * runs never take room from packages that are about to publish.
  *
- *   node scripts/trust-arm.mjs [--file cron.yml] [--cap 150] [--dry-run]
+ *   node scripts/trust-arm.mjs [--file cron.yml] [--cap 400] [--dry-run]
  *       [--ledger config/trust-ledger.json] [--sleep-ms 2000]
  *       [--names @depup/a,@depup/b]   (explicit names skip the pre-check)
  *
@@ -44,7 +45,8 @@ const execFileAsync = promisify(execFile);
 
 export const REPOSITORY = 'chiefmikey/depup';
 export const DEFAULT_FILE = 'cron.yml';
-export const DEFAULT_CAP = 150;
+// Above the largest tick seen (346 packages needing an update, 2026-12-25).
+export const DEFAULT_CAP = 400;
 // npm expires an unvalidated registration after 48 h; treat it as gone a
 // little earlier so a late run never counts on it.
 export const EXPIRY_MS = 44 * 3_600_000;
@@ -210,9 +212,10 @@ export function stuckNames(existing) {
 }
 
 /**
- * Pick what to arm now. `needs` are published names that need an update;
- * armed registrations younger than the expiry count against the cap, and
- * an expired, never-validated one is re-armed. `stuck` names are never armed.
+ * Pick what to arm now. `needs` are published names that need an update, at
+ * most `cap` of them per run; an expired, never-validated registration is
+ * re-armed. `stuck` names are never armed. `outstanding` (registrations still
+ * waiting to be used) is reported, not held against the cap.
  */
 export function chooseToArm({
   cap,
@@ -234,9 +237,7 @@ export function chooseToArm({
   );
   return {
     outstanding,
-    toArm: [...new Set(candidates)]
-      .toSorted()
-      .slice(0, Math.max(0, cap - outstanding)),
+    toArm: [...new Set(candidates)].toSorted().slice(0, cap),
   };
 }
 
