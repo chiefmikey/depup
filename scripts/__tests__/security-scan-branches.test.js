@@ -240,4 +240,37 @@ describe('securityScanner remaining branches', () => {
       expect(exit).toHaveBeenCalledWith(1);
     });
   });
+
+  describe('stageAuditInputs and devEngines', () => {
+    const stage = async (contents) => {
+      const manifestPath = path.join(temporaryDirectory, 'package.json');
+      await fs.writeFile(manifestPath, contents);
+      const staged = await scanner.stageAuditInputs(temporaryDirectory);
+      const copy = await fs.readFile(path.join(staged, 'package.json'), 'utf8');
+      const original = await fs.readFile(manifestPath, 'utf8');
+      await fs.rm(staged, { force: true, recursive: true });
+      return { copy, original };
+    };
+
+    it('drops devEngines from the audited copy only', async () => {
+      const contents = JSON.stringify({
+        devEngines: { packageManager: { name: 'pnpm' } },
+        name: 'x',
+      });
+
+      const { copy, original } = await stage(contents);
+
+      expect(JSON.parse(copy)).toStrictEqual({ name: 'x' });
+      expect(original).toBe(contents);
+    });
+
+    it.each(['{"name":"x"}', 'not json', 'null'])(
+      'leaves %s exactly as it was',
+      async (contents) => {
+        const { copy } = await stage(contents);
+
+        expect(copy).toBe(contents);
+      },
+    );
+  });
 });

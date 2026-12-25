@@ -17434,7 +17434,19 @@ describe('cron-sync starvation, swallowed errors and orphaned processes', () => 
       name: `pkg-${String(index).padStart(4, '0')}`,
     }));
 
+  it('reaches the whole catalogue in one tick by default', () => {
+    const packages = makePackages(2500);
+
+    expect(syncer.selectRunWindow(packages, 123 * EIGHT_HOURS)).toStrictEqual(
+      packages,
+    );
+  });
+
   describe('selectRunWindow (rotating window, no starvation)', () => {
+    beforeEach(() => {
+      syncer.maxPackagesPerRun = 600;
+    });
+
     it('returns exactly maxPackagesPerRun unique packages for a long list', () => {
       const packages = makePackages(766);
 

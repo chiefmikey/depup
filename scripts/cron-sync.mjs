@@ -30,7 +30,7 @@ const EIGHT_HOURS_MS = 8 * 60 * 60 * 1000;
 const KILL_GRACE_MS = 2000;
 // Phase-1 registry fetches: npm-registry-fetch defaults to zero retries, so
 // transient 429/5xx/network errors are retried here, briefly (the pre-check
-// runs at high concurrency over ~600 packages, so added latency must stay small).
+// runs at high concurrency over the whole catalogue, so added latency must stay small).
 const CHECK_MAX_RETRIES = 2;
 const CHECK_RETRY_BASE_MS = 300;
 // Systemic registry outage: at least this many packages checked, and more than
@@ -988,7 +988,9 @@ class PackageSyncer {
   // Low concurrency for Phase 2 (expensive: spawns depup.mjs per package which
   // runs npm install + tests). 5 concurrent prevents OOM on the 7 GB runner.
   concurrentPackages = 5;
-  maxPackagesPerRun = 600;
+  // Above the catalogue size, so every tick reaches every package. The window
+  // only rotates once the catalogue outgrows it.
+  maxPackagesPerRun = 3000;
   packagesDirectoryMissing = false;
   rateLimitDelay = 100;
   registry = 'https://registry.npmjs.org';
