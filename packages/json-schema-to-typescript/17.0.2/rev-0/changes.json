@@ -1,0 +1,22 @@
+{
+  "bumped": {
+    "@apidevtools/json-schema-ref-parser": {
+      "from": "^16.0.2",
+      "to": "^16.1.8"
+    },
+    "@types/lodash": {
+      "from": "^4.17.25",
+      "to": "^4.17.28"
+    },
+    "js-yaml": {
+      "from": "^5.4.1",
+      "to": "^5.6.1"
+    },
+    "prettier": {
+      "from": "^3.9.6",
+      "to": "^3.10.3"
+    }
+  },
+  "timestamp": "2026-12-26T08:07:06.975Z",
+  "totalUpdated": 4
+}

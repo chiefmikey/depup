@@ -979,6 +979,48 @@
       "status": "published",
       "timestamp": "2026-12-15T00:24:32.805Z",
       "version": "1.21.3-depup.2"
+    },
+    "3": {
+      "changes": {
+        "@emotion/hash": {
+          "from": "^0.9.0",
+          "to": "^0.9.2"
+        },
+        "css-what": {
+          "from": "^6.1.0",
+          "to": "^8.1.0"
+        },
+        "csstype": {
+          "from": "^3.2.3",
+          "to": "^3.2.4"
+        },
+        "dedent": {
+          "from": "^1.5.3",
+          "to": "^1.7.2"
+        },
+        "deepmerge-ts": {
+          "from": "^8.0.2",
+          "to": "^9.0.0"
+        },
+        "lru-cache": {
+          "from": "^10.4.3",
+          "to": "^11.6.8"
+        },
+        "media-query-parser": {
+          "from": "^2.0.2",
+          "to": "^3.1.2"
+        },
+        "picocolors": {
+          "from": "^1.0.0",
+          "to": "^1.1.1"
+        }
+      },
+      "depsUpdated": 8,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-26T08:07:07.881Z",
+      "version": "1.21.3-depup.3"
     }
   }
 }
