@@ -121,5 +121,25 @@
       "timestamp": "2026-07-21T16:24:19.617Z",
       "version": "10.1.0-depup.50"
     }
+  },
+  "10.1.1": {
+    "0": {
+      "changes": {
+        "debug": {
+          "from": "^4.3.4",
+          "to": "^4.4.3"
+        },
+        "socks": {
+          "from": "^2.8.3",
+          "to": "^2.8.11"
+        }
+      },
+      "depsUpdated": 2,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-26T16:06:25.039Z",
+      "version": "10.1.1-depup.0"
+    }
   }
 }

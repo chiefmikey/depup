@@ -12,7 +12,7 @@ npm install @depup/html-to-image
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 2.3.8 | **DepUp version**: 2.3.8-depup.0 | **Updated**: 12/25/2026 | **Import test**: passed
+**Original version**: 2.3.12 | **DepUp version**: 2.3.12-depup.0 | **Updated**: 12/26/2026 | **Import test**: passed
 
 ## What changed
 

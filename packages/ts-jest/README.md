@@ -12,15 +12,14 @@ npm install @depup/ts-jest
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 29.4.15 | **DepUp version**: 29.4.15-depup.1 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 29.4.16 | **DepUp version**: 29.4.16-depup.0 | **Updated**: 12/26/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| semver | `^7.8.5` | `^7.8.6` |
 | type-fest | `^4.41.0` | `^6.0.3` |
-| yargs-parser | `^21.1.1` | `^22.0.0` |
+| yargs-parser | `^21.1.1` | `^22.0.1` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/ts-jest&labels=bug).

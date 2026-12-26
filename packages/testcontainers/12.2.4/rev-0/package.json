@@ -1,0 +1,89 @@
+{
+  "name": "@depup/testcontainers",
+  "version": "12.2.4-depup.0",
+  "author": "Cristian Greco",
+  "license": "MIT",
+  "keywords": [
+    "testcontainers",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "docker",
+    "testing"
+  ],
+  "description": "Testcontainers is a NodeJS library that supports tests, providing lightweight, throwaway instances of common databases, Selenium web browsers, or anything else that can run in a Docker container (with updated dependencies)",
+  "homepage": "https://github.com/testcontainers/testcontainers-node#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/testcontainers/testcontainers-node.git"
+  },
+  "bugs": {
+    "url": "https://github.com/testcontainers/testcontainers-node/issues"
+  },
+  "main": "build/index.js",
+  "files": [
+    "build",
+    "changes.json",
+    "README.md"
+  ],
+  "scripts": {
+    "prebuild": "node -p \"'export const LIB_VERSION = ' + JSON.stringify(require('./package.json').version) + ';'\" > src/version.ts",
+    "build": "tsc --project tsconfig.build.json"
+  },
+  "dependencies": {
+    "@balena/dockerignore": "^1.0.2",
+    "@types/dockerode": "^4.0.2",
+    "async-lock": "^1.5.0",
+    "byline": "^5.0.0",
+    "debug": "^4.4.3",
+    "docker-compose": "^1.5.0",
+    "dockerode": "^5.0.1",
+    "get-port": "^7.2.0",
+    "proper-lockfile": "^4.1.2",
+    "properties-reader": "^3.0.1",
+    "ssh2": "^2.0.0",
+    "tar-fs": "^3.1.5",
+    "tar-stream": "^3.3.0",
+    "tmp": "^0.2.7",
+    "undici": "^8.14.1"
+  },
+  "devDependencies": {
+    "@types/async-lock": "^1.4.2",
+    "@types/byline": "^4.2.36",
+    "@types/debug": "^4.1.13",
+    "@types/proper-lockfile": "^4.1.4",
+    "@types/ssh2": "^1.15.6",
+    "@types/tar-fs": "^2.0.4",
+    "@types/tmp": "^0.2.6"
+  },
+  "engines": {
+    "node": ">= 22.22"
+  },
+  "depup": {
+    "changes": {
+      "get-port": {
+        "from": "^5.1.1",
+        "to": "^7.2.0"
+      },
+      "ssh2": {
+        "from": "^1.17.0",
+        "to": "^2.0.0"
+      },
+      "tar-fs": {
+        "from": "^3.1.4",
+        "to": "^3.1.5"
+      },
+      "tar-stream": {
+        "from": "^3.2.2",
+        "to": "^3.3.0"
+      }
+    },
+    "depsUpdated": 4,
+    "originalPackage": "testcontainers",
+    "originalVersion": "12.2.4",
+    "processedAt": "2026-12-26T16:06:27.250Z",
+    "smokeTest": "passed"
+  }
+}

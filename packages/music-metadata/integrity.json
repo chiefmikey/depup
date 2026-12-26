@@ -591,5 +591,21 @@
       "timestamp": "2026-12-26T00:18:48.552Z",
       "version": "13.8.0-depup.0"
     }
+  },
+  "13.9.0": {
+    "0": {
+      "changes": {
+        "strtok3": {
+          "from": "^10.10.1",
+          "to": "^10.11.0"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-26T16:06:21.109Z",
+      "version": "13.9.0-depup.0"
+    }
   }
 }

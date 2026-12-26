@@ -301,5 +301,25 @@
       "timestamp": "2026-12-11T02:01:51.286Z",
       "version": "29.4.15-depup.1"
     }
+  },
+  "29.4.16": {
+    "0": {
+      "changes": {
+        "type-fest": {
+          "from": "^4.41.0",
+          "to": "^6.0.3"
+        },
+        "yargs-parser": {
+          "from": "^21.1.1",
+          "to": "^22.0.1"
+        }
+      },
+      "depsUpdated": 2,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-26T16:06:32.241Z",
+      "version": "29.4.16-depup.0"
+    }
   }
 }

@@ -789,5 +789,33 @@
       "timestamp": "2026-12-19T08:07:39.640Z",
       "version": "12.2.3-depup.1"
     }
+  },
+  "12.2.4": {
+    "0": {
+      "changes": {
+        "get-port": {
+          "from": "^5.1.1",
+          "to": "^7.2.0"
+        },
+        "ssh2": {
+          "from": "^1.17.0",
+          "to": "^2.0.0"
+        },
+        "tar-fs": {
+          "from": "^3.1.4",
+          "to": "^3.1.5"
+        },
+        "tar-stream": {
+          "from": "^3.2.2",
+          "to": "^3.3.0"
+        }
+      },
+      "depsUpdated": 4,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-26T16:06:28.151Z",
+      "version": "12.2.4-depup.0"
+    }
   }
 }
