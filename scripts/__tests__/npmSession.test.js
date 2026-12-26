@@ -12,9 +12,9 @@ import {
 import os from 'node:os';
 import path from 'node:path';
 
-import { afterAll, beforeAll, describe, expect, it } from '@jest/globals';
+import { afterAll, beforeAll, describe, expect, it, jest } from '@jest/globals';
 
-import { ensureSession } from '../npm-session.mjs';
+import { ensureSession, readVault, VAULT_WAITS } from '../npm-session.mjs';
 
 const PREFIX = '//registry.npmjs.org/:_authToken=';
 
@@ -120,5 +120,43 @@ describe('ensureSession', () => {
       'HTTP 503',
     );
     expect(reads).toStrictEqual([]);
+  });
+});
+
+describe('readVault', () => {
+  const refusal = (code) => Object.assign(new Error('secret failed'), { code });
+  const quiet = () => jest.spyOn(console, 'error').mockImplementation(() => {});
+
+  it('waits out an unavailable vault and returns the value', async () => {
+    quiet();
+    const exec = jest
+      .fn()
+      .mockRejectedValueOnce(refusal(3))
+      .mockRejectedValueOnce(refusal(3))
+      .mockResolvedValue({ stdout: '123456\n' });
+
+    await expect(readVault('totp', { exec, waitMs: 0 })).resolves.toBe(
+      '123456',
+    );
+    expect(exec).toHaveBeenCalledTimes(3);
+  });
+
+  it('gives up after the last wait', async () => {
+    quiet();
+    const exec = jest.fn().mockRejectedValue(refusal(3));
+
+    await expect(readVault('totp', { exec, waitMs: 0 })).rejects.toThrow(
+      'cannot read npmjs.com totp',
+    );
+    expect(exec).toHaveBeenCalledTimes(VAULT_WAITS + 1);
+  });
+
+  it('never waits for a missing item', async () => {
+    const exec = jest.fn().mockRejectedValue(refusal(1));
+
+    await expect(readVault('totp', { exec, waitMs: 0 })).rejects.toThrow(
+      'cannot read npmjs.com totp',
+    );
+    expect(exec).toHaveBeenCalledTimes(1);
   });
 });
