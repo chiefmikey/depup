@@ -2,7 +2,7 @@
   "bumped": {
     "@types/aws-lambda": {
       "from": "^8.10.45",
-      "to": "^8.10.162"
+      "to": "^8.10.166"
     },
     "@types/http-errors": {
       "from": "^1.6.3",
@@ -18,7 +18,7 @@
     },
     "ajv-keywords": {
       "from": "^3.4.1",
-      "to": "^5.1.0"
+      "to": "^5.2.0"
     },
     "busboy": {
       "from": "^0.3.1",
@@ -26,7 +26,7 @@
     },
     "content-type": {
       "from": "^1.0.4",
-      "to": "^2.1.0"
+      "to": "^3.1.1"
     },
     "http-errors": {
       "from": "^1.7.3",
@@ -38,17 +38,17 @@
     },
     "negotiator": {
       "from": "^0.6.1",
-      "to": "^1.0.0"
+      "to": "^1.1.0"
     },
     "qs": {
       "from": "^6.6.0",
-      "to": "^6.15.3"
+      "to": "^6.17.2"
     },
     "querystring": {
       "from": "^0.2.0",
       "to": "^0.2.1"
     }
   },
-  "timestamp": "2026-08-14T00:29:17.791Z",
+  "timestamp": "2026-12-26T08:07:09.650Z",
   "totalUpdated": 12
 }

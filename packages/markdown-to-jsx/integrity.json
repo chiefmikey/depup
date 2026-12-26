@@ -282,5 +282,16 @@
       "timestamp": "2026-12-25T11:39:17.395Z",
       "version": "9.12.0-depup.6"
     }
+  },
+  "9.12.1": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "harness": 4,
+      "smokeTest": "not-importable",
+      "status": "published",
+      "timestamp": "2026-12-26T08:07:10.489Z",
+      "version": "9.12.1-depup.0"
+    }
   }
 }

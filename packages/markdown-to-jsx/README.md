@@ -12,7 +12,7 @@ npm install @depup/markdown-to-jsx
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 9.12.0 | **DepUp version**: 9.12.0-depup.6 | **Updated**: 12/25/2026 | **Import test**: not-importable
+**Original version**: 9.12.1 | **DepUp version**: 9.12.1-depup.0 | **Updated**: 12/26/2026 | **Import test**: not-importable
 
 ## What changed
 

@@ -12,7 +12,7 @@ npm install @depup/ajv-keywords
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 5.1.0 | **DepUp version**: 5.1.0-depup.0 | **Updated**: 3/17/2026 | **Import test**: unknown
+**Original version**: 5.2.0 | **DepUp version**: 5.2.0-depup.0 | **Updated**: 12/26/2026 | **Import test**: passed
 
 ## What changed
 

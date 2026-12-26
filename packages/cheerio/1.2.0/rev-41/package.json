@@ -1,6 +1,6 @@
 {
   "name": "@depup/cheerio",
-  "version": "1.2.0-depup.36",
+  "version": "1.2.0-depup.41",
   "description": "The fast, flexible & elegant library for parsing and manipulating HTML and XML. (with updated dependencies)",
   "keywords": [
     "cheerio",
@@ -126,16 +126,16 @@
   },
   "dependencies": {
     "cheerio-select": "^2.1.0",
-    "dom-serializer": "^3.1.1",
+    "dom-serializer": "^3.2.0",
     "domhandler": "^6.0.1",
-    "domutils": "^4.0.2",
+    "domutils": "^4.1.2",
     "encoding-sniffer": "^1.0.2",
     "htmlparser2": "^12.0.0",
-    "parse5": "^8.0.1",
-    "parse5-htmlparser2-tree-adapter": "^8.0.1",
-    "parse5-parser-stream": "^8.0.0",
-    "undici": "^8.9.0",
-    "whatwg-mimetype": "^5.0.0"
+    "parse5": "^8.1.1",
+    "parse5-htmlparser2-tree-adapter": "^8.0.2",
+    "parse5-parser-stream": "^8.1.1",
+    "undici": "^8.14.1",
+    "whatwg-mimetype": "^6.0.0"
   },
   "devDependencies": {
     "@eslint/compat": "^2.0.1",
@@ -189,7 +189,7 @@
     "changes": {
       "dom-serializer": {
         "from": "^2.0.0",
-        "to": "^3.1.1"
+        "to": "^3.2.0"
       },
       "domhandler": {
         "from": "^5.0.3",
@@ -197,7 +197,7 @@
       },
       "domutils": {
         "from": "^3.2.2",
-        "to": "^4.0.2"
+        "to": "^4.1.2"
       },
       "encoding-sniffer": {
         "from": "^0.2.1",
@@ -209,29 +209,29 @@
       },
       "parse5": {
         "from": "^7.3.0",
-        "to": "^8.0.1"
+        "to": "^8.1.1"
       },
       "parse5-htmlparser2-tree-adapter": {
         "from": "^7.1.0",
-        "to": "^8.0.1"
+        "to": "^8.0.2"
       },
       "parse5-parser-stream": {
         "from": "^7.1.2",
-        "to": "^8.0.0"
+        "to": "^8.1.1"
       },
       "undici": {
         "from": "^7.19.0",
-        "to": "^8.9.0"
+        "to": "^8.14.1"
       },
       "whatwg-mimetype": {
         "from": "^4.0.0",
-        "to": "^5.0.0"
+        "to": "^6.0.0"
       }
     },
     "depsUpdated": 10,
     "originalPackage": "cheerio",
     "originalVersion": "1.2.0",
-    "processedAt": "2026-07-24T16:34:28.598Z",
+    "processedAt": "2026-12-26T08:07:03.234Z",
     "smokeTest": "passed"
   }
 }
