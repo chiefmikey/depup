@@ -14,7 +14,13 @@ import path from 'node:path';
 
 import { afterAll, beforeAll, describe, expect, it, jest } from '@jest/globals';
 
-import { ensureSession, readVault, VAULT_WAITS } from '../npm-session.mjs';
+import {
+  codeSource,
+  ensureSession,
+  readVault,
+  totpCode,
+  VAULT_WAITS,
+} from '../npm-session.mjs';
 
 const PREFIX = '//registry.npmjs.org/:_authToken=';
 
@@ -158,5 +164,49 @@ describe('readVault', () => {
       'cannot read npmjs.com totp',
     );
     expect(exec).toHaveBeenCalledTimes(1);
+  });
+});
+
+// RFC 6238 appendix B seed ("12345678901234567890").
+const SEED_URI =
+  'otpauth://totp/npm:someone?secret=GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ&issuer=npm';
+
+describe('totpCode', () => {
+  it('matches the published test vectors', () => {
+    expect(totpCode(SEED_URI, 59_000)).toBe('287082');
+    expect(totpCode(SEED_URI, 1_111_111_109_000)).toBe('081804');
+  });
+
+  it('refuses anything else without quoting it', () => {
+    for (const bad of ['123456', `${SEED_URI}&digits=8`]) {
+      expect(() => totpCode(bad)).toThrow(
+        /^the one-time password field is not a usable seed$/u,
+      );
+    }
+  });
+});
+
+describe('codeSource', () => {
+  it('reads the seed once, with every cache off', async () => {
+    const read = jest.fn(async () => SEED_URI);
+    const code = codeSource({ field: 'TOTP_x', now: () => 59_000, read });
+
+    await expect(code()).resolves.toBe('287082');
+    await expect(code()).resolves.toBe('287082');
+    expect(read).toHaveBeenCalledTimes(1);
+    expect(read.mock.calls[0][1].environment).toMatchObject({
+      HEY_OP_CACHE_DISABLED: '1',
+      OP_CACHE_DISABLE: '1',
+    });
+  });
+
+  it('asks the vault for each code when no seed field is set', async () => {
+    const read = jest.fn(async () => '000111');
+    const code = codeSource({ field: '', read });
+
+    await code();
+    await code();
+
+    expect(read.mock.calls).toStrictEqual([['totp'], ['totp']]);
   });
 });
