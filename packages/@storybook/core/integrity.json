@@ -1,38 +1,5 @@
 {
   "8.6.14": {
-    "9": {
-      "changes": {
-        "esbuild": {
-          "from": "^0.18.0 || ^0.19.0 || ^0.20.0 || ^0.21.0 || ^0.22.0 || ^0.23.0 || ^0.24.0 || ^0.25.0",
-          "to": "^0.28.2"
-        },
-        "esbuild-register": {
-          "from": "^3.5.0",
-          "to": "^3.6.0"
-        },
-        "jsdoc-type-pratt-parser": {
-          "from": "^4.0.0",
-          "to": "^9.1.0"
-        },
-        "recast": {
-          "from": "^0.23.5",
-          "to": "^0.23.19"
-        },
-        "semver": {
-          "from": "^7.6.2",
-          "to": "^7.8.5"
-        },
-        "ws": {
-          "from": "^8.2.3",
-          "to": "^8.21.3"
-        }
-      },
-      "depsUpdated": 6,
-      "smokeTest": "passed",
-      "status": "published",
-      "timestamp": "2026-08-10T00:23:06.575Z",
-      "version": "8.6.14-depup.9"
-    },
     "10": {
       "changes": {
         "esbuild": {
@@ -164,6 +131,40 @@
       "status": "published",
       "timestamp": "2026-12-11T02:09:24.388Z",
       "version": "8.6.14-depup.13"
+    },
+    "14": {
+      "changes": {
+        "esbuild": {
+          "from": "^0.18.0 || ^0.19.0 || ^0.20.0 || ^0.21.0 || ^0.22.0 || ^0.23.0 || ^0.24.0 || ^0.25.0",
+          "to": "^0.28.2"
+        },
+        "esbuild-register": {
+          "from": "^3.5.0",
+          "to": "^3.6.0"
+        },
+        "jsdoc-type-pratt-parser": {
+          "from": "^4.0.0",
+          "to": "^9.5.1"
+        },
+        "recast": {
+          "from": "^0.23.5",
+          "to": "^0.25.0"
+        },
+        "semver": {
+          "from": "^7.6.2",
+          "to": "^7.8.6"
+        },
+        "ws": {
+          "from": "^8.2.3",
+          "to": "^8.23.4"
+        }
+      },
+      "depsUpdated": 6,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-26T16:06:06.122Z",
+      "version": "8.6.14-depup.14"
     }
   }
 }

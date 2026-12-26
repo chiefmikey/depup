@@ -1,6 +1,6 @@
 {
   "name": "@depup/react-native-image-picker",
-  "version": "8.3.0-depup.8",
+  "version": "8.3.0-depup.13",
   "description": "A React Native module that allows you to use native UI to select media from the device library or directly from the camera (with updated dependencies)",
   "react-native": "src/index.ts",
   "main": "src/index.ts",
@@ -72,7 +72,7 @@
     "depsUpdated": 0,
     "originalPackage": "react-native-image-picker",
     "originalVersion": "8.3.0",
-    "processedAt": "2026-12-25T16:06:06.031Z",
+    "processedAt": "2026-12-26T16:06:28.997Z",
     "smokeTest": "not-importable"
   }
 }

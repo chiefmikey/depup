@@ -12,7 +12,7 @@ npm install @depup/happy-dom
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 21.0.4 | **DepUp version**: 21.0.4-depup.1 | **Updated**: 12/26/2026 | **Import test**: passed
+**Original version**: 21.0.4 | **DepUp version**: 21.0.4-depup.2 | **Updated**: 12/26/2026 | **Import test**: passed
 
 ## What changed
 
@@ -22,7 +22,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @types/whatwg-mimetype | `^3.0.2` | `^5.0.0` |
 | @types/ws | `^8.18.1` | `^8.18.2` |
 | entities | `^7.0.1` | `^9.0.0` |
-| whatwg-mimetype | `^3.0.0` | `^6.0.0` |
+| whatwg-mimetype | `^3.0.0` | `^7.0.0` |
 | ws | `^8.21.0` | `^8.23.4` |
 
 

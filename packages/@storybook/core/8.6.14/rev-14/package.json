@@ -1,6 +1,6 @@
 {
   "name": "@depup/storybook__core",
-  "version": "8.6.14-depup.9",
+  "version": "8.6.14-depup.14",
   "description": "Storybook framework-agnostic API (with updated dependencies)",
   "keywords": [
     "@storybook/core",
@@ -294,12 +294,12 @@
     "browser-assert": "^1.2.1",
     "esbuild": "^0.28.2",
     "esbuild-register": "^3.6.0",
-    "jsdoc-type-pratt-parser": "^9.1.0",
+    "jsdoc-type-pratt-parser": "^9.5.1",
     "process": "^0.11.10",
-    "recast": "^0.23.19",
-    "semver": "^7.8.5",
+    "recast": "^0.25.0",
+    "semver": "^7.8.6",
     "util": "^0.12.5",
-    "ws": "^8.21.3"
+    "ws": "^8.23.4"
   },
   "devDependencies": {
     "@aw-web-design/x-default-browser": "1.4.126",
@@ -448,25 +448,25 @@
       },
       "jsdoc-type-pratt-parser": {
         "from": "^4.0.0",
-        "to": "^9.1.0"
+        "to": "^9.5.1"
       },
       "recast": {
         "from": "^0.23.5",
-        "to": "^0.23.19"
+        "to": "^0.25.0"
       },
       "semver": {
         "from": "^7.6.2",
-        "to": "^7.8.5"
+        "to": "^7.8.6"
       },
       "ws": {
         "from": "^8.2.3",
-        "to": "^8.21.3"
+        "to": "^8.23.4"
       }
     },
     "depsUpdated": 6,
     "originalPackage": "@storybook/core",
     "originalVersion": "8.6.14",
-    "processedAt": "2026-08-10T00:22:52.311Z",
+    "processedAt": "2026-12-26T16:06:03.735Z",
     "smokeTest": "passed"
   }
 }
