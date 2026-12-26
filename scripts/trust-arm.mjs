@@ -20,8 +20,8 @@
  * Run from the repository root on a current checkout of main. Needs the
  * npmjs.com item in 1Password: the npm session in the userconfig named by
  * NPM_CONFIG_USERCONFIG is renewed from it when expired (npm-session.mjs), and
- * it supplies the one-time codes. One code covers many `npm trust` calls, so a fresh code is
- * read only when npm answers EOTP (never per package, never more often than
+ * it supplies the one-time codes. One code covers many `npm trust` calls, so a new code is
+ * made only when npm answers EOTP (never per package, never more often than
  * every 20 s). Resumable: the ledger records every registration.
  *
  * A registration counts as validated only when the registry shows a version
@@ -38,7 +38,7 @@ import { parseArgs, promisify } from 'node:util';
 
 import semver from 'semver';
 
-import { ensureSession, readVault } from './npm-session.mjs';
+import { ensureSession, oneTimeCode } from './npm-session.mjs';
 import { countVerificationFailures, flattenPackageName } from './utilities.mjs';
 
 const execFileAsync = promisify(execFile);
@@ -486,7 +486,7 @@ export async function arm({
   environment = process.env,
   existing = [],
   file = DEFAULT_FILE,
-  getOtp = () => readVault('totp'),
+  getOtp = oneTimeCode,
   ledgerFile,
   needs,
   now = Date.now(),
