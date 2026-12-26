@@ -89,6 +89,20 @@
       "status": "published",
       "timestamp": "2026-12-11T02:01:00.012Z",
       "version": "4.8.7-depup.0"
+    },
+    "1": {
+      "changes": {
+        "ajv-keywords": {
+          "from": "^5.1.0",
+          "to": "^5.2.0"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-26T08:06:59.561Z",
+      "version": "4.8.7-depup.1"
     }
   }
 }

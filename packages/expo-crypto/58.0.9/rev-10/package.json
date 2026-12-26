@@ -1,6 +1,6 @@
 {
   "name": "@depup/expo-crypto",
-  "version": "58.0.9-depup.5",
+  "version": "58.0.9-depup.10",
   "description": "Provides cryptography primitives for Android, iOS and web. (with updated dependencies)",
   "keywords": [
     "expo-crypto",
@@ -70,7 +70,7 @@
     "depsUpdated": 0,
     "originalPackage": "expo-crypto",
     "originalVersion": "58.0.9",
-    "processedAt": "2026-12-25T12:37:38.942Z",
+    "processedAt": "2026-12-26T08:07:17.001Z",
     "smokeTest": "not-importable"
   }
 }
