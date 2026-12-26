@@ -12,16 +12,16 @@ npm install @depup/json-schema-to-typescript
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 16.0.0 | **DepUp version**: 16.0.0-depup.0 | **Updated**: 12/13/2026 | **Import test**: passed
+**Original version**: 17.0.1 | **DepUp version**: 17.0.1-depup.0 | **Updated**: 12/26/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @apidevtools/json-schema-ref-parser | `^11.9.3` | `^16.1.1` |
+| @apidevtools/json-schema-ref-parser | `^16.0.2` | `^16.1.8` |
 | @types/lodash | `^4.17.25` | `^4.17.28` |
-| js-yaml | `^5.2.3` | `^5.6.0` |
-| prettier | `^3.9.6` | `^3.10.2` |
+| js-yaml | `^5.4.1` | `^5.6.1` |
+| prettier | `^3.9.6` | `^3.10.3` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/json-schema-to-typescript&labels=bug).
