@@ -38,7 +38,7 @@ import { parseArgs, promisify } from 'node:util';
 
 import semver from 'semver';
 
-import { ensureSession } from './npm-session.mjs';
+import { ensureSession, readVault } from './npm-session.mjs';
 import { countVerificationFailures, flattenPackageName } from './utilities.mjs';
 
 const execFileAsync = promisify(execFile);
@@ -239,11 +239,6 @@ export function chooseToArm({
     outstanding,
     toArm: [...new Set(candidates)].toSorted().slice(0, cap),
   };
-}
-
-async function readOtp() {
-  const { stdout } = await execFileAsync('secret', ['npmjs.com', 'totp']);
-  return stdout.trim();
 }
 
 async function npmTrust({ args, environment, otp }) {
@@ -491,7 +486,7 @@ export async function arm({
   environment = process.env,
   existing = [],
   file = DEFAULT_FILE,
-  getOtp = readOtp,
+  getOtp = () => readVault('totp'),
   ledgerFile,
   needs,
   now = Date.now(),

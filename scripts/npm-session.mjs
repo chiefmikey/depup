@@ -9,6 +9,7 @@
  */
 import { execFile } from 'node:child_process';
 import { promises as fs } from 'node:fs';
+import { setTimeout as sleep } from 'node:timers/promises';
 import { promisify } from 'node:util';
 
 const execFileAsync = promisify(execFile);
@@ -16,9 +17,28 @@ const execFileAsync = promisify(execFile);
 const REGISTRY = 'https://registry.npmjs.org';
 const TOKEN_PREFIX = '//registry.npmjs.org/:_authToken=';
 
-export async function readVault(field) {
-  const { stdout } = await execFileAsync('secret', ['npmjs.com', field]);
-  return stdout.trim();
+// `secret` exits 3 when it could not ask 1Password at all (the shared quota
+// guard, or no connection). The item is fine, so wait: 25 minutes in all, which
+// the run started 30 minutes before a cron tick can still afford.
+const VAULT_UNAVAILABLE = 3;
+export const VAULT_WAITS = 5;
+export const VAULT_WAIT_MS = 5 * 60_000;
+
+export async function readVault(
+  field,
+  { exec = execFileAsync, waitMs = VAULT_WAIT_MS, waits = VAULT_WAITS } = {},
+) {
+  try {
+    const { stdout } = await exec('secret', ['npmjs.com', field]);
+    return stdout.trim();
+  } catch (error) {
+    if (error.code !== VAULT_UNAVAILABLE || waits === 0) {
+      throw new Error(`cannot read npmjs.com ${field}`, { cause: error });
+    }
+    console.error(`1Password unavailable for ${field}; ${waits} waits left`);
+    await sleep(waitMs);
+    return readVault(field, { exec, waitMs, waits: waits - 1 });
+  }
 }
 
 async function readUserconfig(userconfig) {
