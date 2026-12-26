@@ -1,0 +1,76 @@
+{
+  "name": "@depup/expo-crypto",
+  "version": "58.0.9-depup.9",
+  "description": "Provides cryptography primitives for Android, iOS and web. (with updated dependencies)",
+  "keywords": [
+    "expo-crypto",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "android",
+    "crypto",
+    "expo",
+    "ios",
+    "native",
+    "react-native",
+    "react-native-web",
+    "web"
+  ],
+  "homepage": "https://docs.expo.dev/versions/latest/sdk/crypto/",
+  "bugs": {
+    "url": "https://github.com/expo/expo/issues"
+  },
+  "license": "MIT",
+  "author": "650 Industries, Inc.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/expo/expo.git",
+    "directory": "packages/expo-crypto"
+  },
+  "sideEffects": false,
+  "main": "build/Crypto.js",
+  "types": "build/Crypto.d.ts",
+  "exports": {
+    ".": {
+      "types": {
+        "expo-source": "./src/Crypto.ts",
+        "default": "./build/Crypto.d.ts"
+      },
+      "expo-source": "./src/Crypto.ts",
+      "default": "./build/Crypto.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@expo/internal-scripts": "58.0.6",
+    "expo": "58.1.0"
+  },
+  "peerDependencies": {
+    "expo": "*"
+  },
+  "jest": {
+    "preset": "@expo/internal-scripts"
+  },
+  "scripts": {
+    "precompile-android": "et prebuild-android-package-for-publish",
+    "build": "expo-build src",
+    "clean": "expo-module clean",
+    "lint": "oxlint --config oxlint.config.mjs .",
+    "format": "expo-module format",
+    "test": "jest",
+    "depscheck": "expo-module depscheck",
+    "typecheck": "tsc -p tsconfig.json",
+    "typegen": "expo-modules typegen"
+  },
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "expo-crypto",
+    "originalVersion": "58.0.9",
+    "processedAt": "2026-12-26T01:56:56.669Z",
+    "smokeTest": "not-importable"
+  }
+}
