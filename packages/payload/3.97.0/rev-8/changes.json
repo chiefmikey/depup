@@ -1,0 +1,104 @@
+{
+  "bumped": {
+    "@types/busboy": {
+      "from": "1.5.4",
+      "to": "^1.5.5"
+    },
+    "ajv": {
+      "from": "8.18.0",
+      "to": "^8.20.0"
+    },
+    "ci-info": {
+      "from": "^4.1.0",
+      "to": "^4.5.0"
+    },
+    "console-table-printer": {
+      "from": "2.12.1",
+      "to": "^2.16.4"
+    },
+    "get-tsconfig": {
+      "from": "4.8.1",
+      "to": "^4.14.8"
+    },
+    "image-dimensions": {
+      "from": "2.5.1",
+      "to": "^2.6.0"
+    },
+    "ipaddr.js": {
+      "from": "2.2.0",
+      "to": "^2.5.0"
+    },
+    "pino-pretty": {
+      "from": "13.1.2",
+      "to": "^13.2.0"
+    },
+    "qs-esm": {
+      "from": "8.0.1",
+      "to": "^8.0.2"
+    },
+    "sanitize-filename": {
+      "from": "1.6.3",
+      "to": "^1.6.5"
+    },
+    "ts-essentials": {
+      "from": "10.0.3",
+      "to": "^10.2.1"
+    },
+    "tsx": {
+      "from": "4.23.15",
+      "to": "^4.23.16"
+    },
+    "ws": {
+      "from": "^8.16.0",
+      "to": "^8.23.4"
+    }
+  },
+  "timestamp": "2026-12-26T00:19:07.156Z",
+  "totalUpdated": 13,
+  "held": {
+    "@next/env": {
+      "kept": "^15.1.5",
+      "tried": "^16.5.3"
+    },
+    "croner": {
+      "kept": "10.0.1",
+      "tried": "^11.2.1"
+    },
+    "file-type": {
+      "kept": "21.3.4",
+      "tried": "^22.4.0"
+    },
+    "jose": {
+      "kept": "5.10.0",
+      "tried": "^6.3.1"
+    },
+    "json-schema-to-typescript": {
+      "kept": "15.0.3",
+      "tried": "^17.0.1"
+    },
+    "path-to-regexp": {
+      "kept": "6.3.0",
+      "tried": "^9.0.1"
+    },
+    "pino": {
+      "kept": "9.14.0",
+      "tried": "^10.4.0"
+    },
+    "range-parser": {
+      "kept": "1.2.1",
+      "tried": "^2.0.0"
+    },
+    "sax": {
+      "kept": "1.6.1",
+      "tried": "^2.0.0"
+    },
+    "undici": {
+      "kept": "7.30.1",
+      "tried": "^8.14.1"
+    },
+    "uuid": {
+      "kept": "13.0.2",
+      "tried": "^14.0.3"
+    }
+  }
+}
