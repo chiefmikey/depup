@@ -93,5 +93,21 @@
       "timestamp": "2026-07-21T16:16:01.321Z",
       "version": "9.1.0-depup.52"
     }
+  },
+  "9.1.1": {
+    "0": {
+      "changes": {
+        "debug": {
+          "from": "^4.3.4",
+          "to": "^4.4.3"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-26T16:06:15.935Z",
+      "version": "9.1.1-depup.0"
+    }
   }
 }

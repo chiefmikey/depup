@@ -12,7 +12,7 @@ npm install @depup/apollo__server
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 6.0.1 | **DepUp version**: 6.0.1-depup.1 | **Updated**: 12/26/2026 | **Import test**: passed
+**Original version**: 6.0.1 | **DepUp version**: 6.0.1-depup.2 | **Updated**: 12/26/2026 | **Import test**: passed
 
 ## What changed
 
@@ -30,7 +30,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | loglevel | `^1.6.8` | `^1.9.2` |
 | lru-cache | `^11.1.0` | `^11.6.8` |
 | negotiator | `^1.0.0` | `^1.1.0` |
-| whatwg-mimetype | `^5.0.0` | `^6.0.0` |
+| whatwg-mimetype | `^5.0.0` | `^7.0.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/apollo__server&labels=bug).

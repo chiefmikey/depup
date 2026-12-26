@@ -1,0 +1,127 @@
+{
+  "name": "@depup/html-minifier-terser",
+  "version": "8.0.0-depup.0",
+  "description": "Highly configurable, well-tested, JavaScript-based HTML minifier. (with updated dependencies)",
+  "keywords": [
+    "html-minifier-terser",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "cli",
+    "compress",
+    "compressor",
+    "css",
+    "html",
+    "htmlmin",
+    "javascript",
+    "min",
+    "minification",
+    "minifier",
+    "minify",
+    "optimize",
+    "optimizer",
+    "pack",
+    "packer",
+    "parse",
+    "parser",
+    "terser",
+    "uglifier",
+    "uglify"
+  ],
+  "homepage": "https://terser.org/html-minifier-terser/",
+  "bugs": "https://github.com/terser/html-minifier-terser/issues",
+  "license": "MIT",
+  "author": "Daniel Ruf",
+  "maintainers": [
+    "Daniel Ruf <daniel@daniel-ruf.de",
+    "Alex Lam <alexlamsl@gmail.com>",
+    "Juriy Zaytsev <kangax@gmail.com> (http://perfectionkills.com/)",
+    "Sibiraj <sibiraj.dev>"
+  ],
+  "contributors": [
+    "Gilmore Davidson (https://github.com/gilmoreorless)",
+    "Hugo Wetterberg <hugo@wetterberg.nu>",
+    "Zoltan Frombach <tssajo@gmail.com>"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/terser/html-minifier-terser.git"
+  },
+  "bin": {
+    "html-minifier-terser": "./cli.js"
+  },
+  "files": [
+    "dist/",
+    "src/",
+    "cli.js",
+    "changes.json",
+    "README.md"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/htmlminifier.cjs",
+  "module": "./src/htmlminifier.js",
+  "types": "./dist/htmlminifier.d.cts",
+  "exports": {
+    ".": {
+      "require": {
+        "types": "./dist/htmlminifier.d.cts",
+        "default": "./dist/htmlminifier.cjs"
+      },
+      "import": {
+        "types": "./dist/htmlminifier.d.mts",
+        "default": "./src/htmlminifier.js"
+      }
+    },
+    "./dist/*": "./dist/*.js",
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build": "tsdown src/htmlminifier.js",
+    "test:node": "vitest --reporter=verbose",
+    "test:web": "vitest --reporter=verbose --environment=happy-dom",
+    "test": "npm run test:node",
+    "serve": "vite",
+    "build:docs": "vite build --base /html-minifier-terser/",
+    "lint": "oxlint .",
+    "lint:package": "npm run build && publint"
+  },
+  "dependencies": {
+    "change-case": "^5.4.4",
+    "clean-css": "~5.3.3",
+    "commander": "^15.1.0",
+    "entities": "^9.0.0",
+    "relateurl": "^0.2.7",
+    "terser": "^5.51.4"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^21.3.0",
+    "@rolldown/plugin-node-polyfills": "^1.0.4",
+    "alpinejs": "^3.17.6",
+    "commitlint-config-non-conventional": "^1.0.1",
+    "happy-dom": "^21.0.4",
+    "husky": "^9.1.7",
+    "is-ci": "^4.1.0",
+    "lint-staged": "^17.7.1",
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.99.0",
+    "publint": "^0.3.25",
+    "tsdown": "^0.23.12",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "html-minifier-terser",
+    "originalVersion": "8.0.0",
+    "processedAt": "2026-12-26T16:06:15.339Z",
+    "smokeTest": "passed"
+  }
+}

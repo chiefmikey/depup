@@ -1,0 +1,156 @@
+{
+  "bumped": {
+    "@aws-sdk/client-s3": {
+      "from": "3.1194.0",
+      "to": "^3.1197.0"
+    },
+    "@better-auth/core": {
+      "from": "1.7.30",
+      "to": "^1.7.32"
+    },
+    "@better-auth/oauth-provider": {
+      "from": "1.7.30",
+      "to": "^1.7.32"
+    },
+    "@tryghost/mg-clean-html": {
+      "from": "0.13.13",
+      "to": "^0.13.14"
+    },
+    "@x402/core": {
+      "from": "2.29.0",
+      "to": "^2.35.0"
+    },
+    "@x402/evm": {
+      "from": "2.29.0",
+      "to": "^2.35.0"
+    },
+    "@x402/hono": {
+      "from": "2.29.0",
+      "to": "^2.35.0"
+    },
+    "better-auth": {
+      "from": "1.7.30",
+      "to": "^1.7.32"
+    },
+    "countries-and-timezones": {
+      "from": "3.11.0",
+      "to": "^3.13.0"
+    },
+    "dompurify": {
+      "from": "3.5.1",
+      "to": "^3.5.2"
+    },
+    "fastq": {
+      "from": "^1.20.1",
+      "to": "^1.20.5"
+    },
+    "glob": {
+      "from": "15.0.8",
+      "to": "^15.0.15"
+    },
+    "lru-cache": {
+      "from": "11.6.2",
+      "to": "^11.6.8"
+    },
+    "rate-limiter-flexible": {
+      "from": "11.8.0",
+      "to": "^11.9.0"
+    },
+    "snakecase-keys": {
+      "from": "9.0.3",
+      "to": "^9.1.0"
+    },
+    "tldts": {
+      "from": "^7.4.4",
+      "to": "^7.6.10"
+    }
+  },
+  "timestamp": "2026-12-26T16:08:36.917Z",
+  "totalUpdated": 16,
+  "held": {
+    "@sentry/node": {
+      "kept": "7.120.4",
+      "tried": "^11.29.0"
+    },
+    "cache-manager": {
+      "kept": "4.1.0",
+      "tried": "^7.2.12"
+    },
+    "entities": {
+      "kept": "4.5.0",
+      "tried": "^9.0.0"
+    },
+    "express": {
+      "kept": "4.22.3",
+      "tried": "^5.3.0"
+    },
+    "file-type": {
+      "kept": "21.3.4",
+      "tried": "^22.4.0"
+    },
+    "hono": {
+      "kept": "4.13.23",
+      "tried": "^5.0.6"
+    },
+    "html5parser": {
+      "kept": "2.0.2",
+      "tried": "^3.0.1"
+    },
+    "intl-messageformat": {
+      "kept": "5.4.3",
+      "tried": "^13.0.0"
+    },
+    "js-yaml": {
+      "kept": "4.3.3",
+      "tried": "^5.6.1"
+    },
+    "jsdom": {
+      "kept": "30.1.3",
+      "tried": "^31.3.0"
+    },
+    "juice": {
+      "kept": "11.1.1",
+      "tried": "^12.2.9"
+    },
+    "mailgun.js": {
+      "kept": "10.4.0",
+      "tried": "^14.1.2"
+    },
+    "mime-types": {
+      "kept": "2.1.35",
+      "tried": "^3.0.2"
+    },
+    "mingo": {
+      "kept": "2.5.3",
+      "tried": "^7.2.8"
+    },
+    "mppx": {
+      "kept": "0.17.4",
+      "tried": "^0.24.2"
+    },
+    "nodemailer": {
+      "kept": "10.6.7",
+      "tried": "^11.4.0"
+    },
+    "otplib": {
+      "kept": "12.0.1",
+      "tried": "^13.6.0"
+    },
+    "stripe": {
+      "kept": "8.222.0",
+      "tried": "^23.4.0"
+    },
+    "temporal-polyfill": {
+      "kept": "0.3.2",
+      "tried": "^1.0.9"
+    },
+    "type-fest": {
+      "kept": "5.10.0",
+      "tried": "^6.0.3"
+    },
+    "ua-parser-js": {
+      "kept": "1.0.42",
+      "tried": "^2.0.11"
+    }
+  }
+}

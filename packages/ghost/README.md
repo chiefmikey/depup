@@ -12,7 +12,7 @@ npm install @depup/ghost
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 6.85.1 | **DepUp version**: 6.85.1-depup.7 | **Updated**: 12/26/2026 | **Import test**: passed
+**Original version**: 6.85.1 | **DepUp version**: 6.85.1-depup.8 | **Updated**: 12/26/2026 | **Import test**: passed
 
 ## What changed
 
@@ -21,6 +21,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @aws-sdk/client-s3 | `3.1194.0` | `^3.1197.0` |
 | @better-auth/core | `1.7.30` | `^1.7.32` |
 | @better-auth/oauth-provider | `1.7.30` | `^1.7.32` |
+| @tryghost/mg-clean-html | `0.13.13` | `^0.13.14` |
 | @x402/core | `2.29.0` | `^2.35.0` |
 | @x402/evm | `2.29.0` | `^2.35.0` |
 | @x402/hono | `2.29.0` | `^2.35.0` |
@@ -28,7 +29,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | countries-and-timezones | `3.11.0` | `^3.13.0` |
 | dompurify | `3.5.1` | `^3.5.2` |
 | fastq | `^1.20.1` | `^1.20.5` |
-| glob | `15.0.8` | `^15.0.14` |
+| glob | `15.0.8` | `^15.0.15` |
 | lru-cache | `11.6.2` | `^11.6.8` |
 | rate-limiter-flexible | `11.8.0` | `^11.9.0` |
 | snakecase-keys | `9.0.3` | `^9.1.0` |
@@ -44,7 +45,7 @@ working when they were updated:
 | entities | 4.5.0 | ^9.0.0 |
 | express | 4.22.3 | ^5.3.0 |
 | file-type | 21.3.4 | ^22.4.0 |
-| hono | 4.13.23 | ^5.0.5 |
+| hono | 4.13.23 | ^5.0.6 |
 | html5parser | 2.0.2 | ^3.0.1 |
 | intl-messageformat | 5.4.3 | ^13.0.0 |
 | js-yaml | 4.3.3 | ^5.6.1 |
@@ -54,7 +55,7 @@ working when they were updated:
 | mime-types | 2.1.35 | ^3.0.2 |
 | mingo | 2.5.3 | ^7.2.8 |
 | mppx | 0.17.4 | ^0.24.2 |
-| nodemailer | 10.6.7 | ^11.3.0 |
+| nodemailer | 10.6.7 | ^11.4.0 |
 | otplib | 12.0.1 | ^13.6.0 |
 | stripe | 8.222.0 | ^23.4.0 |
 | temporal-polyfill | 0.3.2 | ^1.0.9 |

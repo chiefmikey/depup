@@ -1,0 +1,24 @@
+{
+  "duration_ms": 997,
+  "findings": [
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: core/server/data/migrations/versions/next/.gitkeep",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    },
+    {
+      "blocking": false,
+      "detail": "npm audit: 0 critical, 18 high, 12 moderate, 1 low",
+      "kind": "vulnerability",
+      "scan": "vulnerability_scan"
+    }
+  ],
+  "passed": true,
+  "scanned_at": "2026-12-26T16:08:36.920Z",
+  "scans": {
+    "malware_scan": "skipped (clamav unavailable)",
+    "pattern_scan": "passed",
+    "vulnerability_scan": "failed"
+  }
+}

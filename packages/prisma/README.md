@@ -12,7 +12,7 @@ npm install @depup/prisma
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 8.0.1 | **DepUp version**: 8.0.1-depup.5 | **Updated**: 12/25/2026 | **Import test**: not-importable
+**Original version**: 8.0.1 | **DepUp version**: 8.0.1-depup.6 | **Updated**: 12/26/2026 | **Import test**: not-importable
 
 ## What changed
 
@@ -27,7 +27,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | execa | `^9.6.1` | `^10.2.1` |
 | mysql2 | `3.26.1` | `^3.27.0` |
 | open | `^11.0.0` | `^11.0.4` |
-| postgres | `3.4.8` | `^4.3.0` |
+| postgres | `3.4.8` | `^4.4.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/prisma&labels=bug).
