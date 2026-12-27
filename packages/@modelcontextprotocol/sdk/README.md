@@ -12,22 +12,22 @@ npm install @depup/modelcontextprotocol__sdk
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 1.32.3 | **DepUp version**: 1.32.3-depup.4 | **Updated**: 12/25/2026 | **Import test**: not-importable
+**Original version**: 1.32.3 | **DepUp version**: 1.32.3-depup.5 | **Updated**: 12/27/2026 | **Import test**: not-importable
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | @hono/node-server | `^1.19.9 || ^2.0.5` | `^2.2.0` |
-| ajv | `^8.17.1` | `^8.20.0` |
+| ajv | `^8.17.1` | `^8.21.0` |
 | content-type | `^1.0.5` | `^3.1.1` |
 | cors | `^2.8.5` | `^2.8.6` |
 | cross-spawn | `^7.0.5` | `^8.0.0` |
-| eventsource | `^3.0.2` | `^5.1.7` |
-| eventsource-parser | `^3.0.0` | `^4.1.3` |
+| eventsource | `^3.0.2` | `^5.1.8` |
+| eventsource-parser | `^3.0.0` | `^4.1.4` |
 | express | `^5.2.1` | `^5.3.0` |
 | express-rate-limit | `^8.2.1` | `^8.7.6` |
-| hono | `^4.11.4` | `^5.0.5` |
+| hono | `^4.11.4` | `^5.0.6` |
 | jose | `^6.1.3` | `^6.3.1` |
 | json-schema-typed | `^8.0.2` | `^9.0.0` |
 | pkce-challenge | `^5.0.0` | `^6.0.2` |

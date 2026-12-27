@@ -12,7 +12,7 @@ npm install @depup/newrelic
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 14.16.0 | **DepUp version**: 14.16.0-depup.0 | **Updated**: 12/18/2026 | **Import test**: passed
+**Original version**: 14.16.0 | **DepUp version**: 14.16.0-depup.1 | **Updated**: 12/27/2026 | **Import test**: passed
 
 ## What changed
 
@@ -25,8 +25,8 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @opentelemetry/resources | `^3.0.0` | `^3.2.0` |
 | @opentelemetry/sdk-metrics | `^3.0.0` | `^3.2.0` |
 | @tyriar/fibonacci-heap | `^2.0.7` | `^2.0.9` |
-| ajv | `^8.17.1` | `^8.20.0` |
-| https-proxy-agent | `^9.0.0` | `^9.1.0` |
+| ajv | `^8.17.1` | `^8.21.0` |
+| https-proxy-agent | `^9.0.0` | `^9.1.1` |
 | import-in-the-middle | `^3.0.1` | `^3.7.2` |
 | json-stringify-safe | `^5.0.0` | `^5.0.1` |
 | module-details-from-path | `^1.0.3` | `^1.0.4` |

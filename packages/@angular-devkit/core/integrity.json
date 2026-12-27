@@ -734,6 +734,20 @@
       "status": "published",
       "timestamp": "2026-12-17T00:21:04.865Z",
       "version": "22.3.2-depup.0"
+    },
+    "1": {
+      "changes": {
+        "ajv": {
+          "from": "8.20.0",
+          "to": "^8.21.0"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-27T00:34:59.396Z",
+      "version": "22.3.2-depup.1"
     }
   }
 }

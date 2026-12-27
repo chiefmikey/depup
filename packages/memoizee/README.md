@@ -12,7 +12,7 @@ npm install @depup/memoizee
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 0.4.18 | **DepUp version**: 0.4.18-depup.0 | **Updated**: 12/22/2026 | **Import test**: passed
+**Original version**: 0.4.19 | **DepUp version**: 0.4.19-depup.0 | **Updated**: 12/27/2026 | **Import test**: passed
 
 ## What changed
 
