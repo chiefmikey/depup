@@ -1,0 +1,123 @@
+{
+  "name": "@depup/mermaid",
+  "version": "13.0.0-depup.0",
+  "description": "Markdown-ish syntax for generating flowcharts and other diagrams. (with updated dependencies)",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mermaid-js/mermaid",
+    "directory": "packages/mermaid"
+  },
+  "sideEffects": [
+    "./dist/mermaid.esm.mjs",
+    "./dist/mermaid.esm.min.mjs",
+    "./dist/mermaid.js",
+    "./dist/mermaid.min.js"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./slim": {
+      "types": "./dist/slim.d.ts",
+      "default": "./dist/slim.js"
+    },
+    "./fonts/*.json": {
+      "types": "./dist/fonts/font-table.d.ts",
+      "default": "./dist/fonts/*.json"
+    },
+    "./dist/mermaid.js": "./dist/mermaid.js",
+    "./dist/mermaid.min.js": "./dist/mermaid.min.js",
+    "./dist/mermaid.esm.mjs": "./dist/mermaid.esm.mjs",
+    "./dist/mermaid.esm.min.mjs": "./dist/mermaid.esm.min.mjs",
+    "./dist/mermaid.core.mjs": "./dist/mermaid.core.mjs",
+    "./package.json": "./package.json"
+  },
+  "typesVersions": {
+    "*": {
+      "slim": [
+        "./dist/slim.d.ts"
+      ],
+      "fonts/*.json": [
+        "./dist/fonts/font-table.d.ts"
+      ]
+    }
+  },
+  "unpkg": "./dist/mermaid.min.js",
+  "jsdelivr": "./dist/mermaid.min.js",
+  "bin": {
+    "mermaid": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "THIRD_PARTY_NOTICES",
+    "changes.json",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@mermaid-js/core": "13.0.0",
+    "@mermaid-js/mermaid-base": "13.0.0",
+    "@mermaid-js/diagram-agentflow": "13.0.0",
+    "@mermaid-js/diagram-architecture": "13.0.0",
+    "@mermaid-js/diagram-block": "13.0.0",
+    "@mermaid-js/diagram-c4": "13.0.0",
+    "@mermaid-js/diagram-class": "13.0.0",
+    "@mermaid-js/diagram-cynefin": "13.0.0",
+    "@mermaid-js/diagram-er": "13.0.0",
+    "@mermaid-js/diagram-eventmodeling": "13.0.0",
+    "@mermaid-js/diagram-flowchart": "13.0.0",
+    "@mermaid-js/diagram-gantt": "13.0.0",
+    "@mermaid-js/diagram-gitgraph": "13.0.0",
+    "@mermaid-js/diagram-info": "13.0.0",
+    "@mermaid-js/diagram-ishikawa": "13.0.0",
+    "@mermaid-js/diagram-journey": "13.0.0",
+    "@mermaid-js/diagram-json": "13.0.0",
+    "@mermaid-js/diagram-kanban": "13.0.0",
+    "@mermaid-js/diagram-mindmap": "13.0.0",
+    "@mermaid-js/diagram-packet": "13.0.0",
+    "@mermaid-js/diagram-pie": "13.0.0",
+    "@mermaid-js/diagram-quadrant": "13.0.0",
+    "@mermaid-js/diagram-radar": "13.0.0",
+    "@mermaid-js/diagram-railroad": "13.0.0",
+    "@mermaid-js/diagram-requirement": "13.0.0",
+    "@mermaid-js/diagram-sankey": "13.0.0",
+    "@mermaid-js/diagram-sequence": "13.0.0",
+    "@mermaid-js/diagram-state": "13.0.0",
+    "@mermaid-js/diagram-timeline": "13.0.0",
+    "@mermaid-js/diagram-treemap": "13.0.0",
+    "@mermaid-js/diagram-treeview": "13.0.0",
+    "@mermaid-js/diagram-usecase": "13.0.0",
+    "@mermaid-js/diagram-venn": "13.0.0",
+    "@mermaid-js/diagram-wardley": "13.0.0",
+    "@mermaid-js/diagram-xychart": "13.0.0",
+    "@mermaid-js/diagram-zenuml": "13.0.0",
+    "@mermaid-js/shared": "13.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json && tsx scripts/cdn-build.ts && tsx scripts/font-tables-build.ts",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "keywords": [
+    "mermaid",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "mermaid",
+    "originalVersion": "13.0.0",
+    "processedAt": "2026-12-27T00:31:15.181Z",
+    "smokeTest": "passed"
+  }
+}

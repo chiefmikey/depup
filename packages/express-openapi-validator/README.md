@@ -12,14 +12,14 @@ npm install @depup/express-openapi-validator
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 5.9.0 | **DepUp version**: 5.9.0-depup.3 | **Updated**: 12/25/2026 | **Import test**: passed
+**Original version**: 5.9.1 | **DepUp version**: 5.9.1-depup.0 | **Updated**: 12/27/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | @types/multer | `^2.0.0` | `^2.3.0` |
-| ajv | `^8.17.1` | `^8.20.0` |
+| ajv | `^8.17.1` | `^8.21.0` |
 | content-type | `^1.0.5` | `^3.1.1` |
 | js-yaml | `^5.2.2` | `^5.6.1` |
 | media-typer | `^1.1.0` | `^2.0.0` |
