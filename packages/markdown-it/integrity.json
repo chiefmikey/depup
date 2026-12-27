@@ -630,5 +630,25 @@
       "timestamp": "2026-12-23T08:07:49.373Z",
       "version": "15.2.1-depup.0"
     }
+  },
+  "15.2.2": {
+    "0": {
+      "changes": {
+        "argparse": {
+          "from": "^3.0.4",
+          "to": "^3.0.5"
+        },
+        "entities": {
+          "from": "^8.1.0",
+          "to": "^9.0.0"
+        }
+      },
+      "depsUpdated": 2,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-27T08:07:34.124Z",
+      "version": "15.2.2-depup.0"
+    }
   }
 }
