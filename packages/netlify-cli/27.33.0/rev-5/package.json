@@ -1,6 +1,6 @@
 {
   "name": "@depup/netlify-cli",
-  "version": "27.33.0-depup.0",
+  "version": "27.33.0-depup.5",
   "description": "Netlify command line tool (with updated dependencies)",
   "keywords": [
     "netlify-cli",
@@ -60,7 +60,7 @@
   },
   "dependencies": {
     "@fastify/static": "^11.0.0",
-    "@inquirer/prompts": "^10.0.2",
+    "@inquirer/prompts": "^10.0.3",
     "@netlify/access-dev": "^0.1.1",
     "@netlify/ai": "^1.0.4",
     "@netlify/api": "^15.1.8",
@@ -95,7 +95,7 @@
     "comment-json": "^5.0.0",
     "content-type": "^3.1.1",
     "cookie": "^2.0.2",
-    "cron-parser": "^5.11.0",
+    "cron-parser": "^5.12.0",
     "debug": "^4.4.3",
     "decache": "^4.6.2",
     "dotenv": "^18.0.10",
@@ -115,7 +115,7 @@
     "gitconfiglocal": "^2.1.0",
     "http-proxy": "^1.18.1",
     "http-proxy-middleware": "^4.2.2",
-    "https-proxy-agent": "^9.1.0",
+    "https-proxy-agent": "^9.1.1",
     "is-docker": "^4.0.0",
     "is-stream": "^4.0.1",
     "is-wsl": "^3.1.1",
@@ -138,7 +138,7 @@
     "p-map": "^7.1.2",
     "p-wait-for": "^7.0.0",
     "parallel-transform": "^1.2.0",
-    "parse-duration": "^2.2.0",
+    "parse-duration": "^2.3.0",
     "parse-github-url": "^1.0.4",
     "pg": "^8.23.1",
     "prettyjson": "^1.2.5",
@@ -238,7 +238,7 @@
       },
       "@inquirer/prompts": {
         "from": "^8.7.2",
-        "to": "^10.0.2"
+        "to": "^10.0.3"
       },
       "@netlify/ai": {
         "from": "^1.0.2",
@@ -326,7 +326,7 @@
       },
       "cron-parser": {
         "from": "^5.0.0",
-        "to": "^5.11.0"
+        "to": "^5.12.0"
       },
       "dotenv": {
         "from": "^17.3.1",
@@ -358,7 +358,7 @@
       },
       "https-proxy-agent": {
         "from": "^8.0.0",
-        "to": "^9.1.0"
+        "to": "^9.1.1"
       },
       "is-wsl": {
         "from": "^3.1.0",
@@ -390,7 +390,7 @@
       },
       "parse-duration": {
         "from": "^2.1.6",
-        "to": "^2.2.0"
+        "to": "^2.3.0"
       },
       "parse-github-url": {
         "from": "^1.0.3",
@@ -432,7 +432,7 @@
     "depsUpdated": 49,
     "originalPackage": "netlify-cli",
     "originalVersion": "27.33.0",
-    "processedAt": "2026-12-22T00:20:32.670Z",
-    "smokeTest": "failed"
+    "processedAt": "2026-12-27T00:35:41.470Z",
+    "smokeTest": "not-importable"
   }
 }

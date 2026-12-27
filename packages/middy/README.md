@@ -12,7 +12,7 @@ npm install @depup/middy
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 0.36.0 | **DepUp version**: 0.36.0-depup.8 | **Updated**: 12/26/2026 | **Import test**: passed
+**Original version**: 0.36.0 | **DepUp version**: 0.36.0-depup.9 | **Updated**: 12/27/2026 | **Import test**: passed
 
 ## What changed
 
@@ -20,7 +20,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 |------------|----------|--------|
 | @types/aws-lambda | `^8.10.45` | `^8.10.166` |
 | @types/http-errors | `^1.6.3` | `^2.0.5` |
-| ajv | `^6.9.1` | `^8.20.0` |
+| ajv | `^6.9.1` | `^8.21.0` |
 | ajv-i18n | `^3.4.0` | `^4.2.0` |
 | ajv-keywords | `^3.4.1` | `^5.2.0` |
 | busboy | `^0.3.1` | `^1.6.0` |

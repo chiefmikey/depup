@@ -12,13 +12,13 @@ npm install @depup/formidable
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.5.4 | **DepUp version**: 3.5.4-depup.23 | **Updated**: 7/21/2026 | **Import test**: passed
+**Original version**: 3.5.6 | **DepUp version**: 3.5.6-depup.0 | **Updated**: 12/27/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @paralleldrive/cuid2 | `^2.2.2` | `^3.3.0` |
+| @paralleldrive/cuid2 | `2.2.2` | `^3.3.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/formidable&labels=bug).

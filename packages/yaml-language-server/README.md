@@ -12,15 +12,15 @@ npm install @depup/yaml-language-server
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 2.0.0 | **DepUp version**: 2.0.0-depup.0 | **Updated**: 12/13/2026 | **Import test**: passed
+**Original version**: 2.0.0 | **DepUp version**: 2.0.0-depup.1 | **Updated**: 12/27/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| ajv | `^8.17.1` | `^8.20.0` |
+| ajv | `^8.17.1` | `^8.21.0` |
 | picomatch | `^4.0.4` | `^4.0.7` |
-| prettier | `^3.8.1` | `^3.10.2` |
+| prettier | `^3.8.1` | `^3.10.3` |
 | request-light | `^0.5.7` | `^0.8.0` |
 | vscode-languageserver | `^10.1.2` | `^11.0.2` |
 | vscode-languageserver-textdocument | `^1.0.1` | `^1.0.16` |
