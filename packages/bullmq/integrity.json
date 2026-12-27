@@ -2059,5 +2059,25 @@
       "timestamp": "2026-12-25T16:05:55.162Z",
       "version": "6.9.2-depup.0"
     }
+  },
+  "6.9.3": {
+    "0": {
+      "changes": {
+        "cron-parser": {
+          "from": "5.11.0",
+          "to": "^5.12.0"
+        },
+        "msgpackr": {
+          "from": "2.1.4",
+          "to": "^2.1.6"
+        }
+      },
+      "depsUpdated": 2,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-27T00:30:50.215Z",
+      "version": "6.9.3-depup.0"
+    }
   }
 }

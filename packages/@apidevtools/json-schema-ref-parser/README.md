@@ -12,11 +12,14 @@ npm install @depup/apidevtools__json-schema-ref-parser
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 16.1.8 | **DepUp version**: 16.1.8-depup.0 | **Updated**: 12/19/2026 | **Import test**: passed
+**Original version**: 16.1.9 | **DepUp version**: 16.1.9-depup.0 | **Updated**: 12/27/2026 | **Import test**: passed
 
 ## What changed
 
-No dependencies were updated (all already at latest).
+| Dependency | Original | Updated |
+|------------|----------|--------|
+| js-yaml | `^5.6.0` | `^5.6.1` |
+
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/apidevtools__json-schema-ref-parser&labels=bug).
 

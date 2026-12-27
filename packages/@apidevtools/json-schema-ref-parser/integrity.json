@@ -434,5 +434,21 @@
       "timestamp": "2026-12-19T00:20:14.137Z",
       "version": "16.1.8-depup.0"
     }
+  },
+  "16.1.9": {
+    "0": {
+      "changes": {
+        "js-yaml": {
+          "from": "^5.6.0",
+          "to": "^5.6.1"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-27T00:30:31.714Z",
+      "version": "16.1.9-depup.0"
+    }
   }
 }

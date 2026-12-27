@@ -2507,5 +2507,16 @@
       "timestamp": "2026-12-25T08:09:27.817Z",
       "version": "7.1.20-depup.3"
     }
+  },
+  "7.1.21": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-27T00:30:45.621Z",
+      "version": "7.1.21-depup.0"
+    }
   }
 }
