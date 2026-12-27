@@ -2,15 +2,11 @@
   "bumped": {
     "ajv": {
       "from": "^8.8.2",
-      "to": "^8.20.0"
+      "to": "^8.21.0"
     },
     "browserify": {
       "from": "^17.0.0",
       "to": "^17.0.1"
-    },
-    "debounce": {
-      "from": "^1.2.0",
-      "to": "^3.0.0"
     },
     "debug": {
       "from": "^4.1.1",
@@ -24,21 +20,9 @@
       "from": "^1.0.0",
       "to": "^1.0.1"
     },
-    "escape-string-regexp": {
-      "from": "^4.0.0",
-      "to": "^5.0.0"
-    },
-    "fs-extra": {
-      "from": "^10.1.0",
-      "to": "^11.3.4"
-    },
     "hsl-to-rgb-for-reals": {
       "from": "^1.1.0",
       "to": "^1.1.1"
-    },
-    "make-dir": {
-      "from": "^3.1.0",
-      "to": "^5.1.0"
     },
     "minimist": {
       "from": "^1.2.0",
@@ -56,17 +40,13 @@
       "from": "^1.1.0",
       "to": "^1.1.2"
     },
-    "opn": {
-      "from": "^5.4.0",
-      "to": "^6.0.0"
-    },
     "pump": {
       "from": "^3.0.0",
       "to": "^3.0.4"
     },
     "semver": {
       "from": "^7.3.5",
-      "to": "^7.7.4"
+      "to": "^7.8.6"
     },
     "single-line-log": {
       "from": "^1.0.1",
@@ -79,16 +59,38 @@
     "tachyons": {
       "from": "^4.9.1",
       "to": "^4.12.0"
-    },
-    "through2": {
-      "from": "^4.0.0",
-      "to": "^4.0.2"
-    },
-    "which": {
-      "from": "^2.0.2",
-      "to": "^6.0.1"
     }
   },
-  "timestamp": "2026-04-24T16:29:02.612Z",
-  "totalUpdated": 22
+  "timestamp": "2026-12-27T00:35:15.108Z",
+  "totalUpdated": 15,
+  "held": {
+    "debounce": {
+      "kept": "^1.2.0",
+      "tried": "^4.0.0"
+    },
+    "escape-string-regexp": {
+      "kept": "^4.0.0",
+      "tried": "^5.0.0"
+    },
+    "fs-extra": {
+      "kept": "^10.1.0",
+      "tried": "^11.4.1"
+    },
+    "make-dir": {
+      "kept": "^3.1.0",
+      "tried": "^5.1.0"
+    },
+    "opn": {
+      "kept": "^5.4.0",
+      "tried": "^6.0.0"
+    },
+    "through2": {
+      "kept": "^4.0.0",
+      "tried": "^5.0.15"
+    },
+    "which": {
+      "kept": "^2.0.2",
+      "tried": "^7.0.0"
+    }
+  }
 }

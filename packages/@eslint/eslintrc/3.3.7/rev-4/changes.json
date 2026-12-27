@@ -1,0 +1,44 @@
+{
+  "bumped": {
+    "debug": {
+      "from": "^4.3.2",
+      "to": "^4.4.3"
+    }
+  },
+  "timestamp": "2026-12-27T00:35:09.065Z",
+  "totalUpdated": 1,
+  "held": {
+    "ajv": {
+      "kept": "^6.14.0",
+      "tried": "^8.21.0"
+    },
+    "espree": {
+      "kept": "^10.0.1",
+      "tried": "^11.2.0"
+    },
+    "globals": {
+      "kept": "^14.0.0",
+      "tried": "^17.15.1"
+    },
+    "ignore": {
+      "kept": "^5.2.0",
+      "tried": "^7.0.18"
+    },
+    "import-fresh": {
+      "kept": "^3.2.1",
+      "tried": "^4.0.1"
+    },
+    "js-yaml": {
+      "kept": "^4.3.2",
+      "tried": "^5.6.1"
+    },
+    "minimatch": {
+      "kept": "^3.1.5",
+      "tried": "^11.0.27"
+    },
+    "strip-json-comments": {
+      "kept": "^3.1.1",
+      "tried": "^5.1.0"
+    }
+  }
+}

@@ -1,6 +1,6 @@
 {
   "name": "@depup/conf",
-  "version": "16.0.0-depup.29",
+  "version": "16.0.0-depup.34",
   "description": "Simple config handling for your app or module (with updated dependencies)",
   "license": "MIT",
   "repository": "sindresorhus/conf",
@@ -49,7 +49,7 @@
     "cache"
   ],
   "dependencies": {
-    "ajv": "^8.20.0",
+    "ajv": "^8.21.0",
     "ajv-formats": "^3.0.1",
     "atomically": "^2.1.1",
     "debounce-fn": "^7.0.0",
@@ -81,6 +81,10 @@
   },
   "depup": {
     "changes": {
+      "ajv": {
+        "from": "^8.20.0",
+        "to": "^8.21.0"
+      },
       "debounce-fn": {
         "from": "^6.0.0",
         "to": "^7.0.0"
@@ -98,10 +102,10 @@
         "to": "^1.6.0"
       }
     },
-    "depsUpdated": 4,
+    "depsUpdated": 5,
     "originalPackage": "conf",
     "originalVersion": "16.0.0",
-    "processedAt": "2026-12-16T00:22:13.346Z",
+    "processedAt": "2026-12-27T00:35:07.035Z",
     "smokeTest": "passed"
   }
 }

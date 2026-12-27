@@ -12,12 +12,13 @@ npm install @depup/stryker-mutator__core
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 10.2.0 | **DepUp version**: 10.2.0-depup.5 | **Updated**: 12/25/2026 | **Import test**: passed
+**Original version**: 10.2.0 | **DepUp version**: 10.2.0-depup.6 | **Updated**: 12/27/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
+| ajv | `~8.20.0` | `^8.21.0` |
 | json-rpc-2.0 | `^1.7.0` | `^1.8.1` |
 | mutation-server-protocol | `~0.4.0` | `^0.4.1` |
 | mutation-testing-elements | `3.8.4` | `^3.9.0` |
@@ -28,16 +29,16 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | tslib | `2.8.1` | `^2.9.1` |
 
 These stay at the range the original declares, because the package stopped
-importing when they were updated:
+working when they were updated:
 
 | Dependency | Kept | Not applied |
 |------------|------|-------------|
-| @inquirer/prompts | ^8.0.0 | ^10.0.2 |
+| @inquirer/prompts | ^8.0.0 | ^10.0.3 |
 | chalk | ~5.6.0 | ^6.0.1 |
 | commander | ~14.0.0 | ^15.1.0 |
 | emoji-regex | ~10.6.0 | ^11.0.0 |
 | execa | ~9.6.0 | ^10.2.1 |
-| minimatch | ~10.2.4 | ^11.0.23 |
+| minimatch | ~10.2.4 | ^11.0.27 |
 | source-map | ~0.7.4 | ^0.8.0 |
 | typed-rest-client | ~2.3.0 | ^3.1.3 |
 

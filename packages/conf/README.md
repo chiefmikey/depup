@@ -12,12 +12,13 @@ npm install @depup/conf
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 16.0.0 | **DepUp version**: 16.0.0-depup.33 | **Updated**: 12/17/2026 | **Import test**: passed
+**Original version**: 16.0.0 | **DepUp version**: 16.0.0-depup.34 | **Updated**: 12/27/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
+| ajv | `^8.20.0` | `^8.21.0` |
 | debounce-fn | `^6.0.0` | `^7.0.0` |
 | json-schema-typed | `^8.0.2` | `^9.0.0` |
 | semver | `^7.8.5` | `^7.8.6` |

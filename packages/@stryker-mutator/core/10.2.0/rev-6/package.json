@@ -1,6 +1,6 @@
 {
   "name": "@depup/stryker-mutator__core",
-  "version": "10.2.0-depup.1",
+  "version": "10.2.0-depup.6",
   "description": "The extendable JavaScript mutation testing framework (with updated dependencies)",
   "type": "module",
   "files": [
@@ -71,20 +71,20 @@
     "stryker": "./bin/stryker.js"
   },
   "dependencies": {
-    "@inquirer/prompts": "^10.0.1",
+    "@inquirer/prompts": "^8.0.0",
     "@stryker-mutator/api": "10.2.0",
     "@stryker-mutator/instrumenter": "10.2.0",
     "@stryker-mutator/util": "10.2.0",
-    "ajv": "~8.20.0",
-    "chalk": "^6.0.1",
-    "commander": "^15.1.0",
+    "ajv": "^8.21.0",
+    "chalk": "~5.6.0",
+    "commander": "~14.0.0",
     "diff-match-patch": "1.0.5",
-    "emoji-regex": "^11.0.0",
-    "execa": "^10.2.1",
+    "emoji-regex": "~10.6.0",
+    "execa": "~9.6.0",
     "json-rpc-2.0": "^1.8.1",
     "jsonc-parser": "^3.3.1",
     "lodash.groupby": "~4.6.0",
-    "minimatch": "^11.0.19",
+    "minimatch": "~10.2.4",
     "mutation-server-protocol": "^0.4.1",
     "mutation-testing-elements": "^3.9.0",
     "mutation-testing-metrics": "^3.9.0",
@@ -93,11 +93,11 @@
     "progress": "~2.0.3",
     "rxjs": "^7.8.2",
     "semver": "^7.8.6",
-    "source-map": "^0.8.0",
+    "source-map": "~0.7.4",
     "tree-kill": "~1.2.2",
     "tslib": "^2.9.1",
     "typed-inject": "~5.0.0",
-    "typed-rest-client": "^3.1.3"
+    "typed-rest-client": "~2.3.0"
   },
   "devDependencies": {
     "@stryker-mutator/test-helpers": "10.2.0",
@@ -112,33 +112,13 @@
   "gitHead": "1e0289ad6735bfdcc353e1ab4e89077b178eec0d",
   "depup": {
     "changes": {
-      "@inquirer/prompts": {
-        "from": "^8.0.0",
-        "to": "^10.0.1"
-      },
-      "chalk": {
-        "from": "~5.6.0",
-        "to": "^6.0.1"
-      },
-      "commander": {
-        "from": "~14.0.0",
-        "to": "^15.1.0"
-      },
-      "emoji-regex": {
-        "from": "~10.6.0",
-        "to": "^11.0.0"
-      },
-      "execa": {
-        "from": "~9.6.0",
-        "to": "^10.2.1"
+      "ajv": {
+        "from": "~8.20.0",
+        "to": "^8.21.0"
       },
       "json-rpc-2.0": {
         "from": "^1.7.0",
         "to": "^1.8.1"
-      },
-      "minimatch": {
-        "from": "~10.2.4",
-        "to": "^11.0.19"
       },
       "mutation-server-protocol": {
         "from": "~0.4.0",
@@ -164,23 +144,49 @@
         "from": "^7.6.3",
         "to": "^7.8.6"
       },
-      "source-map": {
-        "from": "~0.7.4",
-        "to": "^0.8.0"
-      },
       "tslib": {
         "from": "2.8.1",
         "to": "^2.9.1"
-      },
-      "typed-rest-client": {
-        "from": "~2.3.0",
-        "to": "^3.1.3"
       }
     },
-    "depsUpdated": 16,
+    "depsUpdated": 9,
+    "held": {
+      "@inquirer/prompts": {
+        "kept": "^8.0.0",
+        "tried": "^10.0.3"
+      },
+      "chalk": {
+        "kept": "~5.6.0",
+        "tried": "^6.0.1"
+      },
+      "commander": {
+        "kept": "~14.0.0",
+        "tried": "^15.1.0"
+      },
+      "emoji-regex": {
+        "kept": "~10.6.0",
+        "tried": "^11.0.0"
+      },
+      "execa": {
+        "kept": "~9.6.0",
+        "tried": "^10.2.1"
+      },
+      "minimatch": {
+        "kept": "~10.2.4",
+        "tried": "^11.0.27"
+      },
+      "source-map": {
+        "kept": "~0.7.4",
+        "tried": "^0.8.0"
+      },
+      "typed-rest-client": {
+        "kept": "~2.3.0",
+        "tried": "^3.1.3"
+      }
+    },
     "originalPackage": "@stryker-mutator/core",
     "originalVersion": "10.2.0",
-    "processedAt": "2026-12-19T08:08:43.877Z",
-    "smokeTest": "failed"
+    "processedAt": "2026-12-27T00:35:17.439Z",
+    "smokeTest": "passed"
   }
 }
