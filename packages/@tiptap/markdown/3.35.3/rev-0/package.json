@@ -1,0 +1,80 @@
+{
+  "name": "@depup/tiptap__markdown",
+  "version": "3.35.3-depup.0",
+  "description": "markdown parser and serializer for tiptap (with updated dependencies)",
+  "keywords": [
+    "@tiptap/markdown",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "tiptap",
+    "tiptap utility"
+  ],
+  "homepage": "https://tiptap.dev",
+  "bugs": {
+    "url": "https://github.com/ueberdosis/tiptap/issues"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ueberdosis/tiptap",
+    "directory": "packages/markdown"
+  },
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/ueberdosis"
+  },
+  "files": [
+    "src",
+    "dist",
+    "changes.json",
+    "README.md"
+  ],
+  "type": "module",
+  "main": "dist/index.cjs",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": {
+        "import": "./dist/index.d.ts",
+        "require": "./dist/index.d.cts"
+      },
+      "import": {
+        "browser": "./dist/index.js",
+        "default": "./dist/index.js"
+      },
+      "require": "./dist/index.cjs"
+    }
+  },
+  "dependencies": {
+    "marked": "^18.4.4"
+  },
+  "devDependencies": {
+    "@tiptap/core": "^3.35.3",
+    "@tiptap/pm": "^3.35.3",
+    "vite-plus": "1.5.1"
+  },
+  "peerDependencies": {
+    "@tiptap/core": "3.35.3",
+    "@tiptap/pm": "3.35.3"
+  },
+  "scripts": {
+    "build": "vp pack"
+  },
+  "depup": {
+    "changes": {
+      "marked": {
+        "from": "^17.0.1",
+        "to": "^18.4.4"
+      }
+    },
+    "depsUpdated": 1,
+    "originalPackage": "@tiptap/markdown",
+    "originalVersion": "3.35.3",
+    "processedAt": "2026-12-27T00:30:48.592Z",
+    "smokeTest": "passed"
+  }
+}

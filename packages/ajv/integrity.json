@@ -72,5 +72,21 @@
       "timestamp": "2026-09-18T08:11:43.334Z",
       "version": "8.20.0-depup.55"
     }
+  },
+  "8.21.0": {
+    "0": {
+      "changes": {
+        "fast-uri": {
+          "from": "^3.0.1",
+          "to": "^4.2.4"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-27T00:30:53.259Z",
+      "version": "8.21.0-depup.0"
+    }
   }
 }

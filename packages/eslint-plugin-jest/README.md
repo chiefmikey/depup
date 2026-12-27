@@ -12,7 +12,7 @@ npm install @depup/eslint-plugin-jest
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 29.18.3 | **DepUp version**: 29.18.3-depup.0 | **Updated**: 12/22/2026 | **Import test**: passed
+**Original version**: 29.18.6 | **DepUp version**: 29.18.6-depup.0 | **Updated**: 12/27/2026 | **Import test**: passed
 
 ## What changed
 

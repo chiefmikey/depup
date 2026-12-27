@@ -1,0 +1,41 @@
+{
+  "name": "@depup/bruits__satteri-linux-x64-gnu",
+  "version": "0.12.0-depup.0",
+  "cpu": [
+    "x64"
+  ],
+  "main": "satteri_napi.linux-x64-gnu.node",
+  "files": [
+    "satteri_napi.linux-x64-gnu.node",
+    "changes.json",
+    "README.md"
+  ],
+  "description": "High-performance Markdown and MDX processing (with updated dependencies)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bruits/satteri.git"
+  },
+  "os": [
+    "linux"
+  ],
+  "libc": [
+    "glibc"
+  ],
+  "keywords": [
+    "@bruits/satteri-linux-x64-gnu",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "@bruits/satteri-linux-x64-gnu",
+    "originalVersion": "0.12.0",
+    "processedAt": "2026-12-27T00:30:33.883Z",
+    "smokeTest": "passed"
+  }
+}

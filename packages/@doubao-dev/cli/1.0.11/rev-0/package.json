@@ -1,0 +1,76 @@
+{
+  "name": "@depup/doubao-dev__cli",
+  "version": "1.0.11-depup.0",
+  "description": "Doubao Dev CLI (with updated dependencies)",
+  "type": "module",
+  "exports": {
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "dbx": "bin/run.js"
+  },
+  "files": [
+    "bin",
+    "dist",
+    "README.md",
+    "!dist/**/*.map",
+    "changes.json"
+  ],
+  "optionalDependencies": {
+    "@doubao-dev/cli-tui-darwin-arm64": "1.0.11",
+    "@doubao-dev/cli-tui-darwin-x64": "1.0.11",
+    "@doubao-dev/cli-tui-win32-x64": "1.0.11"
+  },
+  "devDependencies": {
+    "@byted-doubao-apps/build-shared": "1.29.0",
+    "@clack/prompts": "0.11.0",
+    "@net-fe/cdn-upload-server": "0.1.8",
+    "chalk": "5.6.2",
+    "chokidar": "5.0.0",
+    "commander": "15.1.0",
+    "execa": "9.6.0",
+    "fs-extra": "11.3.5",
+    "mcp-apps-inspector": "0.5.13",
+    "ofetch": "1.5.1",
+    "open": "10.1.0",
+    "ora": "8.1.0",
+    "@byted-doubao-apps/cli": "1.0.11",
+    "@byted-doubao-apps/plugin-devtools": "0.0.1",
+    "@doubao-dev/kit": "1.29.0",
+    "@doubao-dev/plugin-app-dev": "1.0.11",
+    "@rslib/core": "1.0.0-beta.1",
+    "@types/node": "22.20.4",
+    "@types/qrcode": "1.5.6",
+    "qrcode": "1.5.4",
+    "rimraf": "3.0.2",
+    "typescript": "6.0.3",
+    "ws": "^8.21.0",
+    "zod": "4.6.7",
+    "@byted-doubao-apps/cli-ratatui": "0.4.0",
+    "@byted-doubao-apps/monitor": "1.29.0"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "build": "rimraf dist && rslib build",
+    "clean": "rimraf dist",
+    "lint": "rslint src"
+  },
+  "keywords": [
+    "@doubao-dev/cli",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "@doubao-dev/cli",
+    "originalVersion": "1.0.11",
+    "processedAt": "2026-12-27T00:30:38.793Z",
+    "smokeTest": "not-importable"
+  }
+}

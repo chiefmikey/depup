@@ -23,14 +23,6 @@
     }
   },
   "2.0.1": {
-    "62": {
-      "changes": {},
-      "depsUpdated": 0,
-      "smokeTest": "passed",
-      "status": "skipped",
-      "timestamp": "2026-10-04T01:28:18.809Z",
-      "version": "2.0.1-depup.62"
-    },
     "63": {
       "changes": {},
       "depsUpdated": 0,
@@ -62,6 +54,15 @@
       "status": "skipped",
       "timestamp": "2026-12-20T00:30:56.854Z",
       "version": "2.0.1-depup.66"
+    },
+    "67": {
+      "changes": {},
+      "depsUpdated": 0,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "skipped",
+      "timestamp": "2026-12-27T00:31:28.314Z",
+      "version": "2.0.1-depup.67"
     }
   }
 }
