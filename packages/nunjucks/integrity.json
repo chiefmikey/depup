@@ -105,5 +105,29 @@
       "timestamp": "2026-12-11T01:58:11.877Z",
       "version": "3.2.4-depup.25"
     }
+  },
+  "3.2.5": {
+    "0": {
+      "changes": {
+        "a-sync-waterfall": {
+          "from": "^1.0.0",
+          "to": "^1.0.1"
+        },
+        "asap": {
+          "from": "^2.0.3",
+          "to": "^2.0.6"
+        },
+        "commander": {
+          "from": "^5.1.0",
+          "to": "^15.1.0"
+        }
+      },
+      "depsUpdated": 3,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-27T16:06:18.547Z",
+      "version": "3.2.5-depup.0"
+    }
   }
 }

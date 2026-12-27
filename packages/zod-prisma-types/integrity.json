@@ -1,30 +1,5 @@
 {
   "3.3.11": {
-    "2": {
-      "changes": {
-        "@prisma/client-runtime-utils": {
-          "from": "^7.3.0",
-          "to": "^7.6.0"
-        },
-        "@prisma/dmmf": {
-          "from": "^7.3.0",
-          "to": "^7.6.0"
-        },
-        "@prisma/generator-helper": {
-          "from": "^7.3.0",
-          "to": "^7.6.0"
-        },
-        "lodash": {
-          "from": "^4.17.23",
-          "to": "^4.18.0"
-        }
-      },
-      "depsUpdated": 4,
-      "smokeTest": "failed",
-      "status": "published",
-      "timestamp": "2026-03-31T20:25:53.760Z",
-      "version": "3.3.11-depup.2"
-    },
     "3": {
       "changes": {
         "@prisma/client-runtime-utils": {
@@ -132,6 +107,40 @@
       "status": "failed",
       "timestamp": "2026-10-09T15:15:43.275Z",
       "version": "3.3.11-depup.6"
+    },
+    "7": {
+      "changes": {
+        "@prisma/client-runtime-utils": {
+          "from": "^7.3.0",
+          "to": "^7.10.1"
+        },
+        "@prisma/dmmf": {
+          "from": "^7.3.0",
+          "to": "^7.10.1"
+        },
+        "@prisma/generator-helper": {
+          "from": "^7.3.0",
+          "to": "^7.10.1"
+        },
+        "code-block-writer": {
+          "from": "^13.0.3",
+          "to": "^13.1.1"
+        },
+        "lodash": {
+          "from": "^4.17.23",
+          "to": "^4.18.1"
+        },
+        "zod": {
+          "from": "^4.3.6",
+          "to": "^4.6.7"
+        }
+      },
+      "depsUpdated": 6,
+      "harness": 4,
+      "smokeTest": "not-importable",
+      "status": "published",
+      "timestamp": "2026-12-27T16:06:55.816Z",
+      "version": "3.3.11-depup.7"
     }
   }
 }
