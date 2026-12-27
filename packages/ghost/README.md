@@ -12,7 +12,7 @@ npm install @depup/ghost
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 6.85.1 | **DepUp version**: 6.85.1-depup.8 | **Updated**: 12/26/2026 | **Import test**: passed
+**Original version**: 6.85.1 | **DepUp version**: 6.85.1-depup.9 | **Updated**: 12/27/2026 | **Import test**: passed
 
 ## What changed
 
@@ -29,9 +29,9 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | countries-and-timezones | `3.11.0` | `^3.13.0` |
 | dompurify | `3.5.1` | `^3.5.2` |
 | fastq | `^1.20.1` | `^1.20.5` |
-| glob | `15.0.8` | `^15.0.15` |
+| glob | `15.0.8` | `^15.0.16` |
 | lru-cache | `11.6.2` | `^11.6.8` |
-| rate-limiter-flexible | `11.8.0` | `^11.9.0` |
+| rate-limiter-flexible | `11.8.0` | `^11.10.0` |
 | snakecase-keys | `9.0.3` | `^9.1.0` |
 | tldts | `^7.4.4` | `^7.6.10` |
 
@@ -55,7 +55,7 @@ working when they were updated:
 | mime-types | 2.1.35 | ^3.0.2 |
 | mingo | 2.5.3 | ^7.2.8 |
 | mppx | 0.17.4 | ^0.24.2 |
-| nodemailer | 10.6.7 | ^11.4.0 |
+| nodemailer | 10.6.7 | ^11.4.1 |
 | otplib | 12.0.1 | ^13.6.0 |
 | stripe | 8.222.0 | ^23.4.0 |
 | temporal-polyfill | 0.3.2 | ^1.0.9 |
