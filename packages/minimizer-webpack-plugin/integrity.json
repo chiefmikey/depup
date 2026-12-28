@@ -407,5 +407,29 @@
       "timestamp": "2026-12-15T16:09:39.584Z",
       "version": "5.16.2-depup.0"
     }
+  },
+  "5.16.3": {
+    "0": {
+      "changes": {
+        "jest-worker": {
+          "from": "^27.4.5",
+          "to": "^30.5.1"
+        },
+        "schema-utils": {
+          "from": "^4.8.5",
+          "to": "^4.8.8"
+        },
+        "terser": {
+          "from": "^5.51.0",
+          "to": "^5.51.4"
+        }
+      },
+      "depsUpdated": 3,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-28T08:08:22.652Z",
+      "version": "5.16.3-depup.0"
+    }
   }
 }
