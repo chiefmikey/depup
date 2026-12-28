@@ -150,5 +150,29 @@
       "timestamp": "2026-12-25T08:08:54.742Z",
       "version": "10.2.0-depup.3"
     }
+  },
+  "10.3.0": {
+    "0": {
+      "changes": {
+        "mutation-testing-metrics": {
+          "from": "3.8.4",
+          "to": "^3.9.0"
+        },
+        "mutation-testing-report-schema": {
+          "from": "3.8.4",
+          "to": "^3.9.0"
+        },
+        "tslib": {
+          "from": "~2.8.0",
+          "to": "^2.9.1"
+        }
+      },
+      "depsUpdated": 3,
+      "harness": 4,
+      "smokeTest": "not-importable",
+      "status": "published",
+      "timestamp": "2026-12-28T00:20:13.337Z",
+      "version": "10.3.0-depup.0"
+    }
   }
 }

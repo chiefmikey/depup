@@ -12,7 +12,7 @@ npm install @depup/expo__cli
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 58.1.27 | **DepUp version**: 58.1.27-depup.5 | **Updated**: 12/25/2026 | **Import test**: passed
+**Original version**: 58.1.27 | **DepUp version**: 58.1.27-depup.6 | **Updated**: 12/28/2026 | **Import test**: passed
 
 ## What changed
 
@@ -30,7 +30,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | compression | `^1.7.4` | `^1.8.2` |
 | fetch-nodeshim | `^0.4.10` | `^0.4.12` |
 | multitars | `^1.0.2` | `^1.0.6` |
-| node-forge | `^1.4.0` | `^1.4.5` |
+| node-forge | `^1.4.0` | `^1.5.0` |
 | npm-package-arg | `^11.0.0` | `^14.0.0` |
 | ora | `^3.4.0` | `^10.0.0` |
 | picomatch | `^4.0.4` | `^4.0.7` |
@@ -40,7 +40,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | send | `^0.19.0` | `^1.2.1` |
 | slugify | `^1.3.4` | `^1.6.9` |
 | stacktrace-parser | `^0.1.10` | `^0.1.11` |
-| structured-headers | `^0.4.1` | `^2.1.1` |
+| structured-headers | `^0.4.1` | `^2.1.2` |
 | terminal-link | `^2.1.1` | `^5.0.0` |
 | tinyglobby | `^0.2.15` | `^0.2.17` |
 | wrap-ansi | `^7.0.0` | `^11.0.0` |

@@ -445,5 +445,16 @@
       "timestamp": "2026-12-27T16:05:46.046Z",
       "version": "7.0.34-depup.0"
     }
+  },
+  "7.0.36": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-28T00:20:12.850Z",
+      "version": "7.0.36-depup.0"
+    }
   }
 }

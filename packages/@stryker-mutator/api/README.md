@@ -12,7 +12,7 @@ npm install @depup/stryker-mutator__api
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 10.2.0 | **DepUp version**: 10.2.0-depup.3 | **Updated**: 12/25/2026 | **Import test**: not-importable
+**Original version**: 10.3.0 | **DepUp version**: 10.3.0-depup.0 | **Updated**: 12/28/2026 | **Import test**: not-importable
 
 ## What changed
 
