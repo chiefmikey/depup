@@ -40,6 +40,20 @@
       "status": "published",
       "timestamp": "2026-12-25T05:50:31.626Z",
       "version": "7.5.0-depup.1"
+    },
+    "2": {
+      "changes": {
+        "needle": {
+          "from": "^2.5.2",
+          "to": "^4.1.0"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-28T16:07:11.189Z",
+      "version": "7.5.0-depup.2"
     }
   }
 }

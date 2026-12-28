@@ -12,7 +12,7 @@ npm install @depup/testcafe
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.7.9 | **DepUp version**: 3.7.9-depup.8 | **Updated**: 12/25/2026 | **Import test**: passed
+**Original version**: 3.7.10 | **DepUp version**: 3.7.10-depup.0 | **Updated**: 12/28/2026 | **Import test**: passed
 
 ## What changed
 
@@ -39,15 +39,13 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | sanitize-filename | `^1.6.0` | `^1.6.5` |
 | semver | `^7.5.3` | `^7.8.6` |
 | source-map-support | `^0.5.16` | `^0.5.21` |
-| testcafe-browser-tools | `2.0.26` | `^2.1.0` |
-| testcafe-hammerhead | `31.7.9` | `^31.7.10` |
 | testcafe-legacy-api | `5.1.8` | `^5.1.9` |
 | testcafe-reporter-json | `^2.1.0` | `^2.2.0` |
 | testcafe-reporter-xunit | `^2.2.1` | `^2.2.3` |
 | time-limit-promise | `^1.0.2` | `^1.0.4` |
 
 These stay at the range the original declares, because the package stopped
-importing when they were updated:
+working when they were updated:
 
 | Dependency | Kept | Not applied |
 |------------|------|-------------|

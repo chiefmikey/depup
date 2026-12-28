@@ -12,7 +12,7 @@ npm install @depup/artillery
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 2.0.34 | **DepUp version**: 2.0.34-depup.67 | **Updated**: 12/28/2026 | **Import test**: passed
+**Original version**: 2.0.34 | **DepUp version**: 2.0.34-depup.68 | **Updated**: 12/28/2026 | **Import test**: passed
 
 ## What changed
 
@@ -52,7 +52,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @opentelemetry/semantic-conventions | `^1.43.0` | `^1.45.0` |
 | @playwright/browser-chromium | `1.62.1` | `^1.66.1` |
 | @playwright/test | `1.62.1` | `^1.66.1` |
-| @smithy/core | `^3.31.1` | `^3.43.3` |
+| @smithy/core | `^3.31.1` | `^3.44.0` |
 | @upstash/redis | `^1.36.1` | `^1.41.1` |
 | async | `^2.6.4` | `^3.2.6` |
 | chalk | `^4.1.2` | `^6.0.1` |
