@@ -16,9 +16,11 @@ import { afterAll, beforeAll, describe, expect, it, jest } from '@jest/globals';
 
 import {
   codeSource,
+  deferOnVaultRefusal,
   ensureSession,
   readVault,
   totpCode,
+  VAULT_DEFERRED_EXIT,
   VAULT_MARGIN_MS,
 } from '../npm-session.mjs';
 
@@ -205,6 +207,43 @@ describe('readVault', () => {
 // RFC 6238 appendix B seed ("12345678901234567890").
 const SEED_URI =
   'otpauth://totp/npm:someone?secret=GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ&issuer=npm';
+
+describe('deferOnVaultRefusal', () => {
+  const refused = () =>
+    readVault('totp', {
+      budgetMs: 0,
+      exec: async () => {
+        throw Object.assign(new Error('refused'), { code: 3, stderr: '' });
+      },
+    });
+
+  it('keeps the exit code of a run that finished', async () => {
+    await expect(deferOnVaultRefusal(async () => 1)).resolves.toBe(1);
+  });
+
+  it('defers a run the vault could not answer', async () => {
+    const log = jest.spyOn(console, 'error').mockImplementation(() => {});
+
+    await expect(deferOnVaultRefusal(refused)).resolves.toBe(
+      VAULT_DEFERRED_EXIT,
+    );
+    expect(log).toHaveBeenCalledWith(
+      'run deferred: cannot read npmjs.com totp',
+    );
+
+    log.mockRestore();
+  });
+
+  it('lets every other failure through', async () => {
+    const broken = new Error('npm login failed', { cause: { code: 1 } });
+
+    await expect(
+      deferOnVaultRefusal(async () => {
+        throw broken;
+      }),
+    ).rejects.toBe(broken);
+  });
+});
 
 describe('totpCode', () => {
   it('matches the published test vectors', () => {
