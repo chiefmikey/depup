@@ -203,5 +203,16 @@
       "timestamp": "2026-12-24T16:06:24.759Z",
       "version": "5.12.0-depup.0"
     }
+  },
+  "5.12.1": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-28T00:20:28.743Z",
+      "version": "5.12.1-depup.0"
+    }
   }
 }
