@@ -579,5 +579,29 @@
       "timestamp": "2026-12-22T16:07:57.981Z",
       "version": "1.45.0-depup.0"
     }
+  },
+  "1.46.0": {
+    "0": {
+      "changes": {
+        "prosemirror-model": {
+          "from": "^1.25.12",
+          "to": "^1.26.0"
+        },
+        "prosemirror-state": {
+          "from": "^1.0.0",
+          "to": "^1.4.4"
+        },
+        "prosemirror-transform": {
+          "from": "^1.13.0",
+          "to": "^1.14.0"
+        }
+      },
+      "depsUpdated": 3,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-28T00:21:03.176Z",
+      "version": "1.46.0-depup.0"
+    }
   }
 }

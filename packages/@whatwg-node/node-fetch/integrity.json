@@ -186,5 +186,21 @@
       "timestamp": "2026-12-25T11:35:54.363Z",
       "version": "0.9.6-depup.0"
     }
+  },
+  "0.9.7": {
+    "0": {
+      "changes": {
+        "@fastify/busboy": {
+          "from": "^3.2.3",
+          "to": "^3.2.7"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-28T00:20:12.145Z",
+      "version": "0.9.7-depup.0"
+    }
   }
 }

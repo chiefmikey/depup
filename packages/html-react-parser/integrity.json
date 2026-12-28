@@ -346,5 +346,21 @@
       "timestamp": "2026-12-25T06:37:51.369Z",
       "version": "6.1.14-depup.1"
     }
+  },
+  "6.1.15": {
+    "0": {
+      "changes": {
+        "html-dom-parser": {
+          "from": "8.1.0",
+          "to": "^8.1.2"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-28T00:21:03.708Z",
+      "version": "6.1.15-depup.0"
+    }
   }
 }

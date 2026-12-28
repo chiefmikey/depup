@@ -12,7 +12,7 @@ npm install @depup/stryker-mutator__core
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 10.2.0 | **DepUp version**: 10.2.0-depup.6 | **Updated**: 12/27/2026 | **Import test**: passed
+**Original version**: 10.3.0 | **DepUp version**: 10.3.0-depup.0 | **Updated**: 12/28/2026 | **Import test**: passed
 
 ## What changed
 
@@ -38,7 +38,7 @@ working when they were updated:
 | commander | ~14.0.0 | ^15.1.0 |
 | emoji-regex | ~10.6.0 | ^11.0.0 |
 | execa | ~9.6.0 | ^10.2.1 |
-| minimatch | ~10.2.4 | ^11.0.27 |
+| minimatch | ~10.2.4 | ^11.0.28 |
 | source-map | ~0.7.4 | ^0.8.0 |
 | typed-rest-client | ~2.3.0 | ^3.1.3 |
 

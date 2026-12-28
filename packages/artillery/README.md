@@ -12,7 +12,7 @@ npm install @depup/artillery
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 2.0.34 | **DepUp version**: 2.0.34-depup.66 | **Updated**: 12/24/2026 | **Import test**: passed
+**Original version**: 2.0.34 | **DepUp version**: 2.0.34-depup.67 | **Updated**: 12/28/2026 | **Import test**: passed
 
 ## What changed
 
@@ -34,9 +34,9 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @azure/storage-blob | `^12.30.0` | `^12.34.0` |
 | @azure/storage-queue | `^12.29.0` | `^12.32.0` |
 | @faker-js/faker | `10.5.0` | `^10.6.0` |
-| @oclif/core | `^4.8.0` | `^5.1.18` |
+| @oclif/core | `^4.8.0` | `^5.1.20` |
 | @oclif/plugin-help | `^6.2.36` | `^7.0.16` |
-| @oclif/plugin-not-found | `^3.2.73` | `^4.0.14` |
+| @oclif/plugin-not-found | `^3.2.73` | `^4.0.15` |
 | @opentelemetry/api | `^1.9.0` | `^1.10.0` |
 | @opentelemetry/context-async-hooks | `^2.10.0` | `^3.2.0` |
 | @opentelemetry/exporter-metrics-otlp-grpc | `^0.221.0` | `^0.303.0` |
@@ -64,13 +64,14 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | dotenv | `^16.6.1` | `^18.0.10` |
 | esbuild-wasm | `^0.28.1` | `^0.28.2` |
 | espree | `^10.3.0` | `^11.2.0` |
+| fast-deep-equal | `^3.1.3` | `^3.1.5` |
 | filtrex | `^2.2.3` | `^3.1.0` |
 | form-data | `^4.0.6` | `^4.0.7` |
 | fs-extra | `^11.3.3` | `^11.4.1` |
 | got | `^14.6.6` | `^16.3.2` |
-| hot-shots | `^10.2.1` | `^19.0.0` |
+| hot-shots | `^10.2.1` | `^19.1.0` |
 | hpagent | `^0.1.1` | `^1.2.0` |
-| https-proxy-agent | `^5.0.0` | `^9.1.0` |
+| https-proxy-agent | `^5.0.0` | `^9.1.1` |
 | joi | `^17.13.4` | `^18.3.2` |
 | js-yaml | `^3.15.1` | `^5.6.1` |
 | jsonpath-plus | `^10.3.0` | `^11.3.0` |

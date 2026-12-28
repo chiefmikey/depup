@@ -1,6 +1,6 @@
 {
   "name": "@depup/umami",
-  "version": "2.10.0-depup.79",
+  "version": "2.10.0-depup.84",
   "description": "A simple, fast, privacy-focused alternative to Google Analytics. (with updated dependencies)",
   "author": "Mike Cao <mike@mikecao.com>",
   "license": "MIT",
@@ -61,15 +61,15 @@
   ],
   "dependencies": {
     "@clickhouse/client": "^1.26.0",
-    "@fontsource/inter": "^5.3.1",
+    "@fontsource/inter": "^6.0.1",
     "@prisma/client": "^7.10.1",
     "@prisma/extension-read-replicas": "^0.5.0",
     "@react-spring/web": "^10.1.2",
-    "@tanstack/react-query": "^5.108.7",
+    "@tanstack/react-query": "^5.109.0",
     "@umami/prisma-client": "^0.20.0",
     "@umami/redis-client": "^0.30.0",
     "chalk": "^6.0.1",
-    "chart.js": "^4.6.3",
+    "chart.js": "^4.6.4",
     "chartjs-adapter-date-fns": "^3.0.0",
     "classnames": "^2.5.1",
     "colord": "^2.14.1",
@@ -83,37 +83,37 @@
     "detect-browser": "^5.3.0",
     "dotenv": "^18.0.10",
     "fs-extra": "^11.4.1",
-    "immer": "^11.2.14",
+    "immer": "^11.2.26",
     "ipaddr.js": "^2.5.0",
     "is-ci": "^4.1.0",
     "is-docker": "^4.0.0",
     "is-localhost-ip": "^3.0.1",
-    "isbot": "^5.2.5",
+    "isbot": "^5.2.10",
     "kafkajs": "^2.2.4",
     "maxmind": "^5.1.1",
     "md5": "^2.3.0",
     "moment-timezone": "^0.6.6",
-    "next": "^16.5.1",
+    "next": "^16.5.3",
     "next-basics": "^0.40.0",
     "node-fetch": "^3.3.2",
     "npm-run-all": "^4.1.5",
-    "prisma": "^8.0.0-rc.42",
+    "prisma": "^8.0.1",
     "react": "^19.3.1",
     "react-basics": "^0.126.0",
     "react-beautiful-dnd": "^13.1.1",
     "react-dom": "^19.3.1",
     "react-error-boundary": "^6.1.7",
-    "react-intl": "^12.2.3",
-    "react-simple-maps": "^5.0.5",
+    "react-intl": "^13.0.0",
+    "react-simple-maps": "^5.1.0",
     "react-use-measure": "^2.1.7",
-    "react-window": "^2.5.5",
+    "react-window": "^2.5.7",
     "request-ip": "^3.3.0",
     "semver": "^7.8.6",
     "thenby": "^1.4.1",
     "timezone-support": "^3.1.0",
     "uuid": "^14.0.3",
     "yup": "^1.7.1",
-    "zustand": "^5.1.0"
+    "zustand": "^5.1.1"
   },
   "devDependencies": {
     "@formatjs/cli": "^4.2.29",
@@ -181,7 +181,7 @@
       },
       "@fontsource/inter": {
         "from": "^4.5.15",
-        "to": "^5.3.1"
+        "to": "^6.0.1"
       },
       "@prisma/client": {
         "from": "5.7.0",
@@ -197,7 +197,7 @@
       },
       "@tanstack/react-query": {
         "from": "^5.12.2",
-        "to": "^5.108.7"
+        "to": "^5.109.0"
       },
       "@umami/prisma-client": {
         "from": "^0.13.0",
@@ -213,7 +213,7 @@
       },
       "chart.js": {
         "from": "^4.2.1",
-        "to": "^4.6.3"
+        "to": "^4.6.4"
       },
       "classnames": {
         "from": "^2.3.1",
@@ -265,7 +265,7 @@
       },
       "immer": {
         "from": "^9.0.12",
-        "to": "^11.2.14"
+        "to": "^11.2.26"
       },
       "ipaddr.js": {
         "from": "^2.0.1",
@@ -285,7 +285,7 @@
       },
       "isbot": {
         "from": "^3.4.5",
-        "to": "^5.2.5"
+        "to": "^5.2.10"
       },
       "kafkajs": {
         "from": "^2.1.0",
@@ -301,7 +301,7 @@
       },
       "next": {
         "from": "14.0.4",
-        "to": "^16.5.1"
+        "to": "^16.5.3"
       },
       "next-basics": {
         "from": "^0.39.0",
@@ -313,7 +313,7 @@
       },
       "prisma": {
         "from": "5.7.0",
-        "to": "^8.0.0-rc.42"
+        "to": "^8.0.1"
       },
       "react": {
         "from": "^18.2.0",
@@ -337,11 +337,11 @@
       },
       "react-intl": {
         "from": "^6.5.5",
-        "to": "^12.2.3"
+        "to": "^13.0.0"
       },
       "react-simple-maps": {
         "from": "^2.3.0",
-        "to": "^5.0.5"
+        "to": "^5.1.0"
       },
       "react-use-measure": {
         "from": "^2.0.4",
@@ -349,7 +349,7 @@
       },
       "react-window": {
         "from": "^1.8.6",
-        "to": "^2.5.5"
+        "to": "^2.5.7"
       },
       "semver": {
         "from": "^7.5.4",
@@ -373,13 +373,13 @@
       },
       "zustand": {
         "from": "^4.3.8",
-        "to": "^5.1.0"
+        "to": "^5.1.1"
       }
     },
     "depsUpdated": 50,
     "originalPackage": "umami",
     "originalVersion": "2.10.0",
-    "processedAt": "2026-12-11T02:03:03.881Z",
-    "smokeTest": "failed"
+    "processedAt": "2026-12-28T00:21:59.685Z",
+    "smokeTest": "not-importable"
   }
 }

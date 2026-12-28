@@ -170,5 +170,16 @@
       "timestamp": "2026-12-20T16:06:58.055Z",
       "version": "19.0.0-depup.0"
     }
+  },
+  "19.1.0": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-28T00:21:02.362Z",
+      "version": "19.1.0-depup.0"
+    }
   }
 }
