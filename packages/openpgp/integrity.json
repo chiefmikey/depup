@@ -73,5 +73,21 @@
       "timestamp": "2026-12-11T02:03:04.363Z",
       "version": "6.3.3-depup.0"
     }
+  },
+  "6.4.0": {
+    "0": {
+      "changes": {
+        "eckey-utils": {
+          "from": "^0.7.14",
+          "to": "^2.0.0"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-28T16:06:49.035Z",
+      "version": "6.4.0-depup.0"
+    }
   }
 }

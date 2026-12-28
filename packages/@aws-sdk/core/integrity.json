@@ -2319,23 +2319,6 @@
     }
   },
   "3.982.2": {
-    "1": {
-      "changes": {
-        "bowser": {
-          "from": "^2.11.0",
-          "to": "^2.15.1"
-        },
-        "tslib": {
-          "from": "^2.6.2",
-          "to": "^2.9.1"
-        }
-      },
-      "depsUpdated": 2,
-      "smokeTest": "failed",
-      "status": "failed",
-      "timestamp": "2026-12-18T16:07:27.311Z",
-      "version": "3.982.2-depup.1"
-    },
     "2": {
       "changes": {
         "@smithy/core": {
@@ -2422,6 +2405,36 @@
       "status": "published",
       "timestamp": "2026-12-25T11:34:13.307Z",
       "version": "3.982.2-depup.5"
+    },
+    "6": {
+      "changes": {
+        "@smithy/core": {
+          "from": "^3.43.2",
+          "to": "^3.44.0"
+        },
+        "@smithy/signature-v4": {
+          "from": "^5.7.6",
+          "to": "^5.8.0"
+        },
+        "@smithy/types": {
+          "from": "^4.21.0",
+          "to": "^4.22.0"
+        },
+        "bowser": {
+          "from": "^2.11.0",
+          "to": "^2.15.1"
+        },
+        "tslib": {
+          "from": "^2.6.2",
+          "to": "^2.9.1"
+        }
+      },
+      "depsUpdated": 5,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-28T16:06:40.347Z",
+      "version": "3.982.2-depup.6"
     }
   }
 }

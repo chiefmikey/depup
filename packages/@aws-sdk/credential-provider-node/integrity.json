@@ -2051,6 +2051,28 @@
       "status": "published",
       "timestamp": "2026-12-18T08:08:26.287Z",
       "version": "3.973.2-depup.0"
+    },
+    "1": {
+      "changes": {
+        "@smithy/core": {
+          "from": "^3.43.2",
+          "to": "^3.44.0"
+        },
+        "@smithy/types": {
+          "from": "^4.21.0",
+          "to": "^4.22.0"
+        },
+        "tslib": {
+          "from": "^2.6.2",
+          "to": "^2.9.1"
+        }
+      },
+      "depsUpdated": 3,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-28T16:06:40.453Z",
+      "version": "3.973.2-depup.1"
     }
   }
 }

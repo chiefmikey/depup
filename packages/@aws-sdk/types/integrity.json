@@ -532,6 +532,24 @@
       "status": "published",
       "timestamp": "2026-12-11T02:09:54.304Z",
       "version": "3.975.2-depup.0"
+    },
+    "1": {
+      "changes": {
+        "@smithy/types": {
+          "from": "^4.21.0",
+          "to": "^4.22.0"
+        },
+        "tslib": {
+          "from": "^2.6.2",
+          "to": "^2.9.1"
+        }
+      },
+      "depsUpdated": 2,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-28T16:06:43.818Z",
+      "version": "3.975.2-depup.1"
     }
   }
 }
