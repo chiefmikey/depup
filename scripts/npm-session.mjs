@@ -25,10 +25,13 @@ const TOKEN_PREFIX = '//registry.npmjs.org/:_authToken=';
 
 // `secret` exits 3 when it could not ask 1Password at all (the shared quota
 // guard, or no connection). The item is fine, so wait: 25 minutes in all, which
-// the run started 30 minutes before a cron tick can still afford.
+// the run started 30 minutes before a cron tick can still afford. A refusal that
+// states when its window ends is slept through once; polling inside it is only
+// refused again.
 const VAULT_UNAVAILABLE = 3;
-export const VAULT_WAITS = 5;
-export const VAULT_WAIT_MS = 5 * 60_000;
+export const VAULT_BUDGET_MS = 25 * 60_000;
+export const VAULT_BLIND_WAITS_MS = [10 * 60_000, 15 * 60_000];
+export const VAULT_MARGIN_MS = 60_000;
 
 const BASE32 = `${'ABCDEFGHIJKLM'}${'NOPQRSTUVWXYZ'}234567`;
 const TOTP_PERIOD_MS = 30_000;
@@ -39,13 +42,48 @@ const NO_CACHE = {
   OP_SA_BROKER_RESULT_CACHE_TTL_SEC: '0',
 };
 
+/** The longest wait a refusal states, in ms; undefined when it states none. */
+function statedWindowMs(stderr = '') {
+  const found = [
+    ...stderr.matchAll(
+      /(?:~(\d+) more min|frees in ~(\d+) min|~(\d+)s remaining)/gu,
+    ),
+  ].map(([, more, frees, seconds]) =>
+    seconds ? Number(seconds) * 1000 : Number(more ?? frees) * 60_000,
+  );
+  return found.length > 0 ? Math.max(...found) : undefined;
+}
+
+/** How long to wait before asking again; throws when waiting cannot help. */
+function retryDelay(failure, error, { blindWaits, budgetMs }) {
+  const stated =
+    error.code === VAULT_UNAVAILABLE ? statedWindowMs(error.stderr) : undefined;
+  if (stated !== undefined && stated + VAULT_MARGIN_MS > budgetMs) {
+    throw new Error(
+      `${failure}: 1Password is refused for ${Math.ceil(stated / 60_000)} more min, ` +
+        `longer than the ${Math.floor(budgetMs / 60_000)} min left to wait`,
+      { cause: error },
+    );
+  }
+  const delay = stated === undefined ? blindWaits[0] : stated + VAULT_MARGIN_MS;
+  if (
+    error.code !== VAULT_UNAVAILABLE ||
+    delay === undefined ||
+    budgetMs <= 0
+  ) {
+    throw new Error(failure, { cause: error });
+  }
+  return delay;
+}
+
 export async function readVault(
   field,
   {
+    blindWaits = VAULT_BLIND_WAITS_MS,
+    budgetMs = VAULT_BUDGET_MS,
     environment = process.env,
     exec = execFileAsync,
-    waitMs = VAULT_WAIT_MS,
-    waits = VAULT_WAITS,
+    wait = sleep,
   } = {},
 ) {
   try {
@@ -54,12 +92,21 @@ export async function readVault(
     });
     return stdout.trim();
   } catch (error) {
-    if (error.code !== VAULT_UNAVAILABLE || waits === 0) {
-      throw new Error(`cannot read npmjs.com ${field}`, { cause: error });
-    }
-    console.error(`1Password unavailable for ${field}; ${waits} waits left`);
-    await sleep(waitMs);
-    return readVault(field, { environment, exec, waitMs, waits: waits - 1 });
+    const delay = retryDelay(`cannot read npmjs.com ${field}`, error, {
+      blindWaits,
+      budgetMs,
+    });
+    console.error(
+      `1Password unavailable for ${field}; waiting ${Math.ceil(delay / 60_000)} min`,
+    );
+    await wait(delay);
+    return readVault(field, {
+      blindWaits: blindWaits.slice(1),
+      budgetMs: budgetMs - delay,
+      environment,
+      exec,
+      wait,
+    });
   }
 }
 
