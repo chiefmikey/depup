@@ -38,7 +38,11 @@ import { parseArgs, promisify } from 'node:util';
 
 import semver from 'semver';
 
-import { ensureSession, oneTimeCode } from './npm-session.mjs';
+import {
+  deferOnVaultRefusal,
+  ensureSession,
+  oneTimeCode,
+} from './npm-session.mjs';
 import { countVerificationFailures, flattenPackageName } from './utilities.mjs';
 
 const execFileAsync = promisify(execFile);
@@ -651,5 +655,5 @@ async function main() {
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
-  process.exitCode = await main();
+  process.exitCode = await deferOnVaultRefusal(main);
 }

@@ -32,6 +32,8 @@ const VAULT_UNAVAILABLE = 3;
 export const VAULT_BUDGET_MS = 25 * 60_000;
 export const VAULT_BLIND_WAITS_MS = [10 * 60_000, 15 * 60_000];
 export const VAULT_MARGIN_MS = 60_000;
+// sysexits EX_TEMPFAIL: the vault could not be asked, so the run is put off.
+export const VAULT_DEFERRED_EXIT = 75;
 
 const BASE32 = `${'ABCDEFGHIJKLM'}${'NOPQRSTUVWXYZ'}234567`;
 const TOTP_PERIOD_MS = 30_000;
@@ -107,6 +109,22 @@ export async function readVault(
       exec,
       wait,
     });
+  }
+}
+
+/**
+ * `main`'s exit code, with a vault that could not be asked told apart from a
+ * real failure, so a watch can leave one put-off run to the next one.
+ */
+export async function deferOnVaultRefusal(main) {
+  try {
+    return await main();
+  } catch (error) {
+    if (error.cause?.code !== VAULT_UNAVAILABLE) {
+      throw error;
+    }
+    console.error(`run deferred: ${error.message}`);
+    return VAULT_DEFERRED_EXIT;
   }
 }
 
