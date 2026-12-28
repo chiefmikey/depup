@@ -85,5 +85,29 @@
       "timestamp": "2026-12-25T08:10:36.877Z",
       "version": "14.1.1-depup.3"
     }
+  },
+  "14.2.0": {
+    "0": {
+      "changes": {
+        "jest-matcher-utils": {
+          "from": "^30.4.1",
+          "to": "^30.5.2"
+        },
+        "pretty-format": {
+          "from": "^30.4.1",
+          "to": "^30.5.1"
+        },
+        "redent": {
+          "from": "^3.0.0",
+          "to": "^4.0.0"
+        }
+      },
+      "depsUpdated": 3,
+      "harness": 4,
+      "smokeTest": "not-importable",
+      "status": "published",
+      "timestamp": "2026-12-28T14:48:07.415Z",
+      "version": "14.2.0-depup.0"
+    }
   }
 }

@@ -229,5 +229,21 @@
       "timestamp": "2026-12-25T08:08:01.036Z",
       "version": "3.2.2-depup.3"
     }
+  },
+  "3.2.3": {
+    "0": {
+      "changes": {
+        "n8ao": {
+          "from": "^2.0.0",
+          "to": "^2.1.2"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-28T14:47:32.104Z",
+      "version": "3.2.3-depup.0"
+    }
   }
 }

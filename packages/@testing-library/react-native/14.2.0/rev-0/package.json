@@ -1,0 +1,133 @@
+{
+  "name": "@depup/testing-library__react-native",
+  "version": "14.2.0-depup.0",
+  "description": "Simple and complete React Native testing utilities that encourage good testing practices. (with updated dependencies)",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "repository": {
+    "type": "git",
+    "url": "https://www.github.com/callstack/react-native-testing-library.git"
+  },
+  "homepage": "https://oss.callstack.com/react-native-testing-library",
+  "author": "Maciej Jastrzębski <mdjastrzebski@gmail.com> (https://github.com/mdjastrzebski), Michał Pierzchała <thymikee@gmail.com> (https://github.com/thymikee)",
+  "contributors": [
+    "Augustin Le Fèvre <augustin.le-fevre@klarna.com> (https://github.com/AugustinLF)",
+    "Pierre Zimmermann <pierrez@nam.tech> (https://github.com/pierrezimmermannbam)",
+    "MattAgn <matthieua@bam.tech> (https://github.com/MattAgn)"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "@testing-library/react-native",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "react-native",
+    "react",
+    "test",
+    "integration"
+  ],
+  "scripts": {
+    "test": "jest",
+    "test:ci": "jest --maxWorkers=2",
+    "test:ci:coverage": "jest --maxWorkers=2 --collectCoverage=true",
+    "test:package": "jest --config jest.package.config.js && tsc -p package-tests/tsconfig.json",
+    "test:codemods": "node scripts/test-codemods.mjs",
+    "docs:generate": "node scripts/generate-package-docs.mjs",
+    "docs:check": "pnpm docs:generate && git diff --exit-code -- docs",
+    "typecheck": "tsc",
+    "typecheck:pre-react-19_2": "tsc -p tsconfig.pre-react-19_2.json",
+    "lint": "oxlint src",
+    "format:check": "oxfmt --check --disable-nested-config .",
+    "format:fix": "oxfmt --write --disable-nested-config .",
+    "validate": "pnpm typecheck && pnpm test && pnpm lint && pnpm format:check",
+    "validate:examples": "pnpm --dir examples/basic validate && pnpm --dir examples/cookbook validate",
+    "validate:all": "pnpm validate && pnpm validate:examples && pnpm docs:check && pnpm --dir website validate",
+    "validate:fix": "pnpm format:fix && pnpm lint --fix && pnpm typecheck && pnpm test -u && pnpm docs:generate",
+    "build": "tsdown",
+    "release": "release-it",
+    "release:next": "release-it --preRelease=rc --npm.tag=next",
+    "release:codemods": "pnpm test:codemods && pnpm dlx codemod@latest publish codemods/v14-async-functions && pnpm dlx codemod@latest publish codemods/v14-update-deps"
+  },
+  "files": [
+    "dist/",
+    "/matchers.js",
+    "/matchers.d.ts",
+    "/pure.js",
+    "/pure.d.ts",
+    "/dont-cleanup-after-each.js",
+    "docs/",
+    "changes.json",
+    "README.md"
+  ],
+  "dependencies": {
+    "jest-matcher-utils": "^30.5.2",
+    "picocolors": "^1.1.1",
+    "pretty-format": "^30.5.1",
+    "redent": "^4.0.0"
+  },
+  "peerDependencies": {
+    "jest": ">=29.0.0",
+    "react": ">=19.0.0",
+    "react-native": ">=0.78",
+    "test-renderer": "^1.0.0"
+  },
+  "peerDependenciesMeta": {
+    "jest": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@babel/core": "^7.29.21",
+    "@babel/runtime": "^7.29.7",
+    "@callstack/oxlint-preset": "^0.2.0",
+    "@jest/globals": "^30.5.2",
+    "@react-native/babel-preset": "0.89.1",
+    "@react-native/jest-preset": "0.89.1",
+    "@release-it/conventional-changelog": "^12.0.2",
+    "@relmify/jest-serializer-strip-ansi": "^1.0.2",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
+    "babel-jest": "^30.5.2",
+    "eslint-plugin-import": "^2.32.0",
+    "expect": "^30.5.2",
+    "jest": "^30.5.2",
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.99.0",
+    "react": "19.3.1",
+    "react-native": "0.89.1",
+    "release-it": "^21.3.0",
+    "test-renderer": "1.3.4",
+    "tsdown": "^0.23.13",
+    "tsrs": "^7.1.0",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  },
+  "packageManager": "pnpm@12.31.0",
+  "engines": {
+    "node": "^22.13.0 || >=24"
+  },
+  "depup": {
+    "changes": {
+      "jest-matcher-utils": {
+        "from": "^30.4.1",
+        "to": "^30.5.2"
+      },
+      "pretty-format": {
+        "from": "^30.4.1",
+        "to": "^30.5.1"
+      },
+      "redent": {
+        "from": "^3.0.0",
+        "to": "^4.0.0"
+      }
+    },
+    "depsUpdated": 3,
+    "originalPackage": "@testing-library/react-native",
+    "originalVersion": "14.2.0",
+    "processedAt": "2026-12-28T14:48:06.191Z",
+    "smokeTest": "not-importable"
+  }
+}

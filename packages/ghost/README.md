@@ -12,7 +12,7 @@ npm install @depup/ghost
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 6.85.2 | **DepUp version**: 6.85.2-depup.0 | **Updated**: 12/28/2026 | **Import test**: passed
+**Original version**: 6.85.2 | **DepUp version**: 6.85.2-depup.1 | **Updated**: 12/28/2026 | **Import test**: passed
 
 ## What changed
 
@@ -42,7 +42,7 @@ working when they were updated:
 | intl-messageformat | 5.4.3 | ^13.0.0 |
 | js-yaml | 4.3.3 | ^5.6.1 |
 | jsdom | 30.1.3 | ^31.3.0 |
-| juice | 11.1.1 | ^12.2.9 |
+| juice | 11.1.1 | ^12.3.0 |
 | mailgun.js | 10.4.0 | ^14.1.2 |
 | mime-types | 2.1.35 | ^3.0.2 |
 | mingo | 2.5.3 | ^7.2.8 |

@@ -502,5 +502,16 @@
       "timestamp": "2026-12-27T16:06:35.293Z",
       "version": "6.5.1-depup.0"
     }
+  },
+  "6.6.1": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-28T14:51:52.612Z",
+      "version": "6.6.1-depup.0"
+    }
   }
 }

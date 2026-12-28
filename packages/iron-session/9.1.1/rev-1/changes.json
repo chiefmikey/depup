@@ -1,0 +1,16 @@
+{
+  "bumped": {
+    "cookie": {
+      "from": "^2.0.1",
+      "to": "^2.0.2"
+    }
+  },
+  "timestamp": "2026-12-28T14:51:11.450Z",
+  "totalUpdated": 1,
+  "held": {
+    "iron-webcrypto": {
+      "kept": "^2.0.0",
+      "tried": "^3.0.0"
+    }
+  }
+}

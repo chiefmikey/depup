@@ -1778,5 +1778,16 @@
       "timestamp": "2026-12-22T16:08:49.787Z",
       "version": "11.1.0-depup.0"
     }
+  },
+  "11.1.2": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-28T14:47:54.807Z",
+      "version": "11.1.2-depup.0"
+    }
   }
 }

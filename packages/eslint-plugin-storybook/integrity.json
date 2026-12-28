@@ -1004,5 +1004,25 @@
       "timestamp": "2026-12-23T00:19:01.718Z",
       "version": "11.1.0-depup.0"
     }
+  },
+  "11.1.2": {
+    "0": {
+      "changes": {
+        "@typescript-eslint/types": {
+          "from": "^8.60.0",
+          "to": "^8.77.0"
+        },
+        "@typescript-eslint/utils": {
+          "from": "^8.60.0",
+          "to": "^8.77.0"
+        }
+      },
+      "depsUpdated": 2,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-28T14:48:16.553Z",
+      "version": "11.1.2-depup.0"
+    }
   }
 }

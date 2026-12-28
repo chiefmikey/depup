@@ -143,6 +143,20 @@
       "status": "published",
       "timestamp": "2026-12-24T00:18:11.520Z",
       "version": "1.6.0-depup.0"
+    },
+    "1": {
+      "changes": {
+        "@oxc-project/types": {
+          "from": "0.164.0",
+          "to": "^0.165.1"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-28T14:47:31.750Z",
+      "version": "1.6.0-depup.1"
     }
   }
 }

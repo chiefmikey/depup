@@ -58,6 +58,26 @@
       "status": "published",
       "timestamp": "2026-12-11T01:59:29.651Z",
       "version": "9.1.1-depup.0"
+    },
+    "1": {
+      "changes": {
+        "cookie": {
+          "from": "^2.0.1",
+          "to": "^2.0.2"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 4,
+      "held": {
+        "iron-webcrypto": {
+          "kept": "^2.0.0",
+          "tried": "^3.0.0"
+        }
+      },
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-28T14:51:12.343Z",
+      "version": "9.1.1-depup.1"
     }
   }
 }

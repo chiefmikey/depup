@@ -3575,6 +3575,36 @@
       "status": "published",
       "timestamp": "2026-12-24T16:06:12.429Z",
       "version": "2.99.0-depup.0"
+    },
+    "1": {
+      "changes": {
+        "@redocly/config": {
+          "from": "^0.94.0",
+          "to": "^0.95.0"
+        },
+        "graphql": {
+          "from": "^16.14.1",
+          "to": "^17.1.0"
+        },
+        "js-yaml": {
+          "from": "^5.2.2",
+          "to": "^5.6.1"
+        },
+        "json-schema-to-ts": {
+          "from": "^3.1.0",
+          "to": "^3.1.1"
+        },
+        "picomatch": {
+          "from": "^4.0.4",
+          "to": "^4.0.7"
+        }
+      },
+      "depsUpdated": 5,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-28T14:47:32.789Z",
+      "version": "2.99.0-depup.1"
     }
   }
 }

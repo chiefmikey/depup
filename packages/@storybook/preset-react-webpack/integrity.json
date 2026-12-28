@@ -2182,5 +2182,21 @@
       "timestamp": "2026-12-25T11:35:46.774Z",
       "version": "11.1.0-depup.5"
     }
+  },
+  "11.1.2": {
+    "0": {
+      "changes": {
+        "webpack": {
+          "from": "5",
+          "to": "^5.114.4"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-28T14:47:43.777Z",
+      "version": "11.1.2-depup.0"
+    }
   }
 }

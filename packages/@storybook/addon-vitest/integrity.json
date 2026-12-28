@@ -279,5 +279,21 @@
       "timestamp": "2026-12-22T16:07:12.892Z",
       "version": "11.1.0-depup.0"
     }
+  },
+  "11.1.2": {
+    "0": {
+      "changes": {
+        "@storybook/icons": {
+          "from": "^2.0.2",
+          "to": "^2.2.0"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-28T14:47:40.136Z",
+      "version": "11.1.2-depup.0"
+    }
   }
 }
