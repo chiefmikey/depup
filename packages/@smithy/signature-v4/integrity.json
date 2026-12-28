@@ -849,5 +849,21 @@
       "timestamp": "2026-12-15T00:24:33.017Z",
       "version": "5.7.6-depup.1"
     }
+  },
+  "5.8.0": {
+    "0": {
+      "changes": {
+        "tslib": {
+          "from": "^2.6.2",
+          "to": "^2.9.1"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-28T16:06:55.594Z",
+      "version": "5.8.0-depup.0"
+    }
   }
 }
