@@ -12,12 +12,13 @@ npm install @depup/testcontainers
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 12.2.4 | **DepUp version**: 12.2.4-depup.0 | **Updated**: 12/26/2026 | **Import test**: passed
+**Original version**: 12.2.4 | **DepUp version**: 12.2.4-depup.1 | **Updated**: 12/28/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
+| async-lock | `^1.5.0` | `^1.6.0` |
 | get-port | `^5.1.1` | `^7.2.0` |
 | ssh2 | `^1.17.0` | `^2.0.0` |
 | tar-fs | `^3.1.4` | `^3.1.5` |

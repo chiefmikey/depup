@@ -122,5 +122,25 @@
       "timestamp": "2026-12-27T00:35:19.642Z",
       "version": "4.8.7-depup.2"
     }
+  },
+  "4.8.8": {
+    "0": {
+      "changes": {
+        "ajv": {
+          "from": "^8.20.0",
+          "to": "^8.21.0"
+        },
+        "ajv-keywords": {
+          "from": "^5.1.0",
+          "to": "^5.2.0"
+        }
+      },
+      "depsUpdated": 2,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-28T08:09:09.304Z",
+      "version": "4.8.8-depup.0"
+    }
   }
 }
