@@ -60,9 +60,10 @@ const MAX_CONSECUTIVE_UNKNOWN = 8;
 export const STUCK_FAILED_REVISIONS = 3;
 const BACKOFF_MS = 30_000;
 const MAX_ATTEMPTS = 4;
-// This many packages in a row refused for rate means the limit is on: stop and
-// leave the rest to the next run. Each one waits 30+60+120 s, and the longest
-// refusal npm was measured to hold is 381 s (2026-12-25), so four is over twice that.
+// This many packages in a row refused for rate (or unreachable) means it is not
+// passing: stop and leave the rest to the next run. Each one waits 30+60+120 s,
+// and the longest refusal npm was measured to hold is 381 s (2026-12-25), so
+// four is over twice that.
 export const MAX_CONSECUTIVE_DEFERRED = 4;
 export const LEDGER_VERSION = 3;
 const REGISTRY = 'https://registry.npmjs.org';
@@ -89,8 +90,20 @@ export function classifyFailure(text) {
   if (/E429|rate.?limit|too many requests/iu.test(text)) {
     return 'rate';
   }
+  // The connection or npm's server failed, not the request. Case matters: the
+  // text carries the package name.
+  if (
+    /ERR_SSL_|ERR_SOCKET_|ECONNRESET|ECONNREFUSED|ETIMEDOUT|EAI_AGAIN|ENOTFOUND|EPIPE|ENETUNREACH|socket hang up|code E50[0234]/u.test(
+      text,
+    )
+  ) {
+    return 'network';
+  }
   return 'unknown';
 }
+
+// Worth another try later: waited out here, then left to the next run.
+const isTransient = (kind) => kind === 'rate' || kind === 'network';
 
 export function emptyLedger(file) {
   return {
@@ -290,7 +303,8 @@ function createCodes(getOtp) {
 }
 
 // One `npm trust` call with the code refreshed on EOTP and a doubling back-off
-// on rate limits. Returns { kind, stdout } with the final kind.
+// on rate limits and dropped connections. Returns { kind, stdout } with the
+// final kind.
 async function call({ args, backoffMs, codes, environment, run }) {
   // One code covers many calls: read the first lazily, refresh only on EOTP.
   if (!codes.current) {
@@ -301,12 +315,12 @@ async function call({ args, backoffMs, codes, environment, run }) {
   for (let attempt = 0; attempt < MAX_ATTEMPTS; attempt += 1) {
     if (result.kind === 'otp') {
       await codes.refresh();
-    } else if (result.kind === 'rate') {
+    } else if (isTransient(result.kind)) {
       await sleep(wait);
       wait *= 2;
     }
     result = await run({ args, environment, otp: codes.current });
-    if (result.kind !== 'otp' && result.kind !== 'rate') {
+    if (result.kind !== 'otp' && !isTransient(result.kind)) {
       return result;
     }
   }
@@ -445,7 +459,7 @@ function countKey({ kind, rearm }) {
   if (kind === 'missing') {
     return 'missing';
   }
-  if (kind === 'rate') {
+  if (isTransient(kind)) {
     return 'deferred';
   }
   if (!isRegistered(kind)) {
@@ -463,7 +477,7 @@ function recordOutcome({ counts, file, kind, ledger, name, rearm }) {
     ledger.armed[name] = { at: new Date().toISOString(), file };
   } else if (kind === 'missing') {
     ledger.missing.push(name);
-  } else if (kind !== 'rate') {
+  } else if (!isTransient(kind)) {
     console.error(`${kind} failure: ${name} ${file}`);
   }
 }
@@ -549,15 +563,17 @@ async function armAll({
     const rearm = Boolean(ledger.armed[name]);
     const kind = await armOne({ ...calls, name, rearm });
     recordOutcome({ counts, file, kind, ledger, name, rearm });
-    deferredRun = kind === 'rate' ? deferredRun + 1 : 0;
-    unknownRun = isKnownOutcome(kind) || kind === 'rate' ? 0 : unknownRun + 1;
+    deferredRun = isTransient(kind) ? deferredRun + 1 : 0;
+    unknownRun = isKnownOutcome(kind) || isTransient(kind) ? 0 : unknownRun + 1;
     await writeLedger(ledgerFile, ledger);
     if (unknownRun >= MAX_CONSECUTIVE_UNKNOWN) {
       console.error('stopping: too many consecutive unknown failures');
       return;
     }
     if (deferredRun >= MAX_CONSECUTIVE_DEFERRED) {
-      console.error('stopping: npm is rate limiting; the next run continues');
+      console.error(
+        'stopping: npm is rate limiting or unreachable; the next run continues',
+      );
       return;
     }
     await sleep(sleepMs);
@@ -576,8 +592,8 @@ const emptyCounts = () => ({
 });
 
 /**
- * Red on a failure, or when the rate limit let nothing at all through: a few
- * deferred packages are normal, a run that armed none is not.
+ * Red on a failure, or when rate limits or the network let nothing at all
+ * through: a few deferred packages are normal, a run that armed none is not.
  */
 export function exitCode({ armed, deferred, exists, failed, rearmed }) {
   return failed > 0 || (deferred > 0 && armed + exists + rearmed === 0) ? 1 : 0;

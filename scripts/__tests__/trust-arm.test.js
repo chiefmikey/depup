@@ -134,6 +134,9 @@ describe('classifyFailure', () => {
     ['npm error code E409 conflict', 'exists'],
     ['npm error code E404', 'missing'],
     ['npm error code E429', 'rate'],
+    ['npm error code ERR_SSL_TLSV1_ALERT_DECODE_ERROR', 'network'],
+    ['npm error code ECONNRESET', 'network'],
+    ['npm error code E503', 'network'],
     ['something exploded', 'unknown'],
   ])('%s -> %s', (text, kind) => {
     expect(classifyFailure(text)).toBe(kind);
@@ -716,6 +719,33 @@ describe('rate limits', () => {
     expect(counts.failed).toBe(0);
     expect(counts.deferred).toBe(MAX_CONSECUTIVE_DEFERRED);
     expect(calls).toHaveLength(MAX_CONSECUTIVE_DEFERRED * 4);
+    expect(readJson(ledgerFile).armed).toStrictEqual({});
+  });
+
+  it('retries a dropped connection and arms the package', async () => {
+    const { calls, run } = makeRun((_arguments, index) => ({
+      kind: index === 0 ? 'network' : 'ok',
+      stdout: '',
+    }));
+    const counts = await armWith({
+      ledgerFile: newLedgerFile(),
+      needs: ['@depup/a'],
+      run,
+    });
+
+    expect(counts).toMatchObject({ armed: 1, deferred: 0, failed: 0 });
+    expect(calls).toHaveLength(2);
+  });
+
+  it('leaves a package npm stays unreachable for to the next run', async () => {
+    const ledgerFile = newLedgerFile();
+    jest.spyOn(console, 'error').mockImplementation(() => {});
+    const { run } = makeRun(() => ({ kind: 'network', stdout: '' }));
+    const counts = await armWith({ ledgerFile, needs, run });
+
+    expect(counts.failed).toBe(0);
+    expect(counts.deferred).toBe(MAX_CONSECUTIVE_DEFERRED);
+    expect(exitCode(counts)).toBe(1);
     expect(readJson(ledgerFile).armed).toStrictEqual({});
   });
 
