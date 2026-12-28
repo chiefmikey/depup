@@ -794,6 +794,20 @@
       "status": "published",
       "timestamp": "2026-12-28T00:20:18.077Z",
       "version": "29.18.14-depup.0"
+    },
+    "1": {
+      "changes": {
+        "@typescript-eslint/utils": {
+          "from": "^8.0.0",
+          "to": "^8.78.0"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-28T17:21:40.659Z",
+      "version": "29.18.14-depup.1"
     }
   }
 }
