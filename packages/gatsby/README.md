@@ -12,7 +12,7 @@ npm install @depup/gatsby
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 5.16.2 | **DepUp version**: 5.16.2-depup.7 | **Updated**: 12/28/2026 | **Import test**: passed
+**Original version**: 5.16.2 | **DepUp version**: 5.16.2-depup.8 | **Updated**: 12/29/2026 | **Import test**: passed
 
 ## What changed
 
@@ -41,8 +41,8 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @parcel/core | `2.8.3` | `^2.16.4` |
 | @pmmmwh/react-refresh-webpack-plugin | `0.5` | `^0.6.3` |
 | @types/http-proxy | `^1.17.11` | `^1.17.17` |
-| @typescript-eslint/eslint-plugin | `^5.60.1` | `^8.78.0` |
-| @typescript-eslint/parser | `^5.60.1` | `^8.78.0` |
+| @typescript-eslint/eslint-plugin | `^5.60.1` | `^8.79.0` |
+| @typescript-eslint/parser | `^5.60.1` | `^8.79.0` |
 | @vercel/webpack-asset-relocator-loader | `1.7.3` | `^1.11.0` |
 | acorn-loose | `^8.3.0` | `^8.5.2` |
 | acorn-walk | `^8.2.0` | `^8.3.5` |
@@ -82,7 +82,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | fastq | `^1.15.0` | `^1.20.5` |
 | find-cache-dir | `^3.3.2` | `^6.0.0` |
 | fs-extra | `^11.2.0` | `^11.4.1` |
-| glob | `^7.2.3` | `^15.0.17` |
+| glob | `^7.2.3` | `^15.0.18` |
 | globby | `^11.1.0` | `^17.0.0` |
 | got | `^11.8.6` | `^16.3.2` |
 | graphql | `^16.7.1` | `^17.1.0` |

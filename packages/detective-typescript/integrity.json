@@ -162,19 +162,6 @@
     }
   },
   "15.0.1": {
-    "18": {
-      "changes": {
-        "@typescript-eslint/typescript-estree": {
-          "from": "^8.62.1",
-          "to": "^8.71.0"
-        }
-      },
-      "depsUpdated": 1,
-      "smokeTest": "passed",
-      "status": "published",
-      "timestamp": "2026-09-29T00:35:31.083Z",
-      "version": "15.0.1-depup.18"
-    },
     "19": {
       "changes": {
         "@typescript-eslint/typescript-estree": {
@@ -227,6 +214,20 @@
       "status": "published",
       "timestamp": "2026-12-28T17:21:38.236Z",
       "version": "15.0.1-depup.22"
+    },
+    "23": {
+      "changes": {
+        "@typescript-eslint/typescript-estree": {
+          "from": "^8.62.1",
+          "to": "^8.79.0"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-29T00:23:50.095Z",
+      "version": "15.0.1-depup.23"
     }
   }
 }

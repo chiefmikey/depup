@@ -12,22 +12,22 @@ npm install @depup/turbo__workspaces
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 2.11.17 | **DepUp version**: 2.11.17-depup.3 | **Updated**: 12/25/2026 | **Import test**: passed
+**Original version**: 2.11.18 | **DepUp version**: 2.11.18-depup.0 | **Updated**: 12/29/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @inquirer/prompts | `^7.10.1` | `^10.0.2` |
-| commander | `10.0.0` | `^15.1.0` |
+| @inquirer/prompts | `7.10.1` | `^10.0.3` |
+| commander | `11.1.0` | `^15.1.0` |
 | execa | `5.1.1` | `^10.2.1` |
 | fast-glob | `3.2.12` | `^3.3.3` |
-| fs-extra | `10.1.0` | `^11.4.1` |
+| fs-extra | `11.1.1` | `^11.4.1` |
 | gradient-string | `2.0.1` | `^3.0.0` |
-| js-yaml | `4.3.2` | `^5.6.1` |
+| js-yaml | `4.3.2` | `^5.6.2` |
 | ora | `4.1.1` | `^10.0.0` |
 | picocolors | `1.0.1` | `^1.1.1` |
-| semver | `7.6.2` | `^7.8.6` |
+| semver | `7.7.3` | `^7.8.6` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/turbo__workspaces&labels=bug).
