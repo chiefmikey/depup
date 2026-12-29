@@ -1,0 +1,15 @@
+{
+  "bumped": {},
+  "timestamp": "2026-12-29T16:06:25.747Z",
+  "totalUpdated": 0,
+  "held": {
+    "@babel/runtime": {
+      "kept": "^7.29.20",
+      "tried": "^8.1.8"
+    },
+    "compute-scroll-into-view": {
+      "kept": "^3.2.2",
+      "tried": "^4.0.0"
+    }
+  }
+}

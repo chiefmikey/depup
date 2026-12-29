@@ -9,5 +9,16 @@
       "timestamp": "2026-12-27T00:30:39.819Z",
       "version": "1.0.11-depup.0"
     }
+  },
+  "1.0.13": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "harness": 4,
+      "smokeTest": "not-importable",
+      "status": "published",
+      "timestamp": "2026-12-29T16:06:18.021Z",
+      "version": "1.0.13-depup.0"
+    }
   }
 }

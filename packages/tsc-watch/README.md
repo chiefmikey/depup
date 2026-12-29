@@ -12,15 +12,11 @@ npm install @depup/tsc-watch
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 7.2.1 | **DepUp version**: 7.2.1-depup.28 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 8.0.0 | **DepUp version**: 8.0.0-depup.0 | **Updated**: 12/29/2026 | **Import test**: passed
 
 ## What changed
 
-| Dependency | Original | Updated |
-|------------|----------|--------|
-| cross-spawn | `^7.0.6` | `^8.0.0` |
-| string-argv | `^0.3.2` | `^0.4.0` |
-
+No dependencies were updated (all already at latest).
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/tsc-watch&labels=bug).
 

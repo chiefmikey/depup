@@ -587,5 +587,26 @@
       "timestamp": "2026-12-29T00:23:51.048Z",
       "version": "9.7.6-depup.0"
     }
+  },
+  "9.7.7": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "harness": 4,
+      "held": {
+        "@babel/runtime": {
+          "kept": "^7.29.20",
+          "tried": "^8.1.8"
+        },
+        "compute-scroll-into-view": {
+          "kept": "^3.2.2",
+          "tried": "^4.0.0"
+        }
+      },
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-29T16:06:27.066Z",
+      "version": "9.7.7-depup.0"
+    }
   }
 }
