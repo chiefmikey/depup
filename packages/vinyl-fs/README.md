@@ -12,14 +12,22 @@ npm install @depup/vinyl-fs
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 4.0.2 | **DepUp version**: 4.0.2-depup.5 | **Updated**: 10/9/2026 | **Import test**: passed
+**Original version**: 4.0.2 | **DepUp version**: 4.0.2-depup.6 | **Updated**: 12/29/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| iconv-lite | `^0.6.3` | `^0.7.3` |
+| glob-stream | `^8.0.3` | `^8.0.4` |
+| graceful-fs | `^4.2.11` | `^4.2.12` |
 | streamx | `^2.14.0` | `^2.28.1` |
+
+These stay at the range the original declares, because the package stopped
+working when they were updated:
+
+| Dependency | Kept | Not applied |
+|------------|------|-------------|
+| iconv-lite | ^0.6.3 | ^1.1.0 |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/vinyl-fs&labels=bug).

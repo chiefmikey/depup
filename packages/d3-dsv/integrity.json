@@ -127,6 +127,28 @@
       "status": "published",
       "timestamp": "2026-12-11T08:15:18.663Z",
       "version": "3.0.2-depup.0"
+    },
+    "1": {
+      "changes": {
+        "commander": {
+          "from": "7",
+          "to": "^15.1.0"
+        },
+        "iconv-lite": {
+          "from": "0.6",
+          "to": "^1.1.0"
+        },
+        "rw": {
+          "from": "1",
+          "to": "^1.3.3"
+        }
+      },
+      "depsUpdated": 3,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-29T00:23:32.070Z",
+      "version": "3.0.2-depup.1"
     }
   }
 }

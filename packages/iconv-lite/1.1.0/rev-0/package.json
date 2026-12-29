@@ -1,0 +1,123 @@
+{
+  "name": "@depup/iconv-lite",
+  "description": "Convert character encodings in pure javascript. (with updated dependencies)",
+  "version": "1.1.0-depup.0",
+  "license": "MIT",
+  "keywords": [
+    "iconv-lite",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "iconv",
+    "convert",
+    "charset",
+    "icu"
+  ],
+  "files": [
+    "dist/",
+    "changes.json",
+    "README.md"
+  ],
+  "author": "Alexander Shtuchkin <ashtuchkin@gmail.com>",
+  "main": "./dist/lib/index-node.js",
+  "typings": "./dist/lib/index-node.d.ts",
+  "homepage": "https://github.com/pillarjs/iconv-lite",
+  "bugs": "https://github.com/pillarjs/iconv-lite/issues",
+  "funding": {
+    "type": "opencollective",
+    "url": "https://opencollective.com/express"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pillarjs/iconv-lite.git"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "prebuild": "node --input-type=module -e \"import { rmSync } from 'node:fs'; rmSync('dist', { recursive: true, force: true })\"",
+    "build": "tsc -p tsconfig.build.json && tsc -p tsconfig.build.json --emitDeclarationOnly --removeComments false",
+    "presize": "npm run build",
+    "size": "size-limit",
+    "typecheck": "tsc -p tsconfig.json",
+    "lint": "eslint",
+    "lint:fix": "eslint --fix",
+    "generate": "npm run generate --workspaces --if-present",
+    "test": "vitest run",
+    "test:node": "vitest run --project node",
+    "test:web": "vitest run --project web",
+    "test:ci": "vitest run --coverage",
+    "test:cov": "vitest run --coverage",
+    "test:performance": "vitest bench --run --config vitest.bench.config.ts",
+    "test:performance:check": "vitest run --config vitest.bench.config.ts",
+    "test:browser": "vitest run --config vitest.browser.config.ts",
+    "test:wpt": "node test/wpt/run.ts"
+  },
+  "browser": {
+    "./dist/lib/index-node.js": "./dist/lib/index-web.js"
+  },
+  "devDependencies": {
+    "@exodus/bytes": "1.16.0",
+    "@size-limit/preset-small-lib": "^14.3.0",
+    "@types/iconv": "^3.0.4",
+    "@types/node": "^24.10.3",
+    "@types/unorm": "^1.3.31",
+    "@vitest/browser-playwright": "^5.1.0",
+    "@vitest/coverage-v8": "^5.1.0",
+    "eslint": "^9.0.0",
+    "iconv": "^3.0.1",
+    "iconv-lite-npm": "npm:iconv-lite@0.7.3",
+    "iconv-nano": "0.0.22",
+    "neostandard": "^0.12.0",
+    "playwright": "^1.58.0",
+    "size-limit": "^14.3.0",
+    "typescript": "~6.0.3",
+    "unorm": "^1.6.0",
+    "vite": "^8.3.6",
+    "vitest": "^5.1.0",
+    "wpt-runner": "^7.0.0"
+  },
+  "workspaces": [
+    "generation"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "browser": {
+        "types": "./dist/lib/index-web.d.ts",
+        "default": "./dist/lib/index-web.js"
+      },
+      "node": {
+        "types": "./dist/lib/index-node.d.ts",
+        "default": "./dist/lib/index-node.js"
+      },
+      "default": {
+        "types": "./dist/lib/index-web.d.ts",
+        "default": "./dist/lib/index-web.js"
+      }
+    },
+    "./web": {
+      "types": "./dist/lib/index-web.d.ts",
+      "default": "./dist/lib/index-web.js"
+    },
+    "./codecs": {
+      "types": "./dist/lib/index-codecs.d.ts",
+      "default": "./dist/lib/index-codecs.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "allowScripts": {
+    "iconv": true
+  },
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "iconv-lite",
+    "originalVersion": "1.1.0",
+    "processedAt": "2026-12-29T00:24:30.257Z",
+    "smokeTest": "passed"
+  }
+}

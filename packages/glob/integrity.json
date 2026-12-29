@@ -185,5 +185,21 @@
       "timestamp": "2026-12-28T00:21:00.020Z",
       "version": "15.0.17-depup.0"
     }
+  },
+  "15.0.18": {
+    "0": {
+      "changes": {
+        "minimatch": {
+          "from": "^11.0.29",
+          "to": "^11.0.30"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-29T00:24:32.146Z",
+      "version": "15.0.18-depup.0"
+    }
   }
 }

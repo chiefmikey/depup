@@ -557,6 +557,40 @@
       "status": "published",
       "timestamp": "2026-12-16T16:06:31.052Z",
       "version": "20.6.0-depup.0"
+    },
+    "1": {
+      "changes": {
+        "@azure/core-auth": {
+          "from": "^1.10.1",
+          "to": "^1.11.0"
+        },
+        "@azure/keyvault-keys": {
+          "from": "^4.10.2",
+          "to": "^4.11.0"
+        },
+        "@types/node": {
+          "from": ">=22",
+          "to": "^26.6.12"
+        },
+        "bl": {
+          "from": "^6.1.4",
+          "to": "^7.0.21"
+        },
+        "iconv-lite": {
+          "from": "^0.7.0",
+          "to": "^1.1.0"
+        },
+        "js-md4": {
+          "from": "^0.3.2",
+          "to": "^0.5.0"
+        }
+      },
+      "depsUpdated": 6,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-29T00:24:57.670Z",
+      "version": "20.6.0-depup.1"
     }
   }
 }

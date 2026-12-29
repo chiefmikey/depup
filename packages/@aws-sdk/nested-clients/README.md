@@ -12,14 +12,12 @@ npm install @depup/aws-sdk__nested-clients
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.998.10 | **DepUp version**: 3.998.10-depup.4 | **Updated**: 12/28/2026 | **Import test**: not-importable
+**Original version**: 3.998.11 | **DepUp version**: 3.998.11-depup.0 | **Updated**: 12/29/2026 | **Import test**: not-importable
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @smithy/core | `^3.43.2` | `^3.44.0` |
-| @smithy/types | `^4.21.0` | `^4.22.0` |
 | tslib | `^2.6.2` | `^2.9.1` |
 
 
