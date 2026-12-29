@@ -12,14 +12,14 @@ npm install @depup/webpack-dev-middleware
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 8.9.1 | **DepUp version**: 8.9.1-depup.0 | **Updated**: 12/18/2026 | **Import test**: passed
+**Original version**: 8.10.0 | **DepUp version**: 8.10.0-depup.0 | **Updated**: 12/29/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | memfs | `^4.68.2` | `^4.80.1` |
-| schema-utils | `^4.8.6` | `^4.8.7` |
+| schema-utils | `^4.8.6` | `^4.8.8` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/webpack-dev-middleware&labels=bug).

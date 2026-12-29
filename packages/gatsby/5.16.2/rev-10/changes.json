@@ -94,11 +94,11 @@
     },
     "@typescript-eslint/eslint-plugin": {
       "from": "^5.60.1",
-      "to": "^8.77.0"
+      "to": "^8.79.0"
     },
     "@typescript-eslint/parser": {
       "from": "^5.60.1",
-      "to": "^8.77.0"
+      "to": "^8.79.0"
     },
     "@vercel/webpack-asset-relocator-loader": {
       "from": "1.7.3",
@@ -190,7 +190,7 @@
     },
     "detect-port": {
       "from": "^1.5.1",
-      "to": "^2.1.0"
+      "to": "^2.1.1"
     },
     "dotenv": {
       "from": "^8.6.0",
@@ -258,7 +258,7 @@
     },
     "glob": {
       "from": "^7.2.3",
-      "to": "^15.0.12"
+      "to": "^15.0.19"
     },
     "globby": {
       "from": "^11.1.0",
@@ -270,7 +270,7 @@
     },
     "graphql": {
       "from": "^16.7.1",
-      "to": "^17.1.0"
+      "to": "^17.2.0"
     },
     "graphql-compose": {
       "from": "^9.0.10",
@@ -314,7 +314,7 @@
     },
     "memoizee": {
       "from": "^0.4.15",
-      "to": "^0.4.18"
+      "to": "^0.4.19"
     },
     "micromatch": {
       "from": "^4.0.5",
@@ -346,7 +346,7 @@
     },
     "node-html-parser": {
       "from": "^7.1.0",
-      "to": "^9.0.23"
+      "to": "^9.0.25"
     },
     "p-defer": {
       "from": "^3.0.0",
@@ -422,7 +422,7 @@
     },
     "style-to-object": {
       "from": "^0.4.1",
-      "to": "^2.0.3"
+      "to": "^2.0.4"
     },
     "terser-webpack-plugin": {
       "from": "^5.3.9",
@@ -438,11 +438,11 @@
     },
     "webpack": {
       "from": "~5.98.0",
-      "to": "^5.114.4"
+      "to": "^5.114.5"
     },
     "webpack-dev-middleware": {
       "from": "^5.3.4",
-      "to": "^8.9.1"
+      "to": "^8.10.0"
     },
     "webpack-merge": {
       "from": "^5.9.0",
@@ -457,6 +457,6 @@
       "to": "^0.9.0"
     }
   },
-  "timestamp": "2026-12-25T11:38:59.862Z",
+  "timestamp": "2026-12-29T16:07:16.718Z",
   "totalUpdated": 114
 }
