@@ -107,5 +107,25 @@
       "timestamp": "2026-12-29T00:23:34.469Z",
       "version": "1.6.29-depup.2"
     }
+  },
+  "1.6.30": {
+    "0": {
+      "changes": {
+        "@typescript-eslint/scope-manager": {
+          "from": "^8.71.2",
+          "to": "^8.79.0"
+        },
+        "@typescript-eslint/utils": {
+          "from": "^8.71.2",
+          "to": "^8.79.0"
+        }
+      },
+      "depsUpdated": 2,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-29T08:08:13.015Z",
+      "version": "1.6.30-depup.0"
+    }
   }
 }

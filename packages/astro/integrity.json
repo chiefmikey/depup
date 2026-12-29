@@ -13561,6 +13561,64 @@
       "status": "published",
       "timestamp": "2026-12-29T00:23:42.273Z",
       "version": "7.5.4-depup.0"
+    },
+    "1": {
+      "changes": {
+        "@clack/prompts": {
+          "from": "^1.9.0",
+          "to": "^1.9.1"
+        },
+        "diff": {
+          "from": "^9.0.0",
+          "to": "^10.0.1"
+        },
+        "es-module-lexer": {
+          "from": "^3.0.5",
+          "to": "^3.0.6"
+        },
+        "magic-string": {
+          "from": "^1.4.5",
+          "to": "^1.5.4"
+        },
+        "magicast": {
+          "from": "^0.5.5",
+          "to": "^0.6.1"
+        },
+        "package-manager-detector": {
+          "from": "^1.10.0",
+          "to": "^1.11.0"
+        },
+        "rolldown": {
+          "from": "~1.5.0",
+          "to": "^1.6.0"
+        },
+        "shiki": {
+          "from": "^4.6.1",
+          "to": "^4.8.3"
+        },
+        "tinyclip": {
+          "from": "^1.0.3",
+          "to": "^1.0.4"
+        },
+        "tinyexec": {
+          "from": "^1.5.1",
+          "to": "^1.6.0"
+        },
+        "unstorage": {
+          "from": "^1.17.6",
+          "to": "^2.0.0-beta.0"
+        },
+        "vite": {
+          "from": "^8.4.2",
+          "to": "^8.4.6"
+        }
+      },
+      "depsUpdated": 12,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-29T08:08:20.333Z",
+      "version": "7.5.4-depup.1"
     }
   }
 }
