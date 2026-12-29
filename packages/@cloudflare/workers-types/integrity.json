@@ -1171,5 +1171,16 @@
       "timestamp": "2026-12-25T08:08:23.235Z",
       "version": "5.20261223.1-depup.1"
     }
+  },
+  "5.20261225.1": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "harness": 4,
+      "smokeTest": "not-importable",
+      "status": "published",
+      "timestamp": "2026-12-29T08:07:50.797Z",
+      "version": "5.20261225.1-depup.0"
+    }
   }
 }

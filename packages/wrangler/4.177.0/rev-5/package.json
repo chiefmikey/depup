@@ -1,6 +1,6 @@
 {
   "name": "@depup/wrangler",
-  "version": "4.177.0-depup.0",
+  "version": "4.177.0-depup.5",
   "description": "Command-line interface for all things Cloudflare Workers (with updated dependencies)",
   "keywords": [
     "wrangler",
@@ -76,17 +76,17 @@
   "dependencies": {
     "@cloudflare/kv-asset-handler": "0.5.1",
     "@cloudflare/unenv-preset": "2.16.2",
-    "@cloudflare/workers-types": "5.20261217.1",
+    "@cloudflare/workers-types": "^5.20261225.1",
     "@cloudflare/workers-utils": "0.67.1",
     "@cspotcode/source-map-support": "0.8.1",
     "@types/yargs": "^17.0.35",
-    "devtools-protocol": "^0.0.1779893",
+    "devtools-protocol": "^0.0.1783413",
     "esbuild": "0.28.2",
     "miniflare": "5.20261217.1",
     "path-to-regexp": "^9.0.1",
     "undici": "^8.14.1",
     "unenv": "2.0.0-rc.24",
-    "workerd": "1.20261217.1"
+    "workerd": "^1.20261225.1"
   },
   "devDependencies": {
     "@aws-sdk/client-s3": "^3.721.0",
@@ -215,13 +215,17 @@
   },
   "depup": {
     "changes": {
+      "@cloudflare/workers-types": {
+        "from": "5.20261217.1",
+        "to": "^5.20261225.1"
+      },
       "@types/yargs": {
         "from": "17.0.24",
         "to": "^17.0.35"
       },
       "devtools-protocol": {
         "from": "0.0.1182435",
-        "to": "^0.0.1779893"
+        "to": "^0.0.1783413"
       },
       "path-to-regexp": {
         "from": "6.3.0",
@@ -230,12 +234,16 @@
       "undici": {
         "from": "8.13.1",
         "to": "^8.14.1"
+      },
+      "workerd": {
+        "from": "1.20261217.1",
+        "to": "^1.20261225.1"
       }
     },
-    "depsUpdated": 4,
+    "depsUpdated": 6,
     "originalPackage": "wrangler",
     "originalVersion": "4.177.0",
-    "processedAt": "2026-12-22T16:07:50.378Z",
-    "smokeTest": "failed"
+    "processedAt": "2026-12-29T08:10:11.247Z",
+    "smokeTest": "passed"
   }
 }

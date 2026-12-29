@@ -1,7 +1,7 @@
 {
   "name": "@depup/mswjs__data",
   "description": "Data modeling and relation library for testing JavaScript applications. (with updated dependencies)",
-  "version": "0.16.2-depup.60",
+  "version": "0.16.2-depup.65",
   "main": "lib/index.js",
   "typings": "lib/index.d.ts",
   "author": "Artem Zakharchenko",
@@ -41,19 +41,19 @@
     "vitest": "^0.34.6"
   },
   "dependencies": {
-    "@types/lodash": "^4.17.24",
+    "@types/lodash": "^4.17.28",
     "@types/md5": "^2.3.6",
     "@types/pluralize": "^0.0.33",
     "@types/uuid": "^11.0.0",
     "date-fns": "^4.4.0",
     "debug": "^4.4.3",
-    "graphql": "^17.0.2",
+    "graphql": "^17.2.0",
     "lodash": "^4.18.1",
     "md5": "^2.3.0",
     "outvariant": "^1.4.3",
     "pluralize": "^8.0.0",
     "strict-event-emitter": "^0.5.1",
-    "uuid": "^14.0.1"
+    "uuid": "^14.0.3"
   },
   "optionalDependencies": {
     "msw": "^2.0.8"
@@ -75,7 +75,7 @@
     "changes": {
       "@types/lodash": {
         "from": "^4.14.172",
-        "to": "^4.17.24"
+        "to": "^4.17.28"
       },
       "@types/md5": {
         "from": "^2.3.0",
@@ -99,7 +99,7 @@
       },
       "graphql": {
         "from": "^16.8.1",
-        "to": "^17.0.2"
+        "to": "^17.2.0"
       },
       "lodash": {
         "from": "^4.17.21",
@@ -115,13 +115,13 @@
       },
       "uuid": {
         "from": "^8.3.1",
-        "to": "^14.0.1"
+        "to": "^14.0.3"
       }
     },
     "depsUpdated": 11,
     "originalPackage": "@mswjs/data",
     "originalVersion": "0.16.2",
-    "processedAt": "2026-07-12T00:25:21.869Z",
-    "smokeTest": "failed"
+    "processedAt": "2026-12-29T08:07:52.781Z",
+    "smokeTest": "passed"
   }
 }

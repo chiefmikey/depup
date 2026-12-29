@@ -12,7 +12,7 @@ npm install @depup/nuxt__kit
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 4.7.1 | **DepUp version**: 4.7.1-depup.2 | **Updated**: 12/20/2026 | **Import test**: passed
+**Original version**: 4.7.1 | **DepUp version**: 4.7.1-depup.3 | **Updated**: 12/29/2026 | **Import test**: passed
 
 ## What changed
 
@@ -20,7 +20,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 |------------|----------|--------|
 | exsolve | `^1.2.0` | `^1.3.1` |
 | ignore | `^7.0.17` | `^7.0.18` |
-| package-manager-detector | `^1.9.0` | `^1.10.0` |
+| package-manager-detector | `^1.9.0` | `^1.11.0` |
 | tinyexec | `^1.4.0` | `^1.6.0` |
 
 

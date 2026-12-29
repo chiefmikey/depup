@@ -12,7 +12,7 @@ npm install @depup/mswjs__data
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 0.16.2 | **DepUp version**: 0.16.2-depup.64 | **Updated**: 12/11/2026 | **Import test**: failed
+**Original version**: 0.16.2 | **DepUp version**: 0.16.2-depup.65 | **Updated**: 12/29/2026 | **Import test**: passed
 
 ## What changed
 
@@ -24,7 +24,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @types/uuid | `^8.3.0` | `^11.0.0` |
 | date-fns | `^2.21.1` | `^4.4.0` |
 | debug | `^4.3.1` | `^4.4.3` |
-| graphql | `^16.8.1` | `^17.1.0` |
+| graphql | `^16.8.1` | `^17.2.0` |
 | lodash | `^4.17.21` | `^4.18.1` |
 | outvariant | `^1.2.1` | `^1.4.3` |
 | strict-event-emitter | `^0.5.0` | `^0.5.1` |
