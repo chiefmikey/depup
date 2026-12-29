@@ -12,23 +12,17 @@ npm install @depup/acme-client
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 5.4.0 | **DepUp version**: 5.4.0-depup.15 | **Updated**: 12/28/2026 | **Import test**: passed
+**Original version**: 5.4.0 | **DepUp version**: 5.4.0-depup.16 | **Updated**: 12/29/2026 | **Import test**: failed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
+| @peculiar/x509 | `^1.11.0` | `^3.1.1` |
+| asn1js | `^3.0.5` | `^4.1.0` |
 | axios | `^1.7.2` | `^1.23.0` |
 | debug | `^4.3.5` | `^4.4.3` |
-| node-forge | `^1.3.1` | `^1.5.0` |
-
-These stay at the range the original declares, because the package stopped
-working when they were updated:
-
-| Dependency | Kept | Not applied |
-|------------|------|-------------|
-| @peculiar/x509 | ^1.11.0 | ^3.1.0 |
-| asn1js | ^3.0.5 | ^4.1.0 |
+| node-forge | `^1.3.1` | `^1.6.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/acme-client&labels=bug).
