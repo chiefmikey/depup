@@ -290,5 +290,25 @@
       "timestamp": "2026-12-26T16:06:20.653Z",
       "version": "9.1.2-depup.0"
     }
+  },
+  "9.1.4": {
+    "0": {
+      "changes": {
+        "debug": {
+          "from": "^4.3.4",
+          "to": "^4.4.3"
+        },
+        "quickjs-wasi": {
+          "from": "^3.11.0",
+          "to": "^3.11.1"
+        }
+      },
+      "depsUpdated": 2,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-29T08:08:37.680Z",
+      "version": "9.1.4-depup.0"
+    }
   }
 }
