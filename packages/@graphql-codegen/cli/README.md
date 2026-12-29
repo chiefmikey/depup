@@ -12,7 +12,7 @@ npm install @depup/graphql-codegen__cli
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 8.0.0 | **DepUp version**: 8.0.0-depup.6 | **Updated**: 12/21/2026 | **Import test**: passed
+**Original version**: 8.0.1 | **DepUp version**: 8.0.1-depup.0 | **Updated**: 12/29/2026 | **Import test**: passed
 
 ## What changed
 
@@ -21,7 +21,6 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @babel/generator | `^7.18.13` | `^8.1.9` |
 | @babel/template | `^7.18.10` | `^8.1.5` |
 | @babel/types | `^7.18.13` | `^8.1.8` |
-| @graphql-codegen/client-preset | `^7.0.0` | `^7.0.1` |
 | @graphql-tools/apollo-engine-loader | `^9.0.2` | `^9.0.11` |
 | @graphql-tools/code-file-loader | `^9.0.3` | `^9.1.4` |
 | @graphql-tools/git-loader | `^9.0.3` | `^9.0.12` |
@@ -30,9 +29,8 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @graphql-tools/json-file-loader | `^9.0.2` | `^9.0.11` |
 | @graphql-tools/load | `^9.0.2` | `^9.1.5` |
 | @graphql-tools/merge | `^10.0.2` | `^10.0.11` |
-| @graphql-tools/url-loader | `^10.0.2` | `^10.2.0` |
 | @graphql-tools/utils | `^13.0.2` | `^13.2.4` |
-| @inquirer/prompts | `^8.3.2` | `^10.0.1` |
+| @inquirer/prompts | `^8.3.2` | `^10.0.3` |
 | @whatwg-node/fetch | `^0.10.0` | `^0.12.1` |
 | chalk | `^5.6.0` | `^6.0.1` |
 | cosmiconfig | `^9.0.0` | `^10.0.1` |
@@ -43,7 +41,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | listr2 | `^10.2.1` | `^12.1.0` |
 | log-symbols | `^7.0.0` | `^7.0.1` |
 | micromatch | `^4.0.5` | `^4.0.8` |
-| shell-quote | `^1.7.3` | `^1.12.0` |
+| shell-quote | `^1.7.3` | `^1.12.1` |
 | ts-log | `^3.0.0` | `^3.0.3` |
 | tslib | `^2.4.0` | `^2.9.1` |
 | yaml | `^2.3.1` | `^2.9.1` |

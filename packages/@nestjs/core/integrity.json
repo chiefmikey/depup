@@ -611,5 +611,22 @@
       "timestamp": "2026-12-25T11:34:23.884Z",
       "version": "12.7.6-depup.5"
     }
+  },
+  "12.8.0": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "harness": 4,
+      "held": {
+        "path-to-regexp": {
+          "kept": "8.4.2",
+          "tried": "^9.0.1"
+        }
+      },
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-29T16:06:24.595Z",
+      "version": "12.8.0-depup.0"
+    }
   }
 }

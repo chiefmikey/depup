@@ -12,12 +12,12 @@ npm install @depup/nestjs__core
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 12.7.6 | **DepUp version**: 12.7.6-depup.5 | **Updated**: 12/25/2026 | **Import test**: passed
+**Original version**: 12.8.0 | **DepUp version**: 12.8.0-depup.0 | **Updated**: 12/29/2026 | **Import test**: passed
 
 ## What changed
 
 These stay at the range the original declares, because the package stopped
-importing when they were updated:
+working when they were updated:
 
 | Dependency | Kept | Not applied |
 |------------|------|-------------|

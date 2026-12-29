@@ -12,14 +12,11 @@ npm install @depup/sentry__react
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 11.29.0 | **DepUp version**: 11.29.0-depup.3 | **Updated**: 12/25/2026 | **Import test**: passed
+**Original version**: 11.30.0 | **DepUp version**: 11.30.0-depup.0 | **Updated**: 12/29/2026 | **Import test**: passed
 
 ## What changed
 
-| Dependency | Original | Updated |
-|------------|----------|--------|
-| @sentry/conventions | `^0.38.0` | `^0.39.0` |
-
+No dependencies were updated (all already at latest).
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/sentry__react&labels=bug).
 

@@ -12,7 +12,7 @@ npm install @depup/sanity
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 7.1.0 | **DepUp version**: 7.1.0-depup.11 | **Updated**: 12/28/2026 | **Import test**: passed
+**Original version**: 7.1.0 | **DepUp version**: 7.1.0-depup.12 | **Updated**: 12/29/2026 | **Import test**: passed
 
 ## What changed
 
@@ -20,13 +20,13 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 |------------|----------|--------|
 | @isaacs/ttlcache | `^2.1.5` | `^3.0.2` |
 | @portabletext/react | `^8.0.2` | `^8.0.3` |
-| @sanity/cli | `^8.42.0` | `^8.45.0` |
+| @sanity/cli | `^8.42.0` | `^8.45.2` |
 | @sanity/comlink | `^4.0.3` | `^4.1.2` |
 | @sanity/presentation-comlink | `^2.2.3` | `^2.2.6` |
 | @sanity/sdk | `^3.21.0` | `^3.22.0` |
 | @sanity/sdk-react | `^3.21.0` | `^3.22.0` |
 | @sanity/ui | `^4.4.16` | `^4.4.17` |
-| @sentry/react | `^11.23.0` | `^11.29.0` |
+| @sentry/react | `^11.23.0` | `^11.30.0` |
 | @tanstack/react-virtual | `^3.14.32` | `^3.15.5` |
 | i18next | `^27.2.11` | `^27.2.17` |
 | isomorphic-dompurify | `4.10.0` | `^4.11.0` |

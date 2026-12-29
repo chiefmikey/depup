@@ -2,7 +2,7 @@
   "bumped": {
     "@isaacs/ttlcache": {
       "from": "^2.1.5",
-      "to": "^3.0.1"
+      "to": "^3.0.2"
     },
     "@portabletext/react": {
       "from": "^8.0.2",
@@ -10,7 +10,7 @@
     },
     "@sanity/cli": {
       "from": "^8.42.0",
-      "to": "^8.43.1"
+      "to": "^8.45.2"
     },
     "@sanity/comlink": {
       "from": "^4.0.3",
@@ -34,15 +34,19 @@
     },
     "@sentry/react": {
       "from": "^11.23.0",
-      "to": "^11.29.0"
+      "to": "^11.30.0"
     },
     "@tanstack/react-virtual": {
       "from": "^3.14.32",
-      "to": "^3.15.4"
+      "to": "^3.15.5"
     },
     "i18next": {
       "from": "^27.2.11",
       "to": "^27.2.17"
+    },
+    "isomorphic-dompurify": {
+      "from": "4.10.0",
+      "to": "^4.11.0"
     },
     "motion": {
       "from": "^15.0.2",
@@ -57,6 +61,6 @@
       "to": "^7.1.1"
     }
   },
-  "timestamp": "2026-12-25T08:14:47.179Z",
-  "totalUpdated": 14
+  "timestamp": "2026-12-29T16:09:48.210Z",
+  "totalUpdated": 15
 }

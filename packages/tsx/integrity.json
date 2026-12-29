@@ -344,5 +344,21 @@
       "timestamp": "2026-12-13T00:43:30.489Z",
       "version": "4.23.16-depup.0"
     }
+  },
+  "4.23.18": {
+    "0": {
+      "changes": {
+        "esbuild": {
+          "from": "~0.28.0",
+          "to": "^0.28.2"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-29T16:09:56.041Z",
+      "version": "4.23.18-depup.0"
+    }
   }
 }
