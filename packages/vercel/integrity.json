@@ -7237,5 +7237,16 @@
       "timestamp": "2026-12-30T00:20:07.721Z",
       "version": "69.11.0-depup.0"
     }
+  },
+  "69.11.1": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "harness": 4,
+      "smokeTest": "not-importable",
+      "status": "published",
+      "timestamp": "2026-12-30T08:08:52.373Z",
+      "version": "69.11.1-depup.0"
+    }
   }
 }
