@@ -12,7 +12,7 @@ npm install @depup/jsdoc
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 4.0.5 | **DepUp version**: 4.0.5-depup.11 | **Updated**: 12/21/2026 | **Import test**: failed
+**Original version**: 4.0.5 | **DepUp version**: 4.0.5-depup.12 | **Updated**: 12/30/2026 | **Import test**: not-importable
 
 ## What changed
 
@@ -25,13 +25,13 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | escape-string-regexp | `^2.0.0` | `^5.0.0` |
 | js2xmlparser | `^4.0.2` | `^5.0.0` |
 | klaw | `^3.0.0` | `^4.1.0` |
-| markdown-it | `^14.1.0` | `^15.2.0` |
-| markdown-it-anchor | `^8.6.7` | `^10.1.0` |
-| marked | `^4.0.10` | `^18.4.2` |
+| markdown-it | `^14.1.0` | `^15.3.0` |
+| markdown-it-anchor | `^8.6.7` | `^10.1.1` |
+| marked | `^4.0.10` | `^18.4.5` |
 | mkdirp | `^1.0.4` | `^3.0.1` |
 | requizzle | `^0.2.3` | `^0.2.4` |
 | strip-json-comments | `^3.1.0` | `^5.1.0` |
-| underscore | `~1.13.2` | `^1.13.8` |
+| underscore | `~1.13.2` | `^1.13.9` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/jsdoc&labels=bug).

@@ -12,7 +12,7 @@ npm install @depup/payload
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.97.0 | **DepUp version**: 3.97.0-depup.9 | **Updated**: 12/27/2026 | **Import test**: passed
+**Original version**: 3.97.0 | **DepUp version**: 3.97.0-depup.10 | **Updated**: 12/30/2026 | **Import test**: passed
 
 ## What changed
 
@@ -29,7 +29,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | qs-esm | `8.0.1` | `^8.0.2` |
 | sanitize-filename | `1.6.3` | `^1.6.5` |
 | ts-essentials | `10.0.3` | `^10.2.1` |
-| tsx | `4.23.15` | `^4.23.16` |
+| tsx | `4.23.15` | `^4.23.18` |
 | ws | `^8.16.0` | `^8.23.4` |
 
 These stay at the range the original declares, because the package stopped
@@ -41,11 +41,11 @@ working when they were updated:
 | croner | 10.0.1 | ^11.2.1 |
 | file-type | 21.3.4 | ^22.4.0 |
 | jose | 5.10.0 | ^6.3.1 |
-| json-schema-to-typescript | 15.0.3 | ^17.0.2 |
+| json-schema-to-typescript | 15.0.3 | ^18.2.0 |
 | path-to-regexp | 6.3.0 | ^9.0.1 |
 | pino | 9.14.0 | ^10.4.0 |
 | range-parser | 1.2.1 | ^2.0.0 |
-| sax | 1.6.1 | ^2.0.0 |
+| sax | 1.6.1 | ^2.0.1 |
 | undici | 7.30.1 | ^8.14.1 |
 | uuid | 13.0.2 | ^14.0.3 |
 
