@@ -843,5 +843,21 @@
       "timestamp": "2026-12-30T00:21:45.837Z",
       "version": "9.14.1-depup.0"
     }
+  },
+  "9.14.2": {
+    "0": {
+      "changes": {
+        "mongodb": {
+          "from": "~7.10",
+          "to": "^8.0.0"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 5,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-30T16:25:42.812Z",
+      "version": "9.14.2-depup.0"
+    }
   }
 }
