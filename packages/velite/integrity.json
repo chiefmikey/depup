@@ -70,27 +70,6 @@
     }
   },
   "0.4.0": {
-    "25": {
-      "changes": {
-        "esbuild": {
-          "from": "^0.25.12",
-          "to": "^0.28.1"
-        },
-        "sharp": {
-          "from": "^0.34.5",
-          "to": "^0.35.3"
-        },
-        "terser": {
-          "from": "^5.44.1",
-          "to": "^5.49.0"
-        }
-      },
-      "depsUpdated": 3,
-      "smokeTest": "passed",
-      "status": "failed",
-      "timestamp": "2026-07-13T00:37:30.406Z",
-      "version": "0.4.0-depup.25"
-    },
     "26": {
       "changes": {
         "esbuild": {
@@ -174,6 +153,32 @@
       "status": "published",
       "timestamp": "2026-10-09T15:12:23.133Z",
       "version": "0.4.0-depup.29"
+    },
+    "30": {
+      "changes": {
+        "@mdx-js/mdx": {
+          "from": "^3.1.1",
+          "to": "^3.2.0"
+        },
+        "esbuild": {
+          "from": "^0.25.12",
+          "to": "^0.28.2"
+        },
+        "sharp": {
+          "from": "^0.34.5",
+          "to": "^0.35.6"
+        },
+        "terser": {
+          "from": "^5.44.1",
+          "to": "^5.51.4"
+        }
+      },
+      "depsUpdated": 4,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-30T16:06:36.899Z",
+      "version": "0.4.0-depup.30"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "name": "@depup/velite",
-  "version": "0.4.0-depup.25",
+  "version": "0.4.0-depup.30",
   "description": "Turns Markdown / MDX, YAML, JSON, or other files into app's data layer with type-safe schema. (with updated dependencies)",
   "keywords": [
     "velite",
@@ -57,10 +57,10 @@
     "*.{js,ts,md}": "prettier --write"
   },
   "dependencies": {
-    "@mdx-js/mdx": "^3.1.1",
-    "esbuild": "^0.28.1",
-    "sharp": "^0.35.3",
-    "terser": "^5.49.0"
+    "@mdx-js/mdx": "^3.2.0",
+    "esbuild": "^0.28.2",
+    "sharp": "^0.35.6",
+    "terser": "^5.51.4"
   },
   "devDependencies": {
     "@ianvs/prettier-plugin-sort-imports": "^4.7.0",
@@ -105,23 +105,27 @@
   },
   "depup": {
     "changes": {
+      "@mdx-js/mdx": {
+        "from": "^3.1.1",
+        "to": "^3.2.0"
+      },
       "esbuild": {
         "from": "^0.25.12",
-        "to": "^0.28.1"
+        "to": "^0.28.2"
       },
       "sharp": {
         "from": "^0.34.5",
-        "to": "^0.35.3"
+        "to": "^0.35.6"
       },
       "terser": {
         "from": "^5.44.1",
-        "to": "^5.49.0"
+        "to": "^5.51.4"
       }
     },
-    "depsUpdated": 3,
+    "depsUpdated": 4,
     "originalPackage": "velite",
     "originalVersion": "0.4.0",
-    "processedAt": "2026-07-13T00:37:27.935Z",
+    "processedAt": "2026-12-30T16:06:36.135Z",
     "smokeTest": "passed"
   }
 }
