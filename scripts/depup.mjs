@@ -497,6 +497,9 @@ class DepUp {
     if (Object.keys(bumpResult.held ?? {}).length > 0) {
       changesData.held = bumpResult.held;
     }
+    if (bumpResult.originalVersionIn) {
+      changesData.originalVersionIn = bumpResult.originalVersionIn;
+    }
     await fs.writeFile(
       path.join(targetDirectory, 'changes.json'),
       JSON.stringify(changesData, undefined, 2),

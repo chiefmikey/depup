@@ -1,5 +1,6 @@
 /** The README published with a package. */
 import { heldTable } from './held-bumps.mjs';
+import { ownVersionNote } from './own-version.mjs';
 import { selfAliasNote } from './self-import.mjs';
 import { toScopedName } from './utilities.mjs';
 
@@ -62,6 +63,7 @@ export function publishReadme({
     ...changesSection(changesData.bumped),
     ...held,
     ...selfAliasNote(packageJson, packageName),
+    ...ownVersionNote(changesData.originalVersionIn),
     '',
     '---',
     '',

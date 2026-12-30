@@ -10,6 +10,7 @@ import chalk from 'chalk';
 
 import { judgeWithHeldBumps } from './held-bumps.mjs';
 import { importScript } from './import-test.mjs';
+import { testWithOriginalVersion } from './own-version.mjs';
 
 const PACKAGE_JSON = 'package.json';
 
@@ -167,12 +168,15 @@ async function judgeAgainstUpstream(pipeline, context, candidate, test) {
  *
  * `needsSelf`: publish it depending on itself, see self-import.mjs.
  *
+ * A copy that fails naming the version we gave it is tested again reading the
+ * original one, see own-version.mjs.
+ *
  * `candidate` is `{ bumpResult, packageJson, scopedName, targetDirectory }`.
  */
 export async function judgeCandidate(pipeline, context, candidate) {
   const { packageJson, scopedName, targetDirectory } = candidate;
   const label = `${scopedName}@${packageJson.version}`;
-  const test = async () => {
+  const run = async () => {
     const passed = await pipeline.testPackage(
       targetDirectory,
       scopedName,
@@ -181,6 +185,7 @@ export async function judgeCandidate(pipeline, context, candidate) {
     );
     return { ...pipeline.lastTest, passed };
   };
+  const test = () => testWithOriginalVersion(candidate, run);
   const judged = await judgeAgainstUpstream(pipeline, context, candidate, test);
   if (!judged) {
     console.warn(chalk.yellow(`Tests failed for ${label}`));
