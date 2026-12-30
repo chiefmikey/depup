@@ -6661,39 +6661,6 @@
     }
   },
   "5.20261217.1": {
-    "1": {
-      "changes": {
-        "@types/ws": {
-          "from": "8.5.10",
-          "to": "^8.18.2"
-        },
-        "sharp": {
-          "from": "0.35.5",
-          "to": "^0.35.6"
-        },
-        "undici": {
-          "from": "8.13.1",
-          "to": "^8.14.1"
-        },
-        "ws": {
-          "from": "8.23.1",
-          "to": "^8.23.4"
-        },
-        "youch": {
-          "from": "4.1.0-beta.10",
-          "to": "^4.1.1"
-        },
-        "zod": {
-          "from": "4.6.6",
-          "to": "^4.6.7"
-        }
-      },
-      "depsUpdated": 6,
-      "smokeTest": "failed",
-      "status": "failed",
-      "timestamp": "2026-12-22T08:07:29.196Z",
-      "version": "5.20261217.1-depup.1"
-    },
     "2": {
       "changes": {
         "@types/ws": {
@@ -6851,6 +6818,48 @@
       "status": "published",
       "timestamp": "2026-12-29T08:08:01.331Z",
       "version": "5.20261217.1-depup.5"
+    },
+    "6": {
+      "changes": {
+        "@cloudflare/workers-types": {
+          "from": "5.20261217.1",
+          "to": "^5.20261227.1"
+        },
+        "@types/ws": {
+          "from": "8.5.10",
+          "to": "^8.18.2"
+        },
+        "sharp": {
+          "from": "0.35.5",
+          "to": "^0.35.6"
+        },
+        "undici": {
+          "from": "8.13.1",
+          "to": "^8.14.1"
+        },
+        "workerd": {
+          "from": "1.20261217.1",
+          "to": "^1.20261227.1"
+        },
+        "ws": {
+          "from": "8.23.1",
+          "to": "^8.23.4"
+        },
+        "youch": {
+          "from": "4.1.0-beta.10",
+          "to": "^4.1.1"
+        },
+        "zod": {
+          "from": "4.6.6",
+          "to": "^4.6.7"
+        }
+      },
+      "depsUpdated": 8,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-30T00:21:47.273Z",
+      "version": "5.20261217.1-depup.6"
     }
   }
 }

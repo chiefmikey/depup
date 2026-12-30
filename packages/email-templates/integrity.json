@@ -1,30 +1,5 @@
 {
   "13.0.1": {
-    "11": {
-      "changes": {
-        "html-to-text": {
-          "from": "^9.0.5",
-          "to": "^10.0.1"
-        },
-        "juice": {
-          "from": "^11.0.3",
-          "to": "^12.2.9"
-        },
-        "lodash": {
-          "from": "^4.17.21",
-          "to": "^4.18.1"
-        },
-        "nodemailer": {
-          "from": "^7.0.12",
-          "to": "^11.1.0"
-        }
-      },
-      "depsUpdated": 4,
-      "smokeTest": "passed",
-      "status": "published",
-      "timestamp": "2026-12-23T00:18:31.352Z",
-      "version": "13.0.1-depup.11"
-    },
     "12": {
       "changes": {
         "html-to-text": {
@@ -128,6 +103,32 @@
       "status": "published",
       "timestamp": "2026-12-28T16:06:50.832Z",
       "version": "13.0.1-depup.15"
+    },
+    "16": {
+      "changes": {
+        "html-to-text": {
+          "from": "^9.0.5",
+          "to": "^10.0.1"
+        },
+        "juice": {
+          "from": "^11.0.3",
+          "to": "^12.4.0"
+        },
+        "lodash": {
+          "from": "^4.17.21",
+          "to": "^4.18.1"
+        },
+        "nodemailer": {
+          "from": "^7.0.12",
+          "to": "^11.4.1"
+        }
+      },
+      "depsUpdated": 4,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-30T00:19:33.013Z",
+      "version": "13.0.1-depup.16"
     }
   }
 }

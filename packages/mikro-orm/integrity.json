@@ -500,5 +500,16 @@
       "timestamp": "2026-12-19T00:19:56.482Z",
       "version": "7.2.16-depup.0"
     }
+  },
+  "7.2.17": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-30T00:21:43.367Z",
+      "version": "7.2.17-depup.0"
+    }
   }
 }

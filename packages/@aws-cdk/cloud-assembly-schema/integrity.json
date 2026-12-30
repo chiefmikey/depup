@@ -835,5 +835,16 @@
       "timestamp": "2026-12-23T00:21:04.508Z",
       "version": "56.3.0-depup.0"
     }
+  },
+  "56.4.0": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-30T00:18:43.824Z",
+      "version": "56.4.0-depup.0"
+    }
   }
 }

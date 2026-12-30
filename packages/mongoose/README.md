@@ -12,13 +12,13 @@ npm install @depup/mongoose
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 9.13.7 | **DepUp version**: 9.13.7-depup.0 | **Updated**: 12/28/2026 | **Import test**: passed
+**Original version**: 9.14.1 | **DepUp version**: 9.14.1-depup.0 | **Updated**: 12/30/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| mongodb | `~7.9` | `^8.0.0` |
+| mongodb | `~7.10` | `^8.0.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/mongoose&labels=bug).

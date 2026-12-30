@@ -988,5 +988,21 @@
       "timestamp": "2026-12-29T00:23:09.488Z",
       "version": "3.972.46-depup.0"
     }
+  },
+  "3.972.47": {
+    "0": {
+      "changes": {
+        "tslib": {
+          "from": "^2.6.2",
+          "to": "^2.9.1"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-30T00:18:58.061Z",
+      "version": "3.972.47-depup.0"
+    }
   }
 }

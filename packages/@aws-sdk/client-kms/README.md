@@ -12,7 +12,7 @@ npm install @depup/aws-sdk__client-kms
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.1198.0 | **DepUp version**: 3.1198.0-depup.0 | **Updated**: 12/29/2026 | **Import test**: passed
+**Original version**: 3.1199.0 | **DepUp version**: 3.1199.0-depup.0 | **Updated**: 12/30/2026 | **Import test**: passed
 
 ## What changed
 

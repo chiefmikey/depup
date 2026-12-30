@@ -12,19 +12,19 @@ npm install @depup/ghost
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 6.85.2 | **DepUp version**: 6.85.2-depup.4 | **Updated**: 12/29/2026 | **Import test**: passed
+**Original version**: 6.85.2 | **DepUp version**: 6.85.2-depup.5 | **Updated**: 12/30/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @aws-sdk/client-s3 | `3.1197.0` | `^3.1198.0` |
+| @aws-sdk/client-s3 | `3.1197.0` | `^3.1199.0` |
 | @tryghost/mg-clean-html | `0.13.14` | `^0.13.15` |
 | @x402/core | `2.34.0` | `^2.35.0` |
 | @x402/evm | `2.34.0` | `^2.35.0` |
 | @x402/hono | `2.34.0` | `^2.35.0` |
 | fastq | `^1.20.1` | `^1.20.5` |
-| glob | `15.0.10` | `^15.0.19` |
+| glob | `15.0.10` | `^15.0.20` |
 | lru-cache | `11.6.6` | `^11.6.8` |
 | probe-image-size | `7.5.0` | `^7.6.0` |
 | rate-limiter-flexible | `11.9.0` | `^11.10.0` |
@@ -43,10 +43,10 @@ working when they were updated:
 | hono | 4.13.26 | ^5.0.6 |
 | html5parser | 2.0.2 | ^3.0.1 |
 | iconv-lite | 0.7.3 | ^1.1.0 |
-| intl-messageformat | 5.4.3 | ^13.0.0 |
+| intl-messageformat | 5.4.3 | ^13.1.0 |
 | js-yaml | 4.3.3 | ^5.6.2 |
 | jsdom | 30.1.3 | ^31.3.0 |
-| juice | 11.1.1 | ^12.3.1 |
+| juice | 11.1.1 | ^12.4.0 |
 | mailgun.js | 10.4.0 | ^14.1.2 |
 | mime-types | 2.1.35 | ^3.0.2 |
 | mingo | 2.5.3 | ^7.2.8 |
