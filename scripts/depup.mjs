@@ -52,6 +52,10 @@ const INSTALL_ERROR_LIMIT = 200;
 // Mirrored in cron-sync.mjs / cron-discover.mjs, which deliberately do not
 // import this module.
 const EXIT_VERIFICATION_FAILED = 3;
+
+// Where `npm bugs @depup/<name>` and the npm page send bug reports (issue 1243).
+const BUG_REPORTS_URL = 'https://github.com/depup/npm/issues';
+
 // Error raised after a failed --test run has been recorded in integrity.json.
 // Identified by `exitCode` (the CLI entry point maps it to the process exit).
 function createVerificationFailedError(message) {
@@ -442,6 +446,10 @@ class DepUp {
     if (Array.isArray(packageJson.files)) {
       packageJson.files = listPublishedFiles(packageJson);
     }
+
+    // Bugs in a bumped copy are ours: the original project must not get the
+    // reports. Author, license and repository stay, as credit and source.
+    packageJson.bugs = { url: BUG_REPORTS_URL };
 
     // Description: append context instead of prepending a tag nobody recognizes
     packageJson.description = packageJson.description

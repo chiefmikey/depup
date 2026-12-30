@@ -13213,6 +13213,40 @@ describe('depup.mjs -- coverage gap fill', () => {
       expect(result.keywords).toContain('utility');
     });
 
+    it.each([
+      ['an address and an email', { email: 'a@b.c', url: 'https://x.test' }],
+      ['a plain string', 'https://x.test/issues'],
+      ['nothing', undefined],
+    ])(
+      'sends bug reports to DepUp when the original names %s, and keeps the credit',
+      async (_label, bugs) => {
+        const pkgDir = path.join(tmpDir, 'rev-bugs');
+        await fs.mkdir(pkgDir, { recursive: true });
+        const credit = {
+          author: 'original author',
+          license: 'MIT',
+          repository: { type: 'git', url: 'git+https://x.test/original.git' },
+        };
+        await fs.writeFile(
+          path.join(pkgDir, 'package.json'),
+          JSON.stringify({ ...credit, bugs, name: 'x', version: '1.0.0' }),
+        );
+
+        const result = await depup.preparePackageJson(
+          pkgDir,
+          '@depup/x',
+          '1.0.0',
+          0,
+          'x',
+        );
+
+        expect(result.bugs).toEqual({
+          url: 'https://github.com/depup/npm/issues',
+        });
+        expect(result).toMatchObject(credit);
+      },
+    );
+
     it('uses fallback description when none exists', async () => {
       const pkgDir = path.join(tmpDir, 'rev-0');
       await fs.mkdir(pkgDir, { recursive: true });
