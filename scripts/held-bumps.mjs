@@ -52,6 +52,8 @@ function applyHeld({ bumpResult, packageJson }, changes, heldChanges) {
   bumpResult.changes = changes.filter((change) => !held.has(change));
   bumpResult.updatedCount = bumpResult.changes.length;
   bumpResult.held = describeHeld(heldChanges);
+  // The next copy is a fresh one, see own-version.mjs.
+  delete bumpResult.originalVersionIn;
   for (const change of changes) {
     packageJson.dependencies[change.depName] = held.has(change)
       ? change.from

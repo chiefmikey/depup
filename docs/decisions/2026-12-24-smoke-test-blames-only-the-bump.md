@@ -152,3 +152,31 @@ Limits:
 - A crash later than about 25 seconds after the start is not seen.
 - Peers of the added peers are not installed, so a package that names `react-dom`
   but not `react` can still lack `react`.
+
+## 2026-12-30: a package that uses its own version keeps the original one
+
+Harness 5. `electron` downloads the release named after the version in its
+package.json, and `45.8.3-depup.0` was never released. The copies published
+before the import test blocked them (up to 44.7.0) have the same fault, so they
+cannot install Electron.
+
+- When the import fails and the error names the version we gave the package, its
+  own `require('./package')` calls (any relative path that leads to its
+  package.json) get the original version put back, and the test runs again. Every
+  other field stays ours. The retry that holds bumps starts from a fresh copy and
+  does the same there.
+- Nothing is changed in a package that passes, or whose error does not name our
+  version. If the changed copy fails too, the package is judged as before.
+- `changes.json` lists the changed files in `originalVersionIn`, and the
+  published README names them.
+- This does change upstream's code, which was rejected for self-imports. There a
+  dependency on itself solved it without that. A version number has no such way
+  out: npm needs each of our revisions to have its own.
+- Rejected: publishing as `45.8.3`, which leaves no number for a second
+  revision; `45.8.3+depup.0`, because npm ignores what follows the `+`.
+- Only `require` is covered. A package that reads its version with an ESM import
+  or `readFileSync` stays blocked, as before.
+
+Every step short of publishing ran locally for `electron@45.8.3`. One line of
+`install.js` changed, and a project that installs the resulting tarball downloads
+Electron and prints `v45.8.3`.
