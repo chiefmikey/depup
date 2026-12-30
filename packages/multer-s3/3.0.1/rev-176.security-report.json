@@ -1,0 +1,18 @@
+{
+  "duration_ms": 504,
+  "findings": [
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: .travis.yml",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    }
+  ],
+  "passed": true,
+  "scanned_at": "2026-12-30T00:19:47.373Z",
+  "scans": {
+    "malware_scan": "skipped (clamav unavailable)",
+    "pattern_scan": "passed",
+    "vulnerability_scan": "passed"
+  }
+}

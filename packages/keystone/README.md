@@ -12,13 +12,13 @@ npm install @depup/keystone
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 4.2.1 | **DepUp version**: 4.2.1-depup.95 | **Updated**: 12/17/2026 | **Import test**: passed
+**Original version**: 4.2.1 | **DepUp version**: 4.2.1-depup.96 | **Updated**: 12/30/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @babel/core | `^7.4.4` | `^8.1.8` |
+| @babel/core | `^7.4.4` | `^8.1.9` |
 | @babel/plugin-proposal-class-properties | `^7.4.4` | `^7.18.6` |
 | @babel/plugin-proposal-decorators | `^7.4.4` | `^8.1.7` |
 | @babel/plugin-proposal-export-namespace-from | `^7.2.0` | `^7.18.9` |
@@ -38,7 +38,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | browserify-shim | `^3.8.14` | `^3.8.16` |
 | chalk | `^2.4.2` | `^6.0.1` |
 | classnames | `^2.2.6` | `^2.5.1` |
-| cloudinary | `^1.14.0` | `^2.12.0` |
+| cloudinary | `^1.14.0` | `^2.12.1` |
 | compression | `^1.7.4` | `^1.8.2` |
 | cookie-parser | `^1.4.4` | `^1.4.7` |
 | debug | `^4.1.1` | `^4.4.3` |
@@ -52,10 +52,10 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | greenlock-express | `^2.7.8` | `^4.0.3` |
 | i | `^0.3.6` | `^0.3.7` |
 | lodash | `^4.17.11` | `^4.18.1` |
-| marked | `^0.6.2` | `^18.4.2` |
+| marked | `^0.6.2` | `^18.4.5` |
 | mime-types | `^2.1.24` | `^3.0.2` |
 | moment | `^2.24.0` | `^2.31.0` |
-| mongoose | `^4.13.14` | `^9.13.6` |
+| mongoose | `^4.13.14` | `^9.14.1` |
 | morgan | `^1.9.1` | `^1.12.1` |
 | multer | `^1.4.1` | `^2.5.0` |
 | qs | `^6.7.0` | `^6.17.2` |
@@ -68,7 +68,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | react-dom | `^15.4.2` | `^19.3.1` |
 | react-images | `^0.5.6` | `^1.2.0-beta.7` |
 | react-markdown | `^2.5.0` | `^10.1.0` |
-| react-redux | `^5.0.6` | `^9.3.1` |
+| react-redux | `^5.0.6` | `^9.3.3` |
 | react-router | `^3.0.2` | `^8.5.5` |
 | redux | `^3.7.2` | `^5.0.1` |
 | redux-saga | `^0.15.6` | `^1.6.0` |
