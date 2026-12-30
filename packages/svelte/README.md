@@ -12,7 +12,7 @@ npm install @depup/svelte
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 5.63.0 | **DepUp version**: 5.63.0-depup.0 | **Updated**: 12/21/2026 | **Import test**: passed
+**Original version**: 5.63.1 | **DepUp version**: 5.63.1-depup.0 | **Updated**: 12/30/2026 | **Import test**: passed
 
 ## What changed
 
@@ -20,9 +20,8 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 |------------|----------|--------|
 | @types/estree | `^1.0.9` | `^1.0.11` |
 | acorn | `^8.18.0` | `^8.19.2` |
-| aria-query | `5.3.1` | `^5.3.2` |
 | esm-env | `^1.2.1` | `^1.2.2` |
-| magic-string | `^0.30.11` | `^1.5.1` |
+| magic-string | `^0.30.11` | `^1.5.4` |
 | zimmerframe | `^1.1.2` | `^1.1.5` |
 
 

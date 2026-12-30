@@ -12,7 +12,7 @@ npm install @depup/aws-sdk__signature-v4-multi-region
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.996.54 | **DepUp version**: 3.996.54-depup.0 | **Updated**: 12/29/2026 | **Import test**: passed
+**Original version**: 3.996.55 | **DepUp version**: 3.996.55-depup.0 | **Updated**: 12/30/2026 | **Import test**: passed
 
 ## What changed
 

@@ -57,6 +57,24 @@
       "status": "published",
       "timestamp": "2026-12-11T08:14:03.626Z",
       "version": "5.2.0-depup.1"
+    },
+    "2": {
+      "changes": {
+        "openapi3-ts": {
+          "from": "^3.0.0",
+          "to": "^4.7.0"
+        },
+        "tslib": {
+          "from": "^2.8.1",
+          "to": "^2.9.1"
+        }
+      },
+      "depsUpdated": 2,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-30T00:19:20.162Z",
+      "version": "5.2.0-depup.2"
     }
   }
 }

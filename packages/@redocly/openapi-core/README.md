@@ -12,13 +12,13 @@ npm install @depup/redocly__openapi-core
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 2.99.0 | **DepUp version**: 2.99.0-depup.3 | **Updated**: 12/29/2026 | **Import test**: passed
+**Original version**: 2.99.0 | **DepUp version**: 2.99.0-depup.4 | **Updated**: 12/30/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @redocly/config | `^0.94.0` | `^0.96.0` |
+| @redocly/config | `^0.94.0` | `^0.97.0` |
 | graphql | `^16.14.1` | `^17.2.0` |
 | js-yaml | `^5.2.2` | `^5.6.2` |
 | json-schema-to-ts | `^3.1.0` | `^3.1.1` |

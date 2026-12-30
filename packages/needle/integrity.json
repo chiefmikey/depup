@@ -145,5 +145,25 @@
       "timestamp": "2026-12-29T00:24:32.253Z",
       "version": "4.1.0-depup.1"
     }
+  },
+  "4.1.1": {
+    "0": {
+      "changes": {
+        "iconv-lite": {
+          "from": "^0.6.3",
+          "to": "^1.1.0"
+        },
+        "sax": {
+          "from": "^1.2.4",
+          "to": "^2.0.1"
+        }
+      },
+      "depsUpdated": 2,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-30T00:19:51.763Z",
+      "version": "4.1.1-depup.0"
+    }
   }
 }
