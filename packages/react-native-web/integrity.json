@@ -293,6 +293,28 @@
       "status": "published",
       "timestamp": "2026-12-25T08:13:27.830Z",
       "version": "0.22.0-depup.3"
+    },
+    "4": {
+      "changes": {
+        "@react-native/normalize-colors": {
+          "from": "^0.89.0",
+          "to": "^0.89.1"
+        },
+        "memoize-one": {
+          "from": "^6.0.0",
+          "to": "^7.0.0"
+        },
+        "styleq": {
+          "from": "^0.2.1",
+          "to": "^0.3.1"
+        }
+      },
+      "depsUpdated": 3,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-30T08:08:04.816Z",
+      "version": "0.22.0-depup.4"
     }
   }
 }

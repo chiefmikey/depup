@@ -155,5 +155,21 @@
       "timestamp": "2026-12-23T16:07:36.162Z",
       "version": "1.13.2-depup.0"
     }
+  },
+  "1.13.3": {
+    "0": {
+      "changes": {
+        "commander": {
+          "from": "^14.0.0",
+          "to": "^15.1.0"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-30T08:07:46.865Z",
+      "version": "1.13.3-depup.0"
+    }
   }
 }

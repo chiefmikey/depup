@@ -1,0 +1,81 @@
+{
+  "name": "@depup/avsc",
+  "version": "5.7.10-depup.0",
+  "description": "Avro for JavaScript (with updated dependencies)",
+  "homepage": "https://github.com/mtth/avsc",
+  "keywords": [
+    "avsc",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "api",
+    "avdl",
+    "avpr",
+    "avro",
+    "binary",
+    "buffer",
+    "data",
+    "decoding",
+    "encoding",
+    "idl",
+    "interface",
+    "ipc",
+    "json",
+    "marshalling",
+    "message",
+    "protocol",
+    "rpc",
+    "schema",
+    "serde",
+    "serialization",
+    "type"
+  ],
+  "files": [
+    "etc/browser",
+    "lib",
+    "types",
+    "changes.json",
+    "README.md"
+  ],
+  "main": "./lib",
+  "types": "./types",
+  "browser": {
+    "./lib": "./etc/browser/avsc.js",
+    "./lib/files": "./etc/browser/lib/files.js",
+    "crypto": "./etc/browser/lib/crypto.js"
+  },
+  "engines": {
+    "node": ">=0.11"
+  },
+  "scripts": {
+    "clean": "rm -rf coverage dist node_modules",
+    "cover": "nyc npm test",
+    "dist": "./etc/scripts/dist",
+    "perf": "./etc/scripts/perf etc/schemas/*",
+    "test": "mocha --ui tdd --reporter dot"
+  },
+  "devDependencies": {
+    "benchmark": "~2.1.4",
+    "mocha": "^12.0.3",
+    "nyc": "~18.0.0"
+  },
+  "author": {
+    "name": "Matthieu Monsch",
+    "email": "mtth@apache.org"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git://github.com/mtth/avsc.git"
+  },
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "avsc",
+    "originalVersion": "5.7.10",
+    "processedAt": "2026-12-30T08:07:39.792Z",
+    "smokeTest": "passed"
+  }
+}
