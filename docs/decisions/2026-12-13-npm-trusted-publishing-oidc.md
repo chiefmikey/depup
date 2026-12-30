@@ -19,6 +19,8 @@ Trusted publishing (GitHub OIDC) needs the package to exist first and one 2FA-ga
 - Provenance is off on the OIDC attempt (`DEPUP_PROVENANCE=auto` turns it on): published
   manifests keep the original package's `repository.url`, which provenance would reject.
   Proven: the 2026-12-13 sync published 10 packages, `oidc=10 token=0`.
+  Since 2026-12-30 `bugs` points at this repo's issues (issue 1243: reports about our bumps
+  went to the original authors); `author`, `license` and `repository` stay the original's.
 - Trust configs are created just in time by `scripts/trust-arm.mjs`, run on mikmac
   (npm session in `~/.depup-npm`) before each cron tick, for the
   packages that tick will publish (at most 400 per run). A config must complete its first publish
