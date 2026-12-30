@@ -600,5 +600,21 @@
       "timestamp": "2026-12-23T16:07:07.705Z",
       "version": "22.3.5-depup.0"
     }
+  },
+  "22.3.6": {
+    "0": {
+      "changes": {
+        "tslib": {
+          "from": "^2.3.0",
+          "to": "^2.9.1"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 4,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-30T16:06:09.822Z",
+      "version": "22.3.6-depup.0"
+    }
   }
 }

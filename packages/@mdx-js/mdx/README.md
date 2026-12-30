@@ -12,7 +12,7 @@ npm install @depup/mdx-js__mdx
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.1.1 | **DepUp version**: 3.1.1-depup.32 | **Updated**: 12/29/2026 | **Import test**: passed
+**Original version**: 3.2.0 | **DepUp version**: 3.2.0-depup.0 | **Updated**: 12/30/2026 | **Import test**: passed
 
 ## What changed
 
@@ -21,20 +21,20 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @types/estree | `^1.0.0` | `^1.0.11` |
 | @types/estree-jsx | `^1.0.0` | `^1.0.5` |
 | @types/hast | `^3.0.0` | `^3.0.5` |
+| @types/mdast | `^4.0.0` | `^4.0.4` |
 | @types/mdx | `^2.0.0` | `^2.0.14` |
+| @types/unist | `^3.0.0` | `^3.0.3` |
 | acorn | `^8.0.0` | `^8.19.2` |
 | collapse-white-space | `^2.0.0` | `^2.1.0` |
 | devlop | `^1.0.0` | `^1.1.0` |
-| estree-util-scope | `^1.0.0` | `^1.1.0` |
 | estree-walker | `^3.0.0` | `^3.0.3` |
 | hast-util-to-jsx-runtime | `^2.0.0` | `^2.3.7` |
 | recma-jsx | `^1.0.0` | `^1.0.1` |
-| remark-mdx | `^3.0.0` | `^3.1.1` |
+| remark-mdx | `^3.0.0` | `^3.2.0` |
 | remark-rehype | `^11.0.0` | `^11.1.2` |
-| source-map | `^0.7.0` | `^0.8.0` |
-| unified | `^11.0.0` | `^11.0.5` |
+| unified | `^11.0.0` | `^11.0.6` |
 | unist-util-visit | `^5.0.0` | `^5.2.0` |
-| vfile | `^6.0.0` | `^6.0.3` |
+| vfile | `^6.0.0` | `^6.0.4` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/mdx-js__mdx&labels=bug).

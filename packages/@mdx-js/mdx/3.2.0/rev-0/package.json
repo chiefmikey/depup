@@ -1,0 +1,164 @@
+{
+  "author": "John Otander <johnotander@gmail.com> (https://johno.com)",
+  "bugs": "https://github.com/mdx-js/mdx/issues",
+  "contributors": [
+    "John Otander <johnotander@gmail.com> (https://johno.com)",
+    "Tim Neutkens <tim@vercel.com>",
+    "Matija Marohnić <matija.marohnic@gmail.com>",
+    "Titus Wormer <tituswormer@gmail.com> (https://wooorm.com)",
+    "JounQin <admin@1stg.me> (https://www.1stg.me)",
+    "Christian Murphy <christian.murphy.42@gmail.com>"
+  ],
+  "dependencies": {
+    "@types/estree": "^1.0.11",
+    "@types/estree-jsx": "^1.0.5",
+    "@types/hast": "^3.0.5",
+    "@types/mdast": "^4.0.4",
+    "@types/mdx": "^2.0.14",
+    "@types/unist": "^3.0.3",
+    "acorn": "^8.19.2",
+    "collapse-white-space": "^2.1.0",
+    "devlop": "^1.1.0",
+    "estree-util-is-identifier-name": "^3.0.0",
+    "estree-util-scope": "^1.1.0",
+    "estree-walker": "^3.0.3",
+    "hast-util-to-jsx-runtime": "^2.3.7",
+    "markdown-extensions": "^2.0.0",
+    "recma-build-jsx": "^1.0.0",
+    "recma-jsx": "^1.0.1",
+    "recma-stringify": "^1.0.0",
+    "rehype-recma": "^1.0.0",
+    "remark-mdx": "^3.2.0",
+    "remark-parse": "^11.0.0",
+    "remark-rehype": "^11.1.2",
+    "source-map": "^0.8.0",
+    "unified": "^11.0.6",
+    "unist-util-position-from-estree": "^2.0.0",
+    "unist-util-stringify-position": "^4.0.0",
+    "unist-util-visit": "^5.2.0",
+    "vfile": "^6.0.4"
+  },
+  "description": "MDX compiler (with updated dependencies)",
+  "exports": {
+    ".": "./index.js",
+    "./internal-create-format-aware-processors": "./lib/util/create-format-aware-processors.js",
+    "./internal-extnames-to-regex": "./lib/util/extnames-to-regex.js"
+  },
+  "files": [
+    "lib/",
+    "index.d.ts.map",
+    "index.d.ts",
+    "index.js",
+    "changes.json",
+    "README.md"
+  ],
+  "funding": {
+    "type": "opencollective",
+    "url": "https://opencollective.com/unified"
+  },
+  "homepage": "https://mdxjs.com",
+  "keywords": [
+    "@mdx-js/mdx",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "jsx",
+    "markdown",
+    "mdx",
+    "remark"
+  ],
+  "license": "MIT",
+  "name": "@depup/mdx-js__mdx",
+  "repository": {
+    "directory": "packages/mdx/",
+    "type": "git",
+    "url": "https://github.com/mdx-js/mdx"
+  },
+  "scripts": {
+    "test-api": "node --conditions development --enable-source-maps test/index.js",
+    "test-coverage": "c8 --100 --reporter lcov -- npm run test-api",
+    "test": "npm run test-coverage"
+  },
+  "sideEffects": false,
+  "type": "module",
+  "version": "3.2.0-depup.0",
+  "depup": {
+    "changes": {
+      "@types/estree": {
+        "from": "^1.0.0",
+        "to": "^1.0.11"
+      },
+      "@types/estree-jsx": {
+        "from": "^1.0.0",
+        "to": "^1.0.5"
+      },
+      "@types/hast": {
+        "from": "^3.0.0",
+        "to": "^3.0.5"
+      },
+      "@types/mdast": {
+        "from": "^4.0.0",
+        "to": "^4.0.4"
+      },
+      "@types/mdx": {
+        "from": "^2.0.0",
+        "to": "^2.0.14"
+      },
+      "@types/unist": {
+        "from": "^3.0.0",
+        "to": "^3.0.3"
+      },
+      "acorn": {
+        "from": "^8.0.0",
+        "to": "^8.19.2"
+      },
+      "collapse-white-space": {
+        "from": "^2.0.0",
+        "to": "^2.1.0"
+      },
+      "devlop": {
+        "from": "^1.0.0",
+        "to": "^1.1.0"
+      },
+      "estree-walker": {
+        "from": "^3.0.0",
+        "to": "^3.0.3"
+      },
+      "hast-util-to-jsx-runtime": {
+        "from": "^2.0.0",
+        "to": "^2.3.7"
+      },
+      "recma-jsx": {
+        "from": "^1.0.0",
+        "to": "^1.0.1"
+      },
+      "remark-mdx": {
+        "from": "^3.0.0",
+        "to": "^3.2.0"
+      },
+      "remark-rehype": {
+        "from": "^11.0.0",
+        "to": "^11.1.2"
+      },
+      "unified": {
+        "from": "^11.0.0",
+        "to": "^11.0.6"
+      },
+      "unist-util-visit": {
+        "from": "^5.0.0",
+        "to": "^5.2.0"
+      },
+      "vfile": {
+        "from": "^6.0.0",
+        "to": "^6.0.4"
+      }
+    },
+    "depsUpdated": 17,
+    "originalPackage": "@mdx-js/mdx",
+    "originalVersion": "3.2.0",
+    "processedAt": "2026-12-30T16:06:08.199Z",
+    "smokeTest": "passed"
+  }
+}
