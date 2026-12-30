@@ -12,7 +12,7 @@ npm install @depup/nextra
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 4.6.1 | **DepUp version**: 4.6.1-depup.73 | **Updated**: 12/23/2026 | **Import test**: failed
+**Original version**: 4.6.1 | **DepUp version**: 4.6.1-depup.74 | **Updated**: 12/30/2026 | **Import test**: passed
 
 ## What changed
 
@@ -20,16 +20,16 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 |------------|----------|--------|
 | @formatjs/intl-localematcher | `^0.6.0` | `^0.10.4` |
 | @headlessui/react | `^2.1.2` | `^2.2.10` |
-| @mdx-js/mdx | `^3.0.0` | `^3.1.1` |
+| @mdx-js/mdx | `^3.0.0` | `^3.2.0` |
 | @napi-rs/simple-git | `^0.1.9` | `^1.2.0` |
-| @shikijs/twoslash | `^3.2.1` | `^4.8.2` |
+| @shikijs/twoslash | `^3.2.1` | `^4.8.3` |
 | @theguild/remark-npm2yarn | `^0.3.2` | `^0.3.3` |
 | better-react-mathjax | `^2.3.0` | `^3.0.3` |
 | clsx | `^2.1.0` | `^2.1.1` |
 | estree-util-value-to-estree | `^3.3.3` | `^3.5.0` |
 | fast-glob | `^3.3.2` | `^3.3.3` |
 | hast-util-to-estree | `^3.1.0` | `^3.1.4` |
-| katex | `^0.16.21` | `^0.19.1` |
+| katex | `^0.16.21` | `^0.19.5` |
 | mdast-util-from-markdown | `^2.0.1` | `^2.1.0` |
 | mdast-util-gfm | `^3.0.0` | `^3.1.0` |
 | mdast-util-to-hast | `^13.2.0` | `^13.2.2` |
@@ -40,8 +40,8 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | remark-gfm | `^4.0.0` | `^4.0.1` |
 | remark-reading-time | `^2.0.2` | `^2.1.0` |
 | remark-smartypants | `^3.0.0` | `^3.1.0` |
-| shiki | `^3.2.1` | `^4.8.2` |
-| ts-morph | `^27.0.0` | `^29.1.0` |
+| shiki | `^3.2.1` | `^4.8.3` |
+| ts-morph | `^27.0.0` | `^29.1.1` |
 | unist-util-visit | `^5.0.0` | `^5.2.0` |
 | yaml | `^2.3.2` | `^2.9.1` |
 | zod | `^4.1.12` | `^4.6.7` |

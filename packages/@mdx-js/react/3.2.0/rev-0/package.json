@@ -1,0 +1,75 @@
+{
+  "author": "John Otander <johnotander@gmail.com> (https://johno.com)",
+  "bugs": "https://github.com/mdx-js/mdx/issues",
+  "contributors": [
+    "John Otander <johnotander@gmail.com> (https://johno.com)",
+    "Tim Neutkens <tim@vercel.com>",
+    "Matija Marohnić <matija.marohnic@gmail.com>",
+    "Titus Wormer <tituswormer@gmail.com> (https://wooorm.com)",
+    "JounQin <admin@1stg.me> (https://www.1stg.me)",
+    "Christian Murphy <christian.murphy.42@gmail.com>"
+  ],
+  "dependencies": {
+    "@types/mdx": "^2.0.14"
+  },
+  "description": "React context for MDX (with updated dependencies)",
+  "exports": "./index.js",
+  "files": [
+    "lib/",
+    "index.d.ts.map",
+    "index.d.ts",
+    "index.js",
+    "changes.json",
+    "README.md"
+  ],
+  "funding": {
+    "type": "opencollective",
+    "url": "https://opencollective.com/unified"
+  },
+  "homepage": "https://mdxjs.com",
+  "keywords": [
+    "@mdx-js/react",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "jsx",
+    "markdown",
+    "mdx",
+    "react",
+    "remark"
+  ],
+  "license": "MIT",
+  "name": "@depup/mdx-js__react",
+  "peerDependencies": {
+    "@types/react": ">=16",
+    "react": ">=16"
+  },
+  "repository": {
+    "directory": "packages/react/",
+    "type": "git",
+    "url": "https://github.com/mdx-js/mdx"
+  },
+  "scripts": {
+    "test-api": "node --conditions development --loader=../../script/jsx-loader.js test/index.jsx",
+    "test-coverage": "c8 --100 --reporter lcov -- npm run test-api",
+    "test": "npm run test-coverage"
+  },
+  "sideEffects": false,
+  "type": "module",
+  "version": "3.2.0-depup.0",
+  "depup": {
+    "changes": {
+      "@types/mdx": {
+        "from": "^2.0.0",
+        "to": "^2.0.14"
+      }
+    },
+    "depsUpdated": 1,
+    "originalPackage": "@mdx-js/react",
+    "originalVersion": "3.2.0",
+    "processedAt": "2026-12-30T16:06:13.651Z",
+    "smokeTest": "passed"
+  }
+}

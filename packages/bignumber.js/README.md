@@ -12,7 +12,7 @@ npm install @depup/bignumber.js
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 11.1.5 | **DepUp version**: 11.1.5-depup.25 | **Updated**: 12/27/2026 | **Import test**: passed
+**Original version**: 11.2.0 | **DepUp version**: 11.2.0-depup.0 | **Updated**: 12/30/2026 | **Import test**: passed
 
 ## What changed
 

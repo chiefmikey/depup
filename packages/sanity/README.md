@@ -12,7 +12,7 @@ npm install @depup/sanity
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 7.1.0 | **DepUp version**: 7.1.0-depup.12 | **Updated**: 12/29/2026 | **Import test**: passed
+**Original version**: 7.1.0 | **DepUp version**: 7.1.0-depup.13 | **Updated**: 12/30/2026 | **Import test**: passed
 
 ## What changed
 
@@ -22,15 +22,16 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @portabletext/react | `^8.0.2` | `^8.0.3` |
 | @sanity/cli | `^8.42.0` | `^8.45.2` |
 | @sanity/comlink | `^4.0.3` | `^4.1.2` |
+| @sanity/migrate | `^8.0.6` | `^8.1.0` |
 | @sanity/presentation-comlink | `^2.2.3` | `^2.2.6` |
 | @sanity/sdk | `^3.21.0` | `^3.22.0` |
 | @sanity/sdk-react | `^3.21.0` | `^3.22.0` |
-| @sanity/ui | `^4.4.16` | `^4.4.17` |
+| @sanity/ui | `^4.4.16` | `^4.4.18` |
 | @sentry/react | `^11.23.0` | `^11.30.0` |
-| @tanstack/react-virtual | `^3.14.32` | `^3.15.5` |
+| @tanstack/react-virtual | `^3.14.32` | `^3.15.6` |
 | i18next | `^27.2.11` | `^27.2.17` |
 | isomorphic-dompurify | `4.10.0` | `^4.11.0` |
-| motion | `^15.0.2` | `^15.0.3` |
+| motion | `^15.0.2` | `^15.0.4` |
 | react-i18next | `^18.0.3` | `^18.0.5` |
 | react-rx | `^7.1.0` | `^7.1.1` |
 
