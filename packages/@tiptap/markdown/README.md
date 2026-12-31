@@ -12,13 +12,13 @@ npm install @depup/tiptap__markdown
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.35.3 | **DepUp version**: 3.35.3-depup.0 | **Updated**: 12/27/2026 | **Import test**: passed
+**Original version**: 3.35.4 | **DepUp version**: 3.35.4-depup.0 | **Updated**: 12/31/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| marked | `^17.0.1` | `^18.4.4` |
+| marked | `^17.0.1` | `^18.4.5` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/tiptap__markdown&labels=bug).

@@ -2,7 +2,7 @@
   "bumped": {
     "@isaacs/ttlcache": {
       "from": "^2.1.5",
-      "to": "^3.0.1"
+      "to": "^3.0.2"
     },
     "@portabletext/react": {
       "from": "^8.0.2",
@@ -10,11 +10,15 @@
     },
     "@sanity/cli": {
       "from": "^8.42.0",
-      "to": "^8.43.1"
+      "to": "^8.45.3"
     },
     "@sanity/comlink": {
       "from": "^4.0.3",
       "to": "^4.1.2"
+    },
+    "@sanity/migrate": {
+      "from": "^8.0.6",
+      "to": "^8.1.0"
     },
     "@sanity/presentation-comlink": {
       "from": "^2.2.3",
@@ -30,23 +34,27 @@
     },
     "@sanity/ui": {
       "from": "^4.4.16",
-      "to": "^4.4.17"
+      "to": "^4.4.18"
     },
     "@sentry/react": {
       "from": "^11.23.0",
-      "to": "^11.29.0"
+      "to": "^11.30.0"
     },
     "@tanstack/react-virtual": {
       "from": "^3.14.32",
-      "to": "^3.15.4"
+      "to": "^3.15.7"
     },
     "i18next": {
       "from": "^27.2.11",
       "to": "^27.2.17"
     },
+    "isomorphic-dompurify": {
+      "from": "4.10.0",
+      "to": "^4.11.0"
+    },
     "motion": {
       "from": "^15.0.2",
-      "to": "^15.0.3"
+      "to": "^15.1.0"
     },
     "react-i18next": {
       "from": "^18.0.3",
@@ -57,6 +65,6 @@
       "to": "^7.1.1"
     }
   },
-  "timestamp": "2026-12-25T11:40:31.852Z",
-  "totalUpdated": 14
+  "timestamp": "2026-12-31T16:07:03.521Z",
+  "totalUpdated": 16
 }

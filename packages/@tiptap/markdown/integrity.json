@@ -14,5 +14,21 @@
       "timestamp": "2026-12-27T00:30:49.346Z",
       "version": "3.35.3-depup.0"
     }
+  },
+  "3.35.4": {
+    "0": {
+      "changes": {
+        "marked": {
+          "from": "^17.0.1",
+          "to": "^18.4.5"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 5,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-31T16:06:30.741Z",
+      "version": "3.35.4-depup.0"
+    }
   }
 }
