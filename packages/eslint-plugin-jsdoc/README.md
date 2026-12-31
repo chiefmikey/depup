@@ -12,15 +12,15 @@ npm install @depup/eslint-plugin-jsdoc
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 65.12.0 | **DepUp version**: 65.12.0-depup.0 | **Updated**: 12/30/2026 | **Import test**: passed
+**Original version**: 65.12.1 | **DepUp version**: 65.12.1-depup.0 | **Updated**: 12/31/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | @es-joy/escodegen | `^5.0.1` | `^5.0.2` |
-| @es-joy/jsdoccomment | `~1.2.13` | `^1.2.15` |
-| @typescript-eslint/utils | `^8.74.0` | `^8.79.0` |
+| @es-joy/jsdoccomment | `~1.2.13` | `^1.2.16` |
+| @typescript-eslint/utils | `^8.70.0` | `^8.79.0` |
 | are-docs-informative | `^0.1.1` | `^0.1.2` |
 | comment-parser | `1.4.11` | `^1.5.0` |
 | html-entities | `^2.6.0` | `^2.6.3` |
