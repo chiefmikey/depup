@@ -1,14 +1,5 @@
 {
   "58.0.9": {
-    "24": {
-      "changes": {},
-      "depsUpdated": 0,
-      "harness": 4,
-      "smokeTest": "not-importable",
-      "status": "failed",
-      "timestamp": "2026-12-30T00:19:42.626Z",
-      "version": "58.0.9-depup.24"
-    },
     "25": {
       "changes": {},
       "depsUpdated": 0,
@@ -44,6 +35,15 @@
       "status": "failed",
       "timestamp": "2026-12-31T00:19:17.247Z",
       "version": "58.0.9-depup.28"
+    },
+    "29": {
+      "changes": {},
+      "depsUpdated": 0,
+      "harness": 5,
+      "smokeTest": "not-importable",
+      "status": "failed",
+      "timestamp": "2026-12-31T08:08:18.888Z",
+      "version": "58.0.9-depup.29"
     }
   }
 }
