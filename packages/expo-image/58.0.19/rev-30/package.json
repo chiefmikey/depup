@@ -1,6 +1,6 @@
 {
   "name": "@depup/expo-image",
-  "version": "58.0.19-depup.25",
+  "version": "58.0.19-depup.30",
   "description": "A cross-platform, performant image component for React Native and Expo with Web support (with updated dependencies)",
   "keywords": [
     "expo-image",
@@ -73,12 +73,15 @@
     "depscheck": "expo-module depscheck",
     "typecheck": "tsc -b tsconfig.all.json"
   },
+  "bugs": {
+    "url": "https://github.com/depup/npm/issues"
+  },
   "depup": {
     "changes": {},
     "depsUpdated": 0,
     "originalPackage": "expo-image",
     "originalVersion": "58.0.19",
-    "processedAt": "2026-12-30T00:19:37.818Z",
+    "processedAt": "2026-12-31T08:07:53.421Z",
     "smokeTest": "not-importable"
   }
 }
