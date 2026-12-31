@@ -12,7 +12,7 @@ npm install @depup/payload
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.97.0 | **DepUp version**: 3.97.0-depup.10 | **Updated**: 12/30/2026 | **Import test**: passed
+**Original version**: 3.97.0 | **DepUp version**: 3.97.0-depup.11 | **Updated**: 12/31/2026 | **Import test**: passed
 
 ## What changed
 
@@ -41,7 +41,7 @@ working when they were updated:
 | croner | 10.0.1 | ^11.2.1 |
 | file-type | 21.3.4 | ^22.4.0 |
 | jose | 5.10.0 | ^6.3.1 |
-| json-schema-to-typescript | 15.0.3 | ^18.2.0 |
+| json-schema-to-typescript | 15.0.3 | ^18.3.0 |
 | path-to-regexp | 6.3.0 | ^9.0.1 |
 | pino | 9.14.0 | ^10.4.0 |
 | range-parser | 1.2.1 | ^2.0.0 |

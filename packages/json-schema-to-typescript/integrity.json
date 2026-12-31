@@ -97,5 +97,21 @@
       "timestamp": "2026-12-30T08:08:14.097Z",
       "version": "18.2.0-depup.0"
     }
+  },
+  "18.3.0": {
+    "0": {
+      "changes": {
+        "js-yaml": {
+          "from": "^5.4.1",
+          "to": "^5.6.2"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 5,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-31T00:20:16.888Z",
+      "version": "18.3.0-depup.0"
+    }
   }
 }

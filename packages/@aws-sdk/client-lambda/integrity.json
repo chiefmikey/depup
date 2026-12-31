@@ -4173,5 +4173,25 @@
       "timestamp": "2026-12-30T00:18:37.037Z",
       "version": "3.1199.0-depup.0"
     }
+  },
+  "3.1200.0": {
+    "0": {
+      "changes": {
+        "@smithy/node-http-handler": {
+          "from": "^4.14.2",
+          "to": "^4.14.3"
+        },
+        "tslib": {
+          "from": "^2.6.2",
+          "to": "^2.9.1"
+        }
+      },
+      "depsUpdated": 2,
+      "harness": 5,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-31T00:18:26.970Z",
+      "version": "3.1200.0-depup.0"
+    }
   }
 }

@@ -2049,5 +2049,25 @@
       "timestamp": "2026-12-30T00:18:43.164Z",
       "version": "3.974.4-depup.0"
     }
+  },
+  "3.974.5": {
+    "0": {
+      "changes": {
+        "@smithy/credential-provider-imds": {
+          "from": "^4.6.0",
+          "to": "^4.6.1"
+        },
+        "tslib": {
+          "from": "^2.6.2",
+          "to": "^2.9.1"
+        }
+      },
+      "depsUpdated": 2,
+      "harness": 5,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-31T00:18:34.065Z",
+      "version": "3.974.5-depup.0"
+    }
   }
 }

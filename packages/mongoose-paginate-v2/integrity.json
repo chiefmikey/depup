@@ -50,5 +50,21 @@
       "timestamp": "2026-07-21T17:28:31.040Z",
       "version": "1.9.5-depup.0"
     }
+  },
+  "1.9.6": {
+    "0": {
+      "changes": {
+        "mongoose-lean-virtuals": {
+          "from": "^1.1.0",
+          "to": "^2.1.0"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 5,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-31T00:20:17.718Z",
+      "version": "1.9.6-depup.0"
+    }
   }
 }
