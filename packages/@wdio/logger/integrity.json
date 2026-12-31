@@ -244,5 +244,25 @@
       "timestamp": "2026-12-17T14:51:22.777Z",
       "version": "10.2.0-depup.1"
     }
+  },
+  "10.3.0": {
+    "0": {
+      "changes": {
+        "loglevel": {
+          "from": "^1.6.0",
+          "to": "^1.9.2"
+        },
+        "safe-regex2": {
+          "from": "^5.0.0",
+          "to": "^5.1.2"
+        }
+      },
+      "depsUpdated": 2,
+      "harness": 5,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-31T08:07:50.793Z",
+      "version": "10.3.0-depup.0"
+    }
   }
 }

@@ -12,7 +12,7 @@ npm install @depup/fumadocs-core
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 17.0.8 | **DepUp version**: 17.0.8-depup.0 | **Updated**: 12/29/2026 | **Import test**: not-importable
+**Original version**: 17.0.9 | **DepUp version**: 17.0.9-depup.0 | **Updated**: 12/31/2026 | **Import test**: not-importable
 
 ## What changed
 
@@ -21,6 +21,8 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @shikijs/types | `^4.6.0` | `^4.8.3` |
 | acorn | `^8.19.0` | `^8.19.2` |
 | hast-util-to-estree | `^3.1.3` | `^3.1.4` |
+| unified | `^11.0.5` | `^11.0.6` |
+| vfile | `^6.0.3` | `^6.0.4` |
 | zbsearch | `^4.0.4` | `^4.0.6` |
 
 

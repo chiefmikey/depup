@@ -12,7 +12,7 @@ npm install @depup/webdriverio
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 10.2.0 | **DepUp version**: 10.2.0-depup.0 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 10.3.0 | **DepUp version**: 10.3.0-depup.0 | **Updated**: 12/31/2026 | **Import test**: passed
 
 ## What changed
 
@@ -22,7 +22,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | aria-query | `^5.3.0` | `^5.3.2` |
 | cheerio | `^1.0.0-rc.12` | `^1.2.0` |
 | css-shorthand-properties | `^1.1.1` | `^1.1.2` |
-| htmlfy | `^0.8.1` | `^1.1.0` |
+| htmlfy | `^0.8.1` | `^1.1.1` |
 | jszip | `^3.10.1` | `^3.10.2` |
 | serialize-error | `^13.0.2` | `^13.1.0` |
 | urlpattern-polyfill | `^10.0.0` | `^10.1.0` |
