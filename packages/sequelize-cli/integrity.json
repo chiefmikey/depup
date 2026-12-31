@@ -90,6 +90,40 @@
       "status": "failed",
       "timestamp": "2026-10-09T16:16:32.141Z",
       "version": "6.6.5-depup.2"
+    },
+    "3": {
+      "changes": {
+        "fs-extra": {
+          "from": "^9.1.0",
+          "to": "^11.4.1"
+        },
+        "js-beautify": {
+          "from": "1.15.4",
+          "to": "^2.1.0"
+        },
+        "lodash": {
+          "from": "^4.17.21",
+          "to": "^4.18.1"
+        },
+        "resolve": {
+          "from": "^1.22.1",
+          "to": "^1.22.14"
+        },
+        "umzug": {
+          "from": "^2.3.0",
+          "to": "^3.8.3"
+        },
+        "yargs": {
+          "from": "^16.2.0",
+          "to": "^18.2.1"
+        }
+      },
+      "depsUpdated": 6,
+      "harness": 5,
+      "smokeTest": "not-importable",
+      "status": "published",
+      "timestamp": "2026-12-31T00:21:25.569Z",
+      "version": "6.6.5-depup.3"
     }
   }
 }

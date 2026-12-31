@@ -12,13 +12,13 @@ npm install @depup/encoding
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 0.1.14 | **DepUp version**: 0.1.14-depup.1 | **Updated**: 12/29/2026 | **Import test**: passed
+**Original version**: 0.1.15 | **DepUp version**: 0.1.15-depup.0 | **Updated**: 12/31/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| iconv-lite | `0.7.3` | `^1.1.0` |
+| iconv-lite | `0.7.4` | `^1.1.0` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/encoding&labels=bug).

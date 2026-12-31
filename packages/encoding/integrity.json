@@ -89,5 +89,21 @@
       "timestamp": "2026-12-29T00:24:15.792Z",
       "version": "0.1.14-depup.1"
     }
+  },
+  "0.1.15": {
+    "0": {
+      "changes": {
+        "iconv-lite": {
+          "from": "0.7.4",
+          "to": "^1.1.0"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 5,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-31T00:18:30.657Z",
+      "version": "0.1.15-depup.0"
+    }
   }
 }

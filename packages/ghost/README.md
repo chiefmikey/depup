@@ -12,13 +12,13 @@ npm install @depup/ghost
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 6.85.2 | **DepUp version**: 6.85.2-depup.6 | **Updated**: 12/30/2026 | **Import test**: passed
+**Original version**: 6.85.2 | **DepUp version**: 6.85.2-depup.7 | **Updated**: 12/31/2026 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @aws-sdk/client-s3 | `3.1197.0` | `^3.1199.0` |
+| @aws-sdk/client-s3 | `3.1197.0` | `^3.1200.0` |
 | @tryghost/mg-clean-html | `0.13.14` | `^0.13.15` |
 | @x402/core | `2.34.0` | `^2.35.0` |
 | @x402/evm | `2.34.0` | `^2.35.0` |
@@ -51,7 +51,7 @@ working when they were updated:
 | mailgun.js | 10.4.0 | ^14.1.2 |
 | mime-types | 2.1.35 | ^3.0.2 |
 | mingo | 2.5.3 | ^7.2.8 |
-| mppx | 0.22.10 | ^0.25.0 |
+| mppx | 0.22.10 | ^0.26.0 |
 | nodemailer | 10.6.11 | ^11.4.1 |
 | otplib | 12.0.1 | ^13.6.0 |
 | stripe | 8.222.0 | ^23.4.0 |

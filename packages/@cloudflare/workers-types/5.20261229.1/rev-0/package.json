@@ -1,0 +1,30 @@
+{
+  "name": "@depup/cloudflare__workers-types",
+  "description": "TypeScript typings for Cloudflare Workers (with updated dependencies)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cloudflare/workerd"
+  },
+  "author": "Cloudflare Workers DevProd Team <workers-devprod@cloudflare.com> (https://workers.cloudflare.com)",
+  "license": "MIT OR Apache-2.0",
+  "version": "5.20261229.1-depup.0",
+  "bugs": {
+    "url": "https://github.com/depup/npm/issues"
+  },
+  "keywords": [
+    "@cloudflare/workers-types",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "@cloudflare/workers-types",
+    "originalVersion": "5.20261229.1",
+    "processedAt": "2026-12-31T00:18:30.319Z",
+    "smokeTest": "not-importable"
+  }
+}

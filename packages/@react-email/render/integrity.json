@@ -593,5 +593,31 @@
       "timestamp": "2026-12-25T11:34:21.897Z",
       "version": "2.3.2-depup.5"
     }
+  },
+  "2.3.3": {
+    "0": {
+      "changes": {
+        "html5parser": {
+          "from": "^3.0.0",
+          "to": "^3.0.1"
+        },
+        "prettier": {
+          "from": "^3.5.3",
+          "to": "^3.10.3"
+        }
+      },
+      "depsUpdated": 2,
+      "harness": 5,
+      "held": {
+        "entities": {
+          "kept": "^4.5.0",
+          "tried": "^9.0.0"
+        }
+      },
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-31T00:18:33.893Z",
+      "version": "2.3.3-depup.0"
+    }
   }
 }
