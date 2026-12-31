@@ -12,7 +12,7 @@ npm install @depup/aws-sdk__middleware-bucket-endpoint
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.972.74 | **DepUp version**: 3.972.74-depup.0 | **Updated**: 12/30/2026 | **Import test**: passed
+**Original version**: 3.972.75 | **DepUp version**: 3.972.75-depup.0 | **Updated**: 12/31/2026 | **Import test**: passed
 
 ## What changed
 

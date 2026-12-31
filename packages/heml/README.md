@@ -12,7 +12,7 @@ npm install @depup/heml
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 1.1.3 | **DepUp version**: 1.1.3-depup.10 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 1.1.3 | **DepUp version**: 1.1.3-depup.11 | **Updated**: 12/31/2026 | **Import test**: passed
 
 ## What changed
 
@@ -26,7 +26,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | fs-extra | `^4.0.2` | `^11.4.1` |
 | gaze | `^1.1.2` | `^1.1.3` |
 | get-port | `^3.2.0` | `^7.2.0` |
-| js-beautify | `^1.7.4` | `^2.0.3` |
+| js-beautify | `^1.7.4` | `^2.1.0` |
 | lodash | `^4.17.4` | `^4.18.1` |
 | log-update | `^2.1.0` | `^8.0.0` |
 | open | `0.0.5` | `^11.0.4` |

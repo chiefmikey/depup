@@ -2932,5 +2932,51 @@
       "timestamp": "2026-12-29T08:09:33.875Z",
       "version": "2.58.16-depup.0"
     }
+  },
+  "2.58.18": {
+    "0": {
+      "changes": {
+        "abitype": {
+          "from": "1.2.3",
+          "to": "^1.3.0"
+        },
+        "isows": {
+          "from": "1.0.7",
+          "to": "^1.0.8"
+        },
+        "ws": {
+          "from": "8.23.1",
+          "to": "^8.23.4"
+        }
+      },
+      "depsUpdated": 3,
+      "harness": 5,
+      "held": {
+        "@noble/curves": {
+          "kept": "1.9.1",
+          "tried": "^2.5.2"
+        },
+        "@noble/hashes": {
+          "kept": "1.8.0",
+          "tried": "^2.5.1"
+        },
+        "@scure/bip32": {
+          "kept": "1.7.0",
+          "tried": "^2.5.0"
+        },
+        "@scure/bip39": {
+          "kept": "1.6.0",
+          "tried": "^2.5.0"
+        },
+        "ox": {
+          "kept": "0.16.9",
+          "tried": "^1.10.7"
+        }
+      },
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-31T00:20:00.571Z",
+      "version": "2.58.18-depup.0"
+    }
   }
 }

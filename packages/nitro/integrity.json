@@ -623,5 +623,16 @@
       "timestamp": "2026-12-25T06:38:57.149Z",
       "version": "3.0.26122300-depup.3"
     }
+  },
+  "3.0.26123000": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "harness": 5,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2026-12-31T00:19:22.341Z",
+      "version": "3.0.26123000-depup.0"
+    }
   }
 }
