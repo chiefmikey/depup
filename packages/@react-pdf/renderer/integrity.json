@@ -265,6 +265,32 @@
       "status": "published",
       "timestamp": "2026-12-11T02:14:23.674Z",
       "version": "4.9.2-depup.0"
+    },
+    "1": {
+      "changes": {
+        "@babel/runtime": {
+          "from": "^7.20.13",
+          "to": "^8.1.8"
+        },
+        "pdfkit": {
+          "from": "0.21.0",
+          "to": "^0.22.0"
+        },
+        "prop-types": {
+          "from": "^15.6.2",
+          "to": "^15.8.1"
+        },
+        "queue": {
+          "from": "^6.0.1",
+          "to": "^7.0.0"
+        }
+      },
+      "depsUpdated": 4,
+      "harness": 5,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2027-01-01T16:05:58.081Z",
+      "version": "4.9.2-depup.1"
     }
   }
 }

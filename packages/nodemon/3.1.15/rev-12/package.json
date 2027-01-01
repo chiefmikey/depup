@@ -64,7 +64,7 @@
     "chokidar": "^6.0.1",
     "debug": "^4.4.3",
     "ignore-by-default": "^2.1.0",
-    "minimatch": "^11.0.31",
+    "minimatch": "^11.0.33",
     "pstree.remy": "^1.1.8",
     "semver": "^7.8.6",
     "simple-update-notifier": "^2.0.0",
@@ -72,7 +72,7 @@
     "touch": "^3.1.1",
     "undefsafe": "^2.0.5"
   },
-  "version": "3.1.15-depup.7",
+  "version": "3.1.15-depup.12",
   "funding": {
     "type": "opencollective",
     "url": "https://opencollective.com/nodemon"
@@ -96,7 +96,7 @@
       },
       "minimatch": {
         "from": "^11.0.1",
-        "to": "^11.0.31"
+        "to": "^11.0.33"
       },
       "semver": {
         "from": "^7.5.3",
@@ -114,7 +114,7 @@
     "depsUpdated": 7,
     "originalPackage": "nodemon",
     "originalVersion": "3.1.15",
-    "processedAt": "2026-12-31T00:21:04.786Z",
+    "processedAt": "2027-01-01T16:05:55.101Z",
     "smokeTest": "passed"
   }
 }

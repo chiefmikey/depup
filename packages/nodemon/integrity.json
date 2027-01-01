@@ -194,44 +194,6 @@
     }
   },
   "3.1.15": {
-    "7": {
-      "changes": {
-        "chokidar": {
-          "from": "^3.5.2",
-          "to": "^6.0.1"
-        },
-        "debug": {
-          "from": "^4",
-          "to": "^4.4.3"
-        },
-        "ignore-by-default": {
-          "from": "^1.0.1",
-          "to": "^2.1.0"
-        },
-        "minimatch": {
-          "from": "^11.0.1",
-          "to": "^11.0.31"
-        },
-        "semver": {
-          "from": "^7.5.3",
-          "to": "^7.8.6"
-        },
-        "supports-color": {
-          "from": "^5.5.0",
-          "to": "^11.0.0"
-        },
-        "touch": {
-          "from": "^3.1.0",
-          "to": "^3.1.1"
-        }
-      },
-      "depsUpdated": 7,
-      "harness": 5,
-      "smokeTest": "passed",
-      "status": "failed",
-      "timestamp": "2026-12-31T00:21:05.528Z",
-      "version": "3.1.15-depup.7"
-    },
     "8": {
       "changes": {
         "chokidar": {
@@ -383,6 +345,44 @@
       "status": "failed",
       "timestamp": "2027-01-01T08:07:16.979Z",
       "version": "3.1.15-depup.11"
+    },
+    "12": {
+      "changes": {
+        "chokidar": {
+          "from": "^3.5.2",
+          "to": "^6.0.1"
+        },
+        "debug": {
+          "from": "^4",
+          "to": "^4.4.3"
+        },
+        "ignore-by-default": {
+          "from": "^1.0.1",
+          "to": "^2.1.0"
+        },
+        "minimatch": {
+          "from": "^11.0.1",
+          "to": "^11.0.33"
+        },
+        "semver": {
+          "from": "^7.5.3",
+          "to": "^7.8.6"
+        },
+        "supports-color": {
+          "from": "^5.5.0",
+          "to": "^11.0.0"
+        },
+        "touch": {
+          "from": "^3.1.0",
+          "to": "^3.1.1"
+        }
+      },
+      "depsUpdated": 7,
+      "harness": 5,
+      "smokeTest": "passed",
+      "status": "failed",
+      "timestamp": "2027-01-01T16:05:55.986Z",
+      "version": "3.1.15-depup.12"
     }
   }
 }

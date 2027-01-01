@@ -617,5 +617,21 @@
       "timestamp": "2026-12-29T16:09:57.412Z",
       "version": "10.0.1-depup.0"
     }
+  },
+  "10.0.2": {
+    "0": {
+      "changes": {
+        "picomatch": {
+          "from": "^4.0.0",
+          "to": "^4.0.7"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 5,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2027-01-01T16:06:06.250Z",
+      "version": "10.0.2-depup.0"
+    }
   }
 }
