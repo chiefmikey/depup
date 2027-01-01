@@ -7,6 +7,7 @@ import { readFileSync, rmSync } from 'node:fs';
 
 import { afterAll, describe, expect, it, jest } from '@jest/globals';
 
+import { TOKEN_PUBLISH_UNTIL } from '../publish-policy.mjs';
 import {
   buildOidcPublishEnvironment,
   buildPublishArguments,
@@ -76,8 +77,14 @@ const stagedRoot = (...packages) => {
   return root;
 };
 
+// The clock stands at the token cutoff unless a test sets its own, so no result
+// depends on the real date.
 const publish = (options) =>
-  publishStagedPackages({ log: () => {}, ...options });
+  publishStagedPackages({
+    log: () => {},
+    now: () => new Date(TOKEN_PUBLISH_UNTIL),
+    ...options,
+  });
 
 const failOnOidc =
   (message = 'npm error 404 trust config missing') =>
