@@ -1,5 +1,5 @@
 {
-  "duration_ms": 737,
+  "duration_ms": 680,
   "findings": [
     {
       "blocking": true,
@@ -9,7 +9,7 @@
     }
   ],
   "passed": false,
-  "scanned_at": "2026-12-30T08:07:55.341Z",
+  "scanned_at": "2027-01-01T00:20:07.916Z",
   "scans": {
     "malware_scan": "skipped (clamav unavailable)",
     "pattern_scan": "failed",

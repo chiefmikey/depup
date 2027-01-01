@@ -10,11 +10,15 @@
     },
     "@sanity/cli": {
       "from": "^8.42.0",
-      "to": "^8.43.1"
+      "to": "^8.46.1"
     },
     "@sanity/comlink": {
       "from": "^4.0.3",
       "to": "^4.1.2"
+    },
+    "@sanity/migrate": {
+      "from": "^8.0.6",
+      "to": "^8.1.0"
     },
     "@sanity/presentation-comlink": {
       "from": "^2.2.3",
@@ -30,15 +34,15 @@
     },
     "@sanity/ui": {
       "from": "^4.4.16",
-      "to": "^4.4.17"
+      "to": "^4.4.18"
     },
     "@sentry/react": {
       "from": "^11.23.0",
-      "to": "^11.29.0"
+      "to": "^11.30.0"
     },
     "@tanstack/react-virtual": {
       "from": "^3.14.32",
-      "to": "^3.15.4"
+      "to": "^3.15.7"
     },
     "i18next": {
       "from": "^27.2.11",
@@ -50,7 +54,7 @@
     },
     "motion": {
       "from": "^15.0.2",
-      "to": "^15.0.3"
+      "to": "^15.1.0"
     },
     "react-i18next": {
       "from": "^18.0.3",
@@ -61,6 +65,6 @@
       "to": "^7.1.1"
     }
   },
-  "timestamp": "2026-12-28T00:24:05.668Z",
-  "totalUpdated": 15
+  "timestamp": "2027-01-01T00:20:41.364Z",
+  "totalUpdated": 16
 }

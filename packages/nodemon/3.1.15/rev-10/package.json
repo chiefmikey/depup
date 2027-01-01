@@ -64,7 +64,7 @@
     "chokidar": "^6.0.1",
     "debug": "^4.4.3",
     "ignore-by-default": "^2.1.0",
-    "minimatch": "^11.0.31",
+    "minimatch": "^11.0.33",
     "pstree.remy": "^1.1.8",
     "semver": "^7.8.6",
     "simple-update-notifier": "^2.0.0",
@@ -72,10 +72,13 @@
     "touch": "^3.1.1",
     "undefsafe": "^2.0.5"
   },
-  "version": "3.1.15-depup.5",
+  "version": "3.1.15-depup.10",
   "funding": {
     "type": "opencollective",
     "url": "https://opencollective.com/nodemon"
+  },
+  "bugs": {
+    "url": "https://github.com/depup/npm/issues"
   },
   "depup": {
     "changes": {
@@ -93,7 +96,7 @@
       },
       "minimatch": {
         "from": "^11.0.1",
-        "to": "^11.0.31"
+        "to": "^11.0.33"
       },
       "semver": {
         "from": "^7.5.3",
@@ -111,7 +114,7 @@
     "depsUpdated": 7,
     "originalPackage": "nodemon",
     "originalVersion": "3.1.15",
-    "processedAt": "2026-12-30T16:07:36.981Z",
+    "processedAt": "2027-01-01T00:20:07.914Z",
     "smokeTest": "passed"
   }
 }
