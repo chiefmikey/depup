@@ -14,6 +14,7 @@ import {
 
 import { PackageDiscoverer } from '../cron-discover.mjs';
 import { SelfHealer } from '../heal.mjs';
+import { TOKEN_PUBLISH_UNTIL } from '../publish-policy.mjs';
 
 // Hermetic: every test works in its own temp directory, registry/network and
 // child-process calls are mocked, and no test sleeps on a real timer (discover
@@ -647,6 +648,8 @@ describe('cron-discover.mjs -- reliability', () => {
     discoverer.rateLimitDelay = 0;
     // One batch only, so the inter-batch sleep is never reached
     discoverer.concurrentPackages = 50;
+    // Before the token cutoff: no never-published lookup, whatever the real date
+    discoverer.now = () => new Date(TOKEN_PUBLISH_UNTIL);
   });
 
   afterEach(async () => {
