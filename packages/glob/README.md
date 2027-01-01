@@ -12,7 +12,7 @@ npm install @depup/glob
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 15.0.20 | **DepUp version**: 15.0.20-depup.0 | **Updated**: 12/30/2026 | **Import test**: passed
+**Original version**: 15.0.21 | **DepUp version**: 15.0.21-depup.0 | **Updated**: 1/1/2027 | **Import test**: passed
 
 ## What changed
 

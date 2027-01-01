@@ -148,5 +148,16 @@
       "timestamp": "2026-12-22T16:08:08.704Z",
       "version": "22.9.0-depup.0"
     }
+  },
+  "22.9.1": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "harness": 5,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2027-01-01T08:07:31.050Z",
+      "version": "22.9.1-depup.0"
+    }
   }
 }
