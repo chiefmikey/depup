@@ -1,6 +1,8 @@
 import mikeyPro from 'mikey-pro';
 
 export default [
+  // Published package snapshots (tens of thousands of files), not our source
+  { ignores: ['packages/'] },
   ...mikeyPro,
   {
     files: ['scripts/**/*.mjs'],
