@@ -1,30 +1,5 @@
 {
   "4.2.0": {
-    "1": {
-      "changes": {
-        "chalk": {
-          "from": "^4.1.0",
-          "to": "^5.6.2"
-        },
-        "enhanced-resolve": {
-          "from": "^5.7.0",
-          "to": "^5.21.0"
-        },
-        "tapable": {
-          "from": "^2.2.1",
-          "to": "^2.3.3"
-        },
-        "tsconfig-paths": {
-          "from": "^4.1.2",
-          "to": "^4.2.0"
-        }
-      },
-      "depsUpdated": 4,
-      "smokeTest": "passed",
-      "status": "failed",
-      "timestamp": "2026-04-23T20:28:58.544Z",
-      "version": "4.2.0-depup.1"
-    },
     "2": {
       "changes": {
         "chalk": {
@@ -124,6 +99,32 @@
       "status": "published",
       "timestamp": "2026-12-11T02:02:17.840Z",
       "version": "4.2.0-depup.5"
+    },
+    "6": {
+      "changes": {
+        "chalk": {
+          "from": "^4.1.0",
+          "to": "^6.0.1"
+        },
+        "enhanced-resolve": {
+          "from": "^5.7.0",
+          "to": "^5.28.0"
+        },
+        "tapable": {
+          "from": "^2.2.1",
+          "to": "^2.3.6"
+        },
+        "tsconfig-paths": {
+          "from": "^4.1.2",
+          "to": "^4.2.0"
+        }
+      },
+      "depsUpdated": 4,
+      "harness": 5,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2027-01-01T16:06:17.010Z",
+      "version": "4.2.0-depup.6"
     }
   }
 }

@@ -12,14 +12,14 @@ npm install @depup/tsconfig-paths-webpack-plugin
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 4.2.0 | **DepUp version**: 4.2.0-depup.5 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 4.2.0 | **DepUp version**: 4.2.0-depup.6 | **Updated**: 1/1/2027 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | chalk | `^4.1.0` | `^6.0.1` |
-| enhanced-resolve | `^5.7.0` | `^5.27.2` |
+| enhanced-resolve | `^5.7.0` | `^5.28.0` |
 | tapable | `^2.2.1` | `^2.3.6` |
 | tsconfig-paths | `^4.1.2` | `^4.2.0` |
 

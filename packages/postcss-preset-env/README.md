@@ -12,17 +12,14 @@ npm install @depup/postcss-preset-env
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 11.6.3 | **DepUp version**: 11.6.3-depup.1 | **Updated**: 12/21/2026 | **Import test**: passed
+**Original version**: 11.6.4 | **DepUp version**: 11.6.4-depup.0 | **Updated**: 1/1/2027 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @csstools/postcss-alpha-function | `^2.0.17` | `^2.0.18` |
-| @csstools/postcss-color-function | `^5.0.16` | `^5.0.17` |
-| autoprefixer | `^10.6.2` | `^10.7.1` |
-| browserslist | `^4.29.5` | `^4.30.0` |
-| cssdb | `^8.12.0` | `^8.12.1` |
+| @csstools/postcss-container-rule-prelude-list | `^1.0.5` | `^1.0.6` |
+| @csstools/postcss-content-alt-text | `^3.0.9` | `^3.0.10` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/postcss-preset-env&labels=bug).

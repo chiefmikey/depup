@@ -1,0 +1,18 @@
+{
+  "duration_ms": 501,
+  "findings": [
+    {
+      "blocking": false,
+      "detail": "Hidden file detected: .tool-versions",
+      "kind": "pattern",
+      "scan": "pattern_scan"
+    }
+  ],
+  "passed": true,
+  "scanned_at": "2027-01-01T16:06:16.135Z",
+  "scans": {
+    "malware_scan": "skipped (clamav unavailable)",
+    "pattern_scan": "passed",
+    "vulnerability_scan": "passed"
+  }
+}

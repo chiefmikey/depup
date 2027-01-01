@@ -12,7 +12,7 @@ npm install @depup/hast-util-to-jsx-runtime
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 2.3.7 | **DepUp version**: 2.3.7-depup.16 | **Updated**: 12/17/2026 | **Import test**: passed
+**Original version**: 2.3.7 | **DepUp version**: 2.3.7-depup.17 | **Updated**: 1/1/2027 | **Import test**: passed
 
 ## What changed
 
@@ -26,9 +26,9 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | mdast-util-mdx-expression | `^2.0.0` | `^2.0.1` |
 | mdast-util-mdx-jsx | `^3.0.0` | `^3.2.2` |
 | mdast-util-mdxjs-esm | `^2.0.0` | `^2.0.1` |
-| property-information | `^7.0.0` | `^7.2.0` |
+| property-information | `^7.0.0` | `^7.3.0` |
 | space-separated-tokens | `^2.0.0` | `^2.0.2` |
-| style-to-object | `^2.0.0` | `^2.0.2` |
+| style-to-object | `^2.0.0` | `^2.0.4` |
 | vfile-message | `^4.0.0` | `^4.0.4` |
 
 
