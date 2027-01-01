@@ -9122,7 +9122,10 @@ describe('cron-discover.mjs -- coverage gap fill', () => {
     os = await import('node:os');
     pathModule = path;
     const { PackageDiscoverer } = await import('../cron-discover.mjs');
+    const { TOKEN_PUBLISH_UNTIL } = await import('../publish-policy.mjs');
     discoverer = new PackageDiscoverer();
+    // Before the token cutoff, whatever the real date
+    discoverer.now = () => new Date(TOKEN_PUBLISH_UNTIL);
     jestInstance.spyOn(console, 'log').mockImplementation(() => {});
     jestInstance.spyOn(console, 'warn').mockImplementation(() => {});
     jestInstance.spyOn(console, 'error').mockImplementation(() => {});
