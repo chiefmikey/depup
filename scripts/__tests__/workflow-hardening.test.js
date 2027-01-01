@@ -486,7 +486,7 @@ describe('process-package-request.yml', () => {
       // (and not for a request queued after the token cutoff, which stages
       // nothing).
       expect(jobOf('publish').if).toBe(
-        "needs.process.result == 'success' && needs.process.outputs.queued != 'true'",
+        "needs.process.result == 'success' && needs.process.outputs.queued != 'true' && needs.process.outputs.exists != 'true'",
       );
       expect(jobOf('commit').needs).toStrictEqual([
         'gate',

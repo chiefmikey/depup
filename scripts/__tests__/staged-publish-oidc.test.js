@@ -43,7 +43,11 @@ const OIDC = {
   ACTIONS_ID_TOKEN_REQUEST_TOKEN: ID_TOKEN,
   ACTIONS_ID_TOKEN_REQUEST_URL: ID_URL,
 };
+// These tests cover the token-publishing era, so they state their own cutoff
+// instead of depending on today's date (the cutoff itself is tested in
+// publish-policy.test.js).
 const BASE = {
+  DEPUP_TOKEN_PUBLISH_UNTIL: '2099-01-01T00:00:00Z',
   GH_TOKEN: 'gh-token-value',
   HOME: '/home/runner',
   PATH: '/usr/bin:/bin',

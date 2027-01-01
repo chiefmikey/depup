@@ -40,6 +40,11 @@ import {
 // ═══════════════════════════════════════════════════════════════════
 // utilities.mjs -- 100% coverage target
 // ═══════════════════════════════════════════════════════════════════
+// These tests cover the token-publishing era, so they state their own cutoff
+// instead of depending on today's date (the cutoff itself is tested in
+// publish-policy.test.js).
+process.env.DEPUP_TOKEN_PUBLISH_UNTIL = '2099-01-01T00:00:00Z';
+
 describe('utilities.mjs', () => {
   describe('flattenPackageName', () => {
     it('passes through unscoped names', () => {
