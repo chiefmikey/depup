@@ -12,13 +12,13 @@ npm install @depup/html-react-parser
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 6.1.15 | **DepUp version**: 6.1.15-depup.0 | **Updated**: 12/28/2026 | **Import test**: passed
+**Original version**: 6.1.16 | **DepUp version**: 6.1.16-depup.0 | **Updated**: 1/1/2027 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| html-dom-parser | `8.1.0` | `^8.1.2` |
+| style-to-js | `2.0.2` | `^2.0.3` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/html-react-parser&labels=bug).

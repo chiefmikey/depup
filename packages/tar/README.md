@@ -12,7 +12,7 @@ npm install @depup/tar
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 8.2.3 | **DepUp version**: 8.2.3-depup.0 | **Updated**: 12/28/2026 | **Import test**: passed
+**Original version**: 8.2.4 | **DepUp version**: 8.2.4-depup.0 | **Updated**: 1/1/2027 | **Import test**: passed
 
 ## What changed
 

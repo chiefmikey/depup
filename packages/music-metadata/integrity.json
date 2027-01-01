@@ -645,5 +645,16 @@
       "timestamp": "2026-12-29T16:06:37.937Z",
       "version": "13.11.0-depup.0"
     }
+  },
+  "13.12.0": {
+    "0": {
+      "changes": {},
+      "depsUpdated": 0,
+      "harness": 5,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2027-01-01T00:20:38.832Z",
+      "version": "13.12.0-depup.0"
+    }
   }
 }

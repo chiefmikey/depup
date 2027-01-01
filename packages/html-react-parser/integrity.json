@@ -362,5 +362,21 @@
       "timestamp": "2026-12-28T00:21:03.708Z",
       "version": "6.1.15-depup.0"
     }
+  },
+  "6.1.16": {
+    "0": {
+      "changes": {
+        "style-to-js": {
+          "from": "2.0.2",
+          "to": "^2.0.3"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 5,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2027-01-01T00:20:38.401Z",
+      "version": "6.1.16-depup.0"
+    }
   }
 }
