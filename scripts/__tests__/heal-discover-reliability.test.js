@@ -39,6 +39,11 @@ const loggedLines = (spy) => spy.mock.calls.map((call) => String(call[0]));
 // ---------------------------------------------------------------------------
 // heal.mjs
 // ---------------------------------------------------------------------------
+// These tests cover the token-publishing era, so they state their own cutoff
+// instead of depending on today's date (the cutoff itself is tested in
+// publish-policy.test.js).
+process.env.DEPUP_TOKEN_PUBLISH_UNTIL = '2099-01-01T00:00:00Z';
+
 describe('heal.mjs -- reliability', () => {
   let healer;
   let root;
