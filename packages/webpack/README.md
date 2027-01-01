@@ -12,7 +12,7 @@ npm install @depup/webpack
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 5.114.5 | **DepUp version**: 5.114.5-depup.0 | **Updated**: 12/29/2026 | **Import test**: passed
+**Original version**: 5.114.5 | **DepUp version**: 5.114.5-depup.1 | **Updated**: 1/1/2027 | **Import test**: passed
 
 ## What changed
 
@@ -21,11 +21,12 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @types/estree | `^1.0.8` | `^1.0.11` |
 | browserslist | `^4.28.1` | `^4.30.0` |
 | chrome-trace-event | `^1.0.2` | `^1.0.4` |
-| enhanced-resolve | `^5.27.2` | `^5.27.3` |
+| enhanced-resolve | `^5.27.2` | `^5.28.0` |
 | events | `^3.2.0` | `^3.3.0` |
 | graceful-fs | `^4.2.11` | `^4.2.12` |
+| minimizer-webpack-plugin | `^5.16.3` | `^5.17.0` |
 | tapable | `^2.3.5` | `^2.3.6` |
-| watchpack | `^2.6.4` | `^2.8.1` |
+| watchpack | `^2.6.4` | `^2.9.1` |
 | webpack-sources | `^3.8.0` | `^3.8.1` |
 
 

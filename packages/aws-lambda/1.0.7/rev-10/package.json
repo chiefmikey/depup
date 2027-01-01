@@ -1,5 +1,5 @@
 {
-  "version": "1.0.7-depup.5",
+  "version": "1.0.7-depup.10",
   "license": "MIT",
   "author": {
     "name": "Adrian Praja",
@@ -21,7 +21,9 @@
     "deploy lambda"
   ],
   "homepage": "https://awspilot.dev",
-  "bugs": "https://github.com/awspilot/cli-lambda-deploy/issues",
+  "bugs": {
+    "url": "https://github.com/depup/npm/issues"
+  },
   "repository": {
     "type": "git",
     "url": "https://github.com/awspilot/cli-lambda-deploy"
@@ -32,9 +34,9 @@
   },
   "dependencies": {
     "aws-sdk": "^2.1693.0",
-    "js-yaml": "^5.4.0",
-    "watchpack": "^2.5.2",
-    "commander": "^15.0.0"
+    "js-yaml": "^5.6.2",
+    "watchpack": "^2.9.1",
+    "commander": "^15.1.0"
   },
   "devDependencies": {
     "eslint": "^8.2.0",
@@ -52,21 +54,21 @@
       },
       "js-yaml": {
         "from": "^3.14.1",
-        "to": "^5.4.0"
+        "to": "^5.6.2"
       },
       "watchpack": {
         "from": "^2.0.0-beta.10",
-        "to": "^2.5.2"
+        "to": "^2.9.1"
       },
       "commander": {
         "from": "^3.0.2",
-        "to": "^15.0.0"
+        "to": "^15.1.0"
       }
     },
     "depsUpdated": 4,
     "originalPackage": "aws-lambda",
     "originalVersion": "1.0.7",
-    "processedAt": "2026-08-25T08:16:21.658Z",
+    "processedAt": "2027-01-01T16:05:48.571Z",
     "smokeTest": "passed"
   }
 }

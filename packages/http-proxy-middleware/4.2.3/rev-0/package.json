@@ -1,0 +1,134 @@
+{
+  "name": "@depup/http-proxy-middleware",
+  "version": "4.2.3-depup.0",
+  "description": "The one-liner node.js proxy middleware for connect, express, next.js and more (with updated dependencies)",
+  "keywords": [
+    "http-proxy-middleware",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "browser-sync",
+    "connect",
+    "cors",
+    "express",
+    "fastify",
+    "grunt-contrib-connect",
+    "gulp",
+    "hono",
+    "http",
+    "https",
+    "middleware",
+    "next.js",
+    "polka",
+    "proxy",
+    "reverse",
+    "websocket",
+    "ws"
+  ],
+  "homepage": "https://github.com/chimurai/http-proxy-middleware#readme",
+  "bugs": {
+    "url": "https://github.com/depup/npm/issues"
+  },
+  "license": "MIT",
+  "author": "Steven Chim",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chimurai/http-proxy-middleware.git"
+  },
+  "files": [
+    "dist",
+    "changes.json",
+    "README.md"
+  ],
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./hono": {
+      "types": "./dist/index-hono.d.ts",
+      "import": "./dist/index-hono.js",
+      "default": "./dist/index-hono.js"
+    }
+  },
+  "scripts": {
+    "clean": "rm -rf dist coverage tsconfig.tsbuildinfo .eslintcache",
+    "install:all": "yarn && (cd examples && yarn)",
+    "lint": "yarn format && yarn eslint",
+    "lint:fix": "yarn format:fix && yarn eslint:fix",
+    "eslint": "eslint --cache '**/*.{js,ts,mjs,mts}'",
+    "eslint:fix": "yarn eslint --fix",
+    "format": "oxfmt --list-different \"**/*.{js,ts,mjs,mts,md,yml,json,html}\"",
+    "format:fix": "oxfmt --write \"**/*.{js,ts,mjs,mts,md,yml,json,html}\"",
+    "build": "tsc --build",
+    "test": "vitest run",
+    "test:types": "tsc --project tsconfig.test.json --noEmit",
+    "coverage": "vitest run --coverage",
+    "spellcheck": "npx --yes cspell --show-context --show-suggestions '**/*.*'"
+  },
+  "dependencies": {
+    "debug": "^4.4.3",
+    "httpxy": "^0.5.6",
+    "is-glob": "^4.0.3",
+    "is-plain-obj": "^4.1.0",
+    "micromatch": "^4.0.8"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
+    "@eslint/js": "10.0.1",
+    "@hono/node-server": "2.2.0",
+    "@types/debug": "4.1.13",
+    "@types/eslint": "9.6.1",
+    "@types/express": "5.0.6",
+    "@types/is-glob": "4.0.4",
+    "@types/micromatch": "4.0.10",
+    "@types/node": "26.6.12",
+    "@types/supertest": "7.2.1",
+    "@types/ws": "8.18.2",
+    "@vitest/coverage-v8": "5.1.2",
+    "body-parser": "2.4.0",
+    "eslint": "10.17.0",
+    "express": "5.3.0",
+    "get-port": "7.2.0",
+    "globals": "17.15.1",
+    "hono": "5.0.8",
+    "https-proxy-agent": "9.1.2",
+    "husky": "9.1.7",
+    "lint-staged": "17.7.1",
+    "mockttp": "4.8.0",
+    "msw": "3.0.13",
+    "nock": "15.0.7",
+    "open": "11.0.4",
+    "oxfmt": "0.85.0",
+    "pkg-pr-new": "0.0.96",
+    "supertest": "7.3.2",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.79.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2",
+    "ws": "8.23.4"
+  },
+  "commitlint": {
+    "extends": [
+      "@commitlint/config-conventional"
+    ]
+  },
+  "engines": {
+    "node": "^22.15.0 || ^24.0.0 || >=26.0.0"
+  },
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "http-proxy-middleware",
+    "originalVersion": "4.2.3",
+    "processedAt": "2027-01-01T16:05:46.092Z",
+    "smokeTest": "passed"
+  }
+}
