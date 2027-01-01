@@ -12,7 +12,7 @@ npm install @depup/viem
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 2.58.18 | **DepUp version**: 2.58.18-depup.0 | **Updated**: 12/31/2026 | **Import test**: passed
+**Original version**: 2.58.19 | **DepUp version**: 2.58.19-depup.0 | **Updated**: 1/1/2027 | **Import test**: passed
 
 ## What changed
 
@@ -20,7 +20,6 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 |------------|----------|--------|
 | abitype | `1.2.3` | `^1.3.0` |
 | isows | `1.0.7` | `^1.0.8` |
-| ws | `8.23.1` | `^8.23.4` |
 
 These stay at the range the original declares, because the package stopped
 working when they were updated:
