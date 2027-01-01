@@ -12,7 +12,7 @@ npm install @depup/gatsby
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 5.16.4 | **DepUp version**: 5.16.4-depup.0 | **Updated**: 12/31/2026 | **Import test**: passed
+**Original version**: 5.16.5 | **DepUp version**: 5.16.5-depup.0 | **Updated**: 1/1/2027 | **Import test**: passed
 
 ## What changed
 
@@ -82,7 +82,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | fastq | `^1.15.0` | `^1.20.5` |
 | find-cache-dir | `^3.3.2` | `^6.0.0` |
 | fs-extra | `^11.2.0` | `^11.4.1` |
-| glob | `^7.2.3` | `^15.0.20` |
+| glob | `^7.2.3` | `^15.0.21` |
 | globby | `^11.1.0` | `^17.0.0` |
 | got | `^11.8.6` | `^16.3.2` |
 | graphql | `^16.7.1` | `^17.2.0` |

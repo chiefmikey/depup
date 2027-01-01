@@ -1,0 +1,24 @@
+{
+  "bumped": {
+    "@noble/hashes": {
+      "from": "^2.4.0",
+      "to": "^2.5.1"
+    },
+    "linebreak": {
+      "from": "^2.1.0",
+      "to": "^2.2.0"
+    }
+  },
+  "timestamp": "2027-01-01T08:09:26.961Z",
+  "totalUpdated": 2,
+  "held": {
+    "@pdfmake/svg-to-pdfkit": {
+      "kept": "~0.2.0",
+      "tried": "^0.3.0"
+    },
+    "xmldoc": {
+      "kept": "^2.0.3",
+      "tried": "^3.0.0"
+    }
+  }
+}

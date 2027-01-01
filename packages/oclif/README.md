@@ -12,7 +12,7 @@ npm install @depup/oclif
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 6.0.22 | **DepUp version**: 6.0.22-depup.6 | **Updated**: 12/31/2026 | **Import test**: passed
+**Original version**: 6.0.23 | **DepUp version**: 6.0.23-depup.0 | **Updated**: 1/1/2027 | **Import test**: passed
 
 ## What changed
 
@@ -23,8 +23,8 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @inquirer/confirm | `^3.1.22` | `^8.0.3` |
 | @inquirer/input | `^2.2.4` | `^7.0.3` |
 | @inquirer/select | `^2.5.0` | `^7.1.0` |
-| @oclif/core | `^5.0.0` | `^5.1.20` |
-| @oclif/plugin-help | `^7.0.4` | `^7.0.16` |
+| @oclif/core | `^5.0.0` | `^5.1.22` |
+| @oclif/plugin-help | `^7.0.4` | `^7.0.18` |
 | @oclif/plugin-not-found | `^4.0.7` | `^4.0.15` |
 | @oclif/plugin-warn-if-update-available | `^4.0.4` | `^4.0.5` |
 | ansis | `^3.16.0` | `^4.6.2` |

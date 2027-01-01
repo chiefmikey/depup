@@ -12,13 +12,13 @@ npm install @depup/angular-eslint__eslint-plugin
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 22.9.0 | **DepUp version**: 22.9.0-depup.0 | **Updated**: 12/22/2026 | **Import test**: passed
+**Original version**: 22.9.1 | **DepUp version**: 22.9.1-depup.0 | **Updated**: 1/1/2027 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| ts-api-utils | `^2.1.0` | `^2.5.0` |
+| ts-api-utils | `^2.1.0` | `^2.5.1` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/angular-eslint__eslint-plugin&labels=bug).

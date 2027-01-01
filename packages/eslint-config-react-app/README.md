@@ -12,7 +12,7 @@ npm install @depup/eslint-config-react-app
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 7.0.1 | **DepUp version**: 7.0.1-depup.67 | **Updated**: 12/29/2026 | **Import test**: passed
+**Original version**: 7.0.1 | **DepUp version**: 7.0.1-depup.68 | **Updated**: 1/1/2027 | **Import test**: passed
 
 ## What changed
 
@@ -25,11 +25,11 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @typescript-eslint/parser | `^5.5.0` | `^8.79.0` |
 | babel-preset-react-app | `^10.0.1` | `^10.1.0` |
 | eslint-plugin-import | `^2.25.3` | `^2.32.0` |
-| eslint-plugin-jest | `^25.3.0` | `^29.18.15` |
+| eslint-plugin-jest | `^25.3.0` | `^29.19.0` |
 | eslint-plugin-jsx-a11y | `^6.5.1` | `^6.10.2` |
 | eslint-plugin-react | `^7.27.1` | `^7.37.5` |
 | eslint-plugin-react-hooks | `^4.3.0` | `^7.1.1` |
-| eslint-plugin-testing-library | `^5.0.1` | `^7.16.3` |
+| eslint-plugin-testing-library | `^5.0.1` | `^7.16.4` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/eslint-config-react-app&labels=bug).
