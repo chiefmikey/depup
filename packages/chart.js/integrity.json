@@ -85,5 +85,21 @@
       "timestamp": "2026-12-24T16:06:23.904Z",
       "version": "4.6.4-depup.0"
     }
+  },
+  "4.6.5": {
+    "0": {
+      "changes": {
+        "@kurkle/color": {
+          "from": "^0.6.6",
+          "to": "^0.6.7"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 5,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2027-01-02T00:17:36.836Z",
+      "version": "4.6.5-depup.0"
+    }
   }
 }

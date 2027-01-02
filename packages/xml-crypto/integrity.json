@@ -89,5 +89,25 @@
       "timestamp": "2026-12-11T02:08:29.016Z",
       "version": "6.4.0-depup.1"
     }
+  },
+  "6.4.2": {
+    "0": {
+      "changes": {
+        "@xmldom/xmldom": {
+          "from": "^0.8.15",
+          "to": "^0.9.12"
+        },
+        "xpath": {
+          "from": "^0.0.33",
+          "to": "^0.1.0"
+        }
+      },
+      "depsUpdated": 2,
+      "harness": 5,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2027-01-02T00:18:27.385Z",
+      "version": "6.4.2-depup.0"
+    }
   }
 }

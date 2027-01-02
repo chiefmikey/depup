@@ -12,7 +12,7 @@ npm install @depup/react-native-svg
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 15.16.2 | **DepUp version**: 15.16.2-depup.34 | **Updated**: 1/1/2027 | **Import test**: not-importable
+**Original version**: 15.16.2 | **DepUp version**: 15.16.2-depup.35 | **Updated**: 1/2/2027 | **Import test**: not-importable
 
 ## What changed
 

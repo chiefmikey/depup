@@ -411,20 +411,6 @@
     }
   },
   "4.9.0": {
-    "30": {
-      "changes": {
-        "semver": {
-          "from": "^7.7.3",
-          "to": "^7.8.6"
-        }
-      },
-      "depsUpdated": 1,
-      "harness": 5,
-      "smokeTest": "not-importable",
-      "status": "failed",
-      "timestamp": "2026-12-31T08:08:44.419Z",
-      "version": "4.9.0-depup.30"
-    },
     "31": {
       "changes": {
         "semver": {
@@ -480,6 +466,20 @@
       "status": "failed",
       "timestamp": "2027-01-01T16:06:14.453Z",
       "version": "4.9.0-depup.34"
+    },
+    "35": {
+      "changes": {
+        "semver": {
+          "from": "^7.7.3",
+          "to": "^7.8.6"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 5,
+      "smokeTest": "not-importable",
+      "status": "failed",
+      "timestamp": "2027-01-02T00:18:24.623Z",
+      "version": "4.9.0-depup.35"
     }
   }
 }

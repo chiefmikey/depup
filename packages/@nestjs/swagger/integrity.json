@@ -556,6 +556,32 @@
       "status": "published",
       "timestamp": "2026-12-25T08:10:10.003Z",
       "version": "12.2.0-depup.3"
+    },
+    "4": {
+      "changes": {
+        "@nestjs/mapped-types": {
+          "from": "12.0.1",
+          "to": "^12.0.2"
+        },
+        "es-toolkit": {
+          "from": "1.53.2",
+          "to": "^1.54.0"
+        },
+        "js-yaml": {
+          "from": "5.5.1",
+          "to": "^5.7.0"
+        },
+        "path-to-regexp": {
+          "from": "8.4.2",
+          "to": "^9.0.1"
+        }
+      },
+      "depsUpdated": 4,
+      "harness": 5,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2027-01-02T00:17:31.799Z",
+      "version": "12.2.0-depup.4"
     }
   }
 }
