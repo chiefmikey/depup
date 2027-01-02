@@ -12,22 +12,22 @@ npm install @depup/cheerio
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 1.2.0 | **DepUp version**: 1.2.0-depup.42 | **Updated**: 12/26/2026 | **Import test**: passed
+**Original version**: 1.2.0 | **DepUp version**: 1.2.0-depup.43 | **Updated**: 1/2/2027 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | dom-serializer | `^2.0.0` | `^3.2.0` |
-| domhandler | `^5.0.3` | `^6.0.1` |
-| domutils | `^3.2.2` | `^4.1.2` |
-| encoding-sniffer | `^0.2.1` | `^1.0.2` |
+| domhandler | `^5.0.3` | `^6.0.2` |
+| domutils | `^3.2.2` | `^4.2.0` |
+| encoding-sniffer | `^0.2.1` | `^1.0.3` |
 | htmlparser2 | `^10.1.0` | `^12.0.0` |
 | parse5 | `^7.3.0` | `^8.1.1` |
 | parse5-htmlparser2-tree-adapter | `^7.1.0` | `^8.0.2` |
 | parse5-parser-stream | `^7.1.2` | `^8.1.1` |
 | undici | `^7.19.0` | `^8.14.1` |
-| whatwg-mimetype | `^4.0.0` | `^7.0.0` |
+| whatwg-mimetype | `^4.0.0` | `^7.0.1` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/cheerio&labels=bug).

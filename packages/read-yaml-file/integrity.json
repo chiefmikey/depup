@@ -1,11 +1,5 @@
 {
   "3.0.0": {
-    "0": {
-      "changes": {},
-      "status": "published",
-      "timestamp": "2026-03-17T16:38:51.814Z",
-      "version": "3.0.0-depup.0"
-    },
     "1": {
       "changes": {
         "js-yaml": {
@@ -57,6 +51,21 @@
       "status": "failed",
       "timestamp": "2026-12-11T02:03:26.952Z",
       "version": "3.0.0-depup.4"
+    },
+    "5": {
+      "changes": {},
+      "depsUpdated": 0,
+      "harness": 5,
+      "held": {
+        "js-yaml": {
+          "kept": "^4.1.1",
+          "tried": "^5.7.0"
+        }
+      },
+      "smokeTest": "passed",
+      "status": "skipped",
+      "timestamp": "2027-01-02T00:19:50.289Z",
+      "version": "3.0.0-depup.5"
     }
   }
 }

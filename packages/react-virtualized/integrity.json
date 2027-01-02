@@ -199,5 +199,21 @@
       "timestamp": "2026-12-25T08:14:46.675Z",
       "version": "10.0.2-depup.3"
     }
+  },
+  "10.0.3": {
+    "0": {
+      "changes": {
+        "clsx": {
+          "from": "^1.0.4",
+          "to": "^2.1.1"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 5,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2027-01-02T00:19:40.209Z",
+      "version": "10.0.3-depup.0"
+    }
   }
 }

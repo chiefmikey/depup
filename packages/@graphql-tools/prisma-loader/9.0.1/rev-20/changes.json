@@ -1,0 +1,64 @@
+{
+  "bumped": {
+    "@types/js-yaml": {
+      "from": "^4.0.0",
+      "to": "^4.0.9"
+    },
+    "debug": {
+      "from": "^4.3.1",
+      "to": "^4.4.3"
+    },
+    "lodash": {
+      "from": "^4.17.20",
+      "to": "^4.18.1"
+    },
+    "tslib": {
+      "from": "^2.4.0",
+      "to": "^2.9.1"
+    }
+  },
+  "timestamp": "2027-01-02T00:17:43.422Z",
+  "totalUpdated": 4,
+  "held": {
+    "@graphql-tools/url-loader": {
+      "kept": "^9.0.0",
+      "tried": "^10.2.1"
+    },
+    "@graphql-tools/utils": {
+      "kept": "^10.5.6",
+      "tried": "^13.2.4"
+    },
+    "@whatwg-node/fetch": {
+      "kept": "^0.10.0",
+      "tried": "^0.12.2"
+    },
+    "chalk": {
+      "kept": "^4.1.0",
+      "tried": "^6.0.1"
+    },
+    "dotenv": {
+      "kept": "^16.0.0",
+      "tried": "^18.0.10"
+    },
+    "graphql-request": {
+      "kept": "^6.0.0",
+      "tried": "^7.4.0"
+    },
+    "http-proxy-agent": {
+      "kept": "^7.0.0",
+      "tried": "^9.1.1"
+    },
+    "https-proxy-agent": {
+      "kept": "^7.0.0",
+      "tried": "^9.1.2"
+    },
+    "jose": {
+      "kept": "^5.0.0",
+      "tried": "^6.3.1"
+    },
+    "js-yaml": {
+      "kept": "^4.0.0",
+      "tried": "^5.7.0"
+    }
+  }
+}

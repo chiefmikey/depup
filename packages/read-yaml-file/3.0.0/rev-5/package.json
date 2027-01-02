@@ -1,0 +1,60 @@
+{
+  "name": "@depup/read-yaml-file",
+  "version": "3.0.0-depup.5",
+  "license": "MIT",
+  "type": "module",
+  "main": "index.js",
+  "exports": "./index.js",
+  "description": "Read and parse a YAML file (with updated dependencies)",
+  "keywords": [
+    "read-yaml-file",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "yaml",
+    "read"
+  ],
+  "author": {
+    "name": "Zoltan Kochan",
+    "email": "z@kochan.io"
+  },
+  "repository": "https://github.com/zkochan/packages/tree/main/read-yaml-file",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "changes.json",
+    "README.md"
+  ],
+  "dependencies": {
+    "js-yaml": "^4.1.1",
+    "strip-bom": "^5.0.0"
+  },
+  "devDependencies": {
+    "standard": "^17.1.2"
+  },
+  "scripts": {
+    "test": "standard && node --test test.js"
+  },
+  "bugs": {
+    "url": "https://github.com/depup/npm/issues"
+  },
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "held": {
+      "js-yaml": {
+        "kept": "^4.1.1",
+        "tried": "^5.7.0"
+      }
+    },
+    "originalPackage": "read-yaml-file",
+    "originalVersion": "3.0.0",
+    "processedAt": "2027-01-02T00:19:50.286Z",
+    "smokeTest": "passed"
+  }
+}

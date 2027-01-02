@@ -12,7 +12,7 @@ npm install @depup/ghost
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 6.85.2 | **DepUp version**: 6.85.2-depup.7 | **Updated**: 12/31/2026 | **Import test**: passed
+**Original version**: 6.85.2 | **DepUp version**: 6.85.2-depup.8 | **Updated**: 1/2/2027 | **Import test**: passed
 
 ## What changed
 
@@ -24,9 +24,10 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @x402/evm | `2.34.0` | `^2.35.0` |
 | @x402/hono | `2.34.0` | `^2.35.0` |
 | chrono-node | `2.10.3` | `^2.10.4` |
+| dompurify | `3.5.2` | `^3.5.3` |
 | fastq | `^1.20.1` | `^1.20.5` |
-| glob | `15.0.10` | `^15.0.20` |
-| lru-cache | `11.6.6` | `^11.6.8` |
+| glob | `15.0.10` | `^15.0.21` |
+| lru-cache | `11.6.6` | `^11.6.9` |
 | probe-image-size | `7.5.0` | `^7.6.0` |
 | rate-limiter-flexible | `11.9.0` | `^11.10.0` |
 | tldts | `^7.4.4` | `^7.6.10` |
@@ -38,14 +39,14 @@ working when they were updated:
 |------------|------|-------------|
 | @sentry/node | 7.120.4 | ^11.30.0 |
 | cache-manager | 4.1.0 | ^7.2.12 |
-| entities | 4.5.0 | ^9.0.0 |
+| entities | 4.5.0 | ^9.0.1 |
 | express | 4.22.3 | ^5.3.0 |
 | file-type | 21.3.4 | ^22.4.0 |
-| hono | 4.13.26 | ^5.0.7 |
+| hono | 4.13.26 | ^5.0.8 |
 | html5parser | 2.0.2 | ^3.0.1 |
 | iconv-lite | 0.7.3 | ^1.1.0 |
 | intl-messageformat | 5.4.3 | ^13.1.0 |
-| js-yaml | 4.3.3 | ^5.6.2 |
+| js-yaml | 4.3.3 | ^5.7.0 |
 | jsdom | 30.1.3 | ^31.3.0 |
 | juice | 11.1.1 | ^12.4.0 |
 | mailgun.js | 10.4.0 | ^14.1.2 |
