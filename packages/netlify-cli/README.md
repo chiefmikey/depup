@@ -12,7 +12,7 @@ npm install @depup/netlify-cli
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 27.33.0 | **DepUp version**: 27.33.0-depup.6 | **Updated**: 1/1/2027 | **Import test**: not-importable
+**Original version**: 27.33.0 | **DepUp version**: 27.33.0-depup.7 | **Updated**: 1/2/2027 | **Import test**: not-importable
 
 ## What changed
 
@@ -38,7 +38,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @opentelemetry/api | `~1.9.0` | `^1.10.0` |
 | chalk | `^6.0.0` | `^6.0.1` |
 | chokidar | `^5.0.0` | `^6.0.1` |
-| ci-info | `^4.4.0` | `^4.5.0` |
+| ci-info | `^4.4.0` | `^4.6.0` |
 | commander | `^12.1.0` | `^15.1.0` |
 | comment-json | `^5.0.0` | `^6.0.2` |
 | cookie | `^2.0.0` | `^2.0.2` |
@@ -49,7 +49,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | express | `^5.2.1` | `^5.3.0` |
 | fastify | `^5.8.5` | `^5.12.10` |
 | get-port | `^5.1.1` | `^7.2.0` |
-| http-proxy-middleware | `^3.0.5` | `^4.2.2` |
+| http-proxy-middleware | `^3.0.5` | `^4.2.3` |
 | https-proxy-agent | `^8.0.0` | `^9.1.2` |
 | is-wsl | `^3.1.0` | `^3.1.1` |
 | modern-tar | `^0.8.0` | `^0.8.7` |

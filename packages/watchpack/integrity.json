@@ -202,5 +202,21 @@
       "timestamp": "2027-01-02T00:18:27.051Z",
       "version": "2.9.2-depup.0"
     }
+  },
+  "2.9.3": {
+    "0": {
+      "changes": {
+        "graceful-fs": {
+          "from": "^4.1.2",
+          "to": "^4.2.12"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 5,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2027-01-02T08:08:51.548Z",
+      "version": "2.9.3-depup.0"
+    }
   }
 }

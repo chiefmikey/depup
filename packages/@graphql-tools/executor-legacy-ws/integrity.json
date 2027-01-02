@@ -566,5 +566,25 @@
       "timestamp": "2026-12-21T00:20:40.940Z",
       "version": "2.1.1-depup.0"
     }
+  },
+  "2.1.2": {
+    "0": {
+      "changes": {
+        "@graphql-tools/executor-common": {
+          "from": "^2.1.0",
+          "to": "^2.1.2"
+        },
+        "tslib": {
+          "from": "^2.4.0",
+          "to": "^2.9.1"
+        }
+      },
+      "depsUpdated": 2,
+      "harness": 5,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2027-01-02T08:07:08.849Z",
+      "version": "2.1.2-depup.0"
+    }
   }
 }

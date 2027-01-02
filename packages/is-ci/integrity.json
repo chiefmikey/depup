@@ -23,6 +23,20 @@
       "status": "published",
       "timestamp": "2026-12-11T01:53:56.855Z",
       "version": "4.1.0-depup.1"
+    },
+    "2": {
+      "changes": {
+        "ci-info": {
+          "from": "^4.1.0",
+          "to": "^4.6.0"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 5,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2027-01-02T08:08:03.552Z",
+      "version": "4.1.0-depup.2"
     }
   }
 }
