@@ -12,15 +12,13 @@ npm install @depup/cacheable__memory
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 2.2.2 | **DepUp version**: 2.2.2-depup.0 | **Updated**: 12/19/2026 | **Import test**: passed
+**Original version**: 3.0.0 | **DepUp version**: 3.0.0-depup.0 | **Updated**: 1/2/2027 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @keyv/bigmap | `^1.3.1` | `^6.2.0` |
-| hookified | `^3.0.4` | `^3.3.0` |
-| keyv | `^5.6.0` | `^6.2.0` |
+| hookified | `^3.0.4` | `^3.3.1` |
 
 
 Something broken? [Report it](https://github.com/depup/npm/issues/new?title=Issue+with+@depup/cacheable__memory&labels=bug).

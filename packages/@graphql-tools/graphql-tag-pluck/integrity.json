@@ -879,5 +879,37 @@
       "timestamp": "2026-12-21T08:09:12.238Z",
       "version": "9.0.12-depup.0"
     }
+  },
+  "9.0.13": {
+    "0": {
+      "changes": {
+        "@babel/core": {
+          "from": "^8.0.7",
+          "to": "^8.1.9"
+        },
+        "@babel/parser": {
+          "from": "^8.0.7",
+          "to": "^8.1.9"
+        },
+        "@babel/traverse": {
+          "from": "^8.0.7",
+          "to": "^8.1.8"
+        },
+        "@babel/types": {
+          "from": "^8.0.6",
+          "to": "^8.1.8"
+        },
+        "tslib": {
+          "from": "^2.4.0",
+          "to": "^2.9.1"
+        }
+      },
+      "depsUpdated": 5,
+      "harness": 5,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2027-01-02T08:06:54.123Z",
+      "version": "9.0.13-depup.0"
+    }
   }
 }

@@ -12,7 +12,7 @@ npm install @depup/ghost
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 6.85.2 | **DepUp version**: 6.85.2-depup.8 | **Updated**: 1/2/2027 | **Import test**: passed
+**Original version**: 6.85.2 | **DepUp version**: 6.85.2-depup.9 | **Updated**: 1/2/2027 | **Import test**: passed
 
 ## What changed
 
@@ -38,7 +38,7 @@ working when they were updated:
 | Dependency | Kept | Not applied |
 |------------|------|-------------|
 | @sentry/node | 7.120.4 | ^11.30.0 |
-| cache-manager | 4.1.0 | ^7.2.12 |
+| cache-manager | 4.1.0 | ^8.0.0 |
 | entities | 4.5.0 | ^9.0.1 |
 | express | 4.22.3 | ^5.3.0 |
 | file-type | 21.3.4 | ^22.4.0 |

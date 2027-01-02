@@ -1169,5 +1169,29 @@
       "timestamp": "2026-12-30T00:19:01.302Z",
       "version": "10.2.1-depup.0"
     }
+  },
+  "10.2.2": {
+    "0": {
+      "changes": {
+        "@graphql-tools/wrap": {
+          "from": "^12.0.0",
+          "to": "^12.0.10"
+        },
+        "@whatwg-node/fetch": {
+          "from": "^0.12.0",
+          "to": "^0.12.2"
+        },
+        "tslib": {
+          "from": "^2.4.0",
+          "to": "^2.9.1"
+        }
+      },
+      "depsUpdated": 3,
+      "harness": 5,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2027-01-02T08:07:37.964Z",
+      "version": "10.2.2-depup.0"
+    }
   }
 }

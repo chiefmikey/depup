@@ -12,7 +12,7 @@ npm install @depup/expo__cli
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 58.1.27 | **DepUp version**: 58.1.27-depup.8 | **Updated**: 12/30/2026 | **Import test**: passed
+**Original version**: 58.1.27 | **DepUp version**: 58.1.27-depup.9 | **Updated**: 1/2/2027 | **Import test**: passed
 
 ## What changed
 
@@ -26,7 +26,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | bplist-creator | `0.1.0` | `^0.7.0` |
 | bplist-parser | `^0.3.1` | `^0.9.0` |
 | chalk | `^4.0.0` | `^6.0.1` |
-| ci-info | `^3.3.0` | `^4.5.0` |
+| ci-info | `^3.3.0` | `^4.6.0` |
 | compression | `^1.7.4` | `^1.8.2` |
 | fetch-nodeshim | `^0.4.10` | `^0.4.12` |
 | multitars | `^1.0.2` | `^1.0.6` |

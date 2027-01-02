@@ -1,0 +1,97 @@
+{
+  "name": "@depup/cacheable__memory",
+  "version": "3.0.0-depup.0",
+  "description": "High Performance In-Memory Cache for Node.js (with updated dependencies)",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.mts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.mts",
+        "default": "./dist/index.mjs"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jaredwray/cacheable.git",
+    "directory": "packages/cacheable"
+  },
+  "author": "Jared Wray <me@jaredwray.com>",
+  "license": "MIT",
+  "devDependencies": {
+    "@cacheable/benchmark": "^1.0.0",
+    "bentocache": "^1.6.1",
+    "lru.min": "^1.1.5",
+    "node-cache": "^5.1.2",
+    "quick-lru": "^7.3.0",
+    "tsdown": "^0.23.0",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@cacheable/utils": "^3.0.0",
+    "@keyv/bigmap": "^6.2.0",
+    "hookified": "^3.3.1",
+    "keyv": "^6.2.0"
+  },
+  "keywords": [
+    "@cacheable/memory",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched",
+    "cacheable",
+    "high performance",
+    "distributed caching",
+    "Keyv storage engine",
+    "keyv",
+    "memory caching",
+    "LRU cache",
+    "memory",
+    "in-memory",
+    "scalable cache",
+    "in-memory cache",
+    "lruSize",
+    "lru"
+  ],
+  "files": [
+    "dist",
+    "LICENSE",
+    "changes.json",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "rimraf ./dist && tsdown src/index.ts --format cjs,esm --dts --clean",
+    "lint": "biome check --write --error-on-warnings",
+    "test": "pnpm lint && vitest run --coverage",
+    "test:ci": "biome check --error-on-warnings && vitest run --coverage",
+    "benchmark": "pnpm --filter @cacheable/utils --filter @cacheable/benchmark build 1>&2 && pnpm build 1>&2 && node ./benchmark/index.ts",
+    "clean": "rimraf ./dist ./coverage ./node_modules"
+  },
+  "bugs": {
+    "url": "https://github.com/depup/npm/issues"
+  },
+  "depup": {
+    "changes": {
+      "hookified": {
+        "from": "^3.0.4",
+        "to": "^3.3.1"
+      }
+    },
+    "depsUpdated": 1,
+    "originalPackage": "@cacheable/memory",
+    "originalVersion": "3.0.0",
+    "processedAt": "2027-01-02T08:06:51.089Z",
+    "smokeTest": "passed"
+  }
+}

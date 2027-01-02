@@ -1,0 +1,74 @@
+{
+  "bumped": {
+    "@isaacs/ttlcache": {
+      "from": "^2.1.5",
+      "to": "^3.0.4"
+    },
+    "@portabletext/react": {
+      "from": "^8.0.2",
+      "to": "^8.0.3"
+    },
+    "@sanity/cli": {
+      "from": "^8.42.0",
+      "to": "^8.46.1"
+    },
+    "@sanity/comlink": {
+      "from": "^4.0.3",
+      "to": "^4.1.2"
+    },
+    "@sanity/migrate": {
+      "from": "^8.0.6",
+      "to": "^8.1.0"
+    },
+    "@sanity/presentation-comlink": {
+      "from": "^2.2.3",
+      "to": "^2.2.6"
+    },
+    "@sanity/sdk": {
+      "from": "^3.21.0",
+      "to": "^3.22.0"
+    },
+    "@sanity/sdk-react": {
+      "from": "^3.21.0",
+      "to": "^3.22.0"
+    },
+    "@sanity/ui": {
+      "from": "^4.4.16",
+      "to": "^4.4.18"
+    },
+    "@sentry/react": {
+      "from": "^11.23.0",
+      "to": "^11.30.0"
+    },
+    "@tanstack/react-virtual": {
+      "from": "^3.14.32",
+      "to": "^3.15.7"
+    },
+    "color2k": {
+      "from": "^2.2.0",
+      "to": "^2.3.0"
+    },
+    "i18next": {
+      "from": "^27.2.11",
+      "to": "^27.2.17"
+    },
+    "isomorphic-dompurify": {
+      "from": "4.10.0",
+      "to": "^4.11.0"
+    },
+    "motion": {
+      "from": "^15.0.2",
+      "to": "^15.1.0"
+    },
+    "react-i18next": {
+      "from": "^18.0.3",
+      "to": "^18.0.6"
+    },
+    "react-rx": {
+      "from": "^7.1.0",
+      "to": "^7.1.1"
+    }
+  },
+  "timestamp": "2027-01-02T08:10:18.138Z",
+  "totalUpdated": 17
+}

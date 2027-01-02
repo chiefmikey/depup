@@ -167,5 +167,21 @@
       "timestamp": "2026-12-19T08:08:49.358Z",
       "version": "7.2.12-depup.0"
     }
+  },
+  "8.0.0": {
+    "0": {
+      "changes": {
+        "hookified": {
+          "from": "^3.0.4",
+          "to": "^3.3.1"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 5,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2027-01-02T08:07:35.078Z",
+      "version": "8.0.0-depup.0"
+    }
   }
 }
