@@ -12,7 +12,7 @@ npm install @depup/artillery
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 2.0.34 | **DepUp version**: 2.0.34-depup.72 | **Updated**: 1/2/2027 | **Import test**: passed
+**Original version**: 2.0.34 | **DepUp version**: 2.0.34-depup.73 | **Updated**: 1/2/2027 | **Import test**: passed
 
 ## What changed
 
@@ -57,7 +57,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | async | `^2.6.4` | `^3.2.6` |
 | chalk | `^4.1.2` | `^6.0.1` |
 | chokidar | `^3.6.0` | `^6.0.1` |
-| ci-info | `^4.3.1` | `^4.5.0` |
+| ci-info | `^4.3.1` | `^4.6.0` |
 | cross-spawn | `^7.0.6` | `^8.0.0` |
 | csv-parse | `^4.16.3` | `^7.0.3` |
 | decompress-response | `^6.0.0` | `^10.0.0` |

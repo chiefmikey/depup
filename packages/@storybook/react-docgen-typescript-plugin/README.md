@@ -12,7 +12,7 @@ npm install @depup/storybook__react-docgen-typescript-plugin
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 1.0.1 | **DepUp version**: 1.0.1-depup.1 | **Updated**: 12/11/2026 | **Import test**: passed
+**Original version**: 1.0.1 | **DepUp version**: 1.0.1-depup.2 | **Updated**: 1/2/2027 | **Import test**: passed
 
 ## What changed
 
@@ -21,7 +21,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | debug | `^4.1.1` | `^4.4.3` |
 | endent | `^2.0.1` | `^2.1.0` |
 | find-cache-dir | `^3.3.1` | `^6.0.0` |
-| flat-cache | `^3.0.4` | `^6.1.23` |
+| flat-cache | `^3.0.4` | `^7.0.0` |
 | micromatch | `^4.0.2` | `^4.0.8` |
 | react-docgen-typescript | `^2.0.0` | `^2.4.0` |
 | tslib | `^2.0.0` | `^2.9.1` |

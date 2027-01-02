@@ -312,6 +312,32 @@
       "status": "published",
       "timestamp": "2026-12-11T08:12:08.729Z",
       "version": "26.18.0-depup.0"
+    },
+    "1": {
+      "changes": {
+        "chalk": {
+          "from": "^4.1.2",
+          "to": "^6.0.1"
+        },
+        "ci-info": {
+          "from": "^4.2.0",
+          "to": "^4.6.0"
+        },
+        "fs-extra": {
+          "from": "^10.1.0",
+          "to": "^11.4.1"
+        },
+        "yargs": {
+          "from": "^17.6.2",
+          "to": "^18.2.1"
+        }
+      },
+      "depsUpdated": 4,
+      "harness": 5,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2027-01-02T08:07:42.570Z",
+      "version": "26.18.0-depup.1"
     }
   }
 }

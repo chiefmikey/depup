@@ -175,5 +175,25 @@
       "timestamp": "2026-12-19T00:19:11.993Z",
       "version": "6.1.25-depup.0"
     }
+  },
+  "7.0.0": {
+    "0": {
+      "changes": {
+        "flatted": {
+          "from": "^3.4.4",
+          "to": "^3.6.1"
+        },
+        "hookified": {
+          "from": "^3.0.4",
+          "to": "^3.3.1"
+        }
+      },
+      "depsUpdated": 2,
+      "harness": 5,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2027-01-02T08:07:37.155Z",
+      "version": "7.0.0-depup.0"
+    }
   }
 }

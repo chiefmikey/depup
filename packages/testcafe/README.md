@@ -12,7 +12,7 @@ npm install @depup/testcafe
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.7.10 | **DepUp version**: 3.7.10-depup.0 | **Updated**: 12/28/2026 | **Import test**: passed
+**Original version**: 3.7.10 | **DepUp version**: 3.7.10-depup.1 | **Updated**: 1/2/2027 | **Import test**: passed
 
 ## What changed
 
@@ -72,7 +72,7 @@ working when they were updated:
 | commander | ^8.3.0 | ^15.1.0 |
 | dedent | ^0.4.0 | ^1.7.2 |
 | del | ^3.0.0 | ^9.0.1 |
-| devtools-protocol | 0.0.1109433 | ^0.0.1781925 |
+| devtools-protocol | 0.0.1109433 | ^0.0.1783413 |
 | diff | ^8.0.3 | ^10.0.1 |
 | elegant-spinner | ^1.0.1 | ^3.0.0 |
 | emittery | ^0.4.1 | ^2.2.0 |
@@ -89,7 +89,7 @@ working when they were updated:
 | nanoid | ^3.1.31 | ^6.0.2 |
 | parse5 | ^1.5.0 | ^8.1.1 |
 | pify | ^2.3.0 | ^6.1.0 |
-| pngjs | ^3.3.1 | ^7.0.0 |
+| pngjs | ^3.3.1 | ^8.0.0 |
 | qrcode-terminal | ^0.10.0 | ^0.12.0 |
 | resolve-cwd | ^1.0.0 | ^3.0.0 |
 | resolve-from | ^4.0.0 | ^5.0.0 |

@@ -12,7 +12,7 @@ npm install @depup/lerna
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 10.1.3 | **DepUp version**: 10.1.3-depup.3 | **Updated**: 1/2/2027 | **Import test**: passed
+**Original version**: 10.1.3 | **DepUp version**: 10.1.3-depup.4 | **Updated**: 1/2/2027 | **Import test**: passed
 
 ## What changed
 
@@ -21,7 +21,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | @npmcli/arborist | `10.0.4` | `^10.0.5` |
 | @npmcli/run-script | `11.0.0` | `^11.0.1` |
 | @nx/devkit | `>=23.1.0 < 25.0.0` | `^24.2.1` |
-| ci-info | `4.4.0` | `^4.5.0` |
+| ci-info | `4.4.0` | `^4.6.0` |
 | conventional-changelog-angular | `9.4.0` | `^9.4.3` |
 | conventional-commits-parser | `7.1.4` | `^7.1.6` |
 | conventional-recommended-bump | `12.1.0` | `^12.1.1` |
@@ -41,7 +41,7 @@ Outdated transitive dependencies are the #1 source of npm security vulnerabiliti
 | pacote | `22.0.1` | `^22.0.2` |
 | semver | `7.8.5` | `^7.8.6` |
 | string-width | `^8.0.0` | `^9.0.0` |
-| tar | `7.5.22` | `^8.2.4` |
+| tar | `7.5.22` | `^8.2.5` |
 | yargs | `18.2.0` | `^18.2.1` |
 
 
