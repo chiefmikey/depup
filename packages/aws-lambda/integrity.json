@@ -1,30 +1,5 @@
 {
   "1.0.7": {
-    "6": {
-      "changes": {
-        "aws-sdk": {
-          "from": "^2.814.0",
-          "to": "^2.1693.0"
-        },
-        "js-yaml": {
-          "from": "^3.14.1",
-          "to": "^5.4.3"
-        },
-        "watchpack": {
-          "from": "^2.0.0-beta.10",
-          "to": "^2.6.1"
-        },
-        "commander": {
-          "from": "^3.0.2",
-          "to": "^15.0.0"
-        }
-      },
-      "depsUpdated": 4,
-      "smokeTest": "passed",
-      "status": "published",
-      "timestamp": "2026-10-14T00:32:53.101Z",
-      "version": "1.0.7-depup.6"
-    },
     "7": {
       "changes": {
         "aws-sdk": {
@@ -125,6 +100,32 @@
       "status": "published",
       "timestamp": "2027-01-01T16:05:49.602Z",
       "version": "1.0.7-depup.10"
+    },
+    "11": {
+      "changes": {
+        "aws-sdk": {
+          "from": "^2.814.0",
+          "to": "^2.1693.0"
+        },
+        "js-yaml": {
+          "from": "^3.14.1",
+          "to": "^5.7.0"
+        },
+        "watchpack": {
+          "from": "^2.0.0-beta.10",
+          "to": "^2.9.2"
+        },
+        "commander": {
+          "from": "^3.0.2",
+          "to": "^15.1.0"
+        }
+      },
+      "depsUpdated": 4,
+      "harness": 5,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2027-01-02T00:17:22.437Z",
+      "version": "1.0.7-depup.11"
     }
   }
 }

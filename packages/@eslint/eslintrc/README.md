@@ -12,7 +12,7 @@ npm install @depup/eslint__eslintrc
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 3.3.7 | **DepUp version**: 3.3.7-depup.4 | **Updated**: 12/27/2026 | **Import test**: passed
+**Original version**: 3.3.7 | **DepUp version**: 3.3.7-depup.5 | **Updated**: 1/2/2027 | **Import test**: passed
 
 ## What changed
 
@@ -28,10 +28,10 @@ working when they were updated:
 | ajv | ^6.14.0 | ^8.21.0 |
 | espree | ^10.0.1 | ^11.2.0 |
 | globals | ^14.0.0 | ^17.15.1 |
-| ignore | ^5.2.0 | ^7.0.18 |
+| ignore | ^5.2.0 | ^7.0.19 |
 | import-fresh | ^3.2.1 | ^4.0.1 |
-| js-yaml | ^4.3.2 | ^5.6.1 |
-| minimatch | ^3.1.5 | ^11.0.27 |
+| js-yaml | ^4.3.2 | ^5.7.0 |
+| minimatch | ^3.1.5 | ^11.0.33 |
 | strip-json-comments | ^3.1.1 | ^5.1.0 |
 
 

@@ -12,15 +12,15 @@ npm install @depup/aws-lambda
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 1.0.7 | **DepUp version**: 1.0.7-depup.10 | **Updated**: 1/1/2027 | **Import test**: passed
+**Original version**: 1.0.7 | **DepUp version**: 1.0.7-depup.11 | **Updated**: 1/2/2027 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
 | aws-sdk | `^2.814.0` | `^2.1693.0` |
-| js-yaml | `^3.14.1` | `^5.6.2` |
-| watchpack | `^2.0.0-beta.10` | `^2.9.1` |
+| js-yaml | `^3.14.1` | `^5.7.0` |
+| watchpack | `^2.0.0-beta.10` | `^2.9.2` |
 | commander | `^3.0.2` | `^15.1.0` |
 
 

@@ -12,23 +12,23 @@ npm install @depup/depcheck
 
 Outdated transitive dependencies are the #1 source of npm security vulnerabilities. Most package maintainers don't bump their deps on every patch. DepUp does it automatically -- every 4 hours.
 
-**Original version**: 1.4.7 | **DepUp version**: 1.4.7-depup.17 | **Updated**: 12/16/2026 | **Import test**: passed
+**Original version**: 1.4.7 | **DepUp version**: 1.4.7-depup.18 | **Updated**: 1/2/2027 | **Import test**: passed
 
 ## What changed
 
 | Dependency | Original | Updated |
 |------------|----------|--------|
-| @babel/parser | `^7.23.0` | `^8.1.8` |
+| @babel/parser | `^7.23.0` | `^8.1.9` |
 | @babel/traverse | `^7.23.2` | `^8.1.8` |
-| @vue/compiler-sfc | `^3.3.4` | `^3.5.47` |
-| camelcase | `^6.3.0` | `^10.0.0` |
+| @vue/compiler-sfc | `^3.3.4` | `^3.5.49` |
+| camelcase | `^6.3.0` | `^10.0.1` |
 | cosmiconfig | `^7.1.0` | `^10.0.1` |
 | debug | `^4.3.4` | `^4.4.3` |
-| ignore | `^5.2.4` | `^7.0.18` |
+| ignore | `^5.2.4` | `^7.0.19` |
 | is-core-module | `^2.12.0` | `^2.19.0` |
-| js-yaml | `^3.14.1` | `^5.6.0` |
+| js-yaml | `^3.14.1` | `^5.7.0` |
 | lodash | `^4.17.21` | `^4.18.1` |
-| minimatch | `^7.4.6` | `^11.0.13` |
+| minimatch | `^7.4.6` | `^11.0.33` |
 | multimatch | `^5.0.0` | `^8.0.0` |
 | readdirp | `^3.6.0` | `^5.1.1` |
 | resolve | `^1.22.3` | `^1.22.14` |

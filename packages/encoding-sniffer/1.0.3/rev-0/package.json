@@ -1,0 +1,79 @@
+{
+  "name": "@depup/encoding-sniffer",
+  "version": "1.0.3-depup.0",
+  "description": "Implementation of the HTML encoding sniffer algo, with stream support (with updated dependencies)",
+  "bugs": {
+    "url": "https://github.com/depup/npm/issues"
+  },
+  "license": "MIT",
+  "author": "Felix Boehm <me@feedic.com>",
+  "repository": {
+    "type": "git",
+    "url": "git://github.com/fb55/encoding-sniffer.git"
+  },
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/fb55/encoding-sniffer?sponsor=1"
+  },
+  "files": [
+    "dist",
+    "!**/*.map",
+    "changes.json",
+    "README.md"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./sniffer": {
+      "types": "./dist/sniffer.d.ts",
+      "default": "./dist/sniffer.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "build:docs": "typedoc --hideGenerator src/index.ts",
+    "format": "npm run lint:ox -- --fix && npm run format:ox",
+    "format:ox": "oxfmt",
+    "lint": "npm run lint:ox && npm run lint:ts && npm run format:ox -- --check",
+    "lint:ox": "oxlint",
+    "lint:ts": "tsc",
+    "test": "npm run test:vi && npm run lint",
+    "test:vi": "vitest run"
+  },
+  "dependencies": {
+    "@exodus/bytes": "^1.16.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "oxfmt": "^0.85.0",
+    "oxlint": "^1.100.0",
+    "oxlint-tsgolint": "^7.1.2000",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "keywords": [
+    "encoding-sniffer",
+    "depup",
+    "updated-dependencies",
+    "security",
+    "latest",
+    "patched"
+  ],
+  "depup": {
+    "changes": {},
+    "depsUpdated": 0,
+    "originalPackage": "encoding-sniffer",
+    "originalVersion": "1.0.3",
+    "processedAt": "2027-01-02T00:17:42.922Z",
+    "smokeTest": "passed"
+  }
+}

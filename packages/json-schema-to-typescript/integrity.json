@@ -152,6 +152,24 @@
       "status": "published",
       "timestamp": "2027-01-01T08:09:01.461Z",
       "version": "18.5.0-depup.0"
+    },
+    "1": {
+      "changes": {
+        "js-yaml": {
+          "from": "^5.4.1",
+          "to": "^5.7.0"
+        },
+        "picomatch": {
+          "from": "^4.0.4",
+          "to": "^4.0.7"
+        }
+      },
+      "depsUpdated": 2,
+      "harness": 5,
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2027-01-02T00:17:57.028Z",
+      "version": "18.5.0-depup.1"
     }
   }
 }

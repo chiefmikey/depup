@@ -1,0 +1,136 @@
+{
+  "bumped": {
+    "highlight.js": {
+      "from": "^11.6.0",
+      "to": "^11.13.0"
+    },
+    "lodash": {
+      "from": "^4.17.21",
+      "to": "^4.18.1"
+    },
+    "pify": {
+      "from": "^6.0.0",
+      "to": "^6.1.0"
+    },
+    "resolve": {
+      "from": "^1.22.1",
+      "to": "^1.22.14"
+    },
+    "strip-json-comments": {
+      "from": "^5.0.0",
+      "to": "^5.1.0"
+    }
+  },
+  "timestamp": "2027-01-02T00:17:52.717Z",
+  "totalUpdated": 5,
+  "held": {
+    "@babel/core": {
+      "kept": "^7.18.10",
+      "tried": "^8.1.9"
+    },
+    "@babel/generator": {
+      "kept": "^7.18.10",
+      "tried": "^8.1.9"
+    },
+    "@babel/parser": {
+      "kept": "^7.18.11",
+      "tried": "^8.1.9"
+    },
+    "@babel/traverse": {
+      "kept": "^7.18.11",
+      "tried": "^8.1.8"
+    },
+    "@babel/types": {
+      "kept": "^7.18.10",
+      "tried": "^8.1.8"
+    },
+    "chalk": {
+      "kept": "^5.0.1",
+      "tried": "^6.0.1"
+    },
+    "chokidar": {
+      "kept": "^3.5.3",
+      "tried": "^6.0.1"
+    },
+    "diff": {
+      "kept": "^5.1.0",
+      "tried": "^10.0.1"
+    },
+    "git-url-parse": {
+      "kept": "^13.1.0",
+      "tried": "^17.0.1"
+    },
+    "github-slugger": {
+      "kept": "1.4.0",
+      "tried": "^2.0.0"
+    },
+    "glob": {
+      "kept": "^8.0.3",
+      "tried": "^15.0.21"
+    },
+    "ini": {
+      "kept": "^3.0.0",
+      "tried": "^7.0.0"
+    },
+    "js-yaml": {
+      "kept": "^4.1.0",
+      "tried": "^5.7.0"
+    },
+    "mdast-util-find-and-replace": {
+      "kept": "^2.2.1",
+      "tried": "^3.0.5"
+    },
+    "micromark-util-character": {
+      "kept": "^1.1.0",
+      "tried": "^2.1.1"
+    },
+    "read-pkg-up": {
+      "kept": "^9.1.0",
+      "tried": "^11.0.0"
+    },
+    "remark": {
+      "kept": "^14.0.2",
+      "tried": "^15.0.1"
+    },
+    "remark-gfm": {
+      "kept": "^3.0.1",
+      "tried": "^4.0.1"
+    },
+    "remark-html": {
+      "kept": "^15.0.1",
+      "tried": "^16.0.1"
+    },
+    "remark-reference-links": {
+      "kept": "^6.0.1",
+      "tried": "^7.0.0"
+    },
+    "remark-toc": {
+      "kept": "^8.0.1",
+      "tried": "^9.0.0"
+    },
+    "unist-builder": {
+      "kept": "^3.0.0",
+      "tried": "^4.0.0"
+    },
+    "unist-util-visit": {
+      "kept": "^4.1.0",
+      "tried": "^5.2.0"
+    },
+    "vfile": {
+      "kept": "^5.3.4",
+      "tried": "^6.0.4"
+    },
+    "vfile-reporter": {
+      "kept": "^7.0.4",
+      "tried": "^8.1.1"
+    },
+    "vfile-sort": {
+      "kept": "^3.0.0",
+      "tried": "^4.0.0"
+    },
+    "yargs": {
+      "kept": "^17.5.1",
+      "tried": "^18.2.1"
+    }
+  }
+}

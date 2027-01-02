@@ -436,51 +436,6 @@
     }
   },
   "3.3.7": {
-    "0": {
-      "changes": {
-        "ajv": {
-          "from": "^6.14.0",
-          "to": "^8.20.0"
-        },
-        "debug": {
-          "from": "^4.3.2",
-          "to": "^4.4.3"
-        },
-        "espree": {
-          "from": "^10.0.1",
-          "to": "^11.2.0"
-        },
-        "globals": {
-          "from": "^14.0.0",
-          "to": "^17.12.0"
-        },
-        "ignore": {
-          "from": "^5.2.0",
-          "to": "^7.0.8"
-        },
-        "import-fresh": {
-          "from": "^3.2.1",
-          "to": "^4.0.0"
-        },
-        "js-yaml": {
-          "from": "^4.3.2",
-          "to": "^5.4.1"
-        },
-        "minimatch": {
-          "from": "^3.1.5",
-          "to": "^10.2.6"
-        },
-        "strip-json-comments": {
-          "from": "^3.1.1",
-          "to": "^5.0.3"
-        }
-      },
-      "depsUpdated": 9,
-      "smokeTest": "failed",
-      "status": "published",
-      "timestamp": "2026-09-01T16:31:02.993Z",
-      "version": "3.3.7-depup.0"
-    },
     "1": {
       "changes": {
         "ajv": {
@@ -663,6 +618,54 @@
       "status": "published",
       "timestamp": "2026-12-27T00:35:09.998Z",
       "version": "3.3.7-depup.4"
+    },
+    "5": {
+      "changes": {
+        "debug": {
+          "from": "^4.3.2",
+          "to": "^4.4.3"
+        }
+      },
+      "depsUpdated": 1,
+      "harness": 5,
+      "held": {
+        "ajv": {
+          "kept": "^6.14.0",
+          "tried": "^8.21.0"
+        },
+        "espree": {
+          "kept": "^10.0.1",
+          "tried": "^11.2.0"
+        },
+        "globals": {
+          "kept": "^14.0.0",
+          "tried": "^17.15.1"
+        },
+        "ignore": {
+          "kept": "^5.2.0",
+          "tried": "^7.0.19"
+        },
+        "import-fresh": {
+          "kept": "^3.2.1",
+          "tried": "^4.0.1"
+        },
+        "js-yaml": {
+          "kept": "^4.3.2",
+          "tried": "^5.7.0"
+        },
+        "minimatch": {
+          "kept": "^3.1.5",
+          "tried": "^11.0.33"
+        },
+        "strip-json-comments": {
+          "kept": "^3.1.1",
+          "tried": "^5.1.0"
+        }
+      },
+      "smokeTest": "passed",
+      "status": "published",
+      "timestamp": "2027-01-02T00:17:23.127Z",
+      "version": "3.3.7-depup.5"
     }
   }
 }
